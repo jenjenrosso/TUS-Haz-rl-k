@@ -8,15 +8,15 @@
 
 ## 1. Branş Kotaları (2023–2026 ÖSYM Ağırlığına Göre)
 
-| Branş | Sınav Payı | Hedef MCQ | Hedef Kart | Hedef D/Y | Pilot Mevcut (M/K/D) | Batch 1 Eklenen (M/K/D/Föy) | Dosya Adları |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Dahiliye** | 24/96 (%25,0) | 375 | 500 | 125 | 3 / 3 / 3 | +10 / +10 / +10 / +5 | `mcq_dahiliye.json`, `fc_dahiliye.json`, `tf_dahiliye.json`, `notes_dahiliye.json` |
-| **Biyokimya** | 18/96 (%18,75) | 280 | 375 | 94 | 2 / 2 / 2 | +10 / +10 / +10 / +5 | `mcq_biyokimya.json`, `fc_biyokimya.json`, `tf_biyokimya.json`, `notes_biyokimya.json` |
-| **Mikrobiyoloji** | 18/96 (%18,75) | 280 | 375 | 94 | 2 / 2 / 2 | +10 / +10 / +10 / +5 | `mcq_mikrobiyoloji.json`, `fc_mikrobiyoloji.json`, `tf_mikrobiyoloji.json`, `notes_mikrobiyoloji.json` |
-| **Patoloji** | 18/96 (%18,75) | 280 | 375 | 94 | 2 / 1 / 1 | +10 / +10 / +10 / +5 | `mcq_patoloji.json`, `fc_patoloji.json`, `tf_patoloji.json`, `notes_patoloji.json` |
-| **Farmakoloji** | 18/96 (%18,75) | 285 | 375 | 93 | 2 / 2 / 2 | +10 / +10 / +10 / +5 | `mcq_farmakoloji.json`, `fc_farmakoloji.json`, `tf_farmakoloji.json`, `notes_farmakoloji.json` |
-| **Diğer 7 Branş** *(Pilot)* | — | *(Katman 2–3)* | — | — | 9 / 10 / 10 | — | `mcq_questions.json` vb. |
-| **TOPLAM** | — | **1.500** | **2.000** | **500** | **20 / 20 / 20** | **+50 / +50 / +50 / +25** | **Batch 1 sonrası: 70 / 70 / 70 / 46** |
+| Branş | Sınav Payı | Hedef MCQ | Hedef Kart | Hedef D/Y | Mevcut (Pilot+B1+B2: M/K/D/Föy) | Dosya Adları |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Dahiliye** | 24/96 (%25,0) | 375 | 500 | 125 | **33 / 33 / 23 / 13** *(B2: +20/+20/+10/+5)* | `mcq_dahiliye.json`, `fc_dahiliye.json`, `tf_dahiliye.json`, `notes_dahiliye.json` |
+| **Biyokimya** | 18/96 (%18,75) | 280 | 375 | 94 | 12 / 12 / 12 / 7 | `mcq_biyokimya.json`, `fc_biyokimya.json`, `tf_biyokimya.json`, `notes_biyokimya.json` |
+| **Mikrobiyoloji** | 18/96 (%18,75) | 280 | 375 | 94 | 12 / 12 / 12 / 7 | `mcq_mikrobiyoloji.json`, `fc_mikrobiyoloji.json`, `tf_mikrobiyoloji.json`, `notes_mikrobiyoloji.json` |
+| **Patoloji** | 18/96 (%18,75) | 280 | 375 | 94 | 12 / 11 / 11 / 7 | `mcq_patoloji.json`, `fc_patoloji.json`, `tf_patoloji.json`, `notes_patoloji.json` |
+| **Farmakoloji** | 18/96 (%18,75) | 285 | 375 | 93 | 12 / 12 / 12 / 7 | `mcq_farmakoloji.json`, `fc_farmakoloji.json`, `tf_farmakoloji.json`, `notes_farmakoloji.json` |
+| **Diğer 7 Branş** *(Pilot)* | — | *(Katman 2–3)* | — | — | 9 / 10 / 10 / 10 | `mcq_questions.json` vb. |
+| **TOPLAM** | — | **1.500** | **2.000** | **500** | **90 / 90 / 80 / 51 (311 öğe)** | **`manifest v4`** |
 
 ---
 

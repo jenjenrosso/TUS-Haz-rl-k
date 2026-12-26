@@ -288,5 +288,585 @@
     "trapNote": "Deliryum (akut, dalgalı dikkat, geri dönüşlü, EEG yaygın yavaşlama) vs Demans (sinsi, kronik, bilinç/dikkat başlangıçta normal)! Yaşlıda yeni ilaç = her zaman ilk şüpheli!",
     "bridgeNote": "Deliryum yönetiminde öncelik altta yatan nedenin (ilaç, enfeksiyon, üriner retansiyon, kabızlık, ağrı) düzeltilmesi ve non-farmakolojik yönlendirmedir.",
     "reference": "AGS Beers Criteria / Harrison's Geriatric Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_011",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "64 yaşında erkek hasta göğüs ağrısı ve terleme ile acil servise getiriliyor. TA 82/54 mmHg, nabız 56/dk, boyun venöz dolgunluğu belirgin ancak akciğer oskültasyonu tamamen temiz bulunuyor. EKG'de DII, DIII ve aVF derivasyonlarında ST segment elevasyonu ile V4R'de 2 mm ST elevasyonu saptanıyor.\n\nBu tabloda en olası tanı ve kaçınılması gereken ilaç grubu aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Anterior MI — Aspirin ve klopidogrel",
+      "İnferior + sağ ventrikül MI — Nitratlar ve diüretikler",
+      "Posterior MI — İntravenöz izotonik sıvı",
+      "Lateral MI — Unfraksiyone heparin",
+      "Kardiyak tamponad — Perikardiyosentez"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: DII/DIII/aVF inferior bölgeyi, V4R sağ ventrikülü gösterir; anterior MI'da V1–V4 elevasyonu görülür ve antiplateletler kontrendike değildir.",
+      "Doğru: Hipotansiyon + JVD + temiz akciğerler + inferior MI + V4R ST elevasyonu sağ ventrikül enfarktının klasik tablosudur. Sağ ventrikül ön yüke bağımlı olduğundan nitrat, diüretik ve morfin gibi ön yük düşürücülerden kesinlikle kaçınılır; ilk destek IV kristaloid ve acil reperfüzyondur.",
+      "Yanlış: RV MI'da IV sıvı kaçınılmaz olarak faydalıdır (ön yük desteği), kontrendike değildir.",
+      "Yanlış: Heparin akut koroner sendromda endikedir.",
+      "Yanlış: V4R/DII-DIII-aVF ST elevasyonu miyokard enfarktını gösterir; tamponadda yaygın düşük voltaj ve elektriksel alternans beklenir."
+    ],
+    "trapNote": "İnferior MI'da (özellikle DIII > DII ST elevasyonu varsa) mutlaka sağ derivasyonlar (V4R) çekilir; nitrat öncesi sağ ventrikül enfarktını dışla!",
+    "bridgeNote": "Sağ koroner arter (RCA) çoğu bireyde hem inferior duvarı, hem sağ ventrikülü hem de AV nodu beslediğinden RV MI'ya sıklıkla bradikardi/AV blok eşlik eder.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_012",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "58 yaşında mekanik mitral kapak protezi bulunan kadın hastada yeni gelişen kalıcı atriyal fibrilasyon saptanıyor. Böbrek fonksiyonları normal (CrCl 88 mL/dk) olan hasta ilaçlarını düzenli takip ettirmektedir.\n\nBu hastada tromboembolik inmeyi önlemek için tercih edilmesi gereken oral antikoagülan ve hedef INR aralığı aşağıdakilerden hangisidir?",
+    "options": [
+      "Apiksaban 2×5 mg — INR takibi gerekmez",
+      "Rivaroksaban 1×20 mg — INR 2,0–3,0",
+      "Dabigatran 2×150 mg — INR takibi gerekmez",
+      "Varfarin — Hedef INR 2,5–3,5",
+      "Tek başına aspirin 300 mg — INR takibi gerekmez"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Mekanik kalp kapağı ve orta-ağır romatizmal mitral darlıkta tüm DOAC'lar (apiksaban dahil) artmış tromboz ve kanama riski nedeniyle kontrendikedir.",
+      "Yanlış: Rivaroksaban mekanik kapakta kullanılamaz ve INR ile izlenmez.",
+      "Yanlış: RE-ALIGN çalışmasında dabigatran mekanik kapaklarda varfarine kıyasla daha yüksek tromboz/kanama riski gösterdiği için kontrendikedir.",
+      "Doğru: Mekanik protez kapaklı hastalarda (valvüler AF) tek onaylı oral antikoagülan varfarindir; mekanik mitral kapakta hedef INR aralığı 2,5–3,5'tir (ek risk faktörü yoksa mekanik aortta 2,0–3,0).",
+      "Yanlış: Tek başına aspirin mekanik kapak trombozunu ve inme riskini korumada kesinlikle yetersizdir."
+    ],
+    "trapNote": "DOAC yasak iki klasik AF durumu: (1) Mekanik protez kapak, (2) Orta-ağır romatizmal mitral darlık! Her ikisinde de varfarin zorunludur.",
+    "bridgeNote": "Non-valvüler AF'de ise (biyoprotez kapak >3 ay, mitral/aort yetersizliği dahil) inme riski CHA2DS2-VASc ile hesaplanır ve DOAC'lar varfarine tercih edilir.",
+    "reference": "ESC Atrial Fibrillation Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_013",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "İç Anadolu'da taze köy peyniri tükettikten 4 hafta sonra akşamları artan ondülan ateş, gece terlemesi, bel ve kalça ağrısı geliştiren 38 yaşındaki hastada hepatosplenomegali ve sakroiliit hassasiyeti saptanıyor. Laboratuvarda lökopeni, rölatif lenfositoz ve hafif transaminaz yüksekliği bulunuyor.\n\nEn olası tanıyı doğrulamada standart tarama/seroloji çifti ve komplike olmayan erişkin olguda ilk seçenek oral kombinasyon tedavisi aşağıdakilerden hangisidir?",
+    "options": [
+      "Widal testi — Siprofloksasin monoterapisi",
+      "Paul-Bunnell testi — Destek tedavisi",
+      "Rose Bengal / Wright aglütinasyon (≥1:160) — Doksisiklin + rifampisin (6 hafta)",
+      "Weil-Felix testi — Azitromisin (5 gün)",
+      "Soğuk aglütinin testi — Klaritromisin (14 gün)"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Widal testi tifo (Salmonella Typhi) içindir; florokinolon monoterapisi brusellozda yüksek nüks oranına yol açar.",
+      "Yanlış: Paul-Bunnell heterofil antikor testi EBV (enfeksiyöz mononükleoz) taramasıdır.",
+      "Doğru: Brusellozda hızlı tarama Rose Bengal, standart doğrulama Wright tüp aglütinasyonu (≥1:160; prozon fenomenine dikkat) veya kan/kemik iliği kültürüdür. Erişkinde ilk seçenek doksisiklin + rifampisin (6 hafta) veya doksisiklin + aminoglikozid (spondilitte tercih) rejimidir.",
+      "Yanlış: Weil-Felix riketsiyoz için kullanılan eski çapraz reaksiyon testidir.",
+      "Yanlış: Soğuk aglütininler Mycoplasma pneumoniae ile ilişkilidir."
+    ],
+    "trapNote": "Brusellozda monoterapi yüksek nüks nedeniyle ASLA verilmez. Yüksek antikor titresinde antikor fazlalığına bağlı yalancı negatifliğe 'prozon fenomeni' denir (serum dilüe edilirse pozitifleşir).",
+    "bridgeNote": "Gebelikte ve 8 yaş altı çocuklarda doksisiklin kontrendike olduğundan sırasıyla rifampisin + TMP-SMX gibi alternatif kombinasyonlar seçilir.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_014",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Ürosepsis tanısıyla yoğun bakımda izlenen 70 yaşındaki hastada 30 mL/kg dengeli kristaloid resüsitasyonuna rağmen ortalama arteriyel basınç (MAP) 54 mmHg ve arteriyel laktat 4,6 mmol/L olarak ölçülüyor.\n\nSepsis-3 tanımlarına göre hastanın tablosu ve MAP ≥ 65 mmHg hedefi için ilk seçenek vazopresör aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Septik şok — Norepinefrin",
+      "Komplike olmayan sepsis — Dopamin",
+      "Septik şok — Dobutamin monoterapisi",
+      "SIRS — Fenilefrin",
+      "Septik şok — Düşük doz epinefrin + furosemid"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Sepsis-3'te septik şok; yeterli sıvı resüsitasyonuna rağmen MAP ≥ 65 mmHg sürdürmek için vazopresör gereksinimi VE serum laktat > 2 mmol/L olmasıdır. Surviving Sepsis kılavuzlarında ilk seçenek vazopresör norepinefrindir.",
+      "Yanlış: Dopamin taşiaritmi ve mortalite riski yüksek olduğu için ilk seçenek değildir.",
+      "Yanlış: Dobutamin inotroptur; vazodilatasyon yaparak hipotansiyonu derinleştirebilir, yalnızca eşlik eden miyokard disfonksiyonunda norepinefrine eklenir.",
+      "Yanlış: Sepsis-3 terminolojisi SIRS kriterlerini kaldırmıştır ve fenilefrin ilk seçenek değildir.",
+      "Yanlış: Epinefrin veya vazopresin norepinefrin yetersiz kalırsa ikinci basamak olarak eklenir."
+    ],
+    "trapNote": "Sepsis-3 eşikleri: Organ disfonksiyonu = ΔSOFA ≥ 2 | Septik şok = Vazopresör (+) VE Laktat > 2 mmol/L | İlk vazopresör = Norepinefrin (ikinci: Vazopresin).",
+    "bridgeNote": "Septik şokta ilk 1 saat içinde kan kültürleri alınıp (gecikmeye yol açmadan) geniş spektrumlu IV antibiyotik ve dengeli kristaloid resüsitasyonu başlanması mortaliteyi düşürür.",
+    "reference": "Surviving Sepsis Campaign 2021 / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_015",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji ve Elektrolit",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Son dönem böbrek hastalığı nedeniyle diyaliz programında olan 61 yaşındaki hasta genel hâlsizlik ve çarpıntıyla acil servise getiriliyor. Serum potasyum düzeyi 7,3 mEq/L ölçülüyor; EKG'de sivri T dalgaları, PR uzaması ve genişlemiş QRS kompleksi izleniyor.\n\nBu hastada ventriküler fibrilasyonu önlemek için İLK uygulanması gereken tedavi aşağıdakilerden hangisidir?",
+    "options": [
+      "Oral sodyum zirkonyum siklosilikat",
+      "İntravenöz furosemid",
+      "İntravenöz regüler insülin + %50 dekstroz",
+      "İntravenöz sodyum bikarbonat",
+      "İntravenöz kalsiyum glukonat"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Oral potasyum bağlayıcıların etkisi saatler sonra başlar; EKG değişikliğinde ilk adım değildir.",
+      "Yanlış: Anürik/diyaliz hastasında furosemid etkisizdir ve acil membran stabilizasyonu sağlamaz.",
+      "Yanlış: İnsülin+dekstroz K+'yı hücre içine sokarak 15–30 dk'da düşürür; ancak EKG değişikliği varsa ÖNCE miyokardı stabilize etmek gerekir.",
+      "Yanlış: NaHCO3 yalnızca eşlik eden ağır metabolik asidoz varsa yardımcı olarak düşünülür.",
+      "Doğru: QRS genişlemesi veya sivri T dalgası gibi kardiyotoksisite bulgulu hiperkalemide İLK adım 1–3 dk içinde etki eden IV kalsiyum glukonattır (kardiyak membran eşiğini yükselterek aritmiyi önler; serum K+ düzeyini düşürmez)."
+    ],
+    "trapNote": "Hiperkalemi 3 basamak sırası: (1) Stabilize et: IV Ca-glukonat (1–3 dk, K+ düşürmez!), (2) Hücre içine kaydır: İnsülin+dekstroz, yüksek doz β2-agonist, asidozda NaHCO3, (3) Vücuttan uzaklaştır: Loop diüretik, K+ bağlayıcı, hemodiyaliz.",
+    "bridgeNote": "Digoksin toksisitesine bağlı hiperkalemide klasik uyarı 'taş kalp' nedeniyle kalsiyum uygulamasından kaçınmak ve Fab antikoru vermektir (güncel kanıt tartışmalı olsa da sınavlarda bu uyarı sorulur).",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_016",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji ve Elektrolit",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Sjögren sendromu tanılı 43 yaşındaki kadın hasta tekrarlayan böbrek taşı ve kas güçsüzlüğü nedeniyle inceleniyor. Laboratuvarda pH 7,28, HCO3− 14 mEq/L, Na+ 139 mEq/L, Cl− 115 mEq/L, K+ 2,8 mEq/L ve idrar pH'ı 6,4 bulunuyor. Direkt grafide bilateral nefrokalsinozis izleniyor.\n\nBu hastada en olası asit-baz bozukluğu aşağıdakilerden hangisidir?",
+    "options": [
+      "Proksimal renal tübüler asidoz (Tip 2 RTA)",
+      "Distal renal tübüler asidoz (Tip 1 RTA)",
+      "Hiporeninemik hipoaldosteronizm (Tip 4 RTA)",
+      "Bartter sendromu",
+      "Fanconi sendromu"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Tip 2 (proksimal) RTA'da distal asidifikasyon sağlam olduğundan asidemi sırasında idrar pH < 5,5'e inebilir ve nefrokalsinozis nadirdir.",
+      "Doğru: Normal anyon açıklı (hiperkloremik; 139−[115+14]=10) metabolik asidoz + hipokalemi + idrar pH > 5,5 (asit atılamaması) + nefrokalsinozis + Sjögren birlikteliği klasik distal (Tip 1) RTA'dır.",
+      "Yanlış: Tip 4 RTA hiperkalemi (hipokalemi değil!) ile seyreder ve en sık diyabetik nefropatiye eşlik eder.",
+      "Yanlış: Bartter sendromu hipokalemik metabolik alkaloz (asidoz değil!) yapar.",
+      "Yanlış: Fanconi sendromu glukozüri, fosfatüri ve aminoasidüri ile giden proksimal tübül defektidir (Tip 2 RTA)."
+    ],
+    "trapNote": "RTA üçlüsü: Tip 1 (Distal) → İdrar pH > 5,5, K+↓, taş/nefrokalsinozis, Sjögren/amfoterisin B | Tip 2 (Proksimal) → İdrar pH < 5,5, K+↓, Fanconi/miyelom/asetazolamid | Tip 4 → K+↑, idrar pH < 5,5, diyabet/aldosteron↓.",
+    "bridgeNote": "Tip 1 RTA'da hipositratüri ve yüksek idrar pH'ı kalsiyum fosfat taşlarını kolaylaştırır; tedavide oral potasyum sitrat hem asidozu hem taş oluşumunu önler.",
+    "reference": "Brenner & Rector's The Kidney / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_017",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs ve Romatoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Ortopedik kalça cerrahisinden 10 gün sonra ani başlayan plöretik göğüs ağrısı, dispne ve hemoptizi ile acile getirilen 67 yaşındaki hastanın nabzı 112/dk, TA 118/74 mmHg, sol bacağı sağdan 4 cm daha kalın ölçülüyor (Wells skoru: 7,5 — yüksek olasılık).\n\nKontrendikasyonu bulunmayan bu hemodinamik olarak stabil hastada en uygun tanısal sonraki adım aşağıdakilerden hangisidir?",
+    "options": [
+      "D-dimer isteyip negatifse pulmoner emboliyi dışlamak",
+      "Yalnızca akciğer grafisi çekip normal ise taburcu etmek",
+      "D-dimer beklemeden BT pulmoner anjiyografi (CTPA) çekmek ve ampirik antikoagülasyon düşünmek",
+      "Acil sistemik tromboliz uygulamak",
+      "24 saat sonra seri troponin kontrolü yapmak"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Wells > 4 (yüksek klinik olasılık) veya postoperatif hastada D-dimer'in tanısal değeri düşüktür ve negatifliği bile PE'yi dışlamak için yeterli kabul edilmez; gereksiz gecikme yaratır.",
+      "Yanlış: Normal akciğer grafisi PE'de en sık görülen bulgudur ve tanıyı asla dışlamaz.",
+      "Doğru: Yüksek klinik olasılıklı (Wells > 4) ve stabil hastada D-dimer beklenmeden doğrudan altın standart BT pulmoner anjiyografi (CTPA) çekilir; yüksek şüphede görüntüleme gecikecekse ampirik antikoagülasyon başlanır.",
+      "Yanlış: Sistemik tromboliz yalnızca yüksek riskli (masif — kalıcı hipotansiyon/şok) PE'de veya seçilmiş kurtarma olgularında endikedir; bu hasta normotansiftir.",
+      "Yanlış: Troponin risk sınıflaması içindir, PE tanısını koymaz veya dışlamaz."
+    ],
+    "trapNote": "PE algoritması: Wells ≤ 4 (düşük/orta) → D-dimer (yüksekse CTPA) | Wells > 4 (yüksek) → Doğrudan CTPA! Ağır böbrek yetmezliği/kontrast alerjisi → V/Q sintigrafisi!",
+    "bridgeNote": "Sinüs taşikardisi PE'de en sık EKG bulgusudur; S1Q3T3 sağ ventrikül yüklenmesini gösterir ancak nadir ve spesifik değildir.",
+    "reference": "ESC Pulmonary Embolism Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_018",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs ve Romatoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "52 yaşında erkek hasta, 6 aydır düzelmeyen kanlı burun akıntısı, sinüzit, semer burun deformitesi, hemoptizi ve hızlı ilerleyen böbrek yetmezliği ile başvuruyor. Toraks BT'sinde çok sayıda kaviter nodül, böbrek biyopsisinde immün birikimin olmadığı (pauci-immün) kresentik glomerülonefrit saptanıyor.\n\nBu hastada en olası tanı ve en karakteristik serolojik belirteç aşağıdakilerden hangisidir?",
+    "options": [
+      "Eozinofilik granülomatöz polianjiit (EGPA) — anti-GBM",
+      "Mikroskobik polianjiit (MPA) — c-ANCA (anti-PR3)",
+      "Poliarteritis nodosa (PAN) — p-ANCA (anti-MPO)",
+      "Granülomatöz polianjiit (GPA / Wegener) — c-ANCA (anti-PR3)",
+      "Goodpasture sendromu — c-ANCA"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: EGPA (Churg-Strauss) astım, nazal polipozis ve yoğun periferik eozinofili ile gider; genellikle p-ANCA (anti-MPO) pozitiftir.",
+      "Yanlış: MPA'da üst solunum yolu/sinüzit ve granülomatöz inflamasyon yoktur; p-ANCA (anti-MPO) baskındır.",
+      "Yanlış: PAN orta damar vaskülitidir; akciğer tutulumu ve glomerülonefrit yapmaz, HBV ile ilişkilidir.",
+      "Doğru: GPA (eski Wegener) üst solunum yolu (sinüzit, nazal septum perforasyonu/semer burun) + akciğer (kaviter nodüller) + böbrek (pauci-immün RPGN) üçlüsü ve c-ANCA (anti-proteinaz 3 / PR3) pozitifliğiyle tanınır.",
+      "Yanlış: Goodpasture lineer anti-GBM antikoru ile seyreder ve KBB/sinüzit tutulumu yapmaz."
+    ],
+    "trapNote": "ANCA üçlüsü: GPA = KBB + Akciğer + Böbrek + Granülom + PR3 (c-ANCA) | MPA = Akciğer + Böbrek (granülom/KBB yok!) + MPO (p-ANCA) | EGPA = Astım + Eozinofili + MPO (p-ANCA).",
+    "bridgeNote": "Ağır organ/hayatı tehdit eden GPA indüksiyon tedavisinde yüksek doz glukokortikoid + rituksimab veya siklofosfamid kullanılır.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_019",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "GİS, Hepatoloji ve Geriatri",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Bilinen karaciğer sirozu olan 56 yaşındaki erkek hasta yoğun hematemez ile acil servise getiriliyor. TA 90/60 mmHg, nabız 116/dk ve hemoglobin 6,6 g/dL ölçülüyor.\n\nBu akut özofagus varis kanaması olgusunda endoskopik bant ligasyonu öncesinde başlanması gereken kanıtlanmış tıbbi tedavi paketi ve eritrosit transfüzyon hedefi aşağıdakilerden hangisidir?",
+    "options": [
+      "IV oktreotid + profilaktik IV seftriakson — Kısıtlayıcı transfüzyon (hedef Hb 7–8 g/dL)",
+      "IV propranolol + oral rifaksimin — Liberal transfüzyon (hedef Hb > 11 g/dL)",
+      "Yalnızca IV pantoprazol — Transfüzyon yapılmaz",
+      "IV vazopresin tek başına — Hedef Hb 10–12 g/dL",
+      "IV traneksamik asit — Rutin taze donmuş plazma"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Akut varis kanamasında resüsitasyon sonrası vazoaktif ajan (oktreotid veya terlipresin) + profilaktik antibiyotik (seftriakson 1 g/gün — SBP ve mortaliteyi azaltır!) başlanır ve aşırı portal basınç artışını önlemek için kısıtlayıcı transfüzyon (Hb 7–8 g/dL) uygulanır.",
+      "Yanlış: Non-selektif beta-blokerler (propranolol/karvedilol) primer/sekonder profilakside kullanılır, akut kanamada hipotansiyonu kötüleştirdiğinden başlanmaz; liberal transfüzyon yeniden kanamayı artırır.",
+      "Yanlış: PPI varis dışı kanama şüphesinde yardımcı olabilir ancak tek başına varis kanamasını yönetmez.",
+      "Yanlış: Vazopresin ciddi sistemik vazokonstriksiyon/miyokard iskemisi yaptığından terk edilmiştir.",
+      "Yanlış: Traneksamik asit ve INR'ye dayalı rutin TDP sirozlu varis kanamasında mortaliteyi azaltmaz."
+    ],
+    "trapNote": "Varis kanaması altın kuralı: Aşırı transfüzyon (Hb > 9–10 g/dL) portal basıncı yükseltip yeniden kanama ve mortaliteyi artırır! Profilaktik seftriakson enfeksiyon/SBP riskini belirgin düşürür.",
+    "bridgeNote": "Hemodinamik resüsitasyon sonrası ilk 12 saat içinde üst GİS endoskopisi ve endoskopik varis bant ligasyonu uygulanmalıdır.",
+    "reference": "AASLD / Baveno VII Variceal Bleeding Guidelines"
+  },
+  {
+    "id": "mcq_dah_020",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "GİS, Hepatoloji ve Geriatri",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Açıklanamayan demir eksikliği anemisi, kronik ishal ve osteopenisi olan 31 yaşındaki hastada Çölyak hastalığından kuvvetle şüpheleniliyor; ancak istenen anti-doku transglutaminaz IgA (anti-tTG IgA) sonucu negatif raporlanıyor.\n\nYalancı negatiflik olasılığını ekarte etmek için bu hastada istenmesi gereken test ve sonraki serolojik strateji aşağıdakilerden hangisidir?",
+    "options": [
+      "Serum IgE ölçümü — anti-tTG IgE istemek",
+      "Fekal kalprotektin — anti-ASCA IgG istemek",
+      "C1-esteraz inhibitör düzeyi — anti-parietal hücre antikoru istemek",
+      "Serum B12 ölçümü — anti-mitokondriyal antikor istemek",
+      "Total serum IgA ölçümü — düşükse anti-DGP IgG veya anti-tTG IgG istemek"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Çölyak IgE aracılı besin alerjisi değil otoimmün gluten enteropatisidir.",
+      "Yanlış: Fekal kalprotektin ve ASCA inflamatuvar bağırsak hastalığı (Crohn) değerlendirmesidir.",
+      "Yanlış: C1-INH herediter anjiyoödem, parietal hücre antikoru pernisiyöz anemi içindir.",
+      "Yanlış: AMA primer biliyer kolanjit belirtecidir.",
+      "Doğru: Selektif IgA eksikliği Çölyak hastalarında genel topluma göre 10–15 kat daha sıktır ve anti-tTG IgA/anti-endomisyum IgA testlerinin yalancı negatif çıkmasına yol açar. Bu nedenle daima total serum IgA bakılır; düşükse IgG bazlı testler (deamide gliadin peptid IgG / tTG IgG) kullanılır."
+    ],
+    "trapNote": "Anti-tTG IgA negatif geldiğinde Çölyak'ı hemen eleme: (1) Hasta glütensiz besleniyor olabilir, (2) Selektif IgA eksikliği olabilir!",
+    "bridgeNote": "Çölyak tanısında duodenum biyopsisinde villus atrofisi, kript hiperplazisi ve intraepitelyal lenfositoz (Marsh sınıflaması) görülür; HLA-DQ2/DQ8 negatifliği hastalığı büyük oranda dışlar.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_021",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Tip 1 diyabet tanılı 24 yaşındaki kadın hasta kusma, karın ağrısı ve Kussmaul solunumu ile getiriliyor. Glukoz 510 mg/dL, pH 7,10, HCO3− 7 mEq/L, anyon açığı 26, serum β-hidroksibütirat çok yüksek ve serum potasyumu 3,0 mEq/L ölçülüyor.\n\nBu diyabetik ketoasidoz (DKA) hastasında ilk sıvı resüsitasyonu ile birlikte aşağıdakilerden hangisinin yapılması ZORUNLUDUR?",
+    "options": [
+      "Derhal yüksek doz IV regüler insülin bolusu verip K+ kontrolünü 4 saat sonraya bırakmak",
+      "İnsülini bekletip önce IV potasyum replasmanı başlatmak (K+ ≥ 3,3 mEq/L olana kadar)",
+      "Hemen IV sodyum bikarbonat infüzyonu başlamak (rutin)",
+      "Yalnızca oral su ve uzun etkili bazal insülin vermek",
+      "Hipertonik %3 salin infüzyonu başlamak"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: İnsülin potasyumu hızla hücre içine sokar; bazal K+ < 3,3 mEq/L iken insülin vermek ağır hipokalemiye ve ölümcül ventriküler aritmiye yol açar.",
+      "Doğru: DKA'da insülin başlamadan önce serum K+ mutlaka kontrol edilir. K+ < 3,3 mEq/L ise insülin ERTELENİR, IV sıvı + potasyum replasmanı (20–40 mEq/saat) verilerek K+ ≥ 3,3'e çıkarıldıktan sonra insülin infüzyonu başlanır.",
+      "Yanlış: NaHCO3 rutin verilmez (yalnızca pH < 6,9 veya ağır hemodinamik instabilitede düşünülür); hipokalemiyi ve serebral ödem riskini artırabilir.",
+      "Yanlış: DKA'da IV sıvı ve (K+ uygunsa) IV insülin gereklidir.",
+      "Yanlış: DKA'da izotonik kristaloid (%0,9 salin veya dengeli kristaloid) tercih edilir."
+    ],
+    "trapNote": "DKA K+ kuralı: K+ < 3,3 → İnsülini TUT, K+ ver! | K+ 3,3–5,2 → İnsülin + her litre sıvıya K+ ekle! | K+ > 5,2 → İnsülin başla, K+ ekleme (yakın takip)!",
+    "bridgeNote": "DKA düzelirken kan şekeri ~200 mg/dL'ye inse bile anyon açığı kapanıp pH düzelene dek dekstrozlu sıvı eklenerek insülin infüzyonu sürdürülür.",
+    "reference": "ADA Hyperglycemic Crises Consensus 2024 / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_022",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "36 yaşında kadın hasta, aylardır süren halsizlik, kilo kaybı, tuz aşerme, ortostatik baş dönmesi ve avuç içi çizgileri ile oral mukozada koyulaşma şikâyetleriyle başvuruyor. TA 86/56 mmHg; laboratuvarda Na+ 129 mEq/L, K+ 5,7 mEq/L, hafif metabolik asidoz ve eozinofili saptanıyor.\n\nBu tabloyu sekonder adrenal yetmezlikten (hipofizer) ayıran ana klinik/laboratuvar özellikleri ve kesin tanı testi aşağıdakilerden hangisidir?",
+    "options": [
+      "Düşük ACTH ve normal K+ — Deksametazon supresyon testi",
+      "Hipernatremi ve hipokalemi — Su kısıtlama testi",
+      "Hiperpigmentasyon yokluğu — Tuz yükleme testi",
+      "Yüksek ACTH, hiperpigmentasyon ve hiperkalemi — Cosyntropin (ACTH) uyarı testi",
+      "Düşük renin ve yüksek aldosteron — Renin/aldosteron oranı"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Düşük ACTH ve normal K+ sekonder (santral) adrenal yetmezliği gösterir; deksametazon supresyon testi Cushing sendromu tanısı içindir.",
+      "Yanlış: Primer aldosteronizmde hipernatremi/hipokalemi görülür; su kısıtlama testi diabetes insipidus içindir.",
+      "Yanlış: Primer yetmezlikte POMC artışı nedeniyle hiperpigmentasyon vardır; tuz yükleme hiperaldosteronizm doğrulamasıdır.",
+      "Doğru: Primer adrenal yetmezlikte (Addison) hem kortizol hem aldosteron eksiktir → hiperkalemi, hiponatremi, metabolik asidoz, tuz aşerme ve yüksek ACTH/α-MSH kaynaklı hiperpigmentasyon görülür. Tanı düşük sabah kortizolü + yüksek ACTH ve 250 µg cosyntropin uyarı testine yetersiz kortizol yanıtı ile doğrulanır.",
+      "Yanlış: Addison hastalığında aldosteron düşük, plazma renin aktivitesi yüksektir."
+    ],
+    "trapNote": "Sekonder adrenal yetmezlikte renin-anjiyotensin-aldosteron ekseni sağlamdır; bu nedenle hiperkalemi ve hiperpigmentasyon BEKLENMEZ.",
+    "bridgeNote": "Akut adrenal krizde (hipotansiyon + kusma + karın ağrısı) test sonucu beklenmeden derhal IV hidrokortizon ve yüksek volüm %0,9 salin başlanır.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_023",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hematoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "35 yaşında kadın hasta ateş, konfüzyon, baş ağrısı, peteşiler ve koyu renkli idrarla acil servise başvuruyor. Laboratuvarda Hb 7,4 g/dL, trombosit 14.000/µL, kreatinin 1,9 mg/dL, LDH 1.850 U/L, haptoglobin ölçülemeyecek kadar düşük, indirekt bilirubin yüksek; PT, aPTT ve fibrinojen tamamen normal saptanıyor. Periferik yaymada bol şistosit izleniyor.\n\nBu tabloda en olası patogenez ve hayat kurtarıcı ilk tedavi aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Tüketim koagülopatisi (DİK) — Heparin infüzyonu",
+      "Anti-trombosit antikor (ITP) — Trombosit süspansiyonu",
+      "ADAMTS13 eksikliği (TTP) — Acil terapötik plazmaferez (PEX)",
+      "Shiga toksin endotel hasarı — Yüksek doz antibiyotik",
+      "Kompleman aracılı hemoliz (PNH) — Demir şelasyonu"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: DİK'te PT, aPTT uzar ve fibrinojen düşer; burada koagülasyon testleri tamamen normaldir.",
+      "Yanlış: ITP'de şistosit, ağır LDH artışı/hemoliz ve nörolojik bulgu beklenmez; TTP'de aktif hayati kanama olmadıkça trombosit transfüzyonundan kaçınılır.",
+      "Doğru: Mikroanjiyopatik hemolitik anemi (şistosit, LDH↑↑, haptoglobin↓) + trombositopeni + normal PT/aPTT + nörolojik bulgu/ateş klasik TTP'dir. Büyük vWF multimerlerini kesen ADAMTS13 eksikliği (<%10) saptanır; tedavi edilmezse >%90 mortal olduğundan test sonucu beklenmeden acil plazmaferez + steroid (± kaplasizumab) başlanır.",
+      "Yanlış: Tipik çocukluk HÜS'ü kanlı ishal sonrası ağır ABH ile öne çıkar ve antibiyotik önerilmez.",
+      "Yanlış: PNH'de şistosit görülmez; kompleman inhibitörü (ekulizumab/ravulizumab) kullanılır."
+    ],
+    "trapNote": "MAHA + trombositopeni üçlüsü: PT/aPTT normal + nörolojik bulgu → TTP (ADAMTS13, acil plazmaferez!) | PT/aPTT uzun + fibrinojen↓ → DİK! | Kanlı ishal + çocuk + oligürik ABH → Tipik HÜS!",
+    "bridgeNote": "Kaplasizumab (anti-vWF nanobody) plazmaferez ve immünsüpresyona eklenerek TTP'de trombosit iyileşmesini hızlandırır.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_024",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hematoloji",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Aktif romatoid artritli 58 yaşındaki hastanın kan sayımında Hb 9,8 g/dL, MCV 81 fL, serum demiri düşük, total demir bağlama kapasitesi (TDBK) düşük, transferrin satürasyonu %14 ve ferritin 290 ng/mL olarak saptanıyor.\n\nBu 'kronik hastalık (inflamasyon) anemisi' tablosunda demirin makrofajlarda hapsedilmesine ve bağırsak emiliminin baskılanmasına yol açan karaciğer kaynaklı anahtar peptid aşağıdakilerden hangisidir?",
+    "options": [
+      "Hepsidin",
+      "Eritropoietin",
+      "Seruloplazmin",
+      "Ferritin",
+      "Transferrin"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: IL-6 uyarısıyla karaciğerden sentezlenen hepsidin, enterosit ve makrofaj yüzeyindeki ferroportin kanalını içselleştirip yıkar; demirin emilimini ve salınımını bloke ederek düşük serum demiri, düşük TDBK ve normal/yüksek ferritin tablosunu oluşturur.",
+      "Yanlış: Eritropoietin böbrekten üretilir ve eritropoezi uyarır; demiri makrofajda hapsetmez.",
+      "Yanlış: Seruloplazmin bakır taşıyıcı ve ferooksidaz enzimidir.",
+      "Yanlış: Ferritin hücre içi demir deposudur ve akut faz reaktanıdır; ferroportini yıkan hormon değildir.",
+      "Yanlış: Transferrin plazmada demir taşıyan glikoproteindir."
+    ],
+    "trapNote": "Anemi tablo özeti: Demir eksikliği (Fe↓, TDBK↑, Ferritin↓, Hepsidin↓) | Kronik hastalık (Fe↓, TDBK↓, Ferritin↑/N, Hepsidin↑) | Talasemi taşıyıcısı (Fe N, Ferritin N, MCV≪, Mentzer <13).",
+    "bridgeNote": "Eşlik eden demir eksikliği şüphesi varsa çözünür transferrin reseptörü (sTfR) yüksekliği inflamasyondan etkilenmediği için ayırıcı tanıda yararlıdır.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_025",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Tıbbi Onkoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Akut miyeloid lösemi kemoterapisinin 11. gününde olan 49 yaşındaki hastanın tek ölçüm oral ateşi 38,6 °C ve mutlak nötrofil sayısı (ANC) 180/µL bulunuyor. Hemodinamisi stabil, santral kateter giriş yeri temiz, deri enfeksiyonu veya bilinen MRSA kolonizasyonu yok.\n\nBu febril nötropeni olgusunda kültürler alındıktan sonra ilk 1 saat içinde başlanması gereken standart ampirik antibiyotik rejimi aşağıdakilerden hangisidir?",
+    "options": [
+      "Tek başına oral amoksisilin-klavulanat",
+      "Tek başına IV vankomisin",
+      "IV seftriakson + azitromisin",
+      "IV metronidazol + gentamisin",
+      "Antipsödomonal β-laktam monoterapisi (sefepim, piperasilin-tazobaktam veya meropenem)"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Oral amoksisilin-klavulanat + siprofloksasin yalnızca MASCC ≥21 düşük riskli solid tümörlü, kısa nötropenili hastalarda düşünülür; AML hastası yüksek risklidir.",
+      "Yanlış: Vankomisin Gram (−) ve Pseudomonas'ı kapsamaz; febril nötropenide rutin ilk ampirik ilaç değildir.",
+      "Yanlış: Seftriakson Pseudomonas aeruginosa'yı kapsamaz.",
+      "Yanlış: Metronidazol/gentamisin monoterapisi yüksek riskli febril nötropenide yetersizdir.",
+      "Doğru: Yüksek riskli febril nötropenide (tek ateş ≥38,3 °C veya 1 saat süren ≥38,0 °C + ANC <500/µL) Pseudomonas kapsaması olan tekli IV antipsödomonal β-laktam (sefepim, piperasilin-tazobaktam veya antipsödomonal karbapenem) ilk 1 saat içinde başlanır."
+    ],
+    "trapNote": "Febril nötropeniye vankomisin ekleme endikasyonları: (1) Hemodinamik instabilite/şok, (2) Şüpheli kateter enfeksiyonu, (3) Deri/yumuşak doku enfeksiyonu, (4) Pnömoni veya bilinen MRSA kolonizasyonu, (5) Kan kültüründe Gram (+) kok.",
+    "bridgeNote": "Geniş spektrumlu antibiyotiğe rağmen 4–7 gün süren dirençli ateş ve uzamış derin nötropenide invaziv mantar enfeksiyonu (Aspergillus/Candida) için ampirik/preemptif antifungal eklenir.",
+    "reference": "IDSA Febrile Neutropenia Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_026",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Tıbbi Onkoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Yüksek tümör yükü olan Burkitt lenfoma tanılı 28 yaşındaki hastada indüksiyon kemoterapisinden 36 saat sonra oligüri ve kas krampları gelişiyor. Laboratuvarda ürik asit 14,2 mg/dL, potasyum 6,4 mEq/L, fosfor 7,8 mg/dL, kalsiyum 6,4 mg/dL ve kreatinin 2,9 mg/dL ölçülüyor.\n\nBu tümör lizis sendromu (TLS) hastasında mevcut yüksek ürik asidi hızla allantoine çevirerek böbrek hasarını azaltan ajan ve kullanmadan önce mutlaka dışlanması gereken enzim eksikliği aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Allopurinol — Dihidropirimidin dehidrogenaz eksikliği",
+      "Rasburikaz — Glukoz-6-fosfat dehidrogenaz (G6PD) eksikliği",
+      "Febuksostat — TPMP eksikliği",
+      "Mesna — Aldehit dehidrogenaz eksikliği",
+      "Asetazolamid — Piruvat kinaz eksikliği"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Allopurinol ksantin oksidazı inhibe ederek yeni ürik asit oluşumunu engeller; mevcut yüksek ürik asidi parçalamaz.",
+      "Doğru: Rasburikaz (rekombinant ürat oksidaz) ürik asidi suda çözünür allantoine doğrudan çevirerek hızla düşürür. Reaksiyon sırasında hidrojen peroksit (H2O2) açığa çıktığından G6PD eksikliğinde ağır hemoliz ve methemoglobinemi yapar (kontrendikedir!).",
+      "Yanlış: Febuksostat da yeni üretimi engeller ve TPMT azatioprin/6-MP metabolizmasıyla ilgilidir.",
+      "Yanlış: Mesna hemorajik sistit önleyicisidir.",
+      "Yanlış: Asetazolamid idrar alkalinizasyonu önerilmez (kalsiyum fosfat çökelmesini artırır!)."
+    ],
+    "trapNote": "TLS dörtlüsü: Ürik asit↑ + K+↑ + Fosfor↑ + Kalsiyum↓! Rasburikaz verilen hastanın kan örneği buz üzerinde laboratuvara gönderilmezse ex vivo ürik asit yıkımı sürer ve yalancı düşük raporlanır.",
+    "bridgeNote": "TLS'de rutinde idrar alkalinizasyonu kalsiyum-fosfat nefropatisini kötüleştirebildiği için güncel kılavuzlarda önerilmez; agresif IV hidrasyon esastır.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_027",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hepatoloji — Siroz ve Otoimmün",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "2026 Fark Yaratan",
+    "stem": "Sirozlu hastalarda karaciğer nakli bekleme listesi önceliğini ve 3 aylık mortaliteyi tahmin etmek için kullanılan MELD (Model for End-Stage Liver Disease / MELD-Na) skorunun parametreleri arasında aşağıdakilerden hangisi YER ALMAZ?",
+    "options": [
+      "Serum total bilirubini",
+      "INR (Uluslararası Normalize Oran)",
+      "Serum kreatinini",
+      "Hepatik ensefalopati derecesi",
+      "Serum sodyumu (MELD-Na)"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Total bilirubin MELD skorunun temel bileşenidir.",
+      "Doğru ifade: INR koagülopati/sentetik fonksiyonu gösterir ve MELD'de yer alır.",
+      "Doğru ifade: Serum kreatinini renal fonksiyonu/HRS etkisini yansıtır ve MELD'de yer alır.",
+      "YER ALMAZ (Doğru cevap): Hepatik ensefalopati (ve asit) subjektif değerlendirme içerdiğinden Child-Pugh skorundadır; objektif MELD / MELD-Na skorunda yer almaz.",
+      "Doğru ifade: Serum sodyumu hiponatreminin mortalite etkisini yansıtmak üzere MELD-Na formülüne eklenmiştir."
+    ],
+    "trapNote": "Skor ayrımı: Child-Pugh (5 madde: Bilirubin, Albümin, INR, Asit, Ensefalopati) vs MELD (objektif 3 madde: Bilirubin, INR, Kreatinin; MELD-Na'da +Na; MELD 3.0'da +albümin/cinsiyet).",
+    "bridgeNote": "Child-Pugh sınıf A (5–6), B (7–9) ve C (10–15) cerrahi risk ve siroz evrelemesinde; MELD ise nakil sırasını belirlemede kullanılır.",
+    "reference": "AASLD Liver Transplant Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_028",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hepatoloji — Siroz ve Otoimmün",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Dekompense sirozlu 60 yaşındaki hasta, kabızlık ve hipokalemi sonrası gelişen uykuya eğilim, kişilik değişikliği ve kolları uzattığında izlenen kanat çırpma tremoru (asteriksis) ile yatırılıyor.\n\nBu hepatik ensefalopati atağında amonyağı bağırsak lümeninde iyonize (NH4+) formda hapsederek atan ilk basamak tedavi ve tekrarları önlemede eklenen emilmeyen antibiyotik aşağıdakilerden hangisidir?",
+    "options": [
+      "Neomisin — Yüksek doz protein kısıtlaması",
+      "Loperamid — Metronidazol",
+      "Laktuloz — Rifaksimin",
+      "Mannitol — Vankomisin",
+      "Furosemid — Flumazenil"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Neomisin ototoksisite/nefrotoksisite nedeniyle artık rutin tercih edilmez; ayrıca sirozda aşırı protein kısıtlaması sarkopeniyi artırıp ensefalopatiyi kötüleştirir.",
+      "Yanlış: Loperamid kabızlığı artırarak amonyak emilimini daha da yükseltir.",
+      "Doğru: Laktuloz kolon bakterilerince organik asitlere yıkılıp pH'ı düşürerek NH3'ü emilemeyen NH4+'a çevirir ve günde 2–3 yumuşak dışkılama hedefiyle amonyak atılımını artırır. Emilmeyen rifaksimin nüksleri önlemek için laktuloza eklenir.",
+      "Yanlış: Mannitol akut karaciğer yetmezliğinde beyin ödemi içindir; kronik sirotik ensefalopati ilk basamağı değildir.",
+      "Yanlış: Furosemid hipokalemi ve alkaloz yaparak NH3 üretim/emilimini artırıp ensefalopatiyi ağırlaştırır."
+    ],
+    "trapNote": "Sirozda hepatik ensefalopatinin en sık tetikleyicileri: GİS kanaması, enfeksiyon (SBP!), kabızlık, hipokalemi/alkaloz, sedatifler ve dehidrasyon. Protein kısıtlanmaz (1,2–1,5 g/kg/gün verilir)!",
+    "bridgeNote": "Hipokalemi böbrek tübül hücrelerinde amonyogenezi ve metabolik alkaloz ise kan-beyin bariyerinden NH3 geçişini artırdığından acilen düzeltilmelidir.",
+    "reference": "AASLD Hepatic Encephalopathy Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_029",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Alerji ve İmmünoloji",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Arı sokmasından 10 dakika sonra yaygın ürtiker, dudaklarda şişlik, stridor, hırıltı ve TA 74/48 mmHg gelişen 26 yaşındaki hasta acil servise getiriliyor.\n\nBu anafilaksi olgusunda geciktirilmeden uygulanması gereken hayat kurtarıcı İLK ilaç ve uygulama yolu aşağıdakilerden hangisidir?",
+    "options": [
+      "İntramüsküler epinefrin (1:1000, 0,3–0,5 mg) — uyluk dış yan yüzüne (m. vastus lateralis)",
+      "İntravenöz metilprednizolon — yavaş infüzyon",
+      "Oral H1 antihistaminik (setirizin) + H2 blokör",
+      "Subkütan epinefrin — ön kol iç yüzüne",
+      "İnhaler salbutamol tek başına"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Anafilakside mortaliteyi azaltan TEK ilk basamak ilaç uyluk anterolateraline (m. vastus lateralis) uygulanan IM epinefrindir (erişkinde 0,3–0,5 mg, 1 mg/mL = 1:1000); yanıt yoksa 5–15 dk'da tekrarlanır.",
+      "Yanlış: Kortikosteroidler geç etki eder ve akut havayolu ödemi/şokunu döndürmez (bifazik reaksiyon için yardımcı rolü de sınırlıdır).",
+      "Yanlış: Antihistaminikler yalnızca cilt/kaşıntı bulgularına yardım eder; hipotansiyon veya bronkospazmda etkisizdir.",
+      "Yanlış: Subkütan uygulama emilimi yavaş ve öngörülemez olduğundan IM tercih edilir.",
+      "Yanlış: İnhaler β2-agonist bronkospazma kısmen yardım etse de vazodilatasyon ve larinks ödemini düzeltmez."
+    ],
+    "trapNote": "Anafilaksinin erken biyokimyasal kanıtı mast hücresinden salınan serum triptazıdır (ilk 1–3 saatte yüksek); tedavi triptaz sonucu beklenmeden yapılır!",
+    "bridgeNote": "Beta-bloker kullanan dirençli anafilaksi hastalarında epinefrin yanıtı zayıf olabileceğinden IV glukagon kurtarıcı olarak eklenebilir.",
+    "reference": "WAO Anaphylaxis Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_030",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Alerji ve İmmünoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "22 yaşında kadın hasta, diş çekimi sonrasında gelişen, ürtiker ve kaşıntının eşlik etmediği yüz, dudak ve dil şişliği ile tekrarlayan kolik karın ağrısı ataklarıyla başvuruyor. Babasında da benzer ataklar mevcut. Laboratuvarda C4 düzeyi belirgin düşük ve C1-esteraz inhibitör (C1-INH) aktivitesi düşük saptanıyor.\n\nBu herediter anjiyoödem olgusunun patogenezi ve yönetimi ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Ana mediyatör histamin değil, aşırı biriken bradikinindir",
+      "Ataklar sırasında düşük C4 düzeyi en iyi tarama bulgularından biridir",
+      "Akut atak tedavisinde C1-INH konsantresi veya bradikinin B2 reseptör antagonisti (ikatibant) etkilidir",
+      "Klasik antihistaminikler, kortikosteroidler ve epinefrin bradikinin aracılı bu atakta etkisizdir",
+      "Eşlik eden hipertansiyonu varsa ACE inhibitörü güvenle ilk seçenek olarak başlanabilir"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: C1-INH eksikliği kallikrein-kinin sistemini serbest bırakır ve bradikinin artışıyla vasküler geçirgenlik yükselir.",
+      "Doğru ifade: C4 kompleman düzeyi ataklarda neredeyse her zaman (ve çoğu hastada ataklar arası dönemde de) düşüktür.",
+      "Doğru ifade: Akut tedavide IV C1-INH konsantresi, ikatibant veya ekallantid (kallikrein inhibitörü) kullanılır.",
+      "Doğru ifade: Histamin aracılı olmadığı için epinefrin/steroid/antihistaminik etkisizdir.",
+      "YANLIŞ İFADE (Doğru cevap): ACE (kininaz II) bradikinini parçalayan ana enzimdir; ACE inhibitörleri (ve östrojen içeren kombine OKS'ler) herediter anjiyoödemde yaşamı tehdit eden laringeal ödem ataklarını tetiklediğinden KESİNLİKLE kontrendikedir."
+    ],
+    "trapNote": "Ürtikersiz + kaşıntısız anjiyoödem + aile öyküsü + düşük C4 = Bradikinin / C1-INH eksikliği! ACEi ve östrojenli OKS yasaktır!",
+    "bridgeNote": "İleri yaşta aile öyküsü olmadan başlayan kazanılmış C1-INH eksikliğinde altta yatan B-hücreli lenfoproliferatif hastalık/malignite mutlaka araştırılmalıdır.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
   }
 ]

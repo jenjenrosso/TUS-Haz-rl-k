@@ -98,5 +98,105 @@
     "isTrue": false,
     "explanation": "YANLIŞ: Akut başlangıç ve dalgalanan dikkat bozukluğu deliryumun ana özelliğidir (Alzheimer kronik ve sinsidir).",
     "reference": "AGS Beers Criteria / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_011",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "statement": "İnferior MI'ya eşlik eden sağ ventrikül enfarktında nitrat ve diüretik gibi ön yük düşürücü ilaçlardan kaçınılmalıdır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Sağ ventrikül ön yüke bağımlıdır; hipotansiyonda önce IV sıvı verilir ve nitrat/diüretik kullanılmaz.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_012",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "statement": "Mekanik mitral kapak protezi olan atriyal fibrilasyon hastalarında apiksaban veya rivaroksaban varfarine tercih edilir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Mekanik protez kapakta tüm DOAC'lar kontrendikedir; varfarin (mitral kapakta hedef INR 2,5–3,5) zorunludur.",
+    "reference": "ESC AF Guidelines"
+  },
+  {
+    "id": "tf_dah_013",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları",
+    "statement": "Sepsis-3 tanımına göre septik şokta yeterli sıvı resüsitasyonuna rağmen vazopresör ihtiyacı vardır ve laktat > 2 mmol/L bulunur.",
+    "isTrue": true,
+    "explanation": "DOĞRU: İlk seçenek vazopresör norepinefrindir.",
+    "reference": "Surviving Sepsis Campaign 2021"
+  },
+  {
+    "id": "tf_dah_014",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji ve Elektrolit",
+    "statement": "QRS genişlemesinin eşlik ettiği ağır hiperkalemide serum potasyumunu en hızlı düşüren ilk ilaç IV kalsiyum glukonattır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: IV kalsiyum glukonat ilk adımdır ancak serum potasyumunu düşürmez; yalnızca kardiyak membranı stabilize eder.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_015",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji ve Elektrolit",
+    "statement": "Distal (Tip 1) renal tübüler asidozda asidemi varlığına rağmen idrar pH'ı 5,5'in üzerinde kalır ve nefrokalsinozis sıktır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Tip 1 RTA'da distal H+ sekresyonu bozulur; hipokalemi ve hipositratüri taş oluşumuna yol açar.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_016",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs ve Romatoloji",
+    "statement": "Pulmoner emboli için Wells skoru yüksek (>4) olan hastada negatif D-dimer sonucu tanıyı güvenli biçimde dışlar.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Yüksek klinik olasılıkta D-dimer istenmez; doğrudan BT pulmoner anjiyografi (CTPA) çekilir.",
+    "reference": "ESC PE Guidelines"
+  },
+  {
+    "id": "tf_dah_017",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji",
+    "statement": "Diyabetik ketoasidozda serum potasyumu 3,3 mEq/L'nin altındaysa insülin infüzyonu ertelenip önce IV potasyum verilmelidir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: İnsülin K+'yı hücre içine sokarak ölümcül hipokalemik aritmiyi tetikleyebilir.",
+    "reference": "ADA Hyperglycemic Crises 2024"
+  },
+  {
+    "id": "tf_dah_018",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Tıbbi Onkoloji",
+    "statement": "Tümör lizis sendromunda mevcut yüksek ürik asidi hızla parçalayan rasburikaz, G6PD eksikliği olan hastalarda güvenle kullanılır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Rasburikaz H2O2 oluşturduğu için G6PD eksikliğinde ağır hemoliz ve methemoglobinemi yapar; kontrendikedir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_019",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Alerji ve İmmünoloji",
+    "statement": "Anafilakside ilk seçenek hayat kurtarıcı tedavi uyluk dış yan yüzüne uygulanan intramüsküler epinefrindir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Erişkinde 0,3–0,5 mg (1:1000) IM epinefrin geciktirilmeden m. vastus lateralise uygulanır.",
+    "reference": "WAO Anaphylaxis Guidelines"
+  },
+  {
+    "id": "tf_dah_020",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hepatoloji — Siroz ve Otoimmün",
+    "statement": "Karaciğer nakil önceliğinde kullanılan MELD-Na skorunda hepatik ensefalopati ve asit derecesi doğrudan puanlanır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Asit ve ensefalopati Child-Pugh skorundadır; MELD-Na objektif olarak bilirubin, INR, kreatinin ve sodyum içerir.",
+    "reference": "AASLD Liver Transplant Guidelines"
   }
 ]
