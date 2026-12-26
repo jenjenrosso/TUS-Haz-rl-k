@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tf_mikro_001",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Toksinler ve Virulans",
+    "statement": "Pseudomonas aeruginosa ekzotoksin A ve difteri toksini, ökaryotik elongasyon faktör-2'yi (EF-2) ADP-ribozile ederek protein sentezini inhibe eder.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Her iki toksin de EF-2 ADP-ribozilasyonu üzerinden konak hücrede protein sentezini durdurur.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "tf_mikro_002",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Toksinler ve Virulans",
+    "statement": "Bacillus anthracis kapsülü tüm diğer kapsüllü bakteriler gibi polisakkarid yapıdadır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: B. anthracis bakteriler arasında tek polipeptid yapılı kapsüle (poli-D-glutamik asit) sahiptir.",
+    "reference": "Jawetz Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "tf_mikro_003",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Atipikler ve Hücre İçi",
+    "statement": "Legionella pneumophila pnömonisinin tedavisinde yüksek doz β-laktam antibiyotikler ilk seçenektir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Legionella hücre içi patojenidir ve β-laktamlar etkisizdir; ilk seçenek solunum florokinolonları veya makrolidlerdir (azitromisin).",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "tf_mikro_004",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Temel Mikrobiyoloji ve Sterilizasyon",
+    "statement": "Basınçlı buhar sterilizasyonunun (otoklav) biyolojik kontrolünde Geobacillus stearothermophilus sporları kullanılır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: G. stearothermophilus otoklav ve H2O2 plazma için, Bacillus atrophaeus ise kuru ısı ve etilen oksit için kullanılır.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "tf_mikro_005",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Temel Mikrobiyoloji ve Sterilizasyon",
+    "statement": "Norovirüs ve HAV gibi zarfsız virüsler alkol bazlı el dezenfektanlarına zarflı virüslerden daha duyarlıdır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Lipid zarfları olmadığı için alkole dirençlidirler; el hijyeninde sabun ve suyla mekanik yıkama gerektirirler.",
+    "reference": "Jawetz Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "tf_mikro_006",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Viroloji — DNA ve RNA Virüsleri",
+    "statement": "Parvovirüs B19 tek sarmallı DNA genomuna sahiptir ve eritroid öncü hücrelerdeki P antijenine (globosid) bağlanır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Parvovirüs B19 tek sarmallı tek DNA virüsüdür; P antijenini kullanarak aplastik krize neden olabilir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "tf_mikro_007",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Viroloji — DNA ve RNA Virüsleri",
+    "statement": "Başarılı Hepatit B aşılaması sonrasında serumda hem anti-HBs hem de IgG anti-HBc pozitif saptanır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Aşı yalnızca rekombinant HBsAg içerdiğinden sadece anti-HBs pozitifleşir; anti-HBc doğal enfeksiyon göstergesidir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_mikro_008",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Parazitoloji ve İmmünoloji",
+    "statement": "Cystoisospora belli dışkıda 20–30 µm büyüklüğünde oval asit-fast ookistlerle tanınır ve ilk seçenek tedavisi TMP-SMX'tir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Cryptosporidium (4–6 µm) ve Cyclospora'dan (8–10 µm) belirgin büyük olan Cystoisospora belli TMP-SMX ile tedavi edilir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "tf_mikro_009",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Parazitoloji ve İmmünoloji",
+    "statement": "MHC Sınıf II molekülleri peptidi sitozolden endoplazmik retikuluma TAP taşıyıcısı aracılığıyla alır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: TAP taşıyıcısı MHC Sınıf I (endojen/viral peptid) yolağında görevlidir; MHC Sınıf II ekzojen peptidi endozomda HLA-DM yardımıyla yükler.",
+    "reference": "Abbas Cellular and Molecular Immunology (10. baskı)"
+  },
+  {
+    "id": "tf_mikro_010",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Atipikler ve Hücre İçi",
+    "statement": "Kayalık Dağlar Benekli Ateşi (Rickettsia rickettsii) şüphesinde çocuklarda dahi gecikmeden doksisiklin başlanması önerilir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Riketsiyozlarda mortaliteyi düşüren en etkili ajan yaştan bağımsız olarak doksisiklindir (kısa süreli tedavide diş boyanması riski çok düşüktür).",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  }
+]

@@ -238,8 +238,8 @@ class HomeScreen extends StatelessWidget {
           accent: AppColors.teal,
           title: 'ÖSYM-2026 Vaka & Soru Bankası',
           subtitle:
-              '20 özgün soru • Branş filtresi • Şık eleme & 4D Hata Otopsisi',
-          badge: '${store.mcqAttempts.length}/20',
+              '${store.mcqs.length} özgün soru • Branş filtresi • Şık eleme & 4D Hata Otopsisi',
+          badge: '${store.mcqAttempts.length}/${store.mcqs.length}',
           onTap: () => onNavigateTab(1),
         ),
         const SizedBox(height: 10),
@@ -249,7 +249,7 @@ class HomeScreen extends StatelessWidget {
           accent: AppColors.indigo,
           title: 'FSRS Akıllı Hazırlık Kartları',
           subtitle:
-              '20 yüksek getirili kart • Skorlamalar, yeni ilaçlar & spotlar',
+              '${store.flashcards.length} yüksek getirili kart • Skorlamalar, yeni ilaçlar & spotlar',
           badge: '${store.dueFlashcardsCount} bekliyor',
           onTap: () => onNavigateTab(2),
         ),
@@ -259,8 +259,9 @@ class HomeScreen extends StatelessWidget {
           icon: Icons.bolt_rounded,
           accent: AppColors.amber,
           title: 'Doğru / Yanlış Nöbet Sprinti',
-          subtitle: '20 tuzak ifade • 10 saniyelik hızlı refleks & kombo modu',
-          badge: '${store.tfResults.length}/20',
+          subtitle:
+              '${store.trueFalses.length} tuzak ifade • 10 saniyelik hızlı refleks & kombo modu',
+          badge: '${store.tfResults.length}/${store.trueFalses.length}',
           onTap: () => onNavigateTab(3),
         ),
         const SizedBox(height: 10),

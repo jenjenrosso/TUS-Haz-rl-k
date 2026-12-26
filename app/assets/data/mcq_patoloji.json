@@ -1,0 +1,292 @@
+[
+  {
+    "id": "mcq_pat_001",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — Hücre Hasarı ve Nekroz",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "54 yaşında erkek hasta, şiddetli epigastrik ağrı ve lipaz yüksekliğiyle takip edilirken gelişen batın içi kitle nedeniyle opere ediliyor. Omentum ve peripankreatik yağ dokusunda çok sayıda tebeşir beyazı, sert odak saptanıyor. Mikroskopide gölgesi seçilen nekrotik adipositler etrafında bazofilik kalsiyum birikimleri izleniyor.\n\nBu patolojik süreç ve kalsiyum birikim mekanizması aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Enzimatik yağ nekrozu — Distrofik kalsifikasyon",
+      "Fibrinoid nekroz — Metastatik kalsifikasyon",
+      "Koagülasyon nekrozu — Distrofik kalsifikasyon",
+      "Likefaksiyon nekrozu — Metastatik kalsifikasyon",
+      "Kazeöz nekroz — İmmün kompleks birikimi"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Akut pankreatitte aktive lipaz yağ hücrelerini hidrolize eder; açığa çıkan serbest yağ asitleri kalsiyumla birleşerek sabunlaşma (tebeşir beyazı odaklar) oluşturur. Serum kalsiyumu normal (hatta düşebilir) olduğundan bu distrofik kalsifikasyondur.",
+      "Yanlış: Fibrinoid nekroz vaskülit ve malign hipertansiyonda damar duvarında plazma proteinleri/fibrin birikimidir.",
+      "Yanlış: Koagülasyon nekrozu beyin hariç solid organ enfarktlarında (kalp, böbrek, dalak) doku mimarisinin geçici korunduğu nekrozdur.",
+      "Yanlış: Likefaksiyon nekrozu MSS enfarktları ve bakteriyel abselerde görülür.",
+      "Yanlış: Kazeöz nekroz tüberküloz gibi granülomatöz hastalıklarda peynirimsi amorf odaklarla karakterizedir."
+    ],
+    "trapNote": "Distrofik kalsifikasyonda SERUM Ca2+ normaldir (hasarlı doku: pankreatit yağ nekrozu, aterom, psammoma); metastatik kalsifikasyonda ise SERUM Ca2+ yüksektir (normal doku: akciğer, böbrek, mide mukozası).",
+    "bridgeNote": "Geniş yağ nekrozuna bağlı kalsiyum tüketimi akut pankreatitin kötü prognoz göstergesi (Ranson kriterlerinden hipokalsemi) olabilir.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_002",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — Hücre Hasarı ve Nekroz",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Apoptozun intrinsik (mitokondriyal) yolağında hücre içi DNA hasarı sonrası p53 aktivasyonu ile tetiklenen süreçte, dış mitokondri zarının geçirgenliğini artırarak sitokrom c salınımına neden olan pro-apoptotik protein ve ardından aktive edilen başlatıcı kaspaz aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "BCL-2 — Kaspaz-8",
+      "BAX / BAK — Kaspaz-9",
+      "MCL-1 — Kaspaz-3",
+      "FADD — Kaspaz-10",
+      "Smac/DIABLO — Kaspaz-1"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: BCL-2 anti-apoptotiktir (BAX/BAK'ı inhibe eder); kaspaz-8 ise ekstrinsik (ölüm reseptörü) yolağının başlatıcısıdır.",
+      "Doğru: DNA hasarında p53/BH3-only proteinler pro-apoptotik BAX ve BAK dimerizasyonunu sağlar; sitokrom c sitozole çıkıp APAF-1 ile apoptozomu kurar ve başlatıcı kaspaz-9'u aktive eder.",
+      "Yanlış: MCL-1 anti-apoptotiktir; kaspaz-3 başlatıcı değil efektör (yıkıcı) kaspazdır.",
+      "Yanlış: FADD (Fas-associated death domain) ekstrinsik yolağın adaptörüdür.",
+      "Yanlış: Kaspaz-1 inflamazomda IL-1β aktivasyonu ve piropitozla ilişkilidir."
+    ],
+    "trapNote": "Başlatıcı kaspaz ayrımı: İntrinsik (mitokondriyal) → Kaspaz-9 | Ekstrinsik (Fas/TNF-R) → Kaspaz-8 (ve -10) | Ortak efektör → Kaspaz-3, -6, -7.",
+    "bridgeNote": "Foliküler lenfomada t(14;18) sonucu BCL-2 aşırı eksprese edilir ve neoplastik B hücreleri apoptozdan kaçarak birikir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_003",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Göbek kordonunun 28. güne kadar düşmemesi ve tekrarlayan, irin (pü) oluşumunun eşlik etmediği ağır bakteriyel deri ve mukoza enfeksiyonları nedeniyle araştırılan 4 aylık bebekte periferik kanda belirgin lökositoz (42.000/µL, nötrofil baskın) saptanıyor.\n\nBu bebekte bozulan lökosit ekstravazasyon basamağı ve etkilenen molekül aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Yuvarlanma (rolling) — CD15s (Sialyl-Lewis X)",
+      "Yuvarlanma — P-selektin / E-selektin",
+      "Sıkı yapışma (firm adhesion) — β2 integrin (CD18 / LFA-1)",
+      "Solunum patlaması — NADPH oksidaz",
+      "Fagolizozom füzyonu — LYST proteini"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Sialyl-Lewis X (CD15s) eksikliği LAD Tip II'dedir (fukozilasyon defekti, Bombay kan grubu, ağır mental retardasyon); klasik püsüz enfeksiyon ve geç göbek düşmesi LAD-1'de daha belirgindir.",
+      "Yanlış: Endotel selektinleri yuvarlanmayı başlatır; LAD-1 lökosit tarafındaki integrin defektidir.",
+      "Doğru: Lökosit Adezyon Defekti Tip 1 (LAD-1), β2 integrin (CD18) mutasyonudur; nötrofiller ICAM-1'e sıkı yapışıp dokuya geçemediği için kanda lökositoz olur ancak enfeksiyon bölgesinde pü oluşmaz ve göbek kordonu geç düşer.",
+      "Yanlış: NADPH oksidaz defekti Kronik Granülomatöz Hastalıktır (katalaz+ organizmalar ve negatif NBT/DHR testi).",
+      "Yanlış: LYST mutasyonu Chédiak-Higashi sendromudur (parsiyel okülokütanöz albinizm, nötrofillerde dev granüller)."
+    ],
+    "trapNote": "Sıkı adezyon = Lökosit İntegrinleri (LFA-1/CD18, Mac-1) ↔ Endotel ICAM-1. LAD-1 üçlüsü: Geç göbek düşmesi + püsüz enfeksiyon + belirgin nötrofili.",
+    "bridgeNote": "Akut bakteriyel enfeksiyonda kanda yüksek WBC ama doku biyopsisinde nötrofil yokluğu Pediatri immünoloji sorularında LAD-1'i doğrudan işaret eder.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_004",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Tümör biyolojisi, karsinogenez ve benign–malign ayrımı ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Maligniteyi benign lezyondan kesin olarak ayıran en güvenilir kriter metastaz varlığıdır",
+      "Anaplazi, hücrelerin köken aldığı dokudan farklılaşma kaybını ifade eder ve pleomorfizm, atipik mitoz ve artmış N/C oranıyla karakterizedir",
+      "Knudson'ın iki vuruş (two-hit) hipotezine göre tümör baskılayıcı genlerin inaktivasyonu için genellikle her iki allelin kaybı gerekir",
+      "RAS ve MYC gibi proto-onkogenler hücresel transformasyon için tipik olarak resesif etki gösterir ve iki allelde de mutasyon gerektirir",
+      "İnsitu karsinomda epitelyal displazi tüm katmanı tutar ancak bazal membran sağlamdır"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Lokal invazyon yapan bazı benign tümörler bulunsa da metastaz kesin malignite kanıtıdır.",
+      "Doğru ifade: Anaplazi malign tümörlerin temel morfolojik özelliğidir.",
+      "Doğru ifade: RB1, TP53 ve APC gibi tümör baskılayıcı genler hücresel düzeyde resesif davranır (iki vuruş gerekir).",
+      "YANLIŞ İFADE (Doğru cevap): Onkogenler (RAS, MYC, ERBB2, BRAF) fonksiyon kazancı (gain-of-function) mutasyonuyla hücresel düzeyde DOMİNANT etki gösterir; tek allel aktivasyonu yeterlidir.",
+      "Doğru ifade: Bazal membran invazyonu henüz olmadığından karsinoma in situ metastaz yapmaz."
+    ],
+    "trapNote": "Onkogen = tek allel, dominant (gaz pedalı takılı) | Tümör baskılayıcı = iki allel, resesif (frenler kopuk). İstisna: p53 dominant-negatif etki gösterebilir.",
+    "bridgeNote": "Herediter retinoblastom ve Li-Fraumeni sendromlarında ilk vuruş germ hattından kalıtıldığı için çoklu ve erken yaşta tümör gelişir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_005",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "GİS Patolojisi",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "27 yaşında kadın hasta, kronik sağ alt kadran ağrısı, kilo kaybı, kansız ishal ve perianal fistül nedeniyle inceleniyor. Kolonoskopide sağlıklı mukoza adacıklarıyla ayrılan lineer ülserler ('kaldırım taşı' görünümü) ve duvar kalınlaşması saptanıyor. Biyopside transmural lenfoid agregatlar ve kazeifiye olmayan epiteloid granülomlar izleniyor.\n\nBu hastalıkta en sık tutulan anatomik segment ve en sık görülen ekstrasellüler komplikasyon/ilişki aşağıdakilerden hangisidir?",
+    "options": [
+      "Rektum — Primer sklerozan kolanjit",
+      "Sadece kolon — Toksik megakolon (ilk sırada)",
+      "Sigmoid kolon — Pseudopolip + p-ANCA yüksekliği",
+      "Terminal ileum — Striktür / fistül ve ASCA pozitifliği",
+      "Çekum — Submukozal sınırlı tutulum"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Rektum tutulumu her zaman mevcut olan ve PSC ile klasik birliktelik gösteren hastalık Ülseratif Kolit'tir.",
+      "Yanlış: Toksik megakolon ve kolona sınırlı kesintisiz tutulum ÜK'nın belirgin özellikleridir.",
+      "Yanlış: p-ANCA ve yoğun psödopolipler daha çok ÜK ile ilişkilidir.",
+      "Doğru: Crohn hastalığı ağızdan anüse tüm GİS'i atlamalı (skip lesion) ve transmural olarak tutabilir; en sık yerleşimi terminal ileumdur, fistül/striktür/sürünme yağı (creeping fat) ve ASCA (+) sıktır.",
+      "Yanlış: Crohn mukozayla veya submukozayla sınırlı kalmaz; transmuraldir."
+    ],
+    "trapNote": "Crohn = Skip + Transmural + Granülom + Fistül/Striktür + Kaldırım taşı + ASCA (+) + Sigara KÖTÜLEŞTİRİR! ÜK = Rektumdan kesintisiz + Mukozal/submukozal + Kript absesi + p-ANCA (+) + Sigara KORUYUCU.",
+    "bridgeNote": "Terminal ileum tutulumu ve rezeksiyonu B12 vitamini ve safra asidi emilimini bozarak megaloblastik anemi ve oksalat böbrek taşına zemin hazırlar.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_006",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "GİS Patolojisi",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Uzun süreli gastroözofageal reflü hastalığı olan 56 yaşındaki hastanın distal özofagus biyopsisinde aşağıdakilerden hangisinin görülmesi Barrett özofagusu tanısı için patognomonik histolojik kriterdir?",
+    "options": [
+      "Skuamöz epitelde yoğun eozinofil infiltrasyonu (>15/BBA)",
+      "Muskülaris mukozayı geçen keratin incileri",
+      "Goblet hücreleri içeren intestinal metaplazi (kolumnar epitel)",
+      "Büyüklü küçüklü intrenükleer inklüzyonlu dev hücreler",
+      "Laminal propriada PAS (+) köpüklü makrofajlar"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Skuamöz epitelde >15 eozinofil/BBA eozinofilik özofajiti düşündürür.",
+      "Yanlış: Keratin incileri ve bazal membran invazyonu özofagus skuamöz hücreli karsinomunun özelliğidir.",
+      "Doğru: Barrett özofagusu distal özofagusun çok katlı yassı epitelinin goblet hücreli intestinal tip kolumnar epitele metaplazisidir ve özofagus adenokarsinomu için prekürsördür.",
+      "Yanlış: İntranükleer inklüzyonlu çok çekirdekli dev hücreler HSV özofajitini (CMV'de baykuş gözü) işaret eder.",
+      "Yanlış: PAS (+) köpüklü makrofajlar ince bağırsakta Whipple hastalığının (Tropheryma whipplei) bulgusudur."
+    ],
+    "trapNote": "Barrett özofagusu ABD/Batı'da özofagus ADENOKARSİNOMUNUN en önemli risk faktörüdür (alt 1/3); sigara + alkol ise skuamöz hücreli karsinomun (orta/üst) risk faktörüdür.",
+    "bridgeNote": "Barrett'te displazi varlığına göre endoskopik sürveyans aralığı ve yüksek dereceli displazide endoskopik mukozal rezeksiyon/ablasyon planlanır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_007",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Renal ve Vasküler Patoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "22 yaşında erkek hasta, üst solunum yolu enfeksiyonunun (farenjit) 2. gününde ağrısız makroskopik hematüri atağıyla başvuruyor. Benzer iki atağı daha önceki boğaz enfeksiyonları sırasında olmuş. Serum C3 ve C4 düzeyleri normal bulunuyor. Böbrek biyopsisinde immünofloresan incelemede mezangiyumda baskın granüler birikim görülüyor.\n\nBu tabloda en olası glomerüler hastalık ve immünofloresan bulgusu aşağıdakilerden hangisidir?",
+    "options": [
+      "Poststreptokoksik GN — Subepitelyal hörgüçler ve düşük C3",
+      "Minimal değişiklik hastalığı — Negatif immünofloresan",
+      "Goodpasture sendromu — Bazal membran boyunca lineer IgG",
+      "Membranöz nefropati — Subepitelyal dikenler (spike and dome)",
+      "IgA nefropatisi (Berger) — Mezangiyal IgA birikimi"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: PSGN farenjitten 1–3 hafta sonra başlar ve serum C3 belirgin düşüktür; burada 2. günde (sinfarenjitik) hematüri ve normal C3 vardır.",
+      "Yanlış: Minimal değişiklik hastalığı çocuklarda nefrotik sendrom yapar; ışık ve immünofloresan normaldir.",
+      "Yanlış: Goodpasture pulmoner-renal sendromdur; anti-GBM antikorları GBM boyunca lineer IgG birikimi oluşturur.",
+      "Yanlış: Membranöz nefropati erişkinde nefrotik sendromun önemli nedenidir; PLA2R antikoru ve subepitelyal IgG/C3 diken-kubbe görünümü vardır.",
+      "Doğru: IgA nefropatisi (Berger) en sık primer glomerülonefrittir; farenjitle eşzamanlı (1–3 gün) hematüri, normal kompleman ve mezangiyal baskın IgA birikimi tipiktir."
+    ],
+    "trapNote": "Süre ayrımı hayat kurtarır: Farenjitten 1–3 GÜN sonra hematüri + normal C3 = IgA nefropatisi | Farenjitten 1–3 HAFTA sonra hematüri + DÜŞÜK C3 = PSGN.",
+    "bridgeNote": "Henoch-Schönlein purpurası (IgA vasküliti), IgA nefropatisinin palpabl purpura, artralji ve karın ağrılı sistemik formudur.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_008",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Renal ve Vasküler Patoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "71 yaşında kadın hasta, yeni başlayan tek taraflı şakak ağrısı, çiğneme sırasında çenede yorgunluk (çene kladikasyosu), omuz/kalça kuşak ağrısı ve ani tek taraflı görme kaybı ile acil servise başvuruyor. ESR 105 mm/saat bulunuyor.\n\nBu hastada tanı için biyopsi beklenmeden ilk yapılması gereken yaklaşım ve beklenen patolojik bulgu aşağıdakilerden hangisidir?",
+    "options": [
+      "Yüksek doz kortikosteroid başlamak — Granülomatöz arterit, dev hücreler ve internal elastik lamina parçalanması",
+      "Siklofosfamid başlamak — Segmental fibrinoid nekroz ve mikroanevrizmalar",
+      "Antibiyotik başlamak — Nötrofilik lökositoklastik vaskülit",
+      "Yalnızca temporal arter biyopsisini beklemek — İntimal yastıkçık fibrozisi",
+      "Aspirin tek başına — Medyal kalsifikasyon (Mönckeberg sklerozu)"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Dev hücreli (temporal) arterit ≥50 yaşta büyük/orta damar granülomatöz vaskülitidir. Anterior iskemik optik nöropati nedeniyle kalıcı körlüğü önlemek için biyopsi beklenmeden derhal yüksek doz glukokortikoid başlanır; biyopside atlamalı (skip) lezyonlar ve internal elastik lamina fragmantasyonu görülür.",
+      "Yanlış: Fibrinoid nekroz + mikroanevrizma (tesbih tanesi) orta damar vasküliti Poliarteritis Nodosa'ya (PAN) aittir (akciğer korunur, HBV ile ilişkili).",
+      "Yanlış: Lökositoklastik vaskülit küçük damar hipersensitivite/IgA vaskülitinde görülür.",
+      "Yanlış: Körlük riski nedeniyle biyopsi sonucu asla beklenmez; biyopsi ilk 1–2 hafta içinde hâlâ tanısaldır.",
+      "Yanlış: Mönckeberg arteriosklerozu tunika medyada distrofik kalsifikasyondur ve lümeni daraltmaz."
+    ],
+    "trapNote": "Temporal arterit + Polymyalgia rheumatica (omuz/kalça kuşağı ağrısı ve tutukluğu) sık birliktedir; biyopsi atlamalı tutulum nedeniyle uzun segment alınır ve steroidle körlük önlenir.",
+    "bridgeNote": "Takayasu arteriti (<40 yaş, kadın, nabızsızlık) aynı histolojiye (granülomatöz panarterit) sahip ancak genç yaşta arkus aorta dallarını tutan muadilidir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_009",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Deri ve Kas-İskelet Patolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "55 yaşında hasta, önce ağız içinde başlayan ağrılı erozyonlar ve ardından gövdede kolay patlayan gevşek (flaksid) büller ile başvuruyor. Deriye yan basınç uygulandığında epidermisin soyulduğu (Nikolsky pozitif) görülüyor. Biyopside bazal tabakanın hemen üzerinde akantoliz ve 'mezar taşı sırası' görünümü izleniyor.\n\nBu hastalıkta otoantikorların hedef aldığı protein ve direkt immünofloresan (DİF) paterni aşağıdakilerden hangisidir?",
+    "options": [
+      "BP180 / BP230 (hemidezmozom) — Bazal membranda lineer IgG",
+      "Epidermal transglutaminaz — Dermal papillalarda granüler IgA",
+      "Tip VII kollajen — Subepidermal ayrışma ve lineer IgG",
+      "Kollajen Tip IV — Glomerül bazal membran lineer IgG",
+      "Desmoglein-3 / Desmoglein-1 (dezmozom) — İntraepidermal 'balık ağı' IgG"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Hemidezmozom (BP180/BP230) antikoru Büllöz Pemfigoid yapar; gergin büller, oral mukoza genellikle korunur ve Nikolsky negatiftir.",
+      "Yanlış: Dermal papillada granüler IgA birikimi Çölyak ile ilişkili Dermatitis Herpetiformis'tir.",
+      "Yanlış: Tip VII kollajen antikoru Epidermolizis Bülloza Aquisita'dadır.",
+      "Yanlış: Tip IV kollajen Goodpasture sendromu hedefidir.",
+      "Doğru: Pemfigus vulgaris desmoglein-3 (±1) karşıtı IgG otoantikorlarıyla gelişir; suprabazal akantoliz, mezar taşı görünümü, oral tutulum, Nikolsky (+) ve DİF'te balık ağı (retiküler/ağsı) IgG birikimi görülür."
+    ],
+    "trapNote": "Pemfigus = 'İntraepidermal, Gevşek bül, Oral (+), Nikolsky (+), Dezmozom (Desmoglein), Balık ağı IgG'. Büllöz Pemfigoid = 'Subepidermal, Gergin bül, Oral nadir, Nikolsky (−), Hemidezmozom, Lineer IgG'.",
+    "bridgeNote": "Akantoliz (keratinositler arası dezmozom kaybı) sonucu bazal hücrelerin bazal membrana yapışık kalması 'mezar taşı sırası' görünümünü yaratır.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_010",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Deri ve Kas-İskelet Patolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "16 yaşında erkek adolesan, diz çevresinde özellikle gece artan ağrı ve şişlik ile başvuruyor. Direkt grafide distal femur metafizinde osteoid üretimi gösteren litik-sklerotik kitle, 'güneş ışını' (sunburst) periost reaksiyonu ve Codman üçgeni görülüyor.\n\nBu en sık primer kemik malignitesi ile genetik ilişkisi en güçlü olan sendrom aşağıdakilerden hangisidir?",
+    "options": [
+      "Ewing sarkomu — t(11;22) EWSR1-FLI1",
+      "Osteosarkom — Herediter retinoblastom (RB1 mutasyonu)",
+      "Kondrosarkom — Maffucci sendromu",
+      "Dev hücreli kemik tümörü — H3F3A mutasyonu",
+      "Osteoid osteoma — Aspirine yanıtlı <2 cm nidus"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Ewing sarkomu uzun kemik diyafizinde 'soğan zarı' periost reaksiyonu ve küçük yuvarlak mavi hücrelerle gider.",
+      "Doğru: Osteosarkom (metafizer, Codman üçgeni + sunburst + malign osteoid üretimi) RB1 (retinoblastom) ve TP53 (Li-Fraumeni) mutasyonları ile ayrıca ileri yaşta Paget hastalığı ile güçlü ilişkilidir.",
+      "Yanlış: Kondrosarkom genellikle ileri yaşta aksiyel iskelette (pelvis, omuz) görülen kıkırdak tümörüdür.",
+      "Yanlış: Dev hücreli kemik tümörü epifizde 'sabun köpüğü' görünümü yapan genellikle benign-lokal agresif tümördür.",
+      "Yanlış: Osteoid osteoma benign bir tümör olup kortikal <2 cm nidus ve gece aspirinle geçen ağrı yapar."
+    ],
+    "trapNote": "Kemik tümörü yerleşim kuralı: Epifiz → Dev hücreli tümör / Kondroblastom | Metafiz → Osteosarkom / Osteokondrom | Diyafiz → Ewing sarkomu / Osteoid osteoma.",
+    "bridgeNote": "Bilateral retinoblastom öyküsü olan çocukta adolesan dönemde diz ağrısı gelişirse osteosarkom mutlaka dışlanmalıdır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  }
+]

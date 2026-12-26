@@ -1,0 +1,129 @@
+[
+  {
+    "id": "note_biyo_001",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Aminoasit ve Protein Metabolizması",
+    "title": "Homosistinüri, MSUD ve Aminoasidopatiler",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Aminoasidopatileri en hızlı ayıran anahtar, karakteristik koku/kristal ipucu, amonyak durumu ve lens subluksasyonu yönüdür.",
+    "keyPoints": [
+      "Homosistinüri (sistatiyonin β-sentaz eksikliği, B6 bağımlı): Metiyonin/homosistein↑, tromboembolizm, entelektüel yetersizlik ve aşağı-içeri (inferomedial) ektopia lentis.",
+      "MSUD (BCKAD eksikliği): Lösin/izolösin/valin↑, yanık şeker/çemen kokusu, neonatal ketoasidoz ve normal amonyak; 5 kofaktör: B1, lipoat, CoA, FAD, NAD+.",
+      "PKU (fenilalanin hidroksilaz): Küf kokusu, mikrosefali, hipopigmentasyon; tirozin koşullu esansiyel hâle gelir."
+    ],
+    "confusions": [
+      {
+        "title": "Lens Subluksasyonu & Habitüs",
+        "left": "Homosistinüri: Aşağı-içeri lens, MR (+), tromboz (+), siyanür-nitroprussid (+)",
+        "right": "Marfan (FBN1): Yukarı-dışarı lens, normal zekâ, aort kök dilatasyonu"
+      }
+    ],
+    "trapNote": "Üç büyük α-ketoasit dehidrogenaz (PDH, α-KGDH, BCKAD) aynı 5 kofaktörü kullanır; MSUD'de ağır hiperamonyemi beklenmez.",
+    "bridgeNote": "Genç hastada erken inme veya DVT ile marfanoid görünüm bir aradaysa plazma homosistein bakılmalıdır.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "note_biyo_002",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Enzimler ve Kinetik",
+    "title": "Lineweaver-Burk İnhibisyonları & Termodinamik",
+    "readingMinutes": 1,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "İnhibisyon sorularında Vmax ve Km değişimini grafikteki kesişim noktasıyla tek saniyede yakalayabilirsin.",
+    "keyPoints": [
+      "Kompetitif inhibisyon: Aktif bölge yarışması; Km↑, Vmax sabit, doğrular y-ekseninde kesişir; artan [S] ile aşılır.",
+      "Pür nonkompetitif inhibisyon: E ve ES'ye eşit afinite; Km sabit, Vmax↓, doğrular x-ekseninde kesişir.",
+      "Ankompetitif inhibisyon: Sadece ES'ye bağlanır; Km↓ ve Vmax↓ aynı oranda, doğrular paralel kayar.",
+      "Enzimler yalnızca aktivasyon enerjisini (ΔG‡) düşürür; serbest enerji farkını (ΔG°) ve denge sabitini (Keq) değiştirmez."
+    ],
+    "confusions": [
+      {
+        "title": "Grafik Kesişimi",
+        "left": "y-ekseni sabit → Kompetitif (Vmax aynı, Km↑)",
+        "right": "x-ekseni sabit → Nonkompetitif (Km aynı, Vmax↓)"
+      }
+    ],
+    "trapNote": "Yüksek substrat konsantrasyonu ile sadece kompetitif inhibisyon aşılır; allosterik enzimler Michaelis-Menten değil sigmoidal eğri çizer.",
+    "bridgeNote": "Statinler ve ACE inhibitörleri kompetitif; aspirin irreversibl enzim inhibisyonunun klinik modelleridir.",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "note_biyo_003",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Karbonhidrat Metabolizması",
+    "title": "PFK-1, Fruktoz-2,6-Bisfosfat ve G6PD",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Karaciğerde tokluk/açlık anahtarını fruktoz-2,6-bisfosfat, eritrosit antioksidan savunmasını ise G6PD-NADPH ekseni belirler.",
+    "keyPoints": [
+      "Fruktoz-2,6-bisfosfat (F-2,6-BP), PFK-1'in en güçlü aktivatörü ve FBPaz-1'in güçlü inhibitörüdür.",
+      "İnsülin → PP1 ile defosforilasyon → PFK-2 aktif → F-2,6-BP↑ → Glikoliz↑. Glukagon → PKA ile fosforilasyon → FBPaz-2 aktif → Glukoneogenez↑.",
+      "Pentoz fosfat yolunun oksidatif fazında G6PD aracılı NADPH üretilir; glutatyon redüktaz (GSSG → 2 GSH) NADPH'ye bağımlıdır."
+    ],
+    "confusions": [
+      {
+        "title": "İskelet Kası vs Karaciğer",
+        "left": "Karaciğer: Glukoz-6-fosfataz (+) → kan glukozunu artırır",
+        "right": "İskelet kası: Glukoz-6-fosfataz (−) → sadece kendi enerjisini sağlar"
+      }
+    ],
+    "trapNote": "G6PD eksikliğinde hemolitik kriz anında retikülositoz nedeniyle enzim aktivitesi yalancı normal ölçülebilir.",
+    "bridgeNote": "Oksidan ilaçlar (TMP-SMX, primakin, dapson) sonrası Heinz cisimciği ve ısırma hücresi klasik G6PD tablosudur.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "note_biyo_004",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hormon Biyokimyası ve Sinyal İletimi",
+    "title": "Reseptör Sınıfları & İkincil Haberciler",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Hormonların kimyasal yapısı (peptid vs steroid/tiroid) reseptör yerini, reseptör ailesi ise ikincil haberciyi belirler.",
+    "keyPoints": [
+      "Gs/cAMP: Glukagon, TSH, PTH, ACTH, FSH, LH, β1-3, V2. Gi: α2, M2, somatostatin, D2.",
+      "Gq/IP3-DAG-Ca2+: α1, M1/M3, V1, H1, Ang II, GnRH, TRH, GHRH.",
+      "JAK/STAT (sitokin reseptörü): GH, prolaktin, eritropoietin, leptin ve sitokinler.",
+      "Hücre içi (nükleer/sitozolik): Steroidler, kalsitriol ve tiroid hormonları (T3/T4)."
+    ],
+    "confusions": [
+      {
+        "title": "Vazopresin Reseptörleri & cGMP",
+        "left": "V1 (damar): Gq / IP3-DAG · ANP/BNP: membran guanilat siklaz (cGMP)",
+        "right": "V2 (toplayıcı kanal): Gs / cAMP · NO: sitozolik guanilat siklaz (cGMP)"
+      }
+    ],
+    "trapNote": "T3/T4 aminoasit türevi olmasına rağmen lipofiliktir ve nükleer reseptör kullanır; PTH peptid yapıda olup Gs/cAMP kullanır.",
+    "bridgeNote": "JAK2 V617F mutasyonu polisitemia verada EPO'dan bağımsız konstitütif sinyal üretimine neden olur.",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "note_biyo_005",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nükleik Asitler, Pürin-Pirimidin ve Klinik Biyokimya",
+    "title": "Pürin Kurtarma, Lesch-Nyhan & EDTA Hatası",
+    "readingMinutes": 2,
+    "frequencyTag": "Sık / Yeni Trend (2026)",
+    "summaryLead": "HGPRT eksikliği PRPP birikimiyle ağır hiperürisemi yaparken, preanalitik EDTA kontaminasyonu yalancı elektrolit krizi taklit eder.",
+    "keyPoints": [
+      "Lesch-Nyhan (X'e bağlı resesif HGPRT eksikliği): PRPP birikir → de novo pürin sentezi↑ → ürik asit↑, bezde turuncu kum, distoni ve self-mütilasyon.",
+      "B12 vs Folat: Her ikisinde homosistein yüksek; yalnızca B12 eksikliğinde metilmalonik asit (MMA) yüksektir.",
+      "Preanalitik EDTA (mor kapak) kontaminasyonu: K+↑↑ (psödohiperkalemi), Ca2+↓↓, Mg2+↓↓ ve Zn2+/Mg2+ bağımlı ALP↓↓."
+    ],
+    "confusions": [
+      {
+        "title": "KPS-I vs KPS-II",
+        "left": "KPS-I (Üre): Mitokondri, serbest NH3, aktivatör NAG",
+        "right": "KPS-II (Pirimidin): Sitozol, glutamin, aktivatör PRPP/ATP"
+      }
+    ],
+    "trapNote": "Normal EKG'de ani K+ > 6 mEq/L + çok düşük Ca2+ ve ALP gördüğünde tedavi vermeden önce EDTA kontaminasyonunu dışla.",
+    "bridgeNote": "Lesch-Nyhan'da allopurinol böbrek ve eklem hasarını önler ancak nörolojik bulguları düzeltmez.",
+    "reference": "Tietz Clinical Chemistry (8. baskı)"
+  }
+]

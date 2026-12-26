@@ -1,9 +1,37 @@
 {
-  "contentVersion": 2,
+  "contentVersion": 3,
   "files": {
-    "mcq": ["mcq_questions.json"],
-    "flashcards": ["flashcards.json"],
-    "trueFalse": ["true_false.json"],
-    "studyNotes": ["study_notes.json"]
+    "mcq": [
+      "mcq_questions.json",
+      "mcq_biyokimya.json",
+      "mcq_mikrobiyoloji.json",
+      "mcq_patoloji.json",
+      "mcq_farmakoloji.json",
+      "mcq_dahiliye.json"
+    ],
+    "flashcards": [
+      "flashcards.json",
+      "fc_biyokimya.json",
+      "fc_mikrobiyoloji.json",
+      "fc_patoloji.json",
+      "fc_farmakoloji.json",
+      "fc_dahiliye.json"
+    ],
+    "trueFalse": [
+      "true_false.json",
+      "tf_biyokimya.json",
+      "tf_mikrobiyoloji.json",
+      "tf_patoloji.json",
+      "tf_farmakoloji.json",
+      "tf_dahiliye.json"
+    ],
+    "studyNotes": [
+      "study_notes.json",
+      "notes_biyokimya.json",
+      "notes_mikrobiyoloji.json",
+      "notes_patoloji.json",
+      "notes_farmakoloji.json",
+      "notes_dahiliye.json"
+    ]
   }
 }

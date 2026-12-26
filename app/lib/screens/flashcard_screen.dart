@@ -227,7 +227,9 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
                         _index = 0;
                         _showBack = false;
                       }),
-                      child: const Text('Tüm 20 Kartı Gör'),
+                      child: Text(
+                        'Tüm ${widget.store.flashcards.length} Kartı Gör',
+                      ),
                     ),
                   ],
                 ),

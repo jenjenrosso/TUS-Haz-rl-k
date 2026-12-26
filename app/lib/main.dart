@@ -80,13 +80,15 @@ class _MainShellState extends State<MainShell> {
   int _cardFilterRequestId = 0;
   int _tfFilterRequestId = 0;
 
-  static const _titles = [
-    'TUS Pro 2027 • Nöbet Kokpiti',
-    'Çoktan Seçmeli (20 Soru)',
-    'FSRS Akıllı Kartlar (20)',
-    'Doğru / Yanlış Sprinti (20)',
-    'Performans & Puan Pusulası',
-  ];
+  String _titleForTab(int index) {
+    return switch (index) {
+      0 => 'TUS Pro 2027 • Nöbet Kokpiti',
+      1 => 'Çoktan Seçmeli (${widget.store.mcqs.length} Soru)',
+      2 => 'FSRS Akıllı Kartlar (${widget.store.flashcards.length})',
+      3 => 'Doğru / Yanlış Sprinti (${widget.store.trueFalses.length})',
+      _ => 'Performans & Puan Pusulası',
+    };
+  }
 
   void _navigateToTab(
     int index, {
@@ -202,7 +204,7 @@ class _MainShellState extends State<MainShell> {
     return Scaffold(
       appBar: AppBar(
         title: Text(
-          _titles[_tabIndex],
+          _titleForTab(_tabIndex),
           style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17),
         ),
         actions: [

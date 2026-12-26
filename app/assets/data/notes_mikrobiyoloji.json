@@ -1,0 +1,128 @@
+[
+  {
+    "id": "note_mikro_001",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Toksinler ve Virulans",
+    "title": "Ekzotoksin Mekanizmaları & Kapsül İstisnaları",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Toksin mekanizmalarını ve alışılmadık kapsül yapılarını gruplayarak bilmek en az 2–3 temel bilim sorusunu garantiye alır.",
+    "keyPoints": [
+      "EF-2 ADP-ribozilasyonu: Difteri toksini + Pseudomonas ekzotoksin A (protein sentezi↓).",
+      "28S rRNA (60S ribozom) kesimi: Shiga toksin + EHEC (Stx1/2) — HÜS riski.",
+      "Gsα ADP-ribozilasyonu (cAMP↑): Kolera + ETEC (LT). Giα ADP-ribozilasyonu (cAMP↑): Boğmaca.",
+      "Bacillus anthracis kapsülü poli-D-glutamik asit (polipeptid, pXO2); S. pyogenes hiyaluronik asit."
+    ],
+    "confusions": [
+      {
+        "title": "EF-2 vs 28S rRNA",
+        "left": "EF-2 ADP-ribozilasyonu: Difteri, Pseudomonas",
+        "right": "28S rRNA inaktivasyonu: Shiga, EHEC (O157:H7)"
+      }
+    ],
+    "trapNote": "Shigella ve EHEC'de antibiyotik bazı durumlarda (özellikle EHEC) toksin salınımını artırıp HÜS riskini yükseltebilir.",
+    "bridgeNote": "Yanık veya nötropenik hastada ektima gangrenozum görünce antipsödomonal β-laktam geciktirilmez.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "note_mikro_002",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Atipikler ve Hücre İçi",
+    "title": "Legionella & Rickettsia: Hızlı Klinik İpuçları",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Atipik ve zorunlu hücre içi bakteriler klasik β-laktamlara dirençli olduğundan erken klinik tanıma ve doğru antibiyotik hayat kurtarır.",
+    "keyPoints": [
+      "Legionella pneumophila: Klima/otel suyu, ishal + konfüzyon + rölatif bradikardi + hiponatremi; BCYE agarı (Fe + L-sistein) ve idrarda serogrup 1 antijeni.",
+      "Rickettsia rickettsii: Kene teması, el/ayak bileğinden gövdeye yayılan ve avuç-taban tutan peteşiyal döküntü.",
+      "Tedavi: Her iki etken için de β-laktam etkisizdir; Legionella'da florokinolon/azitromisin, Rickettsia'da her yaşta doksisiklin."
+    ],
+    "confusions": [
+      {
+        "title": "Legionella vs Mycoplasma",
+        "left": "Legionella: BCYE, idrar antijeni, hiponatremi, ağır ishal/deliryum",
+        "right": "Mycoplasma: Eaton agarı, soğuk aglütinin (IgM), genç hasta, büllöz mirinjit"
+      }
+    ],
+    "trapNote": "Legionella idrar antijeni sadece serogrup 1'i yakalar; antibiyotik başladıktan sonra bile pozitif kalır.",
+    "bridgeNote": "Avuç içi + ayak tabanı döküntüsü gördüğünde sekonder sifiliz, Rickettsia ve Coxsackie A üçlüsünü hemen sorgula.",
+    "reference": "Jawetz Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "note_mikro_003",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Temel Mikrobiyoloji ve Sterilizasyon",
+    "title": "Sterilizasyon İndikatörleri & Direnç Sırası",
+    "readingMinutes": 1,
+    "frequencyTag": "Sık",
+    "summaryLead": "Hastane enfeksiyon kontrolünde indikatör spor seçimi ve zarfsız virüslerin alkol direnci düzenli soru kaynağıdır.",
+    "keyPoints": [
+      "Otoklav (121 °C, 15 psi, 15 dk) ve H2O2 gaz plazma biyolojik indikatörü: Geobacillus stearothermophilus.",
+      "Kuru sıcak hava ve etilen oksit biyolojik indikatörü: Bacillus atrophaeus (eski B. subtilis).",
+      "Direnç sırası: Prion > Bakteri sporları > Mikobakteriler > Zarfsız virüsler > Mantarlar > Vejetatif bakteriler > Zarflı virüsler."
+    ],
+    "confusions": [
+      {
+        "title": "Alkol Duyarlılığı",
+        "left": "Zarflı virüsler (HIV, HBV, İnfluenza): Alkole duyarlı",
+        "right": "Zarfsız virüsler (Norovirüs, HAV, Polio): Alkole dirençli (sabun-su gerekir)"
+      }
+    ],
+    "trapNote": "Prion dekontaminasyonu için rutin 121 °C otoklav yeterli değildir; 134 °C uzatılmış buhar + NaOH protokolü gerekir.",
+    "bridgeNote": "C. difficile sporları ve Norovirüs salgınlarında alkol jel yerine sabun-suyla el yıkama zorunludur.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "note_mikro_004",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Viroloji — DNA ve RNA Virüsleri",
+    "title": "Parvovirüs B19 & HBV Seroloji Yorumu",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "DNA virüslerinin tek istisnası Parvovirüs B19 ile HBV'nin 5'li seroloji tablosu her dönemde yüksek getirilidir.",
+    "keyPoints": [
+      "Parvovirüs B19: Tek sarmallı, zarfsız DNA; P antijeni (globosid) üzerinden eritroid öncüleri yok eder → aplastik kriz & hidrops fetalis.",
+      "Aşılı: Yalnızca anti-HBs (+). Doğal bağışık: anti-HBs (+) + IgG anti-HBc (+). Pencere: Yalnızca IgM anti-HBc (+).",
+      "Kronik aktif HBV: HBsAg (+), IgG anti-HBc (+), IgM anti-HBc (−); HBeAg (+) yüksek replikasyon/bulaştırıcılık göstergesidir."
+    ],
+    "confusions": [
+      {
+        "title": "Akut vs Kronik HBV",
+        "left": "Akut: HBsAg (+) + IgM anti-HBc (+)",
+        "right": "Kronik (>6 ay): HBsAg (+) + IgG anti-HBc (+) + IgM (−)"
+      }
+    ],
+    "trapNote": "Anti-HBc aşı sonrası pozitifleşmez; prekor mutantta HBeAg (−) iken de yüksek HBV-DNA olabilir.",
+    "bridgeNote": "Orak hücre veya herediter sferositozlu çocukta ani retikülositopeni + ağır anemi = Parvovirüs B19 aplastik krizi.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_mikro_005",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Parazitoloji ve İmmünoloji",
+    "title": "Asit-Fast Ookistler & MHC Sunum Yolağı",
+    "readingMinutes": 2,
+    "frequencyTag": "2026 Fark Yaratan",
+    "summaryLead": "HIV (+) ishal etkenlerini ookist boyutuna göre, MHC Sınıf I/II yolaklarını ise antijen kaynağına göre ayırmak net kazandırır.",
+    "keyPoints": [
+      "Asit-fast ookistler: Cryptosporidium (4–6 µm, Nitazoksanid) < Cyclospora (8–10 µm, TMP-SMX) < Cystoisospora belli (20–30 µm oval, 2 sporoblast, TMP-SMX).",
+      "MHC Sınıf I (CD8+ T): Endojen/viral peptid → proteozom → TAP → ER (β2-mikroglobulin).",
+      "MHC Sınıf II (CD4+ T): Ekzojen peptid → endozom → Ii/CLIP değişimi (HLA-DM)."
+    ],
+    "confusions": [
+      {
+        "title": "MHC I vs MHC II Yardımcı Proteinleri",
+        "left": "MHC I: TAP-1/2 + β2-mikroglobulin",
+        "right": "MHC II: İnvaryant zincir (Ii) + CLIP + HLA-DM"
+      }
+    ],
+    "trapNote": "Cystoisospora belli periferik eozinofiliye neden olabilen nadir bir protozoandır.",
+    "bridgeNote": "AIDS'li ishal olgusunda dışkıda modifiye EZN boyaması mutlaka istenmeli ve mikrometre boyutu kontrol edilmelidir.",
+    "reference": "Abbas Cellular and Molecular Immunology (10. baskı)"
+  }
+]

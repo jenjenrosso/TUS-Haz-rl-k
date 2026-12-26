@@ -1,0 +1,292 @@
+[
+  {
+    "id": "mcq_farm_001",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "MRSA bakteriyemisi ve eşlik eden hastane kaynaklı pnömoni tanısı alan 64 yaşındaki yoğun bakım hastasında antibiyotik seçimi tartışılmaktadır. Hastada vankomisin tedavisine rağmen kan kültürü pozitifliği sürmektedir.\n\nBu hastada akciğer sürfaktanı tarafından inaktive edildiği için MRSA pnömonisinde kullanılmaması gereken antibiyotik aşağıdakilerden hangisidir?",
+    "options": [
+      "Linezolid",
+      "Seftarolin",
+      "Daptomisin",
+      "Telavansin",
+      "Tigesiklin"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Linezolid 50S inhibitörü olup akciğer dokusuna mükemmel geçer ve MRSA pnömonisinde vankomisine güçlü alternatiftir.",
+      "Yanlış: Seftarolin 5. kuşak sefalosporindir; PBP2a'ya bağlanır ve toplum/MRSA pnömonisinde kullanılabilir.",
+      "Doğru: Lipopeptid yapılı daptomisin MRSA bakteriyemisi ve sağ taraf endokarditinde çok etkilidir ancak pulmoner sürfaktan tarafından inaktive edildiği için pnömonide KESİNLİKLE kullanılmaz.",
+      "Yanlış: Telavansin lipoglikopeptid olup sürfaktandan etkilenmez ve hastane kaynaklı MRSA pnömonisinde onaylıdır.",
+      "Yanlış: Tigesiklin sürfaktanla inaktive olmaz (ancak düşük serum düzeyi nedeniyle bakteriyemide kaçınılır)."
+    ],
+    "trapNote": "Daptomisin = MRSA bakteriyemi/endokardit (+) | Pnömoni (−, sürfaktan inaktivasyonu!) | Yan etki: CPK artışı / rabdomiyoliz (statinlerle dikkat).",
+    "bridgeNote": "Daptomisin tedavisi altında haftalık CK takibi yapılmalıdır; Tigesiklin ise bakteriyemide artmış mortalite riski nedeniyle tercih edilmez.",
+    "reference": "Katzung's Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_002",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Aminoglikozid grubu antibiyotiklerin (gentamisin, amikasin, tobramisin) farmakokinetik ve farmakodinamik özellikleriyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "30S ribozomal alt birimine irreversibl bağlanarak protein sentezini durdururlar ve bakterisidal etki gösterirler",
+      "Hücre içine alımları oksijene bağımlı aktif taşıma gerektirdiğinden anaerob bakterilere etkisizdirler",
+      "Konsantrasyon bağımlı öldürme ve belirgin post-antibiyotik etki gösterirler",
+      "Bakteriyel β-laktam antibiyotiklerle birlikte verildiklerinde hücre duvarı geçişi arttığından sinerjistik etki oluşur",
+      "Gastrointestinal sistemden yüksek oranda emildikleri için sistemik Gram (−) enfeksiyonlarda oral kullanılırlar"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: Aminoglikozidler 30S'e bağlanıp mRNA yanlış okumasına ve başlangıç kompleksi blokajına yol açan bakterisidal ilaçlardır.",
+      "Doğru ifade: O2 bağımlı transport nedeniyle zorunlu anaeroplar doğal dirençlidir.",
+      "Doğru ifade: Günde tek yüksek doz uygulaması hem etkinliği artırır hem de nefrotoksisiteyi azaltabilir.",
+      "Doğru ifade: β-laktamlar duvarı zayıflatıp aminoglikozidin girişini kolaylaştırır (enterokok endokarditinde klasik sinerji).",
+      "YANLIŞ İFADE (Doğru cevap): Çok polar/katyonik yapıda olduklarından oral biyoyararlanımları < %1'dir; sistemik enfeksiyonlarda parenteral (IV/IM) verilirler (neomisin yalnızca bağırsak temizliği için oral kullanılır)."
+    ],
+    "trapNote": "Aminoglikozid dörtlüsü: Ototoksisite + Nefrotoksisite (ATN) + Nöromüsküler blokaj (myastenia gravis'te kontrendike) + Teratojenite (fetal VIII. sinir hasarı).",
+    "bridgeNote": "Böbrek yetmezliğinde aminoglikozidlerin hemen tamamı değişmeden glomerüler filtrasyonla atıldığından doz/aralık ayarı ve serum vadi düzeyi takibi şarttır.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_003",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Onkoloji ve Biyolojikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Meme kanseri nedeniyle yüksek kümülatif dozda antrasiklin (doksorubisin) içeren kemoterapi rejimi alan 52 yaşındaki hastada nefes darlığı, ortopne ve ekokardiyografide sol ventrikül ejeksiyon fraksiyonunda %58'den %36'ya düşüş saptanıyor.\n\nBu serbest radikal aracılı dilate kardiyomiyopatiyi önlemek için kullanılan özgül demir şelatörü kardiyoprotektif ajan aşağıdakilerden hangisidir?",
+    "options": [
+      "Deksrazoksan",
+      "Mesna",
+      "Amifostin",
+      "Lökavorin (folinik asit)",
+      "Rasburikaz"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Deksrazoksan demiri şelatlayarak doksorubisin-demir kompleksinin serbest oksijen radikali üretimini engeller ve antrasiklin kardiyotoksisitesini azaltır.",
+      "Yanlış: Mesna akroleini bağlayarak siklofosfamid/ifosfamide bağlı hemorajik sistiti önler.",
+      "Yanlış: Amifostin sisplatin nefrotoksisitesi ve baş-boyun radyoterapisinde kserostomiyi azaltan serbest radikal süpürücüsüdür.",
+      "Yanlış: Lökavorin metotreksat toksisitesini kurtarmak için kullanılır.",
+      "Yanlış: Rasburikaz rekombinant ürat oksidaz olup tümör lizis sendromunda ürik asidi allantoine çevirir."
+    ],
+    "trapNote": "Kemoterapi kurtarma dörtlüsü: Doksorubisin → Deksrazoksan | Siklofosfamid/İfosfamid → Mesna | Metotreksat → Lökavorin | Sisplatin → Amifostin.",
+    "bridgeNote": "Trastuzumab (anti-HER2) da kardiyotoksisite yapabilir ancak genellikle antrasiklinin aksine kümülatif dozdan bağımsız ve daha geri dönüşümlüdür (Tip II).",
+    "reference": "Katzung's Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_004",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Onkoloji ve Biyolojikler",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "2026 Fark Yaratan",
+    "stem": "İleri evre malign melanom ve küçük hücreli dışı akciğer kanseri immünoterapisinde kullanılan aşağıdaki monoklonal antikorlardan hangisi CTLA-4'ü değil, T hücresi yüzeyindeki PD-1 reseptörünü bloke eder?",
+    "options": [
+      "İpilimumab",
+      "Pembrolizumab",
+      "Bevasizumab",
+      "Setuksimab",
+      "Rituksimab"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: İpilimumab (ve tremelimumab) CTLA-4 (CD152) immün kontrol noktası inhibitörüdür.",
+      "Doğru: Pembrolizumab ve nivolumab T lenfosit yüzeyindeki PD-1 reseptörünü bloke ederek tümörün PD-L1 üzerinden immün kaçışını engeller.",
+      "Yanlış: Bevasizumab VEGF'yi nötralize eden anti-anjiyogenik antikordur.",
+      "Yanlış: Setuksimab EGFR hedefli monoklonal antikordur (KRAS wild-type kolorektal kanser).",
+      "Yanlış: Rituksimab B lenfositlerdeki CD20'yi hedefler."
+    ],
+    "trapNote": "İmmün kontrol noktası üçlüsü: CTLA-4 → İpilimumab | PD-1 → Pembrolizumab, Nivolumab | PD-L1 → Atezolizumab, Durvalumab, Avelumab.",
+    "bridgeNote": "PD-1/CTLA-4 inhibitörlerinin tipik yan etkileri immün ilişkili advers olaylardır (tiroidit, kolit, pnömonit, hipofizit); yönetiminde sistemik kortikosteroid kullanılır.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_farm_005",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi Farmakolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "2026 Fark Yaratan",
+    "stem": "Child-Pugh C karaciğer sirozu olan 66 yaşındaki erkek hastada ağır alkol yoksunluğu ve anksiyete gelişiyor. Uzun etkili benzodiazepinlerin karaciğerde birikerek ensefalopatiyi ağırlaştırmasını önlemek için Faz I oksidasyonuna uğramadan doğrudan glukuronidasyonla metabolize edilen bir ajan seçilmek isteniyor.\n\nAşağıdaki benzodiazepinlerden hangisi bu klinik durumda EN UYGUN tercihtir?",
+    "options": [
+      "Diazepam",
+      "Klordiazepoksit",
+      "Flurazepam",
+      "Oksazepam",
+      "Alprazolam"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Diazepam CYP ile uzun etkili aktif metabolitlere (desmetildiazepam/nordiazepam) dönüşür; sirozda tehlikeli birikim yapar.",
+      "Yanlış: Klordiazepoksit yoğun Faz I oksidasyonundan geçerek aktif metabolit üretir; karaciğer yetmezliğinde kaçınılır.",
+      "Yanlış: Flurazepam çok uzun yarı ömürlü aktif metabolit oluşturur.",
+      "Doğru: 'LOT' (Lorazepam, Oksazepam, Temazepam) ajanları Faz I oksidasyonuna uğramaz, aktif metabolit oluşturmaz ve doğrudan Faz II glukuronidasyonla atılır; siroz ve yaşlılarda en güvenli benzodiazepinlerdir.",
+      "Yanlış: Alprazolam CYP3A4 ile metabolize edilir; sirozda yarı ömrü belirgin uzar."
+    ],
+    "trapNote": "Sirozda ve yaşlıda güvenli benzodiazepinler: LOT (Lorazepam, Oksazepam, Temazepam — 'Outside The Liver'!). Midazolam ve diazepam CYP3A4/CYP2C19'a bağımlıdır.",
+    "bridgeNote": "Benzodiazepin doz aşımının özgül antagonisti flumazenildir; ancak kronik bağımlılık veya eşlik eden TCA intoksikasyonunda nöbeti tetikleyebilir.",
+    "reference": "Katzung's Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_006",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi Farmakolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Majör depresyon nedeniyle sertralin kullanan 34 yaşındaki hastaya ağrı için tramadol eklendikten 12 saat sonra ateş (39,1 °C), ajitasyon, terleme, taşikardi, alt ekstremitelerde daha belirgin klonus ve hiperrefleksi gelişiyor. Serum CK hafif yüksek bulunuyor.\n\nBu tablonun nöroleptik malign sendromdan (NMS) ayırt ettirici bulgusu ve özgül farmakolojik antidotu aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Kurşun boru rijiditesi — Dantrolen",
+      "Hiperrefleksi / klonus — Siproheptadin",
+      "Hiporefleksi — Bromokriptin",
+      "Midriyazis — Fizostigmin",
+      "Bradikardi — Nalokson"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Kurşun boru rijiditesi ve çok yüksek CK Nöroleptik Malign Sendrom'a (NMS) aittir; antidotu dantrolen veya bromokriptindir.",
+      "Doğru: SSRI + tramadol/MAO-i/linezolid birlikteliği serotonin sendromu yapar. Hiperrefleksi ve klonus NMS'den ayırt edicidir; destek tedavisi ve benzodiazepinlere ek olarak 5-HT2A antagonisti siproheptadin kullanılır.",
+      "Yanlış: Hiporefleksi/bradikinezi NMS'de beklenir, serotonin sendromunda değil.",
+      "Yanlış: Fizostigmin antikolinerjik toksisite antidotudur (sıcak, kuru, kırmızı cilt, üriner retansiyon).",
+      "Yanlış: Nalokson opioid doz aşımında kullanılır."
+    ],
+    "trapNote": "Hızlı karşılaştırma: Serotonin sendromu (saatler içinde, klonus/hiperrefleksi, terleme, ishal) → Siproheptadin | NMS (günler içinde, kurşun boru rijiditesi, yüksek CK) → Dantrolen / Bromokriptin.",
+    "bridgeNote": "Linezolid zayıf geri dönüşümlü bir MAO inhibitörü olduğundan SSRI kullanan hastalarda serotonin sendromu riski taşır.",
+    "reference": "Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_007",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Graves hastalığı tanılı 29 yaşındaki kadın hastanın gebelik testi pozitif (6. gebelik haftası) çıkıyor. İlk trimesterde teratojenite riskini en aza indirmek amacıyla antitiroid tedavi başlanacaktır.\n\nBu dönemde tercih edilen ilk seçenek antitiroid ilaç ve ikinci trimesterde geçiş yapılan ilaç aşağıdakilerin hangisinde doğru sırayla verilmiştir?",
+    "options": [
+      "Propiltiyourasil (PTU) → Metimazol",
+      "Metimazol → Propiltiyourasil",
+      "Radyoaktif iyot (I-131) → PTU",
+      "Lugol solüsyonu → Lityum",
+      "Levotiroksin → Karbimazol"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: İlk trimesterde metimazol aplazi kutis konjenita ve koanal/özofageal atreziye yol açabildiğinden PTU seçilir; PTU ise maternal hepatotoksisite riski taşıdığı için 2. trimesterden itibaren metimazole geçilmesi önerilir.",
+      "Yanlış: Sıra tersidir; 1. trimesterde metimazolden kaçınılır.",
+      "Yanlış: Radyoaktif iyot (I-131) fetal tiroid ablasyonu nedeniyle gebelikte KESİNLİKLE kontrendikedir.",
+      "Yanlış: Lityum Ebstein anomalisi riski taşır ve rutin ilk seçenek değildir.",
+      "Yanlış: Levotiroksin hipertiroidi değil hipotiroidi tedavisinde kullanılır."
+    ],
+    "trapNote": "PTU'nun metimazole ek özelliği: Periferik dokuda 5'-deiyodinazı inhibe ederek T4 → T3 dönüşümünü de engeller (tiroid fırtınasında avantajlı). Her iki ilaçta da ateş + boğaz ağrısı = agranülositoz acili!",
+    "bridgeNote": "Tiyoamid kullanan hastada ateş ve farenjit geliştiğinde ilaç derhal kesilir ve acil mutlak nötrofil sayısı (hemogram) istenir.",
+    "reference": "Katzung's Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_008",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Yeni Trend (2026)",
+    "stem": "Tip 2 diyabet, obezite ve kalp yetmezliği olan 61 yaşındaki hastada başlanan bir oral antidiyabetik ilaç sonrasında HbA1c düşüyor, kilo kaybı oluyor ve kalp yetmezliği yatışları azalıyor; ancak 3 hafta sonra hastada normal glukoz düzeylerine (172 mg/dL) rağmen yüksek anyon açıklı metabolik asidoz ve ketonemi saptanıyor.\n\nBu 'öglisemik diyabetik ketoasidoz' tablosuna yol açan ilaç sınıfı aşağıdakilerden hangisidir?",
+    "options": [
+      "DPP-4 inhibitörleri (sitagliptin)",
+      "Sülfonilüreler (gliklazid)",
+      "SGLT2 inhibitörleri (empagliflozin / dapagliflozin)",
+      "Tiazolidindiyonlar (pioglitazon)",
+      "α-glukozidaz inhibitörleri (akarboz)"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: DPP-4 inhibitörleri ağırlık nötrdür ve öglisemik DKA veya kalp yetmezliği koruması yapmaz.",
+      "Yanlış: Sülfonilüreler kilo alımı ve hipoglisemi riski taşır.",
+      "Doğru: SGLT2 inhibitörleri proksimal tübülde glukoz geri emilimini azaltır; insülin ihtiyacını düşürüp glukagonu yükselterek nadir de olsa normoglisemik/öglisemik DKA (ve ayrıca genital mikotik enfeksiyon, Fournier gangreni) yapabilir.",
+      "Yanlış: Tiazolidindiyonlar sıvı retansiyonu yaptığından kalp yetmezliğinde kontrendikedir.",
+      "Yanlış: Akarboz yalnızca postprandiyal glukoz emilimini yavaşlatır; DKA yapmaz."
+    ],
+    "trapNote": "SGLT2i cerrahi/uzun açlık öncesi 3–4 gün (ertugliflozin 4 gün) kesilmelidir; idrarda yoğun glukozüri yüzünden kan şekeri 200 mg/dL altında olsa bile DKA gelişebilir!",
+    "bridgeNote": "Empagliflozin ve dapagliflozin diyabet olmasa bile HFrEF/HFpEF ve kronik böbrek hastalığında sağkalım ve progresyon faydası sağlar.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_farm_009",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom, Kardiyovasküler ve Toksikoloji",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "2026 Fark Yaratan",
+    "stem": "Aşağıdaki beta-bloker ilaçlardan hangisi yüksek membran stabilize edici aktiviteye (lokal anestezik/Na+ kanal blokajı) sahiptir ve bu nedenle ciddi doz aşımında QRS genişlemesine ve nöbetlere yol açma riski en belirgindir?",
+    "options": [
+      "Atenolol",
+      "Bisoprolol",
+      "Esmolol",
+      "Nadolol",
+      "Propranolol"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Atenolol hidrofilik, β1-selektif bir ajandır; membran stabilize edici aktivitesi ve MSS geçişi düşüktür.",
+      "Yanlış: Bisoprolol yüksek β1-selektiviteye sahiptir; belirgin Na+ kanal blokajı yoktur.",
+      "Yanlış: Esmolol plazma esterazlarıyla saniyeler-dakikalar içinde yıkılan ultra kısa etkili β1-selektif blokördür.",
+      "Yanlış: Nadolol non-selektif olmasına rağmen hidrofiliktir ve membran stabilize edici aktivitesi yoktur.",
+      "Doğru: Propranolol yüksek lipofiliklik ve belirgin membran stabilize edici aktivite (MSA, Sınıf IA benzeri Na+ kanal blokajı) taşır; doz aşımında QRS uzaması, hipotansiyon, bradikardi ve nöbetler gelişebilir (tedavide glukagon + NaHCO3)."
+    ],
+    "trapNote": "Beta-bloker alt özellik üçlüsü: MSA yüksek → Propranolol, Asebutolol | İSA (parsiyel agonist) → Pindolol, Asebutolol | NO salınımı (vazodilatör) → Nebivolol | α1+β blokaj → Karvedilol, Labetalol.",
+    "bridgeNote": "Beta-bloker doz aşımında ilk antidot IV glukagondur (β-reseptörden bağımsız Gs/cAMP artışı); QRS genişlemesi varsa ek olarak NaHCO3 verilir.",
+    "reference": "Katzung's Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_010",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom, Kardiyovasküler ve Toksikoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Tarım ilacı püskürtme sonrası bilinci kapanan 46 yaşındaki çiftçide yoğun bronkore, miyozis, hipersalivasyon, bradikardi ve yaygın kas fasikülasyonları saptanıyor.\n\nBu organofosfat zehirlenmesinde nikotinik etkileri (kas fasikülasyonu/güçsüzlüğü) geri çevirmek için yaşlanma (aging) gelişmeden verilmesi gereken kolinesteraz reaktivatörü aşağıdakilerden hangisidir?",
+    "options": [
+      "Atropin",
+      "Pralidoksim (2-PAM)",
+      "Fizostigmin",
+      "Flumazenil",
+      "N-asetilsistein"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Atropin yalnızca muskarinik bulguları (bronkore, bradikardi, salivasyon) bloke eder; nikotinik reseptörlere ve kas fasikülasyonlarına etki etmez.",
+      "Doğru: Pralidoksim (2-PAM), organofosfatla fosforile olmuş asetilkolinesteraz enzimini 'aging' (dealkilasyon) öncesi defosforile ederek reaktive eder ve nikotinik kas güçsüzlüğünü/fasikülasyonları düzeltir.",
+      "Yanlış: Fizostigmin kolinesteraz inhibitörüdür; zehirlenmeyi ağırlaştırır.",
+      "Yanlış: Flumazenil benzodiazepin antagonistidir.",
+      "Yanlış: N-asetilsistein parasetamol toksisitesinde glutatyon yenilemek için kullanılır."
+    ],
+    "trapNote": "Organofosfat tedavisinde ilk öncelik havayolu + yüksek doz Atropin (bronkore kuruyana dek!), eşzamanlı olarak Pralidoksim verilir. Karbamat zehirlenmesinde geri dönüşümlü inhibisyon olduğundan atropin genellikle yeterlidir.",
+    "bridgeNote": "Atropinizasyonun en önemli klinik göstergesi midriyazis veya taşikardi değil, akciğer oskültasyonunda bronkorenin (sekresyonların) kurumasıdır.",
+    "reference": "Goodman & Gilman's (14. baskı)"
+  }
+]

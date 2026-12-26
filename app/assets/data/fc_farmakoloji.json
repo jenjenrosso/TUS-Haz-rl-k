@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fc_farm_001",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "Kemoterapötikler",
+    "frequencyTag": "Çok Sık",
+    "front": "Bakteri ribozomunu hedefleyen antibiyotiklerden hangileri 30S, hangileri 50S alt birimine bağlanır? (AT-30 / CLAMP-50)",
+    "back": "• 30S: Aminoglikozidler, Tetrasiklinler (ve Tigesiklin)\n• 50S: Kloramfenikol, Linkozamidler (klindamisin), Linezolid (oksazolidinon), Makrolidler, Streptograminler (quinupristin/dalfopristin)",
+    "comparisonTip": "Mupirosin izolösil-tRNA sentetazı; Florokinolonlar DNA giraz/topoizomeraz IV'ü inhibe eder.",
+    "reference": "Katzung's Pharmacology (16. baskı)"
+  },
+  {
+    "id": "fc_farm_002",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "Kemoterapötikler",
+    "frequencyTag": "Sık",
+    "front": "MRSA tedavisinde kullanılan daptomisinin pnömonide ve tigesiklinin bakteriyemide kaçınılma sebepleri nedir?",
+    "back": "• Daptomisin: Pulmoner sürfaktan tarafından inaktive edilir → pnömonide etkisiz\n• Tigesiklin: Dokulara aşırı dağılıp serumda çok düşük kaldığından bakteriyemide artmış mortalite riski",
+    "comparisonTip": "MRSA pnömonisinde linezolid, vankomisin, telavansin veya seftarolin tercih edilir.",
+    "reference": "Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "fc_farm_003",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "Kemoterapötikler",
+    "frequencyTag": "Çok Sık",
+    "front": "Klasik kemoterapi toksisitelerini ve önleyici/kurtarıcı ajanları eşleştir: Doksorubisin, Siklofosfamid, Metotreksat, Sisplatin.",
+    "back": "• Doksorubisin (kardiyotoksisite) → Deksrazoksan\n• Siklofosfamid / İfosfamid (hemorajik sistit / akrolein) → Mesna\n• Metotreksat (miyelosupresyon) → Lökavorin\n• Sisplatin (nefrotoksisite) → Hidrasyon + Amifostin",
+    "comparisonTip": "Vinkristin (mikrotübül) doza sınırlayıcı yan etkisi periferik nöropatidir; miyelosupresyon yapmayan nadir ajanlardandır.",
+    "reference": "Katzung's Pharmacology (16. baskı)"
+  },
+  {
+    "id": "fc_farm_004",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "2026 Yeni İlaçlar",
+    "frequencyTag": "2026 Fark Yaratan",
+    "front": "İmmün kontrol noktası inhibitörlerini hedeflerine göre gruplandır: CTLA-4, PD-1 ve PD-L1.",
+    "back": "• CTLA-4: İpilimumab, tremelimumab\n• PD-1: Pembrolizumab, nivolumab, semiplimab\n• PD-L1: Atezolizumab, durvalumab, avelumab",
+    "comparisonTip": "İmmün ilişkili advers olaylarda (kolit, pnömonit, tiroidit, hipofizit) temel tedavi sistemik kortikosteroidlerdir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_farm_005",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "SSS Farmakolojisi",
+    "frequencyTag": "Çok Sık",
+    "front": "Siroz ve yaşlılarda aktif metabolit oluşturmadığı için güvenle tercih edilen 3 benzodiazepin (LOT) hangisidir?",
+    "back": "• Lorazepam\n• Oksazepam\n• Temazepam\n(Faz I oksidasyonu atlayıp doğrudan Faz II glukuronidasyonla atılırlar.)",
+    "comparisonTip": "Diazepam, klordiazepoksit ve flurazepam uzun etkili aktif metabolit üretir; karaciğer yetmezliğinde birikir.",
+    "reference": "Katzung's Pharmacology (16. baskı)"
+  },
+  {
+    "id": "fc_farm_006",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "SSS Farmakolojisi",
+    "frequencyTag": "Sık",
+    "front": "Serotonin sendromu ile Nöroleptik Malign Sendrom (NMS) arasındaki ana muayene ve antidot farkı nedir?",
+    "back": "• Serotonin sendromu: Hızlı başlangıç, klonus + hiperrefleksi, ishal → Siproheptadin (5-HT2A antagonisti)\n• NMS: Günler içinde, kurşun boru rijiditesi + yüksek CK → Dantrolen / Bromokriptin",
+    "comparisonTip": "Malign hipertermide (halotan/süksinilkolin, RYR1) de spesifik tedavi dantrolendir.",
+    "reference": "Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "fc_farm_007",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "Endokrin",
+    "frequencyTag": "Sık",
+    "front": "PTU ile Metimazol arasındaki 3 kritik klinik fark nedir?",
+    "back": "• 1. trimester gebelik: PTU (metimazol aplazi kutis/özofageal atrezi yapar); 2.–3. trimester: Metimazol (PTU hepatotoksiktir)\n• Periferik 5'-deiyodinaz (T4→T3) inhibisyonu: Sadece PTU\n• Doz sıklığı: Metimazol günde tek doz, PTU günde 2–3 doz",
+    "comparisonTip": "İkisinde de nadir ama mortal agranülositoz riski vardır (ateş/boğaz ağrısı → acil hemogram).",
+    "reference": "Katzung's Pharmacology (16. baskı)"
+  },
+  {
+    "id": "fc_farm_008",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "Endokrin",
+    "frequencyTag": "Yeni Trend (2026)",
+    "front": "SGLT2 inhibitörlerinin (empagliflozin, dapagliflozin) en sık ve en kritik 3 yan etkisi nedir?",
+    "back": "• Genital mikotik enfeksiyonlar (en sık) ve nadir Fournier gangreni\n• Öglisemik diyabetik ketoasidoz (kan şekeri <200–250 iken yüksek anyon açıklı asidoz + ketonemi)\n• Volüm deplesyonu / ortostatik hipotansiyon",
+    "comparisonTip": "Elektif cerrahiden 3–4 gün önce kesilmeleri önerilir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_farm_009",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "Otonom & KVS",
+    "frequencyTag": "2026 Fark Yaratan",
+    "front": "Beta-blokerlerin özel farmakolojik profillerini eşleştir: İSA, MSA, NO salınımı, α1 blokaj.",
+    "back": "• İSA (parsiyel agonist): Pindolol, asebutolol\n• Yüksek MSA (Na+ kanal blokajı): Propranolol, asebutolol\n• Endotelyal NO salınımı (β3): Nebivolol\n• Ek α1 blokaj: Karvedilol, labetalol",
+    "comparisonTip": "Beta-bloker doz aşımında antidot IV glukagondur (propranololde QRS genişlerse NaHCO3 eklenir).",
+    "reference": "Katzung's Pharmacology (16. baskı)"
+  },
+  {
+    "id": "fc_farm_010",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "Toksikoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Yüksek getirili 5 antidot eşleşmesi: Parasetamol, Trisiklik antidepresan (QRS >100 ms), Siyanür, Metanol/Etilen glikol, Karbonmonoksit.",
+    "back": "• Parasetamol: N-asetilsistein\n• TCA kardiyotoksisitesi: Sodyum bikarbonat (NaHCO3)\n• Siyanür: Hidroksokobalamin (veya nitrit/tiyosülfat)\n• Metanol / Etilen glikol: Fomepizol (ADH inhibitörü)\n• Karbonmonoksit: %100 yüksek akımlı O2 / Hiperbarik O2",
+    "comparisonTip": "Methemoglobinemide ilk seçenek metilen mavisidir (G6PD eksikliğinde hemoliz riski nedeniyle dikkat!).",
+    "reference": "Goodman & Gilman's (14. baskı)"
+  }
+]

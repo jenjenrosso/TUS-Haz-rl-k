@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tf_pat_001",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — Hücre Hasarı ve Nekroz",
+    "statement": "Akut pankreatitte görülen enzimatik yağ nekrozundaki kalsifikasyon, serum kalsiyumu normal veya düşük olduğu için distrofik kalsifikasyondur.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Hasarlı/nekrotik dokuda normal veya düşük serum kalsiyumuyla çöken kalsiyum distrofik kalsifikasyondur.",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "tf_pat_002",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — Hücre Hasarı ve Nekroz",
+    "statement": "Apoptozun intrinsik (mitokondriyal) yolağında sitokrom c salınımını takiben aktive olan başlatıcı kaspaz kaspaz-8'dir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: İntrinsik yolağın başlatıcı kaspazı kaspaz-9'dur; kaspaz-8 ekstrinsik (ölüm reseptörü) yolağının başlatıcısıdır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "tf_pat_003",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "statement": "Lökosit Adezyon Defekti Tip 1'de (CD18 eksikliği) enfeksiyon alanında yoğun pü oluşur ve periferik lökosit sayısı düşüktür.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Nötrofiller dokuya geçemediğinden enfeksiyon odağında pü oluşmaz ve kanda belirgin nötrofilik lökositoz görülür.",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "tf_pat_004",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "statement": "Malign bir tümörü benign lezyondan kesin olarak ayıran en güvenilir kriter metastaz varlığıdır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Metastaz yalnızca malign neoplazmlarda görülür; bazal membranı aşmamış karsinoma in situ bile metastaz yapmaz.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "tf_pat_005",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "GİS Patolojisi",
+    "statement": "Crohn hastalığında transmural tutulum, atlamalı lezyonlar ve kazeifiye olmayan granülomlar karakteristiktir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Crohn hastalığı ağızdan anüse tüm GİS'i tutabilir ve sıklıkla terminal ileumu etkiler.",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "tf_pat_006",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "GİS Patolojisi",
+    "statement": "Barrett özofagusu distal özofagusun skuamöz hücreli karsinomu için en güçlü prekürsör lezyondur.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Goblet hücreli intestinal metaplazi olan Barrett özofagusu özofagus ADENOKARSİNOMU için prekürsördür.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "tf_pat_007",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Renal ve Vasküler Patoloji",
+    "statement": "IgA nefropatisinde (Berger) hematüri farenjitten 1–3 gün sonra ortaya çıkar ve serum kompleman (C3) düzeyi genellikle normaldir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Sinfarenjitik hematüri ve normal C3, 1–3 hafta sonra çıkan ve düşük C3'lü PSGN'den ayırıcıdır.",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "tf_pat_008",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Renal ve Vasküler Patoloji",
+    "statement": "Dev hücreli (temporal) arterit şüphesinde görme kaybı varsa dahi steroid tedavisine biyopsi sonucu geldikten sonra başlanmalıdır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Kalıcı körlüğü önlemek için biyopsi beklenmeden derhal yüksek doz kortikosteroid başlanır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "tf_pat_009",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Deri ve Kas-İskelet Patolojisi",
+    "statement": "Pemfigus vulgariste direkt immünofloresanda keratinositler arasında 'balık ağı' (retiküler) tarzında IgG birikimi görülür.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Hedef dezmozomlardaki desmoglein-3/1 proteinleri olduğundan hücreler arası ağsı birikim izlenir.",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "tf_pat_010",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Deri ve Kas-İskelet Patolojisi",
+    "statement": "Ewing sarkomu tipik olarak uzun kemiklerin epifizinde yerleşir ve 'sabun köpüğü' görünümü oluşturur.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Epifizde 'sabun köpüğü' dev hücreli kemik tümörüne aittir; Ewing sarkomu diyafizde 'soğan zarı' periost reaksiyonu yapar.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  }
+]

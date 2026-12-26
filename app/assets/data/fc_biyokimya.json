@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fc_biyo_001",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Aminoasitler & Proteinler",
+    "frequencyTag": "Çok Sık",
+    "front": "Tirozin aminoasidinin katabolizma/sentez yollarındaki 4 klasik hastalık ve eksik enzimleri nelerdir?",
+    "back": "• Fenilketonüri (tipik): Fenilalanin hidroksilaz\n• Tirozinemi Tip I (hepatorenal): Fumarilasetoasetat hidrolaz\n• Alkaptonüri (okronozis): Homogentizat 1,2-dioksijenaz\n• Okülokütanöz albinizm Tip I: Tirozinaz",
+    "comparisonTip": "Tirozinemi Tip I'de süksinilaseton birikir ve δ-ALA dehidratazı inhibe ederek porfiri benzeri ataklar yapar (tedavi: nitisinon).",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "fc_biyo_002",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Enzimler & Kinetik",
+    "frequencyTag": "Çok Sık",
+    "front": "Lineweaver-Burk grafiğinde Kompetitif, Nonkompetitif ve Ankompetitif inhibisyonda Km, Vmax ve doğru davranışı nasıl değişir?",
+    "back": "• Kompetitif: Km↑, Vmax sabit → y-ekseninde kesişir\n• Nonkompetitif (pür): Km sabit, Vmax↓ → x-ekseninde kesişir\n• Ankompetitif: Km↓, Vmax↓ (aynı oranda) → paralel doğrular",
+    "comparisonTip": "Sadece kompetitif inhibisyon yüksek substrat konsantrasyonu ([S]) ile geri çevrilebilir.",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "fc_biyo_003",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Karbonhidratlar",
+    "frequencyTag": "Sık",
+    "front": "Glikojen depo hastalıklarından hangisi kardiyomegali + hipotoni ile erken bebeklikte lizozomal enzim eksikliğine bağlıdır ve hangisi karaciğeri tutmadan egzersizle rabdomiyoliz yapar?",
+    "back": "• Tip II (Pompe): Asit α-1,4-glukozidaz (lizozomal asit maltaz) → kardiyomegali, makroglossi, hipotoni\n• Tip V (McArdle): Kas glikojen fosforilazı → ağrılı kas krampı, miyoglobinüri, 'second-wind' fenomeni",
+    "comparisonTip": "Pompe 'Pompa' (kalp) tutar; McArdle 'Muscle' (kas) tutar ve iskemi-egzersiz testinde laktat yükselmez.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "fc_biyo_004",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Vitaminler & Kofaktörler",
+    "frequencyTag": "Sık",
+    "front": "Kollajen sentezinde lizil oksidazın kofaktörü nedir ve eksikliğinde hangi klinik tablo gelişir?",
+    "back": "• Kofaktör: Bakır (Cu2+)\n• İşlev: Tropokollajen molekülleri arasında kovalent çapraz bağlar oluşturur\n• Eksiklik: Menkes hastalığı (ATP7A mutasyonu — kıvırcık/kırılgan saç, arteriyel anevrizma, bakır/seruloplazmin düşük)",
+    "comparisonTip": "Prolin/lizin hidroksilasyonu = C vitamini (Skorbüt); Çapraz bağlama = Bakır (Menkes).",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "fc_biyo_005",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Lipitler",
+    "frequencyTag": "Çok Sık",
+    "front": "Yağ asidi β-oksidasyonu için uzun zincirli yağ asitlerini mitokondriye taşıyan sistem ve eksikliğinde görülen tipik laboratuvar profili nedir?",
+    "back": "• Taşıyıcı: Karnitin mekiği (CPT-I dış zarda — malonil-KoA ile inhibe olur; CPT-II iç zarda)\n• Defekt profili: Non-ketotik hipoglisemi + yüksek dikarboksilik asitler + kas güçsüzlüğü / kardiyomiyopati",
+    "comparisonTip": "Orta zincirli yağ asitleri (MCFA) karnitine ihtiyaç duymadan mitokondriye geçer; karnitin eksikliğinde tedaviye eklenir.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "fc_biyo_006",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Lipitler",
+    "frequencyTag": "Sık",
+    "front": "Kolesterol sentezinde hız kısıtlayıcı enzim hangisidir ve insülin/glukagon ile nasıl düzenlenir?",
+    "back": "• Enzim: HMG-KoA redüktaz (sitop./düz ER; 2 NADPH tüketir)\n• İnsülin (defosforilasyon): Aktive eder\n• Glukagon ve AMPK (fosforilasyon): İnhibe eder\n• SREBP-2: İntraselüler kolesterol düştüğünde transkripsiyonunu artırır",
+    "comparisonTip": "Keton sentezinde hız kısıtlayıcı enzim HMG-KoA sentazdır (mitokondriyal) — redüktazla karıştırma!",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "fc_biyo_007",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Hormonlar & Sinyal İletimi",
+    "frequencyTag": "Çok Sık",
+    "front": "Gq protein (IP3/DAG/Ca2+) kullanan yüksek getirili 6 hormonu sayınız (HAVe 1 M&M).",
+    "back": "• Histamin (H1)\n• Anjiyotensin II\n• Vazopresin (V1)\n• GnRH, TRH, GHRH (hipotalamik releasing hormonların çoğu)\n• α1-adrenerjik (norepinefrin/epinefrin)\n• Muskarinik (M1, M3)",
+    "comparisonTip": "V2 reseptörü (toplayıcı kanalda aquaporin-2) Gs/cAMP kullanırken, V1 (vazokonstriksiyon) Gq/IP3-DAG kullanır!",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "fc_biyo_008",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Nükleik Asitler & Genetik",
+    "frequencyTag": "Sık",
+    "front": "Pirimidin de novo sentezinde karbamoil fosfat sentetaz II (KPS-II) ile üre döngüsündeki KPS-I arasındaki 3 temel fark nedir?",
+    "back": "• Yer: KPS-I mitokondri | KPS-II sitozol\n• Azot kaynağı: KPS-I serbest NH3 | KPS-II glutamin\n• Aktivatör: KPS-I N-asetilglutamat (NAG) | KPS-II PRPP ve ATP (UTP ile inhibe olur)",
+    "comparisonTip": "OTC eksikliğinde mitokondriyal karbamoil fosfat sitozole sızıp KPS-II'yi atlayarak orotik asit birikimine yol açar.",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "fc_biyo_009",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Vitaminler & Kofaktörler",
+    "frequencyTag": "Sık",
+    "front": "Kobalamin (B12) ve folat (B9) eksikliklerini laboratuvarda birbirinden ayıran anahtar metabolit hangisidir?",
+    "back": "• Her ikisinde de yüksek: Homosistein\n• Yalnızca B12 eksikliğinde yüksek: Metilmalonik asit (MMA)\n• Neden: Metilmalonil-KoA → Süksinil-KoA dönüşümü (metilmalonil-KoA mutaz) sadece B12'ye bağımlıdır",
+    "comparisonTip": "Klinik olarak nörolojik bulgular (arka kordon, vibrasyon/pozisyon kaybı) B12 eksikliğinde görülür; folat yalnızca anemiyi düzeltip nöropatiyi maskeleyebilir.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "fc_biyo_010",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Preanalitik & Lab",
+    "frequencyTag": "Yeni Trend (2026)",
+    "front": "Preanalitik kan alma sırası (CLSI) nedir ve neden mor kapaklı (EDTA) tüpten sonra sarı/mavi tüpe geçilmemelidir?",
+    "back": "• Sıra: Kan kültürü → Açık mavi (Sitrat) → Kırmızı/Sarı (Serum/Jelli) → Yeşil (Heparin) → Mor (EDTA) → Gri (Florür/Oksalat)\n• Neden: EDTA iğneden serum/heparin tüpüne taşınırsa psödohiperkalemi, yalancı ağır hipokalsemi/hipomagnezemi ve ALP aktivite düşüşü yapar",
+    "comparisonTip": "Koagülasyon tüpü (mavi) %90–100 dolmalı ve doku tromboplastin kontaminasyonundan kaçınılmalıdır.",
+    "reference": "Tietz Clinical Chemistry (8. baskı)"
+  }
+]

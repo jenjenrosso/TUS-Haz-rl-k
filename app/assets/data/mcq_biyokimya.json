@@ -1,0 +1,292 @@
+[
+  {
+    "id": "mcq_biyo_001",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Aminoasit ve Protein Metabolizması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "14 yaşında erkek hasta, tekrarlayan derin ven trombozu, entelektüel yetersizlik ve görme bulanıklığı ile başvuruyor. Fizik muayenede uzun boy, araknodaktili ve lens subluksasyonu (aşağı-içeri doğru) saptanıyor. İdrar siyanür-nitroprussid testi pozitif bulunuyor.\n\nBu hastada en olası eksik enzim ve biriken metabolitin sentezlendiği esansiyel aminoasit aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Sistatiyonin β-sentaz — Metiyonin",
+      "Fenilalanin hidroksilaz — Fenilalanin",
+      "Homogentizat 1,2-dioksijenaz — Tirozin",
+      "Fibrillin-1 (FBN1) — Glisin",
+      "Dallı zincirli α-ketoasit dehidrogenaz — Lösin"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Klasik homosistinüride sistatiyonin β-sentaz (B6 bağımlı) eksiktir; metiyonin katabolizmasındaki homosistein birikir, tromboembolizm, entelektüel yetersizlik ve aşağı-içeri lens subluksasyonu görülür.",
+      "Yanlış: Fenilalanin hidroksilaz eksikliği fenilketonüriye yol açar; mikrosefali, küf kokusu ve hipopigmentasyon yapar, tromboz ve ektopia lentis beklenmez.",
+      "Yanlış: Homogentizat oksidaz eksikliği alkaptonüridir; bekleme sonrası koyulaşan idrar, okronozis ve osteoartrit tipiktir.",
+      "Yanlış: Marfan sendromu FBN1 mutasyonudur; lens subluksasyonu yukarı-dışarıdır, entelektüel yetersizlik ve siyanür-nitroprussid pozitifliği görülmez.",
+      "Yanlış: Dallı zincirli α-ketoasit dehidrogenaz eksikliği akçaağaç şurubu idrar hastalığına (MSUD) neden olur; neonatal ketoasidoz ve yanık şeker kokusu karakteristiktir."
+    ],
+    "trapNote": "Lens subluksasyonu yönü klasik ayrımdır: Homosistinüri = AŞAĞI-İÇERİ (inferomedial) + tromboz + MR; Marfan = YUKARI-DIŞARI (superotemporal) + aort kök dilatasyonu + normal zekâ.",
+    "bridgeNote": "Genç yaşta açıklanamayan tromboz + marfanoid habitus gören Dahiliye/Pediatri hekimi plazma homosistein düzeyi ve piridoksin (B6) yanıtlılık testini düşünmelidir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_002",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Aminoasit ve Protein Metabolizması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Doğum sonrası 5. günde beslenme reddi, letarji, emme güçlüğü ve tonus artışı gelişen yenidoğanın bezinde yoğun 'yanık şeker / çemen' benzeri koku fark ediliyor. Laboratuvarda metabolik asidoz, ketozis ve hipoglisemi saptanıyor; serum amonyağı normal sınırlarda bulunuyor.\n\nBu hastalıkta bozulan enzim kompleksinin kullandığı 5 kofaktörden biri olan vitamin aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Biyotin (B7)",
+      "Tiamin (B1)",
+      "Piridoksin (B6)",
+      "Kobalamin (B12)",
+      "Askorbik asit (C vitamini)"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Biyotin karboksilaz reaksiyonlarının (piruvat, asetil-KoA, propiyonil-KoA, metilkrotonil-KoA karboksilaz) kofaktörüdür; dehidrogenaz kompleksinde yer almaz.",
+      "Doğru: Akçaağaç şurubu idrar hastalığında (MSUD) dallı zincirli α-ketoasit dehidrogenaz (BCKAD) kompleksi eksiktir; piruvat dehidrogenaz ve α-ketoglutarat dehidrogenaz gibi 5 kofaktör kullanır: Tiamin (B1), Lipoik asit, KoA (B5), FAD (B2), NAD+ (B3).",
+      "Yanlış: Piridoksal fosfat (B6) transaminasyon ve dekarboksilasyon reaksiyonlarında görev alır; BCKAD kompleksinin 5 klasik kofaktöründen değildir.",
+      "Yanlış: Kobalamin (B12) metiyonin sentaz ve metilmalonil-KoA mutaz kofaktörüdür; MSUD'de kullanılmaz.",
+      "Yanlış: C vitamini kollajen prolin/lizin hidroksilasyonu ve dopamin β-hidroksilaz için gereklidir."
+    ],
+    "trapNote": "Üç büyük α-ketoasit dehidrogenaz kompleksi (PDH, α-KGDH, BCKAD) aynı 5 kofaktörü (TLCFN: Tiamin, Lipoat, CoA, FAD, NAD+) paylaşır; yüksek doz B1 bazı MSUD alt tiplerini düzeltebilir.",
+    "bridgeNote": "MSUD'de amonyak genellikle normal veya hafif yüksektir; ağır hiperamonyemi ise organik asidemiler ve üre döngüsü bozukluklarına yönlendirir.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_003",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Enzimler ve Kinetik",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Bir enzim reaksiyonuna X inhibitörü eklendiğinde Lineweaver-Burk (çift resiprokal) grafiğinde doğrunun y-eksenini kestiği nokta (1/Vmax) değişmezken, x-eksenini kestiği nokta (−1/Km) sıfıra yaklaşmaktadır.\n\nBu inhibisyon tipi ve X inhibitörü için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Nonkompetitif inhibisyon; inhibitör yalnızca enzim-substrat (ES) kompleksine bağlanır",
+      "Ankompetitif inhibisyon; Vmax ve Km aynı oranda azalır",
+      "Kompetitif inhibisyon; yüksek substrat konsantrasyonu ile inhibisyon aşılabilir",
+      "İrreversibl inhibisyon; inhibitör aktif bölgeye kovalent bağlanır ve Vmax değişmez",
+      "Nonkompetitif inhibisyon; Km artar ve Vmax azalır"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Yalnızca ES kompleksine bağlanan inhibitör ankompetitiftir; nonkompetitif inhibitör hem E hem ES'ye eşit afiniteyle bağlanır.",
+      "Yanlış: Ankompetitif inhibisyonda Vmax ve Km aynı oranda azalır; grafikte doğrular paralel kayar (eğim değişmez, 1/Vmax yukarı çıkar).",
+      "Doğru: 1/Vmax sabit (Vmax değişmez), −1/Km sıfıra yaklaşması görünen Km'nin artması demektir; bu klasik kompetitif inhibisyondur ve artan substrat konsantrasyonuyla aşılır.",
+      "Yanlış: İrreversibl inhibisyon fonksiyonel enzim miktarını düşürdüğünden Vmax azalır.",
+      "Yanlış: Klasik pür nonkompetitif inhibisyonda Km sabit kalırken Vmax azalır."
+    ],
+    "trapNote": "Sınavda grafik hız testi: y-ekseninde kesişim = Kompetitif (Vmax sabit, Km↑). x-ekseninde kesişim = Nonkompetitif (Km sabit, Vmax↓). Paralel doğrular = Ankompetitif (Km↓, Vmax↓).",
+    "bridgeNote": "Statinler (HMG-KoA redüktaz) ve kaptopril (ACE) kompetitif inhibitörlere, aspirin (COX asetilasyonu) ise irreversibl inhibitörlere klinik örneklerdir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_004",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Enzimler ve Kinetik",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Orta-Sık",
+    "stem": "Enzim kinetiği ve allosterik düzenlenme ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Michaelis-Menten denkleminde Km, maksimum reaksiyon hızının yarısına (Vmax/2) ulaşıldığındaki substrat konsantrasyonudur",
+      "Düşük Km değeri, enzimin substrata yüksek afinite gösterdiğini ifade eder",
+      "Allosterik enzimler tipik olarak kooperatif bağlanma nedeniyle sigmoidal hız-substrat eğrisi çizer",
+      "Bir enzimin kcat/Km oranı, katalitik etkinliğini gösterir",
+      "Enzim katalizi reaksiyonun serbest enerji değişimini (ΔG°) düşürerek denge sabitini ürün yönüne kaydırır"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: Km tanımı gereği v = Vmax/2 anındaki [S] değeridir.",
+      "Doğru ifade: Km ters orantılı olarak afiniteyi gösterir; glukokinazın Km'si yüksek (düşük afinite), hekzokinazın Km'si düşüktür (yüksek afinite).",
+      "Doğru ifade: Çok alt birimli allosterik enzimlerde (ör. PFK-1) pozitif kooperativite sigmoidal kinetik oluşturur.",
+      "Doğru ifade: kcat/Km özgüllük sabiti olarak da bilinir ve katalitik verimliliği karşılaştırmada kullanılır.",
+      "YANLIŞ İFADE (Doğru cevap): Enzimler yalnızca aktivasyon enerjisini (ΔG‡) düşürerek reaksiyonu hızlandırır; ΔG° ve denge sabitini (Keq) değiştirmez."
+    ],
+    "trapNote": "Enzimler termodinamiği (ΔG°, Keq) ASLA değiştirmez, yalnızca kinetiği (aktivasyon enerjisi ΔG‡ ve dengeye ulaşma hızı) etkiler.",
+    "bridgeNote": "Hekzokinazın düşük Km'si açlıkta bile beyin/kasa glukoz yakalatırken, karaciğer/β-hücredeki glukokinazın yüksek Km'si tokluk glisemi sensörlüğü sağlar.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_005",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Karbonhidrat Metabolizması",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Glikolizin en güçlü allosterik düzenleyici basamağını katalizleyen fosfofruktokinaz-1 (PFK-1) enzimi ile ilgili olarak, karaciğerde insülin/glukagon oranının yükseldiği tokluk döneminde aşağıdaki düzenleyicilerden hangisi PFK-1'i aktive edip aynı anda glukoneogenezdeki fruktoz-1,6-bisfosfatazı inhibe eder?",
+    "options": [
+      "Sitrat",
+      "Fruktoz-2,6-bisfosfat",
+      "Yüksek ATP düzeyi",
+      "Glukagon aracılı cAMP artışı",
+      "Asetil-KoA"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Sitrat (enerji bolluğu sinyali) PFK-1'i inhibe eder ve yağ asidi sentezinde asetil-KoA karboksilazı aktive eder.",
+      "Doğru: Fruktoz-2,6-bisfosfat PFK-1'in en güçlü allosterik aktivatörüdür ve fruktoz-1,6-bisfosfatazı (FBPaz-1) güçlü biçimde inhibe eder. İnsülin PP1 ile bifonksiyonel PFK-2/FBPaz-2 enzimini defosforile ederek PFK-2'yi açar ve F-2,6-BP'yi artırır.",
+      "Yanlış: Yüksek ATP hücre içi enerji yeterliliğini bildirir ve PFK-1'i inhibe eder (AMP aktive eder).",
+      "Yanlış: Glukagon PKA üzerinden PFK-2'yi fosforile ederek FBPaz-2 aktivitesini açar; F-2,6-BP düşer, glikoliz yavaşlar ve glukoneogenez hızlanır.",
+      "Yanlış: Asetil-KoA piruvat dehidrogenazı inhibe ve piruvat karboksilazı aktive ederek glukoneogenezi destekler; PFK-1 aktivatörü değildir."
+    ],
+    "trapNote": "Karaciğerde PFK-2/FBPaz-2 bifonksiyonel enzimdir: Defosforile (İnsülin) → PFK-2 aktif → F-2,6-BP↑ → Glikoliz↑. Fosforile (Glukagon/PKA) → FBPaz-2 aktif → F-2,6-BP↓ → Glukoneogenez↑.",
+    "bridgeNote": "Diyabetik ketoasidoz ve açlıkta artan glukagon/insülin oranı F-2,6-BP'yi düşürerek karaciğerin kontrolsüz glukoz üretmesine (açlık hiperglisemisi) katkıda bulunur.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_006",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Karbonhidrat Metabolizması",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "26 yaşında erkek hasta, üriner sistem enfeksiyonu nedeniyle başlanan trimetoprim-sülfametoksazol tedavisinin 3. gününde koyu renkli idrar, halsizlik ve skleral ikter ile başvuruyor. Periferik yaymada ısırma (bite) hücreleri ve metil viyole boyasında Heinz cisimcikleri görülüyor.\n\nBu hastada eksik olan enzimin katalizlediği reaksiyonun ürünü olan indirgenmiş koenzim, eritrositte temel olarak hangi antioksidan enzimin çalışmasını sürdürmek için kullanılır?",
+    "options": [
+      "Glutatyon redüktaz",
+      "Glukoz-6-fosfataz",
+      "Piruvat kinaz",
+      "Aldolaz B",
+      "Süperoksit dismutaz"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: G6PD eksikliğinde pentoz fosfat yolunun hız kısıtlayıcı basamağında üretilen NADPH azalır. NADPH, okside glutatyonu (GSSG) indirgenmiş glutatyona (GSH) çeviren glutatyon redüktazın zorunlu koenzimidir; eksikliğinde Hb oksidasyonu ve Heinz cisimcikleri oluşur.",
+      "Yanlış: Glukoz-6-fosfataz karaciğer/böbrekte glukoneogenez ve glikojenolizin son basamağıdır; eritrositte bulunmaz.",
+      "Yanlış: Piruvat kinaz eksikliği hemolitik anemi yapar ancak NADPH değil ATP eksikliğiyle seyreder ve Heinz cisimcikleri beklenmez.",
+      "Yanlış: Aldolaz B eksikliği herediter fruktoz intoleransına yol açar.",
+      "Yanlış: Süperoksit dismutaz (Cu/Zn veya Mn bağımlı) süperoksiti H2O2'ye çevirir; doğrudan NADPH tüketmez."
+    ],
+    "trapNote": "G6PD = X'e bağlı resesif + hız kısıtlayıcı HMP şantı enzimi + NADPH↓ → GSSG→GSH dönüşümü bozulur → Heinz cisimciği + ısırma hücresi.",
+    "bridgeNote": "Akut hemolitik krizde retikülositler yüksek G6PD aktivitesine sahip olduğundan tarama testi kriz sırasında yalancı normal çıkabilir; 2–3 ay sonra tekrarlanmalıdır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_007",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hormon Biyokimyası ve Sinyal İletimi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Aşağıdaki hormon–reseptör/ikincil haberci eşleştirmelerinden hangisi DOĞRUDUR?",
+    "options": [
+      "İnsülin — Gq protein kenetli fosfolipaz C aktivasyonu",
+      "Atriyal natriüretik peptid (ANP) — İntraselüler nükleer reseptör",
+      "Eritropoietin — JAK/STAT tirozin kinaz ilişkili reseptör",
+      "Kortizol — Gs protein kenetli adenilat siklaz aktivasyonu",
+      "Glukagon — Reseptör guanilat siklaz (cGMP)"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: İnsülin reseptörü intrinsik tirozin kinaz aktivitesine sahiptir (IRS-1 üzerinden PI3K/Akt ve MAPK yolaklarını aktive eder); Gq kenetli değildir.",
+      "Yanlış: ANP ve BNP membran bağımlı guanilat siklaz reseptörünü kullanarak cGMP düzeyini artırır.",
+      "Doğru: Eritropoietin (EPO), büyüme hormonu (GH), prolaktin ve sitokinler intrinsik kinaz aktivitesi olmayan sitokin reseptörlerine bağlanıp JAK/STAT yolağını aktive eder.",
+      "Yanlış: Kortizol lipofilik steroid hormonudur; sitozolik/nükleer reseptöre bağlanarak gen transkripsiyonunu düzenler.",
+      "Yanlış: Glukagon Gs protein kenetli GPCR üzerinden adenilat siklazı ve cAMP/PKA yolağını aktive eder."
+    ],
+    "trapNote": "JAK/STAT kullanan klasik TUS dörtlüsü: GH, Prolaktin, Eritropoietin, Sitokinler (ve Leptin). cGMP kullanan ikili: ANP/BNP (membran) ve NO (sitozolik).",
+    "bridgeNote": "JAK2 V617F mutasyonu polisitemia vera ve myeloproliferatif neoplazilerde EPO'dan bağımsız konstitütif JAK/STAT aktivasyonuna yol açarak hematoloji sorularıyla birleşir.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_008",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hormon Biyokimyası ve Sinyal İletimi",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Hücre içi (sitozolik veya nükleer) reseptörlere bağlanarak doğrudan hedef gen transkripsiyonunu düzenleyen hormonlar arasında aşağıdakilerden hangisi YER ALMAZ?",
+    "options": [
+      "Trijodotironin (T3)",
+      "Aldosteron",
+      "Kalsitriol (1,25-dihidroksivitamin D)",
+      "Paratiroid hormon (PTH)",
+      "Progesteron"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "T3 nükleer reseptörüne (TR) yüksek afiniteyle bağlanır ve RXR ile heterodimer oluşturarak transkripsiyonu düzenler.",
+      "Aldosteron mineralokortikoid reseptörü üzerinden sitozolde bağlanıp nükleusa geçer.",
+      "Kalsitriol lipid çözünür bir sekosteroiddir; nükleer VDR reseptörüne bağlanarak etki gösterir.",
+      "YER ALMAZ (Doğru cevap): PTH peptid yapılı hidrofilik bir hormondur; hücre zarını geçemez ve böbrek/kemikte Gs protein kenetli GPCR üzerinden cAMP/PKA yolağını kullanır.",
+      "Progesteron steroid hormonu olarak hücre içi reseptörüne bağlanır."
+    ],
+    "trapNote": "Lipofilik istisna çiftleri: Tiroid hormonları (T3/T4) aminoasit türevi olmasına rağmen nükleer reseptör kullanır; PTH ve TSH peptid/glikoprotein olduklarından membran reseptörü (Gs/cAMP) kullanır.",
+    "bridgeNote": "Psödohipoparatiroidizmde (Albright herediter osteodistrofi) GNAS (Gsα) mutasyonu nedeniyle yüksek PTH'ya rağmen cAMP yanıtı bozulduğu için hipokalsemi-hiperfosfatemi görülür.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_009",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nükleik Asitler, Pürin-Pirimidin ve Klinik Biyokimya",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "2 yaşında erkek çocuk, motor gelişim geriliği, koreoatetoz, dudaklarını ve parmak uçlarını ısırma şeklinde self-mütilasyon ve bezinde turuncu-kum benzeri kristaller görülmesiyle değerlendiriliyor. Serum ürik asidi 11,8 mg/dL bulunuyor.\n\nBu hastada eksik olan enzim ve pürin de novo sentezinde artan ara ürün aşağıdakilerden hangisidir?",
+    "options": [
+      "Adenozin deaminaz — dATP",
+      "Ksantin oksidaz — Hipoksantin",
+      "Ornitin transkarbamilaz — Orotik asit",
+      "Orotat fosforiboziltransferaz — Karbamoil fosfat",
+      "Hipoksantin-guanin fosforiboziltransferaz (HGPRT) — PRPP"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Adenozin deaminaz eksikliği biriken dATP'nin ribonükleotid redüktazı inhibe etmesiyle ağır kombine immün yetmezliğe (SCID) yol açar.",
+      "Yanlış: Ksantin oksidaz eksikliği ksantinüri ve hipoürisemiye neden olur; ağır hiperürisemi ve self-mütilasyon beklenmez.",
+      "Yanlış: Ornitin transkarbamilaz eksikliği üre döngüsü bozukluğudur; hiperamonyemi ve orotik asitüri ile seyreder.",
+      "Yanlış: Orotat fosforiboziltransferaz eksikliği herediter orotik asidüri yapar; megaloblastik anemi ve gelişme geriliği görülür ancak hiperürisemi olmaz.",
+      "Doğru: Lesch-Nyhan sendromu X'e bağlı resesif HGPRT eksikliğidir; hipoksantin ve guanin kurtarılamadığı için PRPP tüketilemez ve biriken PRPP de novo pürin sentezini aşırı uyararak ağır hiperürisemi, gut ve self-mütilasyona yol açar."
+    ],
+    "trapNote": "HGPRT eksikliğinde allopurinol ürik asidi ve böbrek taşı/gut riskini azaltır; ancak nörolojik/self-mütilasyon bulgularını düzeltmez.",
+    "bridgeNote": "Genç erkek çocukta bezde 'turuncu kum' kristali (ürat kristalleri) + distoni birlikteliği Lesch-Nyhan sendromunun klinik ipucudur.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_010",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nükleik Asitler, Pürin-Pirimidin ve Klinik Biyokimya",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Yeni Trend (2026)",
+    "stem": "Asemptomatik 48 yaşındaki bir hastanın rutin kan alımında serum potasyum (K+) düzeyi 6,4 mEq/L, kalsiyum düzeyi 2,1 mg/dL (çok düşük) ve alkalen fosfataz düzeyi belirgin düşük raporlanıyor. Hastanın EKG'si tamamen normaldir ve acil tekrarlanan lityum heparinli tüpte K+ 4,1 mEq/L, Ca2+ 9,2 mg/dL ölçülüyor.\n\nBu preanalitik laboratuvar hatasının en olası nedeni aşağıdakilerden hangisidir?",
+    "options": [
+      "Kanın florürlü (gri kapaklı) tüpten sonra jelli sarı tüpe alınması",
+      "K2-EDTA (mor kapaklı) tüpten serum tüpüne örnek/kapak kontaminasyonu",
+      "Örneğin soğukta bekletilmesi nedeniyle insülinin aşırı glukoz tüketmesi",
+      "Kan alımında sodyum sitrat (mavi kapaklı) tüpünün yarım doldurulması",
+      "Örneğin santrifüj edilmeden önce ışıktan korunmaması"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Gri kapaklı tüpte sodyum florür/potasyum oksalat vardır; enolazı inhibe ederek glikolizi durdurur, K2-EDTA'daki gibi ağır şelasyonla Ca2+/Mg2+ düşüklüğü ve ALP baskılanması yapmaz.",
+      "Doğru: Mor kapaklı K2-EDTA tüpü hem yüksek potasyum içerir (psödohiperkalemi) hem de iki değerlikli katyonları (Ca2+, Mg2+, Zn2+) şelatlar. Ca2+ yapay olarak çöker ve Zn2+/Mg2+ bağımlı alkalen fosfataz aktivitesi belirgin azalır.",
+      "Yanlış: Soğukta bekleme lökosit/trombosit kaynaklı glukoz tüketimiyle psödohipoglisemi yapabilir; bu üçlü (K+↑↑, Ca2+↓↓, ALP↓↓) oluşturmaz.",
+      "Yanlış: Sodyum sitrat tüpünün yarım doldurulması aşırı antikoagülan/kan oranına bağlı yalancı PT/aPTT uzamasına yol açar.",
+      "Yanlış: Işıktan korunmama başta bilirubin olmak üzere ışığa duyarlı analitlerin parçalanmasına neden olur."
+    ],
+    "trapNote": "Klasik 2026 preanalitik üçlü: K+↑↑ + Ca2+↓↓ + Mg2+↓↓ + ALP↓↓ = EDTA kontaminasyonu (doğru tüp sırası: kan kültürü → mavi → sarı/kırmızı → yeşil → mor → gri).",
+    "bridgeNote": "Normal EKG'de beklenmedik kritik hiperkalemi ve hipokalsemi görüldüğünde acil Ca-glukonat veya insülin vermeden önce tüp sırasını ve yeni örneği kontrol etmek hasta güvenliği için esastır.",
+    "reference": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics (8. baskı)"
+  }
+]

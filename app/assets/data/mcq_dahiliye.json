@@ -1,0 +1,292 @@
+[
+  {
+    "id": "mcq_dah_001",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Akciğer kanseri tanılı 62 yaşındaki erkek hasta, acil serviste nefes darlığı ve senkop ile değerlendiriliyor. TA 78/52 mmHg, nabız 126/dk, boyun venöz dolgunluğu belirgin, kalp sesleri derinden geliyor ve inspiryumda sistolik kan basıncı 18 mmHg düşüyor. EKG'de düşük voltaj ve atımdan atıma değişen QRS amplitüdü görülüyor.\n\nBu EKG bulgusu ve en olası tanı için acil ilk tedavi aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Elektriksel alternans — Acil perikardiyosentez",
+      "S1Q3T3 paterni — Sistemik tromboliz",
+      "ST segment elevasyonu — Acil PCI",
+      "Yaygın konkav ST elevasyonu — Yüksek doz kolşisin + NSAİİ",
+      "Ters T dalgası — İntravenöz beta-bloker"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Beck triadı (hipotansiyon, JVD, derinden kalp sesleri) + pulsus paradoksus (>10 mmHg inspiratuvar SKB düşüşü) + EKG'de elektriksel alternans kardiyak tamponadı gösterir; acil tedavi sıvı desteği eşliğinde perikardiyosentezdir.",
+      "Yanlış: S1Q3T3 ve tromboliz masif pulmoner emboli bulgusudur; perikard sıvısına bağlı elektriksel alternans ve derinden kalp sesleri beklenmez.",
+      "Yanlış: ST elevasyonu STEMI'yi işaret eder.",
+      "Yanlış: Yaygın konkav ST elevasyonu ve PR çökmesi akut perikarditte görülür; tamponad hemodinamik instabilite oluşturduğundan NSAİİ/kolşisin acil dekompresyonun yerini tutmaz.",
+      "Yanlış: Beta-bloker taşikardik kompanzasyonu bozarak tamponadda şoku ağırlaştırır."
+    ],
+    "trapNote": "Tamponadda yüksek doz diüretik ve pozitif basınçlı entübasyon ön yükü düşürüp ani kardiyak arreste yol açabilir; önce IV sıvı ve acil perikardiyosentez!",
+    "bridgeNote": "Pulsus paradoksusun diğer önemli nedenleri arasında ağır astım/KOAH atağı ve konstriktif perikardit (nadir) bulunur.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_002",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Düşük ejeksiyon fraksiyonlu kalp yetmezliğinde (HFrEF, LVEF ≤ %40) mortaliteyi azalttığı büyük randomize çalışmalarla kanıtlanmış 4 temel direk ilaç grubu (GDMT) veya destek tedavileri arasında aşağıdakilerden hangisi YER ALMAZ?",
+    "options": [
+      "ARNI (sakubitril/valsartan) veya ACE inhibitörü",
+      "Kanıtlanmış beta-bloker (bisoprolol, karvedilol, metoprolol süksinat)",
+      "Mineralokortikoid reseptör antagonisti (spironolakton veya eplerenon)",
+      "SGLT2 inhibitörü (empagliflozin veya dapagliflozin)",
+      "Non-dihidropiridin kalsiyum kanal blokörü (verapamil veya diltiazem)"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: ARNI (tercih edilen ilk basamak) veya ACEi/ARB HFrEF'te mortaliteyi anlamlı azaltır.",
+      "Doğru ifade: Yalnızca bisoprolol, karvedilol ve uzun salımlı metoprolol süksinat HFrEF mortalitesini düşürür.",
+      "Doğru ifade: Spironolakton ve eplerenon aldosteron blokajıyla sağkalımı artırır (K+ ve eGFR takibiyle).",
+      "Doğru ifade: Empagliflozin ve dapagliflozin diyabet olmasa bile HFrEF mortalite ve yatışlarını azaltır.",
+      "YER ALMAZ (Doğru cevap): Verapamil ve diltiazem belirgin negatif inotropik etkileri nedeniyle HFrEF'te zararlıdır ve kaçınılmalıdır."
+    ],
+    "trapNote": "HFrEF'te semptom azaltan ama mortaliteyi DÜŞÜRMEYEN ilaçlar: Loop diüretikleri (furosemid) ve digoksin. Zararlı/kaçınılacaklar: Verapamil, diltiazem, NSAİİ, tiazolidindiyonlar.",
+    "bridgeNote": "ACE inhibitörü ile sakubitril/valsartan (ARNI) arasına anjiyoödem riskini önlemek için en az 36 saat ara (washout) bırakılmalıdır.",
+    "reference": "ESC Heart Failure Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_003",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "68 yaşında kronik alkol kullanımı ve diyabet öyküsü olan erkek hasta, ateş, ense sertliği ve konfüzyon ile acil servise getiriliyor. Ampirik bakteriyel menenjit tedavisi için vankomisin ve seftriakson planlanıyor.\n\nBu hastada Listeria monocytogenes olasılığını kapsamak için ampirik rejime mutlaka eklenmesi gereken antibiyotik aşağıdakilerden hangisidir?",
+    "options": [
+      "Meropenem yerine sefepim",
+      "Ampisilin",
+      "Sefazolin",
+      "Klindamisin",
+      "Aztreonam"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Sefepim dahil tüm sefalosporinler (seftriakson, sefotaksim, seftarolin) Listeria monocytogenes'e etkisizdir.",
+      "Doğru: >50 yaş, gebelik, ağır alkolizm veya hücresel immünsüpresyon varlığında Listeria monocytogenes riski arttığından vankomisin + seftriaksona mutlaka IV ampisilin eklenir.",
+      "Yanlış: Birinci kuşak sefalosporinler hem BOS'a kötü geçer hem de Listeria'ya etkisizdir.",
+      "Yanlış: Klindamisin BOS penetrasyonu yetersizdir.",
+      "Yanlış: Aztreonam yalnızca aerobik Gram (−) basillere etkilidir."
+    ],
+    "trapNote": "Tüm sefalosporinler 'LAME' grubuna doğal dirençlidir: Listeria, Atipikler (Mycoplasma/Chlamydia/Legionella), MRSA (seftarolin hariç), Enterokoklar.",
+    "bridgeNote": "Pnömokok menenjiti şüphesinde seftriakson/vankomisin ile eşzamanlı veya hemen öncesinde IV deksametazon verilmesi nörolojik sekeli ve mortaliteyi azaltır.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_004",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "72 yaşında erkek hasta, 3 haftadır süren subfebril ateş, halsizlik ve yeni duyulan mitral yetersizlik üfürümü nedeniyle yatırılıyor. Üç ayrı kan kültüründe Streptococcus gallolyticus (eski adıyla S. bovis biyotip I) ürüyor ve ekokardiyografide mitral kapakta vejetasyon görülüyor.\n\nUygun antibiyotik tedavisine ek olarak bu hastada mutlaka planlanması gereken ileri inceleme aşağıdakilerden hangisidir?",
+    "options": [
+      "Bronkoskopi ve balgam ARB",
+      "Kemik iliği aspirasyon ve biyopsisi",
+      "Tam kolonoskopi",
+      "Böbrek biyopsisi",
+      "Beyin MR anjiyografi"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Akciğer tüberkülozu veya malignitesiyle spesifik ilişkisi yoktur.",
+      "Yanlış: Hematolojik malignite taraması ilk sırada gerekmez.",
+      "Doğru: Streptococcus gallolyticus (S. bovis) bakteriyemisi ve endokarditi kolorektal adenokarsinom ve premalign adenomatöz poliplerle güçlü ilişkilidir; tüm hastalara kolonoskopi yapılmalıdır.",
+      "Yanlış: Glomerülonefrit bulgusu olmadıkça rutin böbrek biyopsisi gerekmez.",
+      "Yanlış: Nörolojik defisit veya baş ağrısı yoksa rutin MR anjiyografi (mikotik anevrizma) endike değildir."
+    ],
+    "trapNote": "S. gallolyticus (bovis) endokarditi = Kolonoskopi! | Clostridium septicum bakteriyemisi = Kolon/çekum kanseri! | Enterokok endokarditi = İleri yaşta GİS/GÜS incelemesi.",
+    "bridgeNote": "Damar içi protez kapak veya septik emboli riski yüksek olan endokardit olgularında kardiyoloji–kalp cerrahisi–enfeksiyon konseyi erken devreye girmelidir.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_005",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji ve Elektrolit",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "50 yaşında erkek hasta bilinç bulanıklığı ile acil servise getiriliyor. Arteriyel kan gazında pH 7,20, PaCO2 24 mmHg, HCO3− 10 mEq/L; biyokimyada Na+ 140 mEq/L, Cl− 102 mEq/L, glukoz 110 mg/dL, serum ozmolalitesi 328 mOsm/kg (hesaplanan ozmolalite 290 mOsm/kg) ölçülüyor. İdrarda kalsiyum oksalat kristalleri ve böbrek yetmezliği saptanıyor.\n\nBu hastada Winters formülüne göre kompansasyon yorumu ve en olası zehirlenme aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Uygun solunumsal kompansasyon — Etilen glikol zehirlenmesi",
+      "Eşlik eden solunumsal asidoz — Metanol zehirlenmesi",
+      "Eşlik eden solunumsal alkaloz — Salisilat zehirlenmesi",
+      "Normal anyon açıklı asidoz — Renal tübüler asidoz",
+      "Uygun solunumsal kompansasyon — Diyabetik ketoasidoz"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Anyon açığı = 140 − (102 + 10) = 28 (yüksek). Ozmolal açık = 328 − 290 = 38 (yüksek). Winters formülü: beklenen PaCO2 = (1,5 × 10) + 8 ± 2 = 21–25 mmHg; ölçülen 24 mmHg olduğundan uygun kompansasyon vardır. Oksalat kristalleri + ABH + yüksek ozmolal açık = etilen glikol!",
+      "Yanlış: Beklenen PaCO2 21–25 mmHg olup hastada 24 mmHg'dir (solunumsal asidoz yoktur); metanol görme hasarı yapar, oksalat kristali yapmaz.",
+      "Yanlış: Solunumsal alkaloz için PaCO2 < 21 mmHg olması gerekirdi.",
+      "Yanlış: Anyon açığı 28 olduğu için yüksek anyon açıklıdır; RTA normal anyon açıklı (hiperkloremik) asidoz yapar.",
+      "Yanlış: Glukoz normaldir (110 mg/dL) ve yüksek ozmolal açık + oksalat kristalleri etilen glikole özgündür."
+    ],
+    "trapNote": "Yüksek anyon açığı + Yüksek ozmolal açık (>10) + Oksalat kristali = Etilen glikol | + Görme bulanıklığı/optik disk ödemi = Metanol. İkisinin de ilk özgül tedavisi fomepizoldur!",
+    "bridgeNote": "Winters formülü = 1,5 × [HCO3−] + 8 ± 2. Ölçülen PaCO2 aralıktan yüksekse eşlik eden solunumsal asidoz, düşükse solunumsal alkaloz vardır.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_006",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji ve Elektrolit",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Küçük hücreli akciğer kanseri tanılı 65 yaşındaki hastada serum Na+ 122 mEq/L, serum ozmolalitesi 256 mOsm/kg, idrar ozmolalitesi 410 mOsm/kg ve idrar sodyumu 58 mEq/L bulunuyor. Hasta övolemik olup tiroid ve adrenal fonksiyon testleri normal saptanıyor.\n\nAsemptomatik/hafif semptomatik bu hastada ilk basamak tedavi ve ozmotik demiyelinizasyon sendromunu önlemek için 24 saatte önerilen maksimum serum Na+ artış hızı aşağıdakilerden hangisidir?",
+    "options": [
+      "İzotonik (%0,9) salin bolusu — 16 mEq/L",
+      "Sıvı kısıtlaması — 6–8 mEq/L (üst sınır 8–10)",
+      "%3 hipertonik salin infüzyonu — 18 mEq/L",
+      "Furosemid tek başına — 12 mEq/L",
+      "Desmopressin — 10 mEq/L"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: İdrar ozmolalitesi (410) serumdan belirgin yüksek olduğundan %0,9 salin (308 mOsm/kg) verildiğinde su tutulur ve Na+ daha da düşebilir (desalinasyon fenomeni).",
+      "Doğru: Övolemik hipotonik hiponatremi + yüksek idrar ozmolalitesi (>100) + yüksek idrar Na+ (>30–40) + normal tiroid/adrenal = SIADH. İlk basamak sıvı kısıtlamasıdır; kronik hiponatremide ODS riskini önlemek için Na+ artışı 24 saatte 6–8 mEq/L (yüksek riskte ≤8, genel en fazla 8–10) ile sınırlandırılır.",
+      "Yanlış: %3 hipertonik salin yalnızca ağır nörolojik bulgu (nöbet, koma) varsa kontrollü bolusla kullanılır; 18 mEq/L artış ağır pons demiyelinizasyonu yapar.",
+      "Yanlış: Loop diüretiği tek başına ilk seçenek değildir (oral tuz/üre veya dirençte tolvaptanla düşünülebilir).",
+      "Yanlış: Desmopressin (ADH analoğu) SIADH'ı daha da ağırlaştırır."
+    ],
+    "trapNote": "Ağır hiponatremide aşırı hızlı düzeltme (>8–10 mEq/L/24 saat) → Ozmotik demiyelinizasyon sendromu (ODS / santral pontin miyelinozis): dizartri, disfaji, kuadriparezi, kilitli kalma (locked-in) sendromu!",
+    "bridgeNote": "Alkolizm, malnütrisyon, hipokalemi ve karaciğer sirozu ODS gelişim riskini artırdığından bu hastalarda 24 saatlik düzeltme hedefi daha da konservatif (≤6–8 mEq/L) tutulur.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_007",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs ve Romatoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Plevral efüzyon saptanan 59 yaşındaki hastanın torasentez ve eşzamanlı serum sonuçları şöyledir: Plevra proteini 3,8 g/dL, serum proteini 6,8 g/dL; plevra LDH 195 U/L, serum LDH 260 U/L (serum LDH üst sınırı: 240 U/L). Plevra sıvısı glukozu 18 mg/dL ve pH 7,08 ölçülüyor.\n\nLight kriterlerine göre sıvının niteliği ve düşük pH/glukoz nedeniyle en uygun yönetim aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Transuda — Yalnızca diüretik tedavisi",
+      "Transuda — Terapötik torasentez",
+      "Eksuda — Acil tüp torakostomi (göğüs tüpü) ve antibiyoterapi",
+      "Eksuda — Yalnızca oral kortikosteroid",
+      "Eksuda — Rutin 1 ay sonra kontrol grafisi"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Protein oranı (3,8/6,8 = 0,56 > 0,5), LDH oranı (195/260 = 0,75 > 0,6) ve plevra LDH (195 > 160 = 2/3 ÜNS) kriterlerinin üçü de eksudayı gösterir.",
+      "Yanlış: Light kriterleri transudayı dışlamaktadır.",
+      "Doğru: Sıvı eksudadır; komplike parapnömonik efüzyon/ampiyemde pH < 7,20, glukoz < 60 mg/dL veya pürülan görünüm acil drenaj (tüp torakostomi) + antibiyoterapi gerektirir.",
+      "Yanlış: Kortikosteroid drenajın yerini tutmaz.",
+      "Yanlış: Drenaj geciktirilirse loküle ampiyem ve fibrotoraks gelişir."
+    ],
+    "trapNote": "Light kriterleri (biri bile pozitifse EKSUDA): (1) Plevra/Serum Protein > 0,5, (2) Plevra/Serum LDH > 0,6, (3) Plevra LDH > 2/3 × Serum LDH ÜNS.",
+    "bridgeNote": "Düşük plevra glukoz (<30 mg/dL) ve pH ayrıca romatoid artrit plöritisinde de görülebilir; klinik bağlam (ateş/nötrofil vs RA) ayrımı belirler.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_008",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs ve Romatoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "44 yaşında kadın hasta, Raynaud fenomeni, ellerden dirsek üstüne ve gövdeye kadar yayılan yaygın cilt sertliği, kuru öksürük ve ilerleyici efor dispnesi ile başvuruyor. Toraks YÇBT'sinde alt zonlarda bazal baskın interstisyel akciğer hastalığı (NSIP) izleniyor.\n\nBu diffüz sistemik skleroz olgusunda en sık beklenen otoantikor ve akut hipertansif skleroderma renal krizi tedavisinde hayat kurtarıcı ilk seçenek ilaç aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Anti-sentromer — Kalsiyum kanal blokörü",
+      "Anti-U1 RNP — Siklosporin",
+      "Anti-Jo-1 — Hidroksiklorokin",
+      "Anti-Scl-70 (anti-topoizomeraz I) — ACE inhibitörü",
+      "Anti-dsDNA — Yüksek doz metilprednizolon"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Anti-sentromer antikoru sınırlı kütanöz sistemik skleroz (CREST) ve izole pulmoner arteriyel hipertansiyonla ilişkilidir.",
+      "Yanlış: Anti-U1 RNP mikst bağ dokusu hastalığının (MCTD) belirtecidir.",
+      "Yanlış: Anti-Jo-1 antisentetaz sendromu (polimiyozit/dermatomiyozit + İAH) ile ilişkilidir.",
+      "Doğru: Diffüz kütanöz sistemik sklerozda anti-Scl-70 (topoizomeraz I) pozitiftir; interstisyel akciğer hastalığı ve renal kriz riski yüksektir. Skleroderma renal krizinde ilk seçenek ACE inhibitörüdür (ör. kaptopril).",
+      "Yanlış: Yüksek doz kortikosteroid skleroderma renal krizini tetikleyebildiği/kötüleştirdiği için kaçınılır!"
+    ],
+    "trapNote": "Sistemik skleroz ikilisi: Diffüz = anti-Scl-70 + İAH + Renal kriz (tedavi: ACEi, yüksek doz steroidden kaçın!) | Sınırlı (CREST) = anti-sentromer + PAH.",
+    "bridgeNote": "Pulmoner arteriyel hipertansiyon (sınırlı formda) ve İAH (diffüz formda) günümüzde sistemik sklerozun başlıca mortalite nedenleridir.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_009",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "GİS, Hepatoloji ve Geriatri",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Siroz ve asiti olan 58 yaşındaki erkek hasta, ateş, yaygın karın ağrısı ve konfüzyon ile başvuruyor. Parasentezde serum albümini 2,8 g/dL, asit albümini 1,1 g/dL ve asit nötrofil (PMN) sayısı 460/mm³ saptanıyor.\n\nBu hastada SAAG değeri, en olası tanı ve ilk seçenek ampirik antibiyotik tedavisi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "SAAG 1,7 — Spontan bakteriyel peritonit (SBP) — 3. kuşak sefalosporin (seftriakson/sefotaksim)",
+      "SAAG 1,7 — Sekonder peritonit — Tek başına metronidazol",
+      "SAAG 0,9 — Peritoneal karsinomatozis — Ampisilin",
+      "SAAG 1,1 — Tüberküloz peritoniti — İzoniazid monoterapisi",
+      "SAAG 1,7 — Nefrotik sendrom asiti — Diüretik artışı"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: SAAG = 2,8 − 1,1 = 1,7 (≥1,1 → portal hipertansiyon). Asit PMN ≥ 250/mm³ olması kültür beklenmeden SBP tanısı koydurur; ilk seçenek 3. kuşak sefalosporindir (sefotaksim/seftriakson) ve hepatorenal sendromu önlemek için IV albümin (1. gün 1,5 g/kg, 3. gün 1 g/kg) eklenir.",
+      "Yanlış: Polimikrobiyal üreme veya cerrahi perforasyon bulguları yoksa SBP'de tek başına metronidazol kullanılmaz.",
+      "Yanlış: SAAG 2,8 − 1,1 = 1,7'dir (<1,1 değil).",
+      "Yanlış: TB peritonitinde genellikle SAAG < 1,1 ve lenfosit hakimiyeti görülür.",
+      "Yanlış: PMN ≥ 250/mm³ aktif enfeksiyonu gösterir; yalnızca diüretik artırmak ölümcüldür."
+    ],
+    "trapNote": "SBP tanı eşiği asit PMN ≥ 250/mm³ (kültür sonucu beklenmez!). En sık etken E. coli; HRS koruması için IV albümin eklemeyi unutma!",
+    "bridgeNote": "SBP geçiren siroz hastalarında nüksü önlemek için sekonder profilaksi (norfloksasin / siprofloksasin / TMP-SMX) başlanır.",
+    "reference": "AASLD Ascites Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_010",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "GİS, Hepatoloji ve Geriatri",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sabit Başlık (2023–2026)",
+    "stem": "81 yaşında kadın hasta, üriner inkontinans şikâyetiyle başlanan bir ilaçtan 3 gün sonra dalgalanan dikkat bozukluğu, görsel halüsinasyonlar, uyku-uyanıklık döngüsü tersine dönmesi, kuru ağız ve glob vezikale ile getiriliyor. Daha önce bağımsız yaşayan hastanın ateşi yok ve nörolojik fokal defisiti bulunmuyor.\n\nBu tablonun en olası tanısı ve Beers kriterlerine göre yaşlıda deliryumu tetiklemiş olması en muhtemel ilaç aşağıdakilerden hangisidir?",
+    "options": [
+      "Alzheimer demansı — Donepezil",
+      "Lewy cisimcikli demans — Levodopa",
+      "Vasküler demans — Amlodipin",
+      "Akut deliryum — Oksibutinin (antikolinerjik)",
+      "Majör depresyon — Sertralin"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Demans aylar-yıllar içinde sinsi ilerler ve erken dönemde bilinç/dikkat dalgalanması beklenmez; donepezil kolinerjiktir.",
+      "Yanlış: Lewy cisimcikli demans kroniktir ve eşlik eden parkinsonizmle gider; akut 3 günlük antikolinerjik toksidromu açıklamaz.",
+      "Yanlış: Vasküler demans basamaklı kronik seyirlidir; amlodipin tipik deliryum etkeni değildir.",
+      "Doğru: Günler içinde başlayan ve dalgalanan dikkat/bilinç bozukluğu (CAM kriterleri) deliryumdur. Antikolinerjik etkili oksibutinin (aynı zamanda ilk kuşak antihistaminikler, TCA'lar) yaşlılarda Beers kriterlerine göre deliryum ve üriner retansiyonun en sık iyatrojenik nedenlerindendir.",
+      "Yanlış: Sertralin antikolinerjik retansiyon ve akut görsel halüsinasyonlu deliryum için klasik neden değildir."
+    ],
+    "trapNote": "Deliryum (akut, dalgalı dikkat, geri dönüşlü, EEG yaygın yavaşlama) vs Demans (sinsi, kronik, bilinç/dikkat başlangıçta normal)! Yaşlıda yeni ilaç = her zaman ilk şüpheli!",
+    "bridgeNote": "Deliryum yönetiminde öncelik altta yatan nedenin (ilaç, enfeksiyon, üriner retansiyon, kabızlık, ağrı) düzeltilmesi ve non-farmakolojik yönlendirmedir.",
+    "reference": "AGS Beers Criteria / Harrison's Geriatric Medicine (21. baskı)"
+  }
+]
