@@ -14,9 +14,10 @@
   - `app/assets/data/flashcards.json` — 20 FSRS akıllı hazırlık kartı (skorlamalar, yeni ilaçlar, klinik spotlar).
   - `app/assets/data/true_false.json` — 20 hızlı Doğru/Yanlış "Nöbet Sprinti" tuzak ifadesi.
 
-## Hazır APK İndirme
+## Hazır APK İndirme (v1.0.0 Pilot)
 
-En güncel derlenmiş Android APK paketlerini (Evrensel APK ve hafif `arm64-v8a` APK) GitHub **Releases** sekmesinden indirebilirsiniz.
+- **[TUS-Pro-2027-v1.0.0-pilot-arm64-v8a.apk (17.1 MB — Modern Android telefonlar için önerilen)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.0.0-pilot-arm64-v8a.apk)**
+- **[TUS-Pro-2027-v1.0.0-pilot-universal.apk (47.9 MB — Tüm Android cihazlar ve emülatörler)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.0.0-pilot-universal.apk)**
 
 ## Yerel Kurulum ve APK Derleme
 

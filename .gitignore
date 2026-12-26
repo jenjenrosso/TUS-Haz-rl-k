@@ -5,8 +5,7 @@ Thumbs.db
 .idea/
 .vscode/
 
-# Release binaries (distributed via GitHub Releases)
-releases/*.apk
+# Release bundles & signing keys (never commit signing keys)
 releases/*.aab
 *.jks
 *.keystore
