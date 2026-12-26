@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tf_dah_001",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "statement": "Kardiyak tamponadda EKG'de düşük voltaj ve elektriksel alternans görülür; acil dekompresyon perikardiyosentezdir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Beck triadı, pulsus paradoksus (>10 mmHg) ve elektriksel alternans tamponadı destekler; acil perikardiyosentez gerekir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_002",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "statement": "Verapamil ve diltiazem, düşük ejeksiyon fraksiyonlu kalp yetmezliğinde (HFrEF) mortaliteyi anlamlı şekilde azaltır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Negatif inotropik etkileri nedeniyle HFrEF'te zararlıdır ve kaçınılmalıdır.",
+    "reference": "ESC Heart Failure Guidelines"
+  },
+  {
+    "id": "tf_dah_003",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları",
+    "statement": "50 yaş üstü veya immünsüpresif bir hastada ampirik bakteriyel menenjit tedavisine Listeria kapsaması için ampisilin eklenir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Tüm sefalosporinler Listeria monocytogenes'e etkisiz olduğundan ampisilin eklenmelidir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_004",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları",
+    "statement": "Streptococcus gallolyticus (S. bovis) endokarditi saptanan hastalarda akciğer kanseri taraması için ilk sırada bronkoskopi önerilir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: S. gallolyticus kolorektal kanser/poliple ilişkilidir; tüm hastalara tam kolonoskopi yapılmalıdır.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_005",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji ve Elektrolit",
+    "statement": "Yüksek anyon açığı, yüksek ozmolal açık ve idrarda kalsiyum oksalat kristalleri etilen glikol zehirlenmesini düşündürür.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Etilen glikol oksalik asit oluşturarak oksalat kristalleri ve ABH yapar; antidotu fomepizoldür.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_006",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji ve Elektrolit",
+    "statement": "Kronik SIADH olgusunda ozmotik demiyelinizasyonu önlemek için serum sodyumunun ilk 24 saatte 14–16 mEq/L yükseltilmesi idealdir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Bu hız ağır pons demiyelinizasyonuna (ODS) yol açar; güvenli artış 24 saatte en fazla 6–8 mEq/L'dir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_007",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs ve Romatoloji",
+    "statement": "Parapnömonik plevral efüzyonda pH < 7,20 veya glukoz < 60 mg/dL saptanması tüp torakostomi (drenaj) endikasyonudur.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Komplike parapnömonik efüzyon ve ampiyemde antibiyotiğe ek olarak acil drenaj gerekir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_008",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs ve Romatoloji",
+    "statement": "Skleroderma renal krizinde ilk seçenek tedavi yüksek doz sistemik kortikosteroidlerdir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Yüksek doz steroid renal krizi tetikler/ağırlaştırır; ilk seçenek ACE inhibitörüdür.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_009",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "GİS, Hepatoloji ve Geriatri",
+    "statement": "Sirozlu hastada asit PMN sayısının ≥ 250/mm³ olması kültür beklenmeden SBP tanısı ve tedavisi için yeterlidir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: 3. kuşak sefalosporin ve HRS'yi önlemek için IV albümin hemen başlanır.",
+    "reference": "AASLD / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_010",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "GİS, Hepatoloji ve Geriatri",
+    "statement": "Yaşlı hastada birkaç gün içinde başlayan ve gün içinde dalgalanan dikkat bozukluğu en tipik olarak Alzheimer demansını gösterir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Akut başlangıç ve dalgalanan dikkat bozukluğu deliryumun ana özelliğidir (Alzheimer kronik ve sinsidir).",
+    "reference": "AGS Beers Criteria / Harrison's (21. baskı)"
+  }
+]

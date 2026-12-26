@@ -1,0 +1,127 @@
+[
+  {
+    "id": "note_farm_001",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "title": "MRSA Ajanları & Aminoglikozid Temelleri",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "MRSA pnömonisi istisnası (daptomisin) ve aminoglikozidlerin O2-bağımlı girişi/oral emilmemesi sık sorulan temel noktalardır.",
+    "keyPoints": [
+      "Daptomisin: Sürfaktan tarafından inaktive edildiğinden pnömonide KONTRENDİKEDİR; bakteriyemi/endokarditte etkilidir (CK takibi).",
+      "Aminoglikozidler: 30S irreversibl, bakterisidal, O2 bağımlı transport (anaeroplara etkisiz), oral emilim <%1.",
+      "Aminoglikozid toksisiteleri: Nefrotoksisite, ototoksisite, nöromüsküler blokaj ve teratojenite."
+    ],
+    "confusions": [
+      {
+        "title": "Daptomisin vs Linezolid vs Tigesiklin",
+        "left": "Daptomisin: Bakteriyemi (+), Pnömoni (−)",
+        "right": "Linezolid: Pnömoni (+) · Tigesiklin: Bakteriyemi (−)"
+      }
+    ],
+    "trapNote": "β-laktam + aminoglikozid kombinasyonu hücre duvarı geçişini artırarak bakterisidal sinerji sağlar.",
+    "bridgeNote": "Vankomisin-dirençli enterokok (VRE) ve MRSA pnömonisinde linezolid güçlü bir seçenektir; SSRI ile serotonin sendromuna dikkat!",
+    "reference": "Katzung's Pharmacology (16. baskı)"
+  },
+  {
+    "id": "note_farm_002",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Onkoloji ve Biyolojikler",
+    "title": "Antrasiklin Kurtarma & Kontrol Noktası İnhibitörleri",
+    "readingMinutes": 2,
+    "frequencyTag": "2026 Fark Yaratan",
+    "summaryLead": "Kemoterapi özgül kurtarıcıları ile modern immünoterapi hedeflerini (CTLA-4 / PD-1 / PD-L1) net ayırmak yüksek puan getirir.",
+    "keyPoints": [
+      "Doksorubisin kardiyotoksisitesi (serbest radikal, kümülatif doza bağlı) → önleyici: Deksrazoksan (demir şelatörü).",
+      "CTLA-4 blokörü: İpilimumab. PD-1 blokörü: Pembrolizumab, nivolumab. PD-L1 blokörü: Atezolizumab, durvalumab.",
+      "Mesna → siklofosfamid/ifosfamid hemorajik sistiti; Lökavorin → metotreksat kurtarma."
+    ],
+    "confusions": [
+      {
+        "title": "PD-1 vs CTLA-4",
+        "left": "CTLA-4: İpilimumab",
+        "right": "PD-1: Pembrolizumab / Nivolumab · PD-L1: Atezolizumab"
+      }
+    ],
+    "trapNote": "İmmünoterapi toksisiteleri otoimmün tablolara (kolit, tiroidit, pnömonit) benzer; yönetiminde steroid kullanılır.",
+    "bridgeNote": "Trastuzumab kardiyotoksisitesi doksorubisinden farklı olarak dozdan bağımsız ve genellikle geri dönüşümlüdür.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_farm_003",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi Farmakolojisi",
+    "title": "Sirozda Güvenli Benzodiazepin (LOT) & Serotonin Sendromu",
+    "readingMinutes": 2,
+    "frequencyTag": "2026 Fark Yaratan",
+    "summaryLead": "Faz I/II metabolizma farkı sirozda ilaç seçimini belirler; klonus ise serotonin sendromunu NMS'den ayırır.",
+    "keyPoints": [
+      "LOT (Lorazepam, Oksazepam, Temazepam): Doğrudan Faz II glukuronidasyonla atılır; aktif metabolit yok, siroz ve yaşlıda en güvenli.",
+      "Serotonin sendromu (SSRI + tramadol/linezolid/MAO-i): Hızlı başlangıç, klonus/hiperrefleksi, terleme → Siproheptadin.",
+      "NMS (antipsikotik): Günler içinde, kurşun boru rijiditesi, yüksek CK → Dantrolen / Bromokriptin."
+    ],
+    "confusions": [
+      {
+        "title": "Serotonin Sendromu vs NMS",
+        "left": "Serotonin: Klonus / hiperrefleksi → Siproheptadin",
+        "right": "NMS: Kurşun boru rijiditesi / CK↑↑ → Dantrolen"
+      }
+    ],
+    "trapNote": "Flumazenil kronik benzodiazepin bağımlısı veya TCA zehirlenmesinde nöbet eşiğinin düşmesine yol açabilir.",
+    "bridgeNote": "Diazepam ve klordiazepoksit sirozda aktif metabolit birikimiyle hepatik ensefalopatiyi tetikleyebilir.",
+    "reference": "Katzung's Pharmacology (16. baskı)"
+  },
+  {
+    "id": "note_farm_004",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "title": "Antitiroidler (Gebelik) & SGLT2i Öglisemik DKA",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık / 2026 Trend",
+    "summaryLead": "Trimester bazlı tiyoamid geçişi ve SGLT2 inhibitörlerinin sinsi komplikasyonu (öglisemik DKA) klinikte doğrudan hayat kurtarır.",
+    "keyPoints": [
+      "1. trimester Graves: PTU (metimazol aplazi kutis/özofageal atrezi yapar); 2. trimesterden itibaren Metimazol (PTU hepatotoksiktir).",
+      "PTU ayrıca periferik 5'-deiyodinazı inhibe ederek T4→T3 dönüşümünü engeller (tiroid fırtınasında avantaj).",
+      "SGLT2 inhibitörleri (empagliflozin, dapagliflozin): Kalp yetmezliği/KBH koruması + genital mikotik enfeksiyon + öglisemik DKA."
+    ],
+    "confusions": [
+      {
+        "title": "PTU vs Metimazol",
+        "left": "PTU: 1. trimester + tiroid fırtınası; hepatotoksisite",
+        "right": "Metimazol: 2–3. trimester + tek doz; 1. trimesterde teratojen"
+      }
+    ],
+    "trapNote": "Tiyoamid alan hastada ateş/boğaz ağrısı = agranülositoz! SGLT2i kullanan hastada glukoz <200 olsa da asidoz/keton bakılmalıdır.",
+    "bridgeNote": "Elektif cerrahiden 3–4 gün önce SGLT2 inhibitörleri kesilmelidir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_farm_005",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom, Kardiyovasküler ve Toksikoloji",
+    "title": "Beta-Bloker Alt Profilleri & Organofosfat Tedavisi",
+    "readingMinutes": 2,
+    "frequencyTag": "2026 Fark Yaratan",
+    "summaryLead": "Beta-blokerlerin MSA/İSA/NO özellikleri ve organofosfat zehirlenmesinde atropin–pralidoksim iş bölümü klasik sınav sorusudur.",
+    "keyPoints": [
+      "Yüksek MSA (Na+ kanal blokajı): Propranolol, asebutolol (doz aşımında QRS genişlemesi + nöbet).",
+      "İSA (parsiyel agonist): Pindolol, asebutolol. NO salınımı: Nebivolol. α1+β: Karvedilol, labetalol.",
+      "Organofosfat zehirlenmesi: Atropin → muskarinik bulgular (bronkore kuruyana dek!); Pralidoksim (2-PAM) → yaşlanma öncesi nikotinik etkiler."
+    ],
+    "confusions": [
+      {
+        "title": "Atropin vs Pralidoksim",
+        "left": "Atropin: Bronkore, bradikardi, salivasyon (muskarinik)",
+        "right": "Pralidoksim: Fasikülasyon, solunum kası güçsüzlüğü (nikotinik)"
+      }
+    ],
+    "trapNote": "Beta-bloker doz aşımının özgül antidotu IV glukagondur (Gs/cAMP artışı); propranololde QRS genişse NaHCO3 eklenir.",
+    "bridgeNote": "Atropin dozunu belirleyen en doğru klinik hedef taşikardi değil, bronşiyal sekresyonların kurumasıdır.",
+    "reference": "Goodman & Gilman's (14. baskı)"
+  }
+]

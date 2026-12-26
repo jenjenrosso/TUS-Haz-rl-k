@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fc_dah_001",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "Kardiyoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Kardiyak tamponadın Beck triadı ve karakteristik muayene/EKG bulguları nelerdir?",
+    "back": "• Beck triadı: Hipotansiyon + Juguler venöz dolgunluk (JVD) + Derinden gelen kalp sesleri\n• Pulsus paradoksus: İnspiryumda SKB'de >10 mmHg düşüş\n• EKG: Düşük voltaj + elektriksel alternans\n• Acil tedavi: IV sıvı + perikardiyosentez",
+    "comparisonTip": "Konstriktif perikarditte ise Kussmaul bulgusu ve perikardiyal vuru (knock) öne çıkar.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_dah_002",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "Kardiyoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "HFrEF'te mortaliteyi azaltan 4 temel direk (GDMT) ve ACEi→ARNI geçişinde zorunlu bekleme süresi nedir?",
+    "back": "• 4 Direk: (1) ARNI (sakubitril/valsartan) veya ACEi/ARB, (2) Bisoprolol / Karvedilol / Metoprolol süksinat, (3) MRA (spironolakton/eplerenon), (4) SGLT2i (empagliflozin/dapagliflozin)\n• ACEi → ARNI washout: En az 36 saat (anjiyoödem riski!)",
+    "comparisonTip": "Verapamil, diltiazem, NSAİİ ve pioglitazon HFrEF'te zararlıdır.",
+    "reference": "ESC HF Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "fc_dah_003",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "Enfeksiyon Hastalıkları",
+    "frequencyTag": "Çok Sık",
+    "front": "Bakteriyel menenjit ampirik tedavisinde hangi durumlarda Listeria için AMPİSİLİN eklenir?",
+    "back": "• Yaş > 50 (ve < 1–3 ay yenidoğan)\n• Gebelik\n• Ağır alkolizm / kronik karaciğer hastalığı\n• Hücresel immünsüpresyon / malignite / steroid kullanımı",
+    "comparisonTip": "Tüm sefalosporinler (seftriakson, sefepim) Listeria'ya doğal dirençlidir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_dah_004",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "Enfeksiyon Hastalıkları",
+    "frequencyTag": "Sık",
+    "front": "Kan kültüründe hangi iki bakteri ürediğinde altta yatan kolorektal kanseri dışlamak için kolonoskopi şarttır?",
+    "back": "• Streptococcus gallolyticus (eski S. bovis biyotip I) — özellikle endokardit\n• Clostridium septicum — sıklıkla çekum/sağ kolon tümörü ve nötropenik enterokolit",
+    "comparisonTip": "Aynı zamanda enfektif endokarditte protez kapak için en sık erken (<1 yıl) etken S. epidermidis'tir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_dah_005",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "Nefroloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Metabolik asidozda Winters formülü nedir ve yüksek anyon açığı + yüksek ozmolal açık yapan 2 kritik toksin hangisidir?",
+    "back": "• Winters: Beklenen PaCO2 = (1,5 × HCO3−) + 8 ± 2\n• Metanol: Formik asit → optik disk ödemi / körlük\n• Etilen glikol: Oksalik asit → idrarda zarf/oksalat kristali + ABH",
+    "comparisonTip": "Her ikisinde de ilk özgül antidot fomepizoldür (alkol dehidrogenaz inhibitörü).",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_dah_006",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "Nefroloji",
+    "frequencyTag": "Sık",
+    "front": "SIADH tanı kriterleri ve kronik hiponatremide 24 saatlik güvenli maksimum Na+ artış hedefi nedir?",
+    "back": "• Kriterler: Övolemi + Plazma Osm <275 + İdrar Osm >100 + İdrar Na+ >30–40 mEq/L + normal tiroid/adrenal/böbrek\n• Güvenli hız: 24 saatte 6–8 mEq/L (genel üst sınır 8–10; hızlı artış → ODS)",
+    "comparisonTip": "İdrar Osm >300 iken %0,9 salin vermek hiponatremiyi derinleştirebilir (desalinasyon).",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_dah_007",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "Göğüs Hastalıkları",
+    "frequencyTag": "Sık",
+    "front": "Light kriterleri (3 madde) ve komplike parapnömonik efüzyonda göğüs tüpü (drenaj) endikasyonları nelerdir?",
+    "back": "• Eksuda (≥1 pozitif): Plevra/Serum Protein >0,5 | Plevra/Serum LDH >0,6 | Plevra LDH > 2/3 ÜNS\n• Drenaj: Pürülan sıvı (ampiyem), pozitif Gram/kültür, pH <7,20, glukoz <60 mg/dL, lokülasyon",
+    "comparisonTip": "Düşük plevra glukozu ayrıca romatoid artrit ve tüberküloz efüzyonunda da görülebilir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_dah_008",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "Romatoloji",
+    "frequencyTag": "Sık",
+    "front": "Sistemik sklerozda diffüz vs sınırlı (CREST) otoantikorlarını ve renal krizin ilk seçenek ilacını yazınız.",
+    "back": "• Diffüz kütanöz: Anti-Scl-70 (topoizomeraz I) → İAH ve renal kriz riski yüksek\n• Sınırlı kütanöz (CREST): Anti-sentromer → PAH riski yüksek\n• Renal kriz ilk seçenek: ACE inhibitörü (yüksek doz steroidden kaçın!)",
+    "comparisonTip": "Skleroderma hastasında yüksek doz glukokortikoid (>15 mg/gün prednizon) renal krizi tetikleyebilir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_dah_009",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "Hepatoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Asit sıvısında SAAG ≥ 1,1 ile < 1,1 ayrımı ve Spontan Bakteriyel Peritonit (SBP) tanı/tedavi kuralı nedir?",
+    "back": "• SAAG ≥ 1,1 (portal HTN): Siroz, kalp yetmezliği, Budd-Chiari (proteine göre ayrılır)\n• SAAG < 1,1: Malignite, TB, pankreatit, nefrotik sendrom\n• SBP: PMN ≥ 250/mm³ → 3. kuşak sefalosporin + IV albümin (HRS koruması)",
+    "comparisonTip": "Kalp yetmezliği asitinde SAAG ≥ 1,1 VE asit proteini ≥ 2,5 g/dL iken sirozda protein genellikle < 2,5 g/dL'dir.",
+    "reference": "AASLD / Harrison's (21. baskı)"
+  },
+  {
+    "id": "fc_dah_010",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "Geriatri",
+    "frequencyTag": "Sabit Başlık (2023–2026)",
+    "front": "Yaşlıda Beers kriterlerine göre deliryumu en sık tetikleyen 4 ilaç grubu ve deliryumun demanstan en net farkı nedir?",
+    "back": "• Riskli ilaçlar: Antikolinerjikler (oksibutinin, 1. kuşak antihistaminik), Benzodiazepinler, Opioidler, Z-ilaçları / TCA'lar\n• Deliryum farkı: Akut başlangıç + dalgalanan dikkat/bilinç (saatler-günler); geri dönüşlüdür",
+    "comparisonTip": "Önce altta yatan neden düzeltilir; rutin ilk basamak antipsikotik yalnızca zarar verme riski yüksek ajitasyonda düşünülür.",
+    "reference": "AGS Beers Criteria / Harrison's (21. baskı)"
+  }
+]

@@ -53,15 +53,15 @@ void main() {
   });
 
   test(
-      'StudyStore loads 20 MCQs, 20 FSRS cards, 20 True/False items, and 21 study notes with valid schema',
+      'StudyStore loads 70 MCQs, 70 FSRS cards, 70 True/False items, and 46 study notes with valid schema',
       () async {
     final store = createTestStore();
     await store.initialize();
 
-    expect(store.mcqs.length, 20);
-    expect(store.flashcards.length, 20);
-    expect(store.trueFalses.length, 20);
-    expect(store.studyNotes.length, 21);
+    expect(store.mcqs.length, 70);
+    expect(store.flashcards.length, 70);
+    expect(store.trueFalses.length, 70);
+    expect(store.studyNotes.length, 46);
 
     for (final q in store.mcqs) {
       expect(q.options.length, 5, reason: '${q.id} must have 5 options');
@@ -123,9 +123,9 @@ void main() {
     await store.initialize();
 
     final dahiliyeMcqs =
-        store.mcqs.where((q) => q.branch == 'Dahiliye').toList();
+        store.mcqs.where((q) => q.branch == 'Dahiliye').take(3).toList();
     final patolojiMcqs =
-        store.mcqs.where((q) => q.branch == 'Patoloji').toList();
+        store.mcqs.where((q) => q.branch == 'Patoloji').take(2).toList();
     final dahiliyeTf =
         store.trueFalses.firstWhere((t) => t.branch == 'Dahiliye');
     final patolojiTf =
@@ -207,7 +207,7 @@ void main() {
     await tester.tap(find.text('Sorular'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.text('Soru 1 / 20'), findsOneWidget);
+    expect(find.text('Soru 1 / 70'), findsOneWidget);
 
     // Navigate to Kartlar tab
     await tester.tap(find.text('Kartlar'));
@@ -264,24 +264,32 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Hap Föyler • Kısa Özet Notlar'), findsOneWidget);
 
+    final patolojiMcqCount =
+        store.mcqs.where((q) => q.branch == 'Patoloji').length;
+    final patolojiCardCount =
+        store.flashcards.where((c) => c.branch == 'Patoloji').length;
+
     // Open first note (Patoloji) and jump to branch MCQs
     await tester.tap(find.text('B-Hücreli Lenfomalar: CD Profilleri & Translokasyonlar'));
     await tester.pumpAndSettle();
     expect(find.text('Çekirdek Mekanizma & Tanı Kriterleri'), findsOneWidget);
-    expect(find.text('Bu Branşın Sorularını Çöz (2)'), findsOneWidget);
-    await tester.tap(find.text('Bu Branşın Sorularını Çöz (2)'));
+    expect(
+      find.text('Bu Branşın Sorularını Çöz ($patolojiMcqCount)'),
+      findsOneWidget,
+    );
+    await tester.tap(find.text('Bu Branşın Sorularını Çöz ($patolojiMcqCount)'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.text('Soru 1 / 2'), findsOneWidget);
+    expect(find.text('Soru 1 / $patolojiMcqCount'), findsOneWidget);
 
     // Open Hap Föyler via AppBar button and jump to branch Flashcards
     await tester.tap(find.byTooltip('Hap Föyler (Özet Notlar)'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('B-Hücreli Lenfomalar: CD Profilleri & Translokasyonlar'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Bu Branşın Kartlarını Çalış (1)'));
+    await tester.tap(find.text('Bu Branşın Kartlarını Çalış ($patolojiCardCount)'));
     await tester.pumpAndSettle();
-    expect(find.text('Kart 1 / 1'), findsOneWidget);
+    expect(find.text('Kart 1 / $patolojiCardCount'), findsOneWidget);
 
     // Verify Pusula shows personal summary banner + weak shortcuts
     await tester.tap(find.text('Pusula'));

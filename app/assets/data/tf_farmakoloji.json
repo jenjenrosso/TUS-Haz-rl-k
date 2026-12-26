@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tf_farm_001",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "statement": "Daptomisin, pulmoner sürfaktan tarafından inaktive edildiği için MRSA pnömonisi tedavisinde kullanılmamalıdır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Daptomisin MRSA bakteriyemi ve endokarditinde etkilidir ancak sürfaktanla inaktive olduğundan pnömonide başarısız olur.",
+    "reference": "Katzung's Pharmacology (16. baskı)"
+  },
+  {
+    "id": "tf_farm_002",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "statement": "Aminoglikozidler gastrointestinal sistemden yüksek oranda emildikleri için sistemik Gram negatif enfeksiyonlarda oral tercih edilir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Çok polar olduklarından oral emilimleri < %1'dir; sistemik enfeksiyonlarda parenteral verilirler.",
+    "reference": "Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "tf_farm_003",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Onkoloji ve Biyolojikler",
+    "statement": "Deksrazoksan, demir şelasyonu yoluyla doksorubisin (antrasiklin) ilişkili dilate kardiyomiyopatiyi önlemede kullanılır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Deksrazoksan serbest oksijen radikali oluşumunu azaltarak antrasiklin kardiyotoksisitesine karşı koruyucudur.",
+    "reference": "Katzung's Pharmacology (16. baskı)"
+  },
+  {
+    "id": "tf_farm_004",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Onkoloji ve Biyolojikler",
+    "statement": "İpilimumab, T lenfositlerdeki PD-1 reseptörünü bloke ederek immün kontrol noktası inhibisyonu yapar.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: İpilimumab CTLA-4 inhibitörüdür; PD-1 inhibitörleri pembrolizumab ve nivolumabtır.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_farm_005",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi Farmakolojisi",
+    "statement": "Oksazepam, lorazepam ve temazepam (LOT), Faz I oksidasyonuna uğramadıkları için karaciğer sirozunda en güvenli benzodiazepinlerdir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Doğrudan Faz II glukuronidasyonla metabolize edilip aktif metabolit oluşturmazlar.",
+    "reference": "Katzung's Pharmacology (16. baskı)"
+  },
+  {
+    "id": "tf_farm_006",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi Farmakolojisi",
+    "statement": "Serotonin sendromu tablosunda tipik olarak kurşun boru rijiditesi ve hiporefleksi görülür; ilk özgül antidot dantrolendir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Kurşun boru rijiditesi/dantrolen NMS'ye aittir; serotonin sendromunda klonus ve hiperrefleksi izlenir, antidotu siproheptadindir.",
+    "reference": "Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "tf_farm_007",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "statement": "Gebeliğin ilk trimesterinde Graves hastalığı tedavisinde teratojenite riski daha düşük olduğundan propiltiyourasil (PTU) tercih edilir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: İlk trimesterde PTU seçilir; PTU'nun hepatotoksisite riski nedeniyle 2. trimesterden sonra metimazole geçilir.",
+    "reference": "Katzung's Pharmacology (16. baskı)"
+  },
+  {
+    "id": "tf_farm_008",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "statement": "SGLT2 inhibitörlerinde kan şekeri 200 mg/dL altında seyrediyorsa diyabetik ketoasidoz gelişme olasılığı yoktur.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: SGLT2 inhibitörleri tipik olarak 'öglisemik DKA'ya yol açabilir; normal/hafif yüksek glukozda bile kan gazı ve keton kontrolü şarttır.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_farm_009",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom, Kardiyovasküler ve Toksikoloji",
+    "statement": "Propranolol yüksek membran stabilize edici aktivitesi nedeniyle doz aşımında QRS genişlemesine yol açabilir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Propranolol belirgin Na+ kanal blokajı (MSA) gösterir; doz aşımında glukagona ek olarak NaHCO3 gerekebilir.",
+    "reference": "Katzung's Pharmacology (16. baskı)"
+  },
+  {
+    "id": "tf_farm_010",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom, Kardiyovasküler ve Toksikoloji",
+    "statement": "Organofosfat zehirlenmesinde atropin nikotinik reseptörleri bloke ederek kas fasikülasyonlarını hızla ortadan kaldırır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Atropin sadece muskarinik bulguları (bronkore, bradikardi) düzeltir; nikotinik etkiler için pralidoksim (2-PAM) gerekir.",
+    "reference": "Goodman & Gilman's (14. baskı)"
+  }
+]

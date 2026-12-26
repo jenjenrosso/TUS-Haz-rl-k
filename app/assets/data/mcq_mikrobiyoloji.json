@@ -1,0 +1,292 @@
+[
+  {
+    "id": "mcq_mikro_001",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Toksinler ve Virulans",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Kistik fibrozis tanılı 19 yaşındaki erkek hasta, yeşilimsi-mavi pürülan balgam ve ateş nedeniyle yatırılıyor. Balgam kültüründe oksidaz (+), laktoz fermante etmeyen, üzümsü/tatlımsı kokulu Gram (−) basil ürüyor.\n\nBu bakterinin doku hasarında rol oynayan temel ekzotoksininin etki mekanizması aşağıdakilerden hangisidir?",
+    "options": [
+      "Elongasyon faktör-2 (EF-2) ADP-ribozilasyonu ile protein sentez inhibisyonu",
+      "60S ribozomal alt birimindeki 28S rRNA'nın inaktivasyonu",
+      "Gsα proteininin ADP-ribozilasyonu ile cAMP artışı",
+      "Giα proteininin ADP-ribozilasyonu ile cAMP artışı",
+      "SNARE proteinlerinin proteolizi ile nörotransmitter salınım blokajı"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Pseudomonas aeruginosa ekzotoksin A, Corynebacterium diphtheriae toksiniyle aynı mekanizmayı kullanarak ökaryotik EF-2'yi ADP-ribozile eder ve protein sentezini durdurur.",
+      "Yanlış: 28S rRNA'yı inaktive ederek 60S alt birimini bozan toksinler Shiga toksin (Shigella dysenteriae) ve Shiga-benzeri toksindir (EHEC O157:H7).",
+      "Yanlış: Gsα ADP-ribozilasyonu Vibrio cholerae (kolera toksini) ve ETEC labil toksinine (LT) aittir.",
+      "Yanlış: Giα ADP-ribozilasyonu Bordetella pertussis toksinine aittir ve lenfositoz/öksürük patogenezinde rol oynar.",
+      "Yanlış: SNARE proteinlerini parçalayanlar Clostridium tetani (inhibitör GABA/glisin) ve Clostridium botulinum (asetilkolin) toksinleridir."
+    ],
+    "trapNote": "EF-2 ADP-ribozilasyonu yapan klasik ikili: Difteri toksini + Pseudomonas ekzotoksin A. 60S/28S rRNA kesen ikili: Shiga + EHEC (ve risin).",
+    "bridgeNote": "Nötropenik veya yanık hastasında hızla büyüyen siyah-nekrotik ülser (ektima gangrenozum) gördüğünde antipsödomonal β-laktam (piperasilin-tazobaktam, sefepim, meropenem) başlanır.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "mcq_mikro_002",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Toksinler ve Virulans",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Hayvancılıkla uğraşan 41 yaşındaki çiftçinin ön kolunda 4 gün önce küçük papül olarak başlayan ve ardından ağrısız, siyah nekrotik krutlu, çevresi belirgin ödemli bir ülser gelişiyor. Yara sürüntüsünde sporlu, kapsüllü, hareketsiz Gram (+) iri basiller görülüyor.\n\nBu etkenin antifagositik kapsülünün kimyasal yapısı aşağıdakilerden hangisidir?",
+    "options": [
+      "Hyaluronik asit",
+      "Poli-D-glutamik asit (polipeptid)",
+      "Poliribitol fosfat",
+      "N-asetilglukozamin-N-asetilmuramik asit polimeri",
+      "Glukuronoksilomannan"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Hyaluronik asit kapsül Streptococcus pyogenes'e (GAS) aittir.",
+      "Doğru: Bacillus anthracis, bakteriler arasındaki tek polipeptid yapılı kapsüle (poli-D-glutamik asit) sahiptir; bu kapsül pXO2 plazmidinde kodlanır ve antifagositiktir.",
+      "Yanlış: Poliribitol fosfat Haemophilus influenzae tip b (Hib) kapsülünün yapısıdır.",
+      "Yanlış: Bu tekrarlayan disakkarid yapısı bakteri hücre duvarı peptidoglikanına aittir, kapsüle değil.",
+      "Yanlış: Glukuronoksilomannan Cryptococcus neoformans'ın polisakkarid kapsülüdür."
+    ],
+    "trapNote": "Kapsül istisnası: Neredeyse tüm bakteriyel kapsüller polisakkarid iken Bacillus anthracis POLİPEPTİD (poli-D-glutamik asit), S. pyogenes ise hiyaluronik asit kapsüllüdür.",
+    "bridgeNote": "Deri şarbonunda ağrısız siyah eskar tipiktir; inhalasyon şarbonunda ise akciğer grafisinde genişlemiş mediasten acil siprofloksasin/doksisiklin endikasyonudur.",
+    "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "mcq_mikro_003",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Atipikler ve Hücre İçi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "58 yaşında ağır sigara içicisi erkek hasta, otel konaklamasından 6 gün sonra yüksek ateş (39,6 °C), sulu ishal, konfüzyon ve öksürük ile acil servise başvuruyor. Fizik muayenede nabzı 78/dk (rölatif bradikardi) ölçülüyor. Laboratuvarda sodyum 126 mEq/L ve transaminaz yüksekliği saptanıyor; balgamın Gram boyamasında bol nötrofil görülmesine rağmen bakteri seçilemiyor.\n\nBu etkenin izolasyonu için en uygun seçici besiyeri ve hızlı ilk tanı testi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Eaton agarı — Soğuk aglütinin testi",
+      "Regan-Lowe agarı — Nazofarengeal kültür",
+      "BCYE (Tamponlanmış Kömürlü Maya Ekstresi) agarı — İdrarda serogrup 1 antijeni",
+      "Löwenstein-Jensen agarı — EZN boyama",
+      "XLD agarı — Dışkı kültürü"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Eaton agarı ve soğuk aglütininler Mycoplasma pneumoniae tanısında kullanılır; ishal, hiponatremi ve rölatif bradikardi daha tipik olarak Legionella'dadır.",
+      "Yanlış: Regan-Lowe agarı Bordetella pertussis için seçicidir.",
+      "Doğru: Legionella pneumophila demir ve L-sistein gerektiren BCYE agarında ürer; gümüş boyasıyla görülür ve klinikte en hızlı tanı testi idrar antijen testidir (serogrup 1).",
+      "Yanlış: Löwenstein-Jensen Mycobacterium tuberculosis besiyeridir.",
+      "Yanlış: XLD agarı Salmonella ve Shigella ayrımı için kullanılır."
+    ],
+    "trapNote": "Legionella üçlüsü: Atipik pnömoni + GİS/ishal + konfüzyon + rölatif bradikardi (Faget bulgusu) + hiponatremi. Tedavide β-laktamlar etkisizdir → florokinolon veya azitromisin!",
+    "bridgeNote": "Legionella idrar antijeni testi antibiyotik başlandıktan sonra da günler-haftalarca pozitif kalır; ancak sadece serogrup 1'i saptadığından negatifliği tanıyı dışlamaz.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "mcq_mikro_004",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Atipikler ve Hücre İçi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Kırsal bölgede kene ısırığı öyküsünden 7 gün sonra ateş, şiddetli baş ağrısı ve miyalji geliştiren 32 yaşındaki hastanın önce el ve ayak bileklerinde başlayıp ardından gövdeye yayılan, avuç içi ve ayak tabanlarını da tutan makülopapüler/peteşiyal döküntüsü ortaya çıkıyor.\n\nBu tabloda etken patojen ve komplikasyonları beklemeden derhal başlanması gereken ilk seçenek antibiyotik aşağıdakilerden hangisidir?",
+    "options": [
+      "Borrelia burgdorferi — Amoksisilin",
+      "Treponema pallidum — Benzatin penisilin G",
+      "Rickettsia rickettsii — Seftriakson",
+      "Rickettsia rickettsii — Doksisiklin",
+      "Ehrlichia chaffeensis — Gentamisin"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Borrelia burgdorferi (Lyme) hedef tahtası şeklinde eritema migrans döküntüsü yapar; peteşiyal avuç-taban yayılımı beklenmez.",
+      "Yanlış: İkincil sifiliz avuç içi ve ayak tabanını tutar ancak kene ısırığı ve akut ateş-peteşiyal vaskülit öyküsü ile uyumlu değildir.",
+      "Yanlış: Rickettsia zorunlu hücre içi bir bakteridir ve klasik hücre duvarı peptidoglikanı zayıf olduğundan β-laktamlara (seftriakson dahil) dirençlidir.",
+      "Doğru: Kayalık Dağlar Benekli Ateşi (Rickettsia rickettsii) el/ayak bileğinden başlayıp merkeze yayılan, avuç-taban tutan döküntü yapar; çocuklarda bile hayat kurtarıcı ilk seçenek doksisiklindir.",
+      "Yanlış: Ehrlichia lökopeni, trombositopeni ve nötrofil/monosit içinde morula yapar; döküntü genellikle seyrektir ve ilk seçenek yine doksisiklindir."
+    ],
+    "trapNote": "Avuç içi + ayak tabanı döküntüsü yapan 4 klasik etken: Sekonder sifiliz, Rickettsia rickettsii, Coxsackie A (el-ayak-ağız) ve kızamık/meningokoksemi ayrımı. Riketsiyozda yaş ne olursa olsun doksisiklin geciktirilmez!",
+    "bridgeNote": "Ülkemizde benzer şekilde KKKA (kene ısırığı + yüksek ateş + trombositopeni + hemorajik eğilim) ve Akdeniz benekli ateşi (tache noire + döküntü) ayırıcı tanısı kritiktir.",
+    "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "mcq_mikro_005",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Temel Mikrobiyoloji ve Sterilizasyon",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Hastane sterilizasyon ünitesinde basınçlı buhar (otoklav: 121 °C, 15 psi, 15–20 dk) işleminin başarısını doğrulamak için kullanılan standart biyolojik indikatör aşağıdakilerden hangisidir?",
+    "options": [
+      "Geobacillus stearothermophilus sporları",
+      "Bacillus atrophaeus (B. subtilis) sporları",
+      "Mycobacterium terrae",
+      "Staphylococcus aureus ATCC suşu",
+      "Candida albicans"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Buhar sterilizasyonunun (otoklav) biyolojik indikatörü yüksek ısıya dirençli Geobacillus stearothermophilus (eski adıyla Bacillus stearothermophilus) sporlarıdır.",
+      "Yanlış: Bacillus atrophaeus (B. subtilis var. niger) sporları kuru sıcak hava (Pastör fırını) ve etilen oksit sterilizasyonunun biyolojik indikatörüdür.",
+      "Yanlış: M. terrae dezenfektan etkinlik (tüberkülosidal) testlerinde kullanılır, otoklav indikatörü değildir.",
+      "Yanlış: Vejetatif bakteriler sporlardan çok daha kolay ölür; sterilizasyon doğrulamasında kullanılmazlar.",
+      "Yanlış: Candida mantarı da sporlu bakterilere göre ısıya çok duyarlıdır."
+    ],
+    "trapNote": "Biyolojik indikatör eşleşmesi: Otoklav (buhar) / H2O2 plazma → Geobacillus stearothermophilus | Kuru ısı / Etilen oksit → Bacillus atrophaeus.",
+    "bridgeNote": "Prion (CJD) dekontaminasyonunda standart 121 °C/15 dk otoklav yetersizdir; 134 °C'de uzatılmış buhar + 1N NaOH gibi özel protokoller gerekir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "mcq_mikro_006",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Temel Mikrobiyoloji ve Sterilizasyon",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Orta-Sık",
+    "stem": "Kimyasal dezenfeksiyon ve virüslerin zarf yapısına bağlı direnç sıralamasıyla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "%70'lik etil alkol, protein denatürasyonu ve zarf hasarı nedeniyle zarflı virüslere hızla etki eder",
+      "Glutaraldehit (%2) uzun süreli temasta bakteri sporlarını öldürebilen yüksek düzey dezenfektandır",
+      "Bakteri sporları prionlardan sonra dezenfektanlara en dirençli mikrobiyal yapılardır",
+      "Zarf içermeyen küçük virüsler (Norovirüs, Poliovirüs, HAV) alkole zarflı virüslerden daha duyarlıdır",
+      "Hidrojen peroksit ve perasetik asit yüksek düzey dezenfeksiyonda kullanılabilir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Alkol su varlığında (%70) proteinleri daha etkin denatüre eder ve lipid zarfları çözer.",
+      "Doğru ifade: %2 glutaraldehit endoskop dezenfeksiyonunda kullanılır ve yeterli temas süresinde (sporosidal) sterilizasyon düzeyine ulaşır.",
+      "Doğru ifade: Direnç sırası azalarak: Prion > Bakteri sporları > Mikobakteriler > Zarfsız virüsler > Mantarlar > Vejetatif bakteriler > Zarflı virüsler.",
+      "YANLIŞ İFADE (Doğru cevap): Zarfsız (çıplak kapsidli) virüslerin lipid zarfı olmadığından alkol gibi lipid çözücülere ve deterjanlara çok daha DİRENÇLİDİR; bu nedenle Norovirüs salgınlarında alkol jel yerine sabunlu su tercih edilir.",
+      "Doğru ifade: Perasetik asit ve stabilize H2O2 endoskoplarda yüksek düzey dezenfektan olarak etkilidir."
+    ],
+    "trapNote": "Zarfsız (naked) virüsler: 'PAPP-HN' (Parvo, Adeno, Papilloma, Polyoma, HAV, HEV, Noro, Polio/Picorna, Reo) — alkol ve mide asidine dirençlidir.",
+    "bridgeNote": "Hastane C. difficile ve Norovirüs salgınlarında alkol bazlı el dezenfektanı yetersizdir; mekanik sabun-su el yıkama zorunludur.",
+    "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "mcq_mikro_007",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Viroloji — DNA ve RNA Virüsleri",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Orak hücre anemisi tanılı 9 yaşındaki çocuk, yanaklarında 'tokat atılmış' görünümünde kırmızı döküntüden 1 hafta sonra ağır halsizlik ve soluklukla getiriliyor. Laboratuvarda hemoglobin 4,9 g/dL, retikülosit %0,2 (çok düşük), lökosit ve trombosit sayıları normal bulunuyor.\n\nBu çocukta geçici aplastik krize neden olan virüsün genom yapısı ve hedeflediği hücresel reseptör aşağıdakilerden hangisidir?",
+    "options": [
+      "Tek sarmallı DNA (zarfsız) — Globosid (P antijeni)",
+      "Çift sarmallı DNA (zarflı) — CD21 (CR2)",
+      "Tek sarmallı pozitif polariteli RNA — CD155",
+      "Çift sarmallı segmentli RNA — Siyalik asit",
+      "Tek sarmallı negatif polariteli RNA — CD46/SLAM"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Parvovirüs B19 tek sarmallı, zarfsız en küçük DNA virüsüdür; eritroid öncü hücrelerdeki P antijenine (globosid) bağlanarak kronik hemolitik anemililerde geçici aplastik kriz ve gebelerde hidrops fetalis yapar.",
+      "Yanlış: CD21 (CR2) kullanan çift sarmallı zarflı DNA virüsü EBV'dir.",
+      "Yanlış: CD155 (PVR) kullanan (+) RNA virüsü Poliovirüstür.",
+      "Yanlış: Çift sarmallı segmentli RNA virüsü Rotavirüstür.",
+      "Yanlış: SLAM/CD46 kullanan (−) RNA virüsü Kızamık virüsüdür."
+    ],
+    "trapNote": "Parvovirüs B19 istisnası: Tüm DNA virüsleri çift sarmallı iken TEK sarmallı DNA virüsü Parvovirüs B19'dur (ve zarfsızdır).",
+    "bridgeNote": "Eritrosit yüzeyinde P antijeni olmayan nadir bireyler Parvovirüs B19 enfeksiyonuna doğal olarak dirençlidir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "mcq_mikro_008",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Viroloji — DNA ve RNA Virüsleri",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "39 yaşında erkek hastanın rutin seroloji testlerinde HBsAg (+), anti-HBs (−), IgG anti-HBc (+), IgM anti-HBc (−), HBeAg (+), anti-HBe (−) ve HBV-DNA 2,4×10⁷ IU/mL olarak raporlanıyor. ALT 112 U/L bulunuyor.\n\nBu serolojik tablo aşağıdakilerden hangisiyle en uyumludur?",
+    "options": [
+      "Akut Hepatit B enfeksiyonu",
+      "Aşılamaya bağlı bağışıklık",
+      "Geçirilmiş doğal enfeksiyon (bağışık)",
+      "Pencere dönemi",
+      "HBeAg pozitif kronik aktif Hepatit B (yüksek bulaştırıcılık)"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Akut HBV enfeksiyonunda IgM anti-HBc pozitif beklenir; bu hastada negatiftir.",
+      "Yanlış: Aşılanmış kişide yalnızca anti-HBs pozitiftir; HBsAg ve anti-HBc negatiftir.",
+      "Yanlış: Geçirilmiş bağışıklıkta HBsAg (−), anti-HBs (+) ve IgG anti-HBc (+) olur.",
+      "Yanlış: Pencere döneminde HBsAg ve anti-HBs negatiftir; yalnızca IgM anti-HBc pozitiftir.",
+      "Doğru: HBsAg (+), IgG anti-HBc (+), IgM anti-HBc (−) kronikliği; HBeAg (+), yüksek HBV-DNA ve yüksek ALT ise aktif viral replikasyon ve yüksek bulaştırıcılığı gösterir."
+    ],
+    "trapNote": "Anti-HBc aşılama sonrası ASLA pozitifleşmez! Prekor (precore) mutant kronik HBV'de ise HBeAg (−) olmasına rağmen yüksek HBV-DNA ve aktif hepatit vardır.",
+    "bridgeNote": "Kronik HBV'de ALT yüksekliği ve HBV-DNA > 20.000 IU/mL (HBeAg+ olguda) antiviral tedavi (tenofovir veya entekavir) değerlendirmesi gerektirir.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_mikro_009",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Parazitoloji ve İmmünoloji",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "2026 Fark Yaratan",
+    "stem": "CD4 sayısı 70/µL olan HIV (+) 35 yaşındaki hasta, 3 haftadır süren bol sulu ishal ve kilo kaybı ile başvuruyor. Dışkının modifiye EZN (asit-fast) boyamasında yaklaşık 25–30 µm boyutlarında, elips/oval biçimli ve içinde 2 sporoblast barındıran asit-fast ookistler görülüyor.\n\nBu etken ve ilk seçenek tedavisi aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Cryptosporidium parvum — Nitazoksanid",
+      "Giardia duodenalis — Metronidazol",
+      "Cystoisospora belli — Trimetoprim-sülfametoksazol (TMP-SMX)",
+      "Entamoeba histolytica — Paromomisin",
+      "Cyclospora cayetanensis — Albendazol"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Cryptosporidium parvum ookistleri çok daha küçüktür (4–6 µm), yuvarlaktır ve tedavisinde nitazoksanid + ART kullanılır.",
+      "Yanlış: Giardia asit-fast boyanmaz; armut biçimli, 2 çekirdekli kamçılı trofozoit ve 4 çekirdekli kist görülür.",
+      "Doğru: Cystoisospora (eski adıyla Isospora) belli 20–30 µm büyük oval, 1–2 sporoblastlı asit-fast ookist oluşturur; HIV hastalarında kronik sulu ishal ve eozinofili yapabilir ve ilk seçenek tedavisi TMP-SMX'tir.",
+      "Yanlış: Entamoeba histolytica kanlı-mukuslu dizanteri ve eritrosit fagosite etmiş trofozoit ile tanınır; asit-fast boyanmaz.",
+      "Yanlış: Cyclospora cayetanensis 8–10 µm yuvarlak asit-fast ookistlidir ve ilk seçenek tedavisi albendazol değil TMP-SMX'tir."
+    ],
+    "trapNote": "Asit-fast ookist boyut merdiveni: Cryptosporidium (4–6 µm, küçük) < Cyclospora (8–10 µm, orta) < Cystoisospora (20–30 µm, büyük oval)! TMP-SMX son ikisinde ilk seçenektir.",
+    "bridgeNote": "AIDS hastalarında diğer protozoan ishallerden farklı olarak Cystoisospora belli periferik eozinofiliye yol açabilen nadir protozoandır.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "mcq_mikro_010",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Parazitoloji ve İmmünoloji",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "İmmünolojide antijen işleme ve sunumu sırasında endojen (sitozolik/viral) proteinlerin proteozomda yıkıldıktan sonra endoplazmik retikuluma (ER) taşınarak MHC Sınıf I molekülüne yüklenmesini sağlayan taşıyıcı protein aşağıdakilerden hangisidir?",
+    "options": [
+      "İnvaryant zincir (Ii / CD74)",
+      "TAP (Transporter Associated with Antigen Processing)",
+      "HLA-DM",
+      "CLIP peptidi",
+      "β2-mikroglobulin"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: İnvaryant zincir (Ii), MHC Sınıf II'nin peptid bağlama oluğunu ER'de kapatarak endojen peptid bağlanmasını engeller.",
+      "Doğru: Proteozomda yıkılan sitozolik/viral peptidler TAP-1/TAP-2 taşıyıcısı ile ER lümenine aktarılır ve burada β2-mikroglobulin içeren MHC Sınıf I molekülüne yüklenerek CD8+ sitotoksik T hücrelere sunulur.",
+      "Yanlış: HLA-DM endozom/fagolizozomda CLIP peptidini MHC Sınıf II oluğundan uzaklaştırıp ekzojen peptidin bağlanmasını sağlar.",
+      "Yanlış: CLIP invaryant zincirin parçalanmasından kalan ve MHC Sınıf II oluğunda duran kısa peptiddir.",
+      "Yanlış: β2-mikroglobulin MHC Sınıf I'in hafif zinciridir ve yapısal stabilite sağlar; ER'ye peptid taşıyan kanal değildir."
+    ],
+    "trapNote": "MHC I (endogenous, CD8+) = Proteozom + TAP + β2-mikroglobulin. MHC II (exogenous, CD4+) = Endozom + İnvaryant zincir (Ii) + CLIP + HLA-DM.",
+    "bridgeNote": "Bare lymphocyte syndrome tip I'de TAP eksikliği nedeniyle MHC Sınıf I ekspresyonu düşer; tip II'de ise CIITA/RFX transkripsiyon defekti vardır.",
+    "reference": "Abbas, Lichtman & Pillai: Cellular and Molecular Immunology (10. baskı)"
+  }
+]

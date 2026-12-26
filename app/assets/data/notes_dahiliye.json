@@ -1,0 +1,127 @@
+[
+  {
+    "id": "note_dah_001",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "title": "Kardiyak Tamponad & HFrEF 4 Temel Direk",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Tamponad acil klinik tanıma, HFrEF ise mortaliteyi düşüren 4'lü tedavi ve kaçınılacak ilaçlarla her sınavda yer alır.",
+    "keyPoints": [
+      "Tamponad: Beck triadı (hipotansiyon, JVD, derinden kalp sesleri) + pulsus paradoksus (>10 mmHg) + elektriksel alternans → acil perikardiyosentez.",
+      "HFrEF GDMT (4 direk): ARNI/ACEi, kanıtlanmış beta-bloker (bisoprolol, karvedilol, metoprolol süksinat), MRA, SGLT2i.",
+      "ACEi → ARNI geçişinde anjiyoödem riskini önlemek için en az 36 saat washout bırakılır."
+    ],
+    "confusions": [
+      {
+        "title": "HFrEF'te Mortalite Etkisi",
+        "left": "Azaltır: ARNI, BB, MRA, SGLT2i",
+        "right": "Azaltmaz / Zararlı: Furosemid, digoksin / verapamil, diltiazem, NSAİİ"
+      }
+    ],
+    "trapNote": "Tamponadda yüksek doz diüretik, beta-bloker ve pozitif basınçlı ventilasyon kollapsı hızlandırabilir.",
+    "bridgeNote": "Pulsus paradoksus ağır astım atağında da görülür; hemodinamiyi bozan tamponad ise acil girişim gerektirir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_dah_002",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları",
+    "title": "Menenjit Listeria Kapsaması & S. gallolyticus",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Ampirik menenjitte ampisilin ekleme endikasyonları ve endokarditte kanser tarama eşleşmeleri sık sorgulanır.",
+    "keyPoints": [
+      "Bakteriyel menenjit ampirik: Vankomisin + seftriakson; >50 yaş, gebelik, alkolizm veya immünsüpresyonda Listeria için ampisilin eklenir.",
+      "Tüm sefalosporinler (seftriakson/sefepim) Listeria'ya doğal dirençlidir.",
+      "Streptococcus gallolyticus (eski S. bovis) bakteriyemi/endokarditi → tam kolonoskopi şarttır."
+    ],
+    "confusions": [
+      {
+        "title": "Kolon Kanseri İlişkili Etkenler",
+        "left": "S. gallolyticus (bovis): Endokardit + kolon adenokarsinomu",
+        "right": "Clostridium septicum: Nötropenik enterokolit + çekum kanseri"
+      }
+    ],
+    "trapNote": "Pnömokok menenjiti şüphesinde IV deksametazon antibiyotikle eşzamanlı veya hemen önce verilmelidir.",
+    "bridgeNote": "Sefalosporin direnç dörtlüsü: LAME (Listeria, Atipikler, MRSA [seftarolin hariç], Enterokok).",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_dah_003",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji ve Elektrolit",
+    "title": "Winters Formülü, Toksik Alkoller & SIADH",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Asit-baz ve hiponatremi soruları tek bir formül ve düzeltme hızıyla güvenle çözülür.",
+    "keyPoints": [
+      "Winters formülü: Beklenen PaCO2 = (1,5 × HCO3−) + 8 ± 2. Anyon açığı = Na − (Cl + HCO3).",
+      "Yüksek anyon açığı + yüksek ozmolal açık: Metanol (görme hasarı) & Etilen glikol (oksalat kristali + ABH) → Fomepizol.",
+      "SIADH (övolemik, İdrar Osm >100, İdrar Na >30–40): İlk basamak sıvı kısıtlaması; 24 saatte Na+ artışı ≤6–8 mEq/L (ODS önleme)."
+    ],
+    "confusions": [
+      {
+        "title": "Metanol vs Etilen Glikol",
+        "left": "Metanol: Formik asit → körlük / optik disk ödemi",
+        "right": "Etilen glikol: Oksalik asit → oksalat kristali + ABH"
+      }
+    ],
+    "trapNote": "SIADH'ta %0,9 salin infüzyonu idrar ozmolalitesi >300 ise hiponatremiyi daha da kötüleştirebilir.",
+    "bridgeNote": "Alkolizm ve siroz ozmotik demiyelinizasyon sendromu riskini artırdığından daha yavaş Na+ düzeltmesi gerektirir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_dah_004",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs ve Romatoloji",
+    "title": "Light Kriterleri & Sistemik Skleroz Krizi",
+    "readingMinutes": 2,
+    "frequencyTag": "Sık",
+    "summaryLead": "Plevral sıvıda drenaj eşiğini ve sklerodermada renal kriz tedavisini bilmek yüksek klinik puan kazandırır.",
+    "keyPoints": [
+      "Light kriterleri (≥1 pozitif = eksuda): P/S Protein >0,5; P/S LDH >0,6; Plevra LDH > 2/3 ÜNS.",
+      "Ampiyem/komplike efüzyon drenaj eşiği: pH <7,20, glukoz <60 mg/dL, pürülan sıvı, pozitif kültür/Gram.",
+      "Diffüz skleroz: Anti-Scl-70, İAH, renal kriz → ACE inhibitörü! Sınırlı (CREST): Anti-sentromer, PAH."
+    ],
+    "confusions": [
+      {
+        "title": "Diffüz vs Sınırlı Skleroz",
+        "left": "Diffüz: Anti-Scl-70 + İAH + Renal kriz (ACEi)",
+        "right": "Sınırlı (CREST): Anti-sentromer + PAH"
+      }
+    ],
+    "trapNote": "Sistemik sklerozda yüksek doz kortikosteroid renal krizi tetikleyebilir; kaçınılmalıdır.",
+    "bridgeNote": "Romatoid artrit plöritisinde de düşük plevra glukozu görülebilir; enfeksiyon dışlanmalıdır.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_dah_005",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "GİS, Hepatoloji ve Geriatri",
+    "title": "SAAG/SBP Yönetimi & Yaşlıda Deliryum (Beers)",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık / Sabit Başlık",
+    "summaryLead": "Sirozlu hastada PMN ≥250/mm³ eşiği ve geriatride yeni ilaç kaynaklı deliryum her sınavda yoklanan sabit konulardır.",
+    "keyPoints": [
+      "SAAG = Serum Albümin − Asit Albümin (≥1,1 portal HTN; <1,1 karsinomatozis/TB/pankreatit).",
+      "SBP (PMN ≥250/mm³): Kültür beklenmeden 3. kuşak sefalosporin + HRS koruması için IV albümin.",
+      "Deliryum: Akut başlangıç, dalgalanan dikkat, geri dönüşlü. Beers yüksek risk: Antikolinerjikler (oksibutinin), benzodiazepinler, TCA, 1. kuşak antihistaminikler."
+    ],
+    "confusions": [
+      {
+        "title": "Deliryum vs Demans",
+        "left": "Deliryum: Saatler-günler, dalgalı bilinç/dikkat, geri dönüşlü",
+        "right": "Demans: Aylar-yıllar, sinsi, erken dönemde dikkat/bilinç korunur"
+      }
+    ],
+    "trapNote": "SBP'de en sık etken E. coli'dir; IV albümin (1. gün 1,5 g/kg, 3. gün 1 g/kg) mortaliteyi anlamlı azaltır.",
+    "bridgeNote": "Yaşlı hastada akut davranış/dikkat değişikliğinde ilk şüpheli daima yeni eklenen ilaçlar ve gizli enfeksiyondur.",
+    "reference": "AASLD / AGS Beers Criteria / Harrison's (21. baskı)"
+  }
+]

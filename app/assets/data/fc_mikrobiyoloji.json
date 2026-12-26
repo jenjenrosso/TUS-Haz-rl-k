@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fc_mikro_001",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Bakteriyoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "ADP-ribozilasyon mekanizmasıyla etki eden 4 klasik bakteri toksini ve hedef proteinleri nelerdir?",
+    "back": "• Difteri & Pseudomonas ekzotoksin A → EF-2 (protein sentezi↓)\n• Kolera & ETEC (LT) → Gsα (cAMP↑, sulu ishal)\n• Boğmaca (Pertussis) → Giα (cAMP↑, lenfositoz)",
+    "comparisonTip": "Shiga ve EHEC toksinleri ADP-ribozilasyon YAPMAZ; 28S rRNA'yı keserler.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_mikro_002",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Bakteriyoloji",
+    "frequencyTag": "Sık",
+    "front": "Klasik kapsül yapısı istisnaları: Hangi bakteri polipeptid kapsüllüdür, hangisi hiyaluronik asit kapsüllüdür ve hangisi kapsüllü tek mantardır?",
+    "back": "• Polipeptid (poli-D-glutamik asit): Bacillus anthracis\n• Hiyaluronik asit: Streptococcus pyogenes (GAS)\n• Kapsüllü mantar (glukuronoksilomannan): Cryptococcus neoformans",
+    "comparisonTip": "Diğer kapsüllü bakterilerin (S. pneumoniae, Hib, N. meningitidis, Klebsiella) tamamı polisakkarid kapsüllüdür.",
+    "reference": "Jawetz Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "fc_mikro_003",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Bakteriyoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Hangi 3 bakteri üreaz pozitifliğiyle taş/peptik ülser yapar ve hangileri koagülaz (+) / optokin duyarlıdır?",
+    "back": "• Güçlü üreaz (+): Proteus (struvit/magnezyum amonyum fosfat taşı), Helicobacter pylori, Ureaplasma (ayrıca Klebsiella, Cryptococcus, Nocardia)\n• Koagülaz (+): Staphylococcus aureus\n• Optokin duyarlı + safrada eriyen: Streptococcus pneumoniae",
+    "comparisonTip": "S. epidermidis novobiyosin duyarlı, S. saprophyticus novobiyosin dirençlidir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_mikro_004",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Temel Mikrobiyoloji",
+    "frequencyTag": "Sık",
+    "front": "Sterilizasyon biyolojik indikatörlerini eşleştir: Otoklav (buhar) vs Kuru sıcak hava / Etilen oksit.",
+    "back": "• Otoklav (121 °C, 15 psi, 15 dk) & H2O2 plazma → Geobacillus stearothermophilus sporları\n• Kuru sıcak hava (Pastör fırını) & Etilen oksit → Bacillus atrophaeus (B. subtilis) sporları",
+    "comparisonTip": "Otoklavdaki yüksek dirençli sporlar 'Steam' (buhar) → 'Stearo'thermophilus diye akılda kalır.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_mikro_005",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Viroloji",
+    "frequencyTag": "Çok Sık",
+    "front": "DNA virüsleri içinde en küçük ve tek sarmallı olan hangisidir; zarfsız DNA virüsü üçlüsü hangisidir?",
+    "back": "• Tek sarmallı DNA: Parvovirüs B19 (globosid/P antijeni)\n• Zarfsız DNA virüsleri (PAP): Parvovirüs, Adenovirüs, Papillomavirüs (ve Polyomavirüs — JC/BK)",
+    "comparisonTip": "Diğer tüm DNA virüsleri (Herpes, Hepa B, Pox) zarflıdır; Poxvirüs en büyük DNA virüsüdür ve sitoplazmada replike olur.",
+    "reference": "Jawetz Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "fc_mikro_006",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Viroloji",
+    "frequencyTag": "Sık",
+    "front": "Segmentli RNA virüslerini sayınız (BOAR) — antijenik şift (pandemi) hangisinde görülür?",
+    "back": "• Bunyaviridae (3 segment)\n• Orthomyxoviridae — İnfluenza (8 segment → antijenik şift!)\n• Arenaviridae (2 segment)\n• Reoviridae — Rotavirüs (11 çift sarmal segment)",
+    "comparisonTip": "Antijenik drift (nokta mutasyonu) epidemi; şift (segment yeniden düzenlenmesi) pandemi yapar.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_mikro_007",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Mikoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Termal dimorfik 4 klasik sistemik mantar ve vücut sıcaklığındaki (37 °C) / oda sıcaklığındaki (25 °C) formları nedir?",
+    "back": "• Kural: 25 °C (doğa) = Küf | 37 °C (doku) = Maya\n• Histoplasma capsulatum (makrofaj içinde küçük maya; yarasa/kuş gübresi)\n• Blastomyces dermatitidis (geniş tabanlı tomurcuklanma)\n• Coccidioides immitis (37 °C'de sferül + endospor!)\n• Paracoccidioides brasiliensis (gemi dümeni görünümü)",
+    "comparisonTip": "Tek istisna: Coccidioides 37 °C'de maya değil sferül oluşturur.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_mikro_008",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Parazitoloji",
+    "frequencyTag": "2026 Fark Yaratan",
+    "front": "HIV (+) hastada kronik sulu ishal yapan 3 asit-fast (EZN+) ookistli protozoonu boyut sırasına göre yazınız.",
+    "back": "• Cryptosporidium parvum: 4–6 µm (küçük yuvarlak) → Nitazoksanid + ART\n• Cyclospora cayetanensis: 8–10 µm (yuvarlak) → TMP-SMX\n• Cystoisospora belli: 20–30 µm (büyük oval, 2 sporoblast) → TMP-SMX",
+    "comparisonTip": "Cystoisospora belli periferik eozinofiliye yol açabilen nadir protozoandır.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_mikro_009",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Parazitoloji",
+    "frequencyTag": "Sık",
+    "front": "Beyin kalsifikasyonu, koryoretinit ve hidrosefali (Sabin triadı) ile giden konjenital parazit enfeksiyonu ve gebelikte profilaksi/tedavisi nedir?",
+    "back": "• Etken: Toxoplasma gondii (kedi dışkısında ookist, az pişmiş ette doku kisti)\n• Anne enfeksiyonu, fetal geçiş yok: Spiramisin\n• Fetal enfeksiyon kanıtlı / 2.-3. trimester: Pirimetamin + sülfadiazin + folinik asit (lökavorin)",
+    "comparisonTip": "CMV beyinde PERİVENTRİKÜLER kalsifikasyon yaparken Toxoplasma DAĞINIK parankimal kalsifikasyon yapar.",
+    "reference": "Jawetz Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "fc_mikro_010",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "İmmünoloji",
+    "frequencyTag": "Sık",
+    "front": "İmmünoglobülinlerden hangisi plasentayı geçer, hangisi komplemanı en güçlü aktive eder ve hangisi mukozada dimerik olarak bulunur?",
+    "back": "• Plasentayı geçen tek Ig: IgG (FcRn reseptörü aracılı; IgG2 en az)\n• Klasik kompleman yolunu en güçlü aktive eden: IgM (pentamer; tek molekül yeter)\n• Mukozal sekresyonlarda dimerik (J zinciri + sekretuar parça): IgA",
+    "comparisonTip": "IgE parazit/helmitlere karşı ADCC ve Tip I aşırı duyarlılıkta görev alır; mast hücresi/bazofil FcεRI reseptörüne bağlanır.",
+    "reference": "Abbas Cellular and Molecular Immunology (10. baskı)"
+  }
+]

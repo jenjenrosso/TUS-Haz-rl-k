@@ -1,0 +1,127 @@
+[
+  {
+    "id": "note_pat_001",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — Hücre Hasarı ve Nekroz",
+    "title": "Nekroz Tipleri, Kalsifikasyon & Apoptoz Yolağı",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Genel patolojide kalsifikasyon türü serum kalsiyumuna, apoptoz yolağı ise başlatıcı kaspazına göre hızla ayrılır.",
+    "keyPoints": [
+      "Yağ nekrozu (akut pankreatit): Sabunlaşma (tebeşir beyazı odaklar) + normal/düşük serum Ca2+ = distrofik kalsifikasyon.",
+      "İntrinsik apoptoz: p53 → BAX/BAK → sitokrom c → APAF-1 apoptozomu → Kaspaz-9. BCL-2 anti-apoptotiktir.",
+      "Ekstrinsik apoptoz: Fas/TNF-R → FADD → Kaspaz-8. Ortak efektör: Kaspaz-3, -6, -7."
+    ],
+    "confusions": [
+      {
+        "title": "Distrofik vs Metastatik Kalsifikasyon",
+        "left": "Distrofik: Normal serum Ca2+ + hasarlı/nekrotik doku (pankreatit, aterom)",
+        "right": "Metastatik: Yüksek serum Ca2+ + sağlam doku (akciğer, böbrek, mide)"
+      }
+    ],
+    "trapNote": "Apoptozda membran bütünlüğü korunduğu için inflamatuvar yanıt oluşmaz; nekrozda hücre patlar ve inflamasyon gelişir.",
+    "bridgeNote": "Foliküler lenfomadaki t(14;18) BCL-2 artışı yoluyla apoptozu bloke eder.",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "note_pat_002",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "title": "Lökosit Ekstravazasyonu & Karsinogenez Temelleri",
+    "readingMinutes": 2,
+    "frequencyTag": "Sık",
+    "summaryLead": "LAD-1 ile CGH ayrımı ve onkogen–tümör baskılayıcı kalıtım kuralı klasik patoloji sorularıdır.",
+    "keyPoints": [
+      "LAD-1: β2 integrin (CD18/LFA-1) mutasyonu → sıkı yapışma bozukluğu → geç göbek düşmesi + püsüz enfeksiyon + ağır nötrofili.",
+      "Onkogenler (RAS, MYC, BRAF): Fonksiyon kazancı, hücresel düzeyde dominant (tek allel yeter).",
+      "Tümör baskılayıcılar (RB1, TP53, APC): İki vuruş hipotezi (Knudson), genellikle resesif (iki allel kaybı gerekir)."
+    ],
+    "confusions": [
+      {
+        "title": "Adezyon Adımları",
+        "left": "Yuvarlanma: Selektinler ↔ Sialyl-Lewis X (LAD-2)",
+        "right": "Sıkı adezyon: β2 İntegrin (CD18) ↔ ICAM-1 (LAD-1)"
+      }
+    ],
+    "trapNote": "Maligniteyi kesin gösteren bulgu metastazdır; karsinoma in situda bazal membran sağlamdır.",
+    "bridgeNote": "Li-Fraumeni (TP53) ve herediter retinoblastomda (RB1) ilk vuruş germ hattındadır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "note_pat_003",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "GİS Patolojisi",
+    "title": "Crohn vs Ülseratif Kolit & Barrett Özofagusu",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "İBH ayrımı derinlik-süreklilik-granülom ekseninde yapılır; Barrett özofagusunun anahtarı goblet hücresidir.",
+    "keyPoints": [
+      "Crohn: Ağız-anüs atlamalı, en sık terminal ileum, transmural, kazeifiye olmayan granülom, fistül/striktür, kaldırım taşı, ASCA (+).",
+      "Ülseratif Kolit: Rektumdan kesintisiz kolonik tutulum, mukoza/submukoza, kript absesi, psödopolip, PSC birlikteliği, p-ANCA (+).",
+      "Barrett özofagusu: Goblet hücreli intestinal metaplazi → özofagus adenokarsinomu prekürsörü."
+    ],
+    "confusions": [
+      {
+        "title": "Sigara Etkisi",
+        "left": "Crohn hastalığı: Sigara kötüleştirir",
+        "right": "Ülseratif kolit: Sigara koruyucudur"
+      }
+    ],
+    "trapNote": "İntestinal metaplazide goblet hücresi şarttır; sadece kolumnar epitel yeterli değildir.",
+    "bridgeNote": "Terminal ileum rezeksiyonu B12 eksikliği ve enterik hiperoksalüriye yol açabilir.",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "note_pat_004",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Renal ve Vasküler Patoloji",
+    "title": "IgA Nefropatisi vs PSGN & Dev Hücreli Arterit",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Nefritik tablo farenjit sonrası geçen süre ve C3 düzeyiyle; vaskülit ise damar çapı ve yaşla ayrılır.",
+    "keyPoints": [
+      "IgA nefropatisi (Berger): Farenjitten 1–3 gün sonra hematüri, normal C3, mezangiyal IgA birikimi.",
+      "PSGN: Farenjitten 1–3 hafta sonra, düşük C3, subepitelyal hörgüç (hump).",
+      "Dev hücreli (temporal) arterit: ≥50 yaş, çene kladikasyosu, PMR birlikteliği, elastik lamina fragmantasyonu; körlüğü önlemek için biyopsi beklemeden steroid!"
+    ],
+    "confusions": [
+      {
+        "title": "Temporal Arterit vs Takayasu",
+        "left": "Temporal arterit: ≥50 yaş, eksternal karotis/oftalmik arter",
+        "right": "Takayasu arteriti: <40 yaş kadın, arkus aorta dalları (nabızsızlık)"
+      }
+    ],
+    "trapNote": "Temporal arteritte steroid başlandıktan sonra ilk 1–2 hafta içinde biyopsi hâlâ tanısaldır.",
+    "bridgeNote": "İmmünofloresanda lineer IgG = Goodpasture; granüler mezangiyal IgA = Berger / HSP.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "note_pat_005",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Deri ve Kas-İskelet Patolojisi",
+    "title": "Büllöz Dermatozlar & Kemik Tümörü Yerleşimi",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Deri sorularında bül derinliği ve DİF deseni; kemik tümörlerinde ise epifiz-metafiz-diyafiz yerleşimi tanı koydurur.",
+    "keyPoints": [
+      "Pemfigus vulgaris: Desmoglein-3/1 (dezmozom), gevşek bül, oral (+), Nikolsky (+), suprabazal 'mezar taşı', balık ağı IgG.",
+      "Büllöz pemfigoid: BP180/230 (hemidezmozom), gergin bül, oral nadir, Nikolsky (−), subepidermal lineer IgG.",
+      "Osteosarkom (metafiz): Codman üçgeni, sunburst, RB1/TP53/Paget. Ewing (diyafiz): 'Soğan zarı', t(11;22)."
+    ],
+    "confusions": [
+      {
+        "title": "Kemik Tümörü Haritası",
+        "left": "Epifiz: Dev hücreli tümör ('sabun köpüğü')",
+        "right": "Metafiz: Osteosarkom | Diyafiz: Ewing sarkomu"
+      }
+    ],
+    "trapNote": "Dermatitis herpetiformis dermal papillada granüler IgA biriktirir ve Çölyak ile güçlü ilişkilidir.",
+    "bridgeNote": "Herediter retinoblastom öykülü adolesanda diz çevresi gece ağrısı osteosarkom alarmıdır.",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  }
+]

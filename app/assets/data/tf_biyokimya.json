@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tf_biyo_001",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Enzimler ve Kinetik",
+    "statement": "Kompetitif enzim inhibisyonunda görünen Km artar, Vmax ise değişmeden sabit kalır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Kompetitif inhibitör aktif bölge için substratla yarışır; daha fazla substrat eklendiğinde aynı Vmax'a ulaşılabildiği için Vmax sabit kalır, Km artar.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_002",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Karbonhidrat Metabolizması",
+    "statement": "Glukagon düzeyi yükseldiğinde karaciğerde fruktoz-2,6-bisfosfat miktarı artarak glikoliz hızlanır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Glukagon PKA aracılı fosforilasyonla FBPaz-2'yi aktifler, fruktoz-2,6-bisfosfat azalır; glikoliz baskılanıp glukoneogenez hızlanır.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_003",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Aminoasit ve Protein Metabolizması",
+    "statement": "Klasik fenilketonüri olgularında tirozin esansiyel aminoasit hâline gelir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Fenilalanin hidroksilaz eksikliğinde fenilalanin tirozine dönüşemediği için tirozin diyetle alınması zorunlu (koşullu esansiyel) hâle gelir.",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_004",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hormon Biyokimyası ve Sinyal İletimi",
+    "statement": "Atriyal natriüretik peptid (ANP) etkisini cAMP düzeyini artırarak gösterir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: ANP ve BNP membran guanilat siklaz reseptörünü aktive ederek cGMP üzerinden vazodilatasyon ve natriürez sağlar.",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_005",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nükleik Asitler, Pürin-Pirimidin ve Klinik Biyokimya",
+    "statement": "Yalnızca B12 vitamini eksikliğinde metilmalonik asit yükselir; folat eksikliğinde metilmalonik asit normaldir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Metilmalonil-KoA mutaz yalnızca B12 (adenozilkobalamin) kullanır; folat eksikliğinde homosistein yükselirken metilmalonik asit normal kalır.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_006",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Aminoasit ve Protein Metabolizması",
+    "statement": "Homosistinüride lens subluksasyonu tipik olarak Marfan sendromunda olduğu gibi yukarı-dışarı (superotemporal) yöndedir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Marfan sendromunda yukarı-dışarı iken klasik homosistinüride lens subluksasyonu aşağı-içeri (inferomedial) yöndedir.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_007",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nükleik Asitler, Pürin-Pirimidin ve Klinik Biyokimya",
+    "statement": "Eritrositlerde pentoz fosfat yolunun oksidatif fazında NADPH üretimi sağlanır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Glukoz-6-fosfat dehidrogenaz ve 6-fosfoglukonat dehidrogenaz basamaklarında NADPH üretilir ve glutatyon redüktaz için kullanılır.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_008",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Karbonhidrat Metabolizması",
+    "statement": "İnsan iskelet kasında glukoz-6-fosfataz bol miktarda bulunduğu için kas glikojeni kan şekerini doğrudan yükseltir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Glukoz-6-fosfataz yalnızca karaciğer, böbrek ve bağırsakta bulunur; kas glikojeni sadece kas içi enerji (ve Cori döngüsü için laktat) sağlar.",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_009",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nükleik Asitler, Pürin-Pirimidin ve Klinik Biyokimya",
+    "statement": "K2-EDTA tüp kontaminasyonu serumda yalancı hiperkalemi ile birlikte yalancı hipokalsemi ve düşük alkalen fosfataz aktivitesi oluşturur.",
+    "isTrue": true,
+    "explanation": "DOĞRU: EDTA potasyum salarken Ca2+, Mg2+ ve Zn2+ iyonlarını şelatlar; bu nedenle ALP aktivitesi yapay olarak baskılanır.",
+    "reference": "Tietz Clinical Chemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_010",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Enzimler ve Kinetik",
+    "statement": "Enzimler reaksiyonun serbest enerji değişimini (ΔG°) düşürerek denge sabitini (Keq) ürün yönüne kaydırır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Enzimler yalnızca aktivasyon enerjisini (ΔG‡) düşürerek hızı artırır; ΔG° ve Keq değerlerini değiştirmez.",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  }
+]

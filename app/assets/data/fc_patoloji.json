@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fc_pat_001",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Genel Patoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "İrreversibl hücre hasarının ultrastrüktürel/ışık mikroskobik kesin kanıtları ve 3 nükleer yıkım paterni nelerdir?",
+    "back": "• Geri dönüşsüzlük eşiği: Ağır membran hasarı (plazma + mitokondri), lizozomal rüptür, hücre içine aşırı Ca2+ akışı ve mitokondride amorf yoğunlaşmalar\n• Nükleer bulgular: Piknozis (küçülme/koyulaşma) → Karyoreksis (parçalanma) → Karyolizis (erime/solma)",
+    "comparisonTip": "Hücresel şişme (hidropik dejenerasyon) ve yağlı değişiklik REVERSİBL hücre hasarının bulgularıdır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "fc_pat_002",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Genel Patoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Distrofik kalsifikasyon ile metastatik kalsifikasyon arasındaki 2 temel fark ve 1'er klasik örnek nedir?",
+    "back": "• Distrofik: Serum Ca2+ normal, hasarlı/nekrotik dokuda birikir (ör. pankreatit yağ nekrozu, aterom, psammoma cisimcikleri)\n• Metastatik: Serum Ca2+ yüksek, normal dokuda birikir (ör. akciğer, mide mukozası, böbrek tübülleri)",
+    "comparisonTip": "Metastatik kalsifikasyon asit salgılayan (bazik mikroçevreli) organlarda daha kolay çöker.",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "fc_pat_003",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Genel Patoloji",
+    "frequencyTag": "Sık",
+    "front": "Psammoma cisimcikleri (konsantrik lameller kalsifikasyon) hangi 4 klasik tümörde görülür (PSAP)?",
+    "back": "• Papiller tiroid karsinomu\n• Seröz papiller over karsinomu (ve endometriyal seröz)\n• Adenokarsinom / Malign mezotelyoma (nadiren)\n• Menenjiyom",
+    "comparisonTip": "Tiroidde Orphan Annie gözü çekirdek + nükleer yarık + psammoma cisimciği = Papiller karsinom.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "fc_pat_004",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Genel Patoloji",
+    "frequencyTag": "Sık",
+    "front": "Apoptozda başlatıcı ve efektör kaspaz eşleşmeleri nelerdir?",
+    "back": "• İntrinsik (mitokondriyal) başlatıcı: Kaspaz-9 (sitokrom c + APAF-1 apoptozomu)\n• Ekstrinsik (Fas/TNF-R) başlatıcı: Kaspaz-8 (ve -10)\n• Ortak yıkıcı (efektör): Kaspaz-3, -6, -7",
+    "comparisonTip": "Apoptozda plazma membranı sağlam kalır ve İNFLAMASYON GELİŞMEZ (nekrozdan en temel fark).",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "fc_pat_005",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "GİS Patolojisi",
+    "frequencyTag": "Çok Sık",
+    "front": "Crohn hastalığı ile Ülseratif Kolit'i ayıran 4 anahtar patolojik fark nedir?",
+    "back": "• Yayılım: Crohn atlamalı (skip), ağız-anüs | ÜK kesintisiz, rektumdan başlar (sadece kolon)\n• Derinlik: Crohn transmural + sürünme yağı | ÜK mukoza + submukoza\n• Histoloji: Crohn kazeifiye olmayan granülom | ÜK kript absesi, psödopolip\n• Antikor: Crohn ASCA (+) | ÜK p-ANCA (+)",
+    "comparisonTip": "Sigara içimi Crohn'u alevlendirirken Ülseratif Kolit'te koruyucu etki gösterir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "fc_pat_006",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Hepatobiliyer",
+    "frequencyTag": "Sık",
+    "front": "Primer Biliyer Kolanjit (PBC) ile Primer Sklerozan Kolanjit (PSC) farkları: antikor, biyopsi/görüntüleme ve klinik birliktelik.",
+    "back": "• PBC: Orta yaş kadın, AMA (+), küçük intrahepatik safra kanallarında granülomatöz yıkım (florid duct lesion)\n• PSC: Orta yaş erkek, p-ANCA (+), Ülseratif Kolit birlikteliği, intra+ekstrahepatik kanallarda 'soğan zarı' fibrozis ve MRCP'de tesbih tanesi (kolanjiyokarsinom riski!)",
+    "comparisonTip": "PBC = Anti-Mitokondriyal (AMA) + Otoimmün (Sjögren/Skleroderma); PSC = ÜK + Kolanjiyokarsinom riski.",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "fc_pat_007",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Renal Patoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Nefritik sendromda düşük serum C3 ile giden 3 klasik glomerülonefrit ve normal C3 ile giden 2 klasik tablo nedir?",
+    "back": "• Düşük C3: Poststreptokoksik GN (PSGN), Lupus nefriti (DPGN), Membranoproliferatif GN (MPGN)\n• Normal C3: IgA nefropatisi (Berger), Anti-GBM (Goodpasture) / ANCA (+) RPGN",
+    "comparisonTip": "Endokardit ve şant nefritinde de hipokomplemanemi (düşük C3) görülür.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "fc_pat_008",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Solunum Patolojisi",
+    "frequencyTag": "Sık",
+    "front": "Akciğer karsinomlarında en sık yerleşim ve tipik paraneoplastik sendrom eşleştirmesi nasıldır?",
+    "back": "• Adenokarsinom (periferik, sigara içmeyen kadın): Hipertrofik osteoartropati, TTF-1 (+), EGFR/ALK mutasyonu\n• Skuamöz hücreli (santral, kavitasyon): Hiperkalsemi (PTHrP), p40/p63 (+)\n• Küçük hücreli (santral, sinaptofizin/kromogranin+): SIADH, Cushing (ACTH), Lambert-Eaton",
+    "comparisonTip": "Karsinoid tümörde belirgin sigara ilişkisi yoktur; %5'ten azında karsinoid sendrom görülür.",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "fc_pat_009",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Deri Patolojisi",
+    "frequencyTag": "Çok Sık",
+    "front": "Pemfigus vulgaris ve Büllöz pemfigoid ayrımı: antikor hedefi, bül yapısı, Nikolsky ve DİF.",
+    "back": "• Pemfigus vulgaris: Desmoglein-3/1 (dezmozom) | Gevşek bül, oral (+), Nikolsky (+) | Suprabazal akantoliz + balık ağı IgG\n• Büllöz pemfigoid: BP180/230 (hemidezmozom) | Gergin bül, oral nadir, Nikolsky (−) | Subepidermal + lineer IgG",
+    "comparisonTip": "Dermatitis herpetiformis ise dermal papillalarda granüler IgA birikimi yapar (Çölyak).",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "fc_pat_010",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Kas-İskelet",
+    "frequencyTag": "Sık",
+    "front": "Kemik tümörlerinde yerleşim kuralı (Epifiz / Metafiz / Diyafiz) ve Osteosarkom vs Ewing grafi/genetik farkı.",
+    "back": "• Epifiz: Dev hücreli tümör ('sabun köpüğü'), kondroblastom\n• Metafiz: Osteosarkom (Codman üçgeni, sunburst, RB1/TP53/Paget)\n• Diyafiz: Ewing sarkomu ('soğan zarı', t(11;22) EWSR1-FLI1, CD99+)",
+    "comparisonTip": "Ewing sarkomunda küçük yuvarlak mavi hücreler PAS (+) glikojen içerir.",
+    "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  }
+]
