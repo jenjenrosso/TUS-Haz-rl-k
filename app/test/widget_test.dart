@@ -53,15 +53,15 @@ void main() {
   });
 
   test(
-      'StudyStore loads 70 MCQs, 70 FSRS cards, 70 True/False items, and 46 study notes with valid schema',
+      'StudyStore loads 90 MCQs, 90 FSRS cards, 80 True/False items, and 51 study notes with valid schema',
       () async {
     final store = createTestStore();
     await store.initialize();
 
-    expect(store.mcqs.length, 70);
-    expect(store.flashcards.length, 70);
-    expect(store.trueFalses.length, 70);
-    expect(store.studyNotes.length, 46);
+    expect(store.mcqs.length, 90);
+    expect(store.flashcards.length, 90);
+    expect(store.trueFalses.length, 80);
+    expect(store.studyNotes.length, 51);
 
     for (final q in store.mcqs) {
       expect(q.options.length, 5, reason: '${q.id} must have 5 options');
@@ -207,7 +207,7 @@ void main() {
     await tester.tap(find.text('Sorular'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.text('Soru 1 / 70'), findsOneWidget);
+    expect(find.text('Soru 1 / 90'), findsOneWidget);
 
     // Navigate to Kartlar tab
     await tester.tap(find.text('Kartlar'));

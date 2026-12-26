@@ -123,5 +123,130 @@
     "trapNote": "SBP'de en sık etken E. coli'dir; IV albümin (1. gün 1,5 g/kg, 3. gün 1 g/kg) mortaliteyi anlamlı azaltır.",
     "bridgeNote": "Yaşlı hastada akut davranış/dikkat değişikliğinde ilk şüpheli daima yeni eklenen ilaçlar ve gizli enfeksiyondur.",
     "reference": "AASLD / AGS Beers Criteria / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_006",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji",
+    "title": "DKA Potasyum Eşiği & Primer vs Sekonder Addison",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "DKA'da K+ < 3,3 mEq/L kuralı ve Addison'da aldosteron eksikliğinin yansıması sınavda sık tuzak kurulan alanlardır.",
+    "keyPoints": [
+      "DKA'da K+ < 3,3 mEq/L → İnsülini ERTELE, önce IV K+ replasmanı yap. K+ 3,3–5,2 → İnsülin + sıvıya K+ ekle.",
+      "Primer adrenal yetmezlik (Addison): Kortizol↓ + Aldosteron↓ + ACTH↑ → hiperpigmentasyon, hiperkalemi, hiponatremi, tuz aşerme.",
+      "Sekonder (hipofizer): ACTH↓, RAAS sağlam olduğundan hiperkalemi ve hiperpigmentasyon YOK."
+    ],
+    "confusions": [
+      {
+        "title": "Primer vs Sekonder Adrenal Yetmezlik",
+        "left": "Primer: ACTH↑, Hiperpigmentasyon (+), Hiperkalemi (+)",
+        "right": "Sekonder: ACTH↓, Hiperpigmentasyon (−), K+ normal"
+      }
+    ],
+    "trapNote": "Akut adrenal krizde cosyntropin uyarı testi sonucu beklenmeden IV hidrokortizon ve %0,9 salin başlanır.",
+    "bridgeNote": "DKA'da glukoz ~200 mg/dL'ye indiğinde anyon açığı kapanana dek dekstroz eklenip insülin infüzyonu sürdürülür.",
+    "reference": "ADA 2024 / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_007",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hematoloji",
+    "title": "TTP (ADAMTS13) & Hepsidin–Anemi Ayrımı",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Trombositopeni + şistosit gördüğünde ilk bakacağın yer PT/aPTT'dir; mikrositer anemide ise ferritin ve hepsidin belirleyicidir.",
+    "keyPoints": [
+      "TTP: ADAMTS13 < %10, MAHA (şistosit, LDH↑↑, haptoglobin↓) + trombositopeni + normal PT/aPTT + nörolojik bulgu → acil plazmaferez!",
+      "Demir eksikliği anemisi: Fe↓, TDBK↑, Ferritin↓, Hepsidin↓.",
+      "Kronik hastalık anemisi: IL-6 → Hepsidin↑ → ferroportin yıkımı → Fe↓, TDBK↓, Ferritin↑/Normal."
+    ],
+    "confusions": [
+      {
+        "title": "TTP vs DİK",
+        "left": "TTP: PT / aPTT / fibrinojen NORMAL → Plazmaferez",
+        "right": "DİK: PT / aPTT UZUN, fibrinojen↓, D-dimer↑↑"
+      }
+    ],
+    "trapNote": "TTP'de hayati kanama olmadıkça trombosit transfüzyonundan kaçınılır; mikrovasküler trombozu artırabilir.",
+    "bridgeNote": "Eşlik eden demir eksikliğini inflamasyondan ayırmada çözünür transferrin reseptörü (sTfR) yüksekliği yararlıdır.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_dah_008",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Tıbbi Onkoloji",
+    "title": "Febril Nötropeni & Tümör Lizis Sendromu",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "İki büyük onkolojik acilde saatler hayat kurtarır: antipsödomonal β-laktam ve rasburikazın G6PD uyarısı.",
+    "keyPoints": [
+      "Febril nötropeni (≥38,3 °C veya 1 saat ≥38,0 °C + ANC <500/µL): İlk 1 saatte antipsödomonal β-laktam (sefepim, piperasilin-tazobaktam, meropenem).",
+      "Vankomisin yalnızca şok, kateter/deri enfeksiyonu, pnömoni veya MRSA riskinde eklenir.",
+      "TLS (Ürik asit↑, K+↑, Fosfor↑, Ca2+↓): Rasburikaz ürik asidi allantoine yıkar; G6PD eksikliğinde KONTRENDİKEDİR!"
+    ],
+    "confusions": [
+      {
+        "title": "Allopurinol vs Rasburikaz",
+        "left": "Allopurinol: Yeni ürik asit oluşumunu engeller (profilaksi)",
+        "right": "Rasburikaz: Mevcut yüksek ürik asidi hızla parçalar (G6PD eksikliğinde yasak)"
+      }
+    ],
+    "trapNote": "TLS'de rutin idrar alkalinizasyonu kalsiyum-fosfat nefropatisini kötüleştirebileceğinden önerilmez.",
+    "bridgeNote": "Seftriakson Pseudomonas'ı kapsamadığı için yüksek riskli febril nötropenide kullanılmaz.",
+    "reference": "IDSA Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_009",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hepatoloji — Siroz ve Otoimmün",
+    "title": "MELD-Na vs Child-Pugh & Hepatik Ensefalopati",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık / 2026 Trend",
+    "summaryLead": "Siroz skorlarının objektif/subjektif ayrımı ile hepatik ensefalopati tedavisinde laktuloz-rifaksimin temel standarttır.",
+    "keyPoints": [
+      "Child-Pugh (5 madde): Bilirubin, Albümin, INR, Asit, Ensefalopati.",
+      "MELD-Na (nakil önceliği, objektif): Bilirubin, INR, Kreatinin ve Sodyum (asit/ensefalopati yok!).",
+      "Hepatik ensefalopati: Laktuloz (NH3 → NH4+, hedef 2–3 yumuşak dışkı/gün) + nüks önlemede rifaksimin."
+    ],
+    "confusions": [
+      {
+        "title": "Ensefalopati Tetikleyicileri",
+        "left": "Yap: Altta yatan neden (SBP, GİS kanaması, kabızlık, K+↓) düzelt",
+        "right": "Yapma: Aşırı protein kısıtlaması (sarkopeniyi artırır) veya sedatifler"
+      }
+    ],
+    "trapNote": "Hipokalemi ve metabolik alkaloz NH3 üretimini ve beyne geçişini belirgin artırır.",
+    "bridgeNote": "MELD 3.0 güncellemesi albümin ve cinsiyet değişkenlerini de dahil ederek kadın hastalardaki dezavantajı azaltır.",
+    "reference": "AASLD Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_010",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Alerji ve İmmünoloji",
+    "title": "Anafilaksi & Herediter Anjiyoödem (Bradikinin)",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Ürtikerli anafilakside IM epinefrin, ürtikersiz ailevi anjiyoödemde ise bradikinin blokajı hayat kurtarır.",
+    "keyPoints": [
+      "Anafilaksi: İlk seçenek uyluk dış yan yüzüne (m. vastus lateralis) IM epinefrin (0,3–0,5 mg, 1:1000); doğrulama için ilk 1–3 saatte serum triptaz.",
+      "Herediter anjiyoödem (C1-INH eksikliği): Ürtikersiz, kaşıntısız şişlik + karın ağrısı + düşük C4.",
+      "Bradikinin aracılı atakta epinefrin, antihistaminik ve steroid etkisizdir → C1-INH konsantresi veya ikatibant!"
+    ],
+    "confusions": [
+      {
+        "title": "Histamin vs Bradikinin Anjiyoödemi",
+        "left": "Histamin (Anafilaksi): Ürtiker/kaşıntı (+), C4 normal → IM Epinefrin",
+        "right": "Bradikinin (C1-INH↓): Ürtiker (−), C4↓ → C1-INH / İkatibant"
+      }
+    ],
+    "trapNote": "ACE inhibitörleri (kininaz II blokajı) ve östrojen içeren OKS'ler herediter anjiyoödemde kesinlikle kontrendikedir.",
+    "bridgeNote": "Beta-bloker kullanan dirençli anafilaksi olgularında IV glukagon kurtarıcı olarak eklenir.",
+    "reference": "WAO Guidelines / Harrison's (21. baskı)"
   }
 ]
