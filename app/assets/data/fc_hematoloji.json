@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fc_hem_001",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Demir Eksikliği Anemisi (DEA) vs Kronik Hastalık Anemisi (KHA) vs Beta-Talasemi Minör laboratuvar ayrımı nasıldır?",
+    "back": "• DEA: Demir ↓, Ferritin ↓, TDBK ↑, Mentzer >13, RDW ↑\n• KHA: Demir ↓, Ferritin ↑/N, TDBK ↓ (Hepsidin ↑), sTfR normal\n• Beta-Talasemi Minör: Demir N, Ferritin N, RBC ↑, Mentzer <13, RDW normal, HbA2 >%3,5",
+    "comparisonTip": "DEA + KHA birlikteyse (en sık tuzak!) ferritin normal çıkabilir; bu durumda çözünür transferrin reseptörü (sTfR) YÜKSEKTİR.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_hem_002",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Akut Promiyelositik Lösemi (APL) tanısal translokasyonu, immünofenotip tuzağı ve ilk basamak tedavisi nedir?",
+    "back": "• Translokasyon: t(15;17) — PML-RARA\n• Yayma: Hipergranüler blastlar + Auer çubuğu demetleri (Faggot hücresi) + ağır DİK\n• Fenotip Tuzağı: MPO+, CD13+, CD33+ ama HLA-DR (−) ve CD34 (−)\n• Tedavi: Şüphe anında acil ATRA + Arsenik trioksit; diferansiyasyon sendromunda IV Deksametazon",
+    "comparisonTip": "M3 (APL) dışındaki çoğu AML alt tipinde HLA-DR (+) ve CD34 (+) bulunur.",
+    "reference": "ELN AML/APL Guidelines; Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "fc_hem_003",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "2026 Fark Kasası — Yeni İlaçlar",
+    "frequencyTag": "Yüksek (2024–2026)",
+    "front": "Hematolojide 2026 TUS'un yüksek getirili yeni nesil hedefe yönelik ilaçları ve hedefleri nelerdir?",
+    "back": "• Asciminib: BCR-ABL1 miristoil cebi (allosterik STAMP inhibitörü, KML T315I etkili)\n• Kaplasizumab: Anti-vWF A1 domain nanobody (TTP)\n• Sutimlimab: Anti-C1s (Soğuk aglütinin hastalığı)\n• Emisizumab: Bispesifik FIXa–FX antikoru (Hemofili A)\n• Daratumumab: Anti-CD38 (Multipl Miyelom)\n• Luspatersept: TGF-β ligand tuzağı (Ring sideroblastlı MDS & Beta-talasemi)",
+    "comparisonTip": "Ekulizumab ve Ravulizumab C5 inhibitörüdür (PNH & atipik HÜS); meningokok aşısı zorunludur!",
+    "reference": "Harrison's Internal Medicine (21. baskı); FDA/EMA Hematology Approvals"
+  },
+  {
+    "id": "fc_hem_004",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "2026 Fark Kasası — Skorlamalar",
+    "frequencyTag": "Çok Sık (2020–2026)",
+    "front": "Multipl Miyelomda SLiM-CRAB tanı kriterleri ve ISS / R-ISS prognoz belirteçleri nelerdir?",
+    "back": "• CRAB: Kalsiyum >11, Renal (Kr >2), Anemi (Hb <10), Bone (≥1 litik lezyon)\n• SLiM (organ hasarı olmadan tedavi): Sixty (≥%60 plazma hücresi), Light chain oranı ≥100, MRI (>1 fokal lezyon)\n• ISS: β2-mikroglobulin (↑ kötü) + Albümin (↓ kötü)\n• R-ISS ekleri: LDH ↑ ve yüksek riskli sitogenetik [del(17p), t(4;14), t(14;16)]",
+    "comparisonTip": "Miyelomda osteoblast aktivasyonu baskılandığı için ALP normal ve kemik sintigrafisi negatiftir; görüntülemede düşük doz tüm vücut BT veya PET-BT kullanılır.",
+    "reference": "IMWG Criteria; Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_hem_005",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "TTP, HÜS ve DİK'i laboratuvarda tek bakışta nasıl ayırırsın?",
+    "back": "• TTP: Şistosit +, Trombosit ↓, PT/aPTT/Fibrinojen NORMAL, nörolojik bulgu baskın, ADAMTS13 <%10 → Plazmaferez + Steroid + Kaplasizumab\n• HÜS: Şistosit +, Trombosit ↓, PT/aPTT NORMAL, akut böbrek hasarı baskın (STEC: kanlı ishal; aHÜS: kompleman → Ekulizumab)\n• DİK: Şistosit +, Trombosit ↓, PT ↑, aPTT ↑, Fibrinojen ↓, D-dimer ↑↑",
+    "comparisonTip": "TTP'de trombosit transfüzyonu KONTRENDİKE; STEC-HÜS'te antibiyotik verilmez (Shiga toksin salınımını artırır).",
+    "reference": "Williams Hematology (10. baskı)"
+  },
+  {
+    "id": "fc_hem_006",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Çok Sık (2019–2026)",
+    "front": "B-hücreli lenfoproliferatif hastalıklarda CD5, CD10 ve CD23 ile hızlı akım sitometri ayrımı nasıldır?",
+    "back": "• KLL / SLL: CD5 (+), CD23 (+), Siklin D1 (−)\n• Mantle Hücreli Lenfoma: CD5 (+), CD23 (−), Siklin D1 (+), SOX11 (+), t(11;14)\n• Foliküler Lenfoma: CD5 (−), CD10 (+), BCL-2 (+), t(14;18)\n• Burkitt Lenfoma: CD5 (−), CD10 (+), BCL-2 (−), Ki-67 ~%100, t(8;14)\n• Hairy Cell Lösemi: CD11c (+), CD25 (+), CD103 (+), Annexin A1 (+), BRAF V600E (+)",
+    "comparisonTip": "CD5 (+) B-hücreli tümör görünce iki seçenek vardır: CD23 (+) ise KLL, CD23 (−) ise Mantle!",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "fc_hem_007",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Paroksismal Noktürnal Hemoglobinüri (PNH) patogenezi, triadı ve tanı/tedavisi nedir?",
+    "back": "• Patogenez: X-bağlı PIGA geninde EDİNSEL somatik mutasyon → GPI çapası yok → CD55 (DAF) & CD59 (MIRL) eksikliği → kompleman aracılı intravasküler hemoliz\n• Triad: Coombs (−) hemoliz + pansitopeni + atipik tromboz (Budd-Chiari)\n• Tanı: Akım sitometri (FLAER + CD55/CD59)\n• Tedavi: Ekulizumab / Ravulizumab (anti-C5) veya Pegsetakoplan (C3) / İptakopan (Faktör B)",
+    "comparisonTip": "Kalıtsal değildir! Ekulizumab öncesi meningokok aşısı zorunludur.",
+    "reference": "Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "fc_hem_008",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Çok Sık (2019–2026)",
+    "front": "Heparine Bağlı Trombositopeni (HİT Tip 2) 4T skoru ve 3 kritik yasak nedir?",
+    "back": "• Mekanizma: Anti-PF4/heparin IgG antikorları → trombosit aktivasyonu → 5–10. günde trombosit >%50 düşüş + paradoksal tromboz\n• Doğrulama: Serotonin Salınım Testi (SRA — altın standart)\n• Tedavi: Tüm heparinleri kes + Argatroban / Bivalirudin / Fondaparinuks başla\n• 3 YASAK: 1) DMAH'a geçme, 2) Akut dönemde Varfarin başlama (cilt nekrozu!), 3) Profilaktik trombosit verme",
+    "comparisonTip": "HİT Tip 1 immün değildir, ilk 1–2 günde hafif düşer ve heparini kesmeden kendiliğinden düzelir.",
+    "reference": "ASH HIT Guidelines; Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_hem_009",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2018–2026)",
+    "front": "Miyeloproliferatif Neoplazilerde (KML, PV, ET, PMF) ana sürücü mutasyonlar nelerdir?",
+    "back": "• KML: t(9;22) BCR-ABL1 (%100)\n• Polisitemia Vera (PV): JAK2 V617F (%95) veya JAK2 ekzon 12 (%3–4) + EPO ↓\n• Esansiyel Trombositemi (ET): JAK2 (%55), CALR (%25), MPL (%5)\n• Primer Miyelofibrozis (PMF): JAK2 (%60), CALR (%25), MPL (%5) + dry tap & dakriyosit",
+    "comparisonTip": "ET ve PMF'de CALR mutasyonu JAK2'ye göre daha iyi prognoz ve daha düşük tromboz riskiyle ilişkilidir; 'triple-negatif' PMF en kötü prognozludur.",
+    "reference": "WHO 5th Edition (2022); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "fc_hem_010",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2020–2026)",
+    "front": "Karışım Testi (Mixing Study) nasıl yorumlanır: Faktör Eksikliği mi, İnhibitör mü?",
+    "back": "• Hasta plazması + normal plazma (1:1) karıştırılır:\n  - aPTT DÜZELİRSE → Faktör eksikliği (Hemofili A/B, vWH, FXI eksikliği)\n  - aPTT DÜZELMEZSE → İnhibitör varlığı (Lupus antikoagülanı → tromboz yapar; Kazanılmış FVIII inhibitörü → ağır kanama yapar!)",
+    "comparisonTip": "Faktör VIII inhibitörü zamana ve sıcaklığa bağımlıdır: hemen ölçüldüğünde kısmen düzelip 1–2 saat 37 °C inkübasyon sonrası tekrar uzar!",
+    "reference": "Williams Hematology (10. baskı)"
+  }
+]

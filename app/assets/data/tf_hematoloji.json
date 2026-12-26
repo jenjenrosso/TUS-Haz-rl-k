@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tf_hem_001",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "Soğuk aglütinin hastalığında (IgM aracılı) ekstravasküler hemoliz ağırlıklı olarak karaciğerde gerçekleştiği için splenektomi ve kortikosteroidler genellikle etkisizdir.",
+    "isTrue": true,
+    "explanation": "Doğru: C3b ile kaplı eritrositler karaciğerdeki Kupffer hücrelerince yıkılır; bu nedenle sıcak OİHA'nın aksine steroid ve splenektomi etkisizdir (Rituksimab veya Sutimlimab tercih edilir).",
+    "reference": "Harrison's Internal Medicine (21. baskı)",
+    "subtopic": "Hemolitik Anemiler — İntravasküler & İmmün"
+  },
+  {
+    "id": "tf_hem_002",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "Trombotik Trombositopenik Purpura (TTP) tanılı hastada trombosit sayısı 10.000/µL'nin altındaysa kanamayı önlemek için rutin profilaktik trombosit süspansiyonu verilmelidir.",
+    "isTrue": false,
+    "explanation": "Yanlış: TTP'de trombosit transfüzyonu yeni mikrotrombüs oluşumunu tetikleyerek nörolojik/kardiyak kötüleşmeye yol açar; hayatı tehdit eden aktif kanama olmadıkça kontrendikedir.",
+    "reference": "ISTH TTP Guidelines",
+    "subtopic": "Trombosit & Koagülasyon Bozuklukları"
+  },
+  {
+    "id": "tf_hem_003",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "İzole del(5q) miyelodisplastik sendromda makrositer anemiye sıklıkla normal veya artmış trombosit sayısı eşlik eder ve Lenalidomid en etkili hedefe yönelik tedavidir.",
+    "isTrue": true,
+    "explanation": "Doğru: del(5q) sendromu hipolobüle megakaryositler, trombositoz ve Lenalidomide yüksek oranda transfüzyon bağımsızlığı yanıtıyla karakterizedir.",
+    "reference": "WHO 5th Edition (2022)",
+    "subtopic": "Kemik İliği Yetmezliği & MDS"
+  },
+  {
+    "id": "tf_hem_004",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "Multipl miyelomda kemik tutulumunu göstermede en duyarlı görüntüleme yöntemi Tc-99m kemik sintigrafisidir ve serum alkalen fosfataz düzeyi belirgin yüksektir.",
+    "isTrue": false,
+    "explanation": "Yanlış: Miyelomda osteoblastik aktivite baskılandığı için ALP normaldir ve kemik sintigrafisi yalancı negatif (soğuk) çıkar; düşük doz tüm vücut BT, MRG veya PET-BT kullanılır.",
+    "reference": "IMWG Guidelines",
+    "subtopic": "Plazma Hücre Diskrazileri"
+  },
+  {
+    "id": "tf_hem_005",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "KML'de görülen T315I mutasyonu 1. ve 2. kuşak tirozin kinaz inhibitörlerine direnç oluştururken, Ponatinib ve allosterik inhibitör Asciminib bu mutasyona etkilidir.",
+    "isTrue": true,
+    "explanation": "Doğru: T315I kapı bekçisi mutasyonu imatinib, dasatinib, nilotinib ve bosutinibe dirençlidir; 3. kuşak Ponatinib ve STAMP inhibitörü Asciminib etkilidir.",
+    "reference": "ELN CML Guidelines",
+    "subtopic": "Miyeloproliferatif Neoplaziler"
+  },
+  {
+    "id": "tf_hem_006",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "Heparine bağlı trombositopeni (HİT Tip 2) geliştiğinde unfraksiyone heparin kesilip hemen düşük molekül ağırlıklı heparine (enoksaparin) geçilmelidir.",
+    "isTrue": false,
+    "explanation": "Yanlış: Enoksaparin anti-PF4/heparin antikorlarıyla çapraz reaksiyon verir ve HİT'te kontrendikedir; Argatroban, Bivalirudin veya Fondaparinuks gibi non-heparin antikoagülan başlanmalıdır.",
+    "reference": "ASH HIT Guidelines",
+    "subtopic": "Trombosit & Koagülasyon Bozuklukları"
+  },
+  {
+    "id": "tf_hem_007",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "Tip 2B von Willebrand hastalığında Desmopressin (DDAVP) verilmesi trombosit agregasyonunu artırarak trombositopeniye yol açtığı için kontrendikedir.",
+    "isTrue": true,
+    "explanation": "Doğru: Tip 2B vWH'de mutant vWF trombosit GpIb'ye aşırı bağlanır; DDAVP bu anormal multimerleri salarak trombositopeniyi derinleştirir.",
+    "reference": "Williams Hematology (10. baskı)",
+    "subtopic": "Trombosit & Koagülasyon Bozuklukları"
+  },
+  {
+    "id": "tf_hem_008",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "Akut Promiyelositik Lösemi (APL) blastları diğer AML alt tiplerinin çoğundan farklı olarak tipik biçimde HLA-DR (−) ve CD34 (−) immünofenotip gösterir.",
+    "isTrue": true,
+    "explanation": "Doğru: APL (t(15;17), PML-RARA) blastları MPO+, CD13+, CD33+ olup karakteristiği HLA-DR ve CD34 negatifliğidir.",
+    "reference": "Hoffman Hematology (8. baskı)",
+    "subtopic": "Akut Lösemiler — AML, APL & ALL"
+  },
+  {
+    "id": "tf_hem_009",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "Waldenström makroglobulinemisinde (IgM gamopati) hiperviskozite bulguları varsa, IgM düzeyini hızla düşürmek için ilk gün tek başına Rituksimab infüzyonu başlanmalıdır.",
+    "isTrue": false,
+    "explanation": "Yanlış: Hiperviskozite varken doğrudan Rituksimab başlanması geçici 'IgM flare' ile viskoziteyi tehlikeli biçimde artırabilir; ilk acil girişim plazmaferezdir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)",
+    "subtopic": "Plazma Hücre Diskrazileri"
+  },
+  {
+    "id": "tf_hem_010",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "G6PD eksikliğinde akut hemolitik atak sırasında ölçülen eritrosit G6PD enzim aktivitesi, retikülositoz nedeniyle yalancı olarak normal saptanabilir.",
+    "isTrue": true,
+    "explanation": "Doğru: En yaşlı ve enzim fakiri eritrositler hemolizle yıkılırken genç retikülositlerin G6PD düzeyi yüksektir; kesin tanı için ölçüm ataktan 2–3 ay sonra tekrarlanmalıdır.",
+    "reference": "Harrison's Internal Medicine (21. baskı)",
+    "subtopic": "Hemolitik Anemiler — İntravasküler & İmmün"
+  }
+]

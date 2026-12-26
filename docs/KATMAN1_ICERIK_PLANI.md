@@ -15,8 +15,9 @@
 | **Mikrobiyoloji** | 18/96 (%18,75) | 280 | 375 | 94 | 12 / 12 / 12 / 7 | `mcq_mikrobiyoloji.json`, `fc_mikrobiyoloji.json`, `tf_mikrobiyoloji.json`, `notes_mikrobiyoloji.json` |
 | **Patoloji** | 18/96 (%18,75) | 280 | 375 | 94 | 12 / 11 / 11 / 7 | `mcq_patoloji.json`, `fc_patoloji.json`, `tf_patoloji.json`, `notes_patoloji.json` |
 | **Farmakoloji** | 18/96 (%18,75) | 285 | 375 | 93 | 12 / 12 / 12 / 7 | `mcq_farmakoloji.json`, `fc_farmakoloji.json`, `tf_farmakoloji.json`, `notes_farmakoloji.json` |
+| **Hematoloji** *(Özel Paket)* | — | *(Yüksek Getiri)* | — | — | **20 / 10 / 10 / 10** *(+50 öğe)* | `mcq_hematoloji.json`, `fc_hematoloji.json`, `tf_hematoloji.json`, `notes_hematoloji.json` |
 | **Diğer 7 Branş** *(Pilot)* | — | *(Katman 2–3)* | — | — | 9 / 10 / 10 / 10 | `mcq_questions.json` vb. |
-| **TOPLAM** | — | **1.500** | **2.000** | **500** | **90 / 90 / 80 / 51 (311 öğe)** | **`manifest v4`** |
+| **TOPLAM** | — | **1.500** | **2.000** | **500** | **110 / 100 / 90 / 61 (361 öğe)** | **`manifest v5`** |
 
 ---
 

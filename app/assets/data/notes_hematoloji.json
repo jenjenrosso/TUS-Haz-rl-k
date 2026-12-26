@@ -1,0 +1,328 @@
+[
+  {
+    "id": "note_hem_001",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Anemiler — Mikrositer & Megaloblastik",
+    "title": "Mikrositer ve Makrositer Anemilerde Altın Ayrım",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Mentzer indeksi, hepsidin-ferritin ilişkisi ve B12/Folat MMA ayrımı TUS hematolojisinin en sık tekrar eden temel taşıdır.",
+    "keyPoints": [
+      "Mentzer İndeksi = MCV / RBC (milyon): <13 → Talasemi minör, >13 → Demir Eksikliği Anemisi (DEA).",
+      "DEA erken evresinde ilk düşen parametre kemik iliği demiri ve serum FERRİTİN düzeyidir; TDBK artar, RDW artar (>%15).",
+      "Kronik Hastalık Anemisinde (KHA) IL-6 → Hepsidin artışı → Ferroportin yıkımı olur; demir ↓, TDBK ↓, ferritin ↑/N.",
+      "B12 eksikliğinde hem Homosistein hem Metilmalonik Asit (MMA) artar; Folat eksikliğinde sadece Homosistein artar (MMA normal).",
+      "B12 eksikliği subakut kombine dejenerasyon (arka kordon vibrasyon/pozisyon kaybı + piramidal bulgular) yapar; folat eksikliği nörolojik bulgu yapmaz."
+    ],
+    "confusions": [
+      {
+        "title": "DEA vs Talasemi Minör",
+        "left": "DEA: RBC ↓, RDW ↑, Ferritin ↓",
+        "right": "Talasemi: RBC ↑, RDW N, HbA2 >%3,5"
+      },
+      {
+        "title": "DEA vs KHA",
+        "left": "DEA: Ferritin ↓, TDBK ↑, sTfR ↑",
+        "right": "KHA: Ferritin ↑, TDBK ↓, sTfR N"
+      },
+      {
+        "title": "B12 vs Folat",
+        "left": "B12: MMA ↑, Homosistein ↑, Nöroloji (+)",
+        "right": "Folat: MMA N, Homosistein ↑, Nöroloji (−)"
+      }
+    ],
+    "trapNote": "B12 eksikliğini dışlamadan megaloblastik anemiye tek başına folat başlama — hematolojik tablo düzelirken nörolojik hasar kalıcı olarak ilerler!",
+    "bridgeNote": "Hematoloji ↔ Biyokimya: B12 metilmalonil-KoA mutaz ve metiyonin sentaz kofaktörüdür; eksikliğinde MMA birikerek miyelin hasarı yapar.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "note_hem_002",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Hemolitik Anemiler — İntravasküler & İmmün",
+    "title": "Hemolitik Anemiler: OİHA, PNH, Sferositoz ve G6PD",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "İntravasküler ve ekstravasküler hemoliz mekanizmaları ile OİHA, PNH, herediter sferositoz ve G6PD tanı-tedavi ayrımları yüksek getirilidir.",
+    "keyPoints": [
+      "İntravasküler hemoliz imzası: Haptoglobin ↓↓, LDH ↑↑, hemoglobinüri, hemosiderinüri (PNH, G6PD, TTP, ABO uyumsuzluğu).",
+      "Sıcak OİHA (IgG, en sık): Dalakta yıkım → Steroid + Rituksimab + gerekirse Splenektomi etkili. İlişkiler: SLE, KLL, metildopa.",
+      "Soğuk OİHA (IgM, C3d+): Karaciğerde (Kupffer) yıkım → Steroid ve Splenektomi ETKİSİZ! Tedavi: Soğuktan korunma, Rituksimab, Sutimlimab (anti-C1s).",
+      "PNH: Edinsel PIGA mutasyonu → CD55/CD59 kaybı (FLAER testi). Triad: Coombs (−) hemoliz + pansitopeni + Budd-Chiari trombozu. Tedavi: Ekulizumab/Ravulizumab (meningokok aşısı!).",
+      "Herediter Sferositoz: Ankirin/Spektrin defekti, MCHC ↑, EMA bağlanma testi altın standart; Parvovirüs B19 ile aplastik kriz (retikülosit ↓).",
+      "G6PD Eksikliği: X'e bağlı resesif, Heinz cisimciği + bite cell; atak sırasında test yalancı normal çıkabilir. Yasaklar: Rasburikaz, primakin, dapson, kotrimoksazol."
+    ],
+    "confusions": [
+      {
+        "title": "Sıcak vs Soğuk OİHA",
+        "left": "Sıcak: IgG+, dalak, steroid etkili",
+        "right": "Soğuk: IgM/C3d+, karaciğer, Rituksimab/Sutimlimab"
+      },
+      {
+        "title": "PNH vs Sferositoz",
+        "left": "PNH: Edinsel, FLAER/CD55-59, tromboz",
+        "right": "Sferositoz: OD, EMA testi, MCHC ↑, pigment taşı"
+      }
+    ],
+    "trapNote": "PNH kalıtsal değil EDİNSEL somatik mutasyondur; G6PD eksikliğinde ise Rasburikaz kesinlikle kontrendikedir!",
+    "bridgeNote": "Hematoloji ↔ İmmünoloji: C5 inhibitörleri (ekulizumab/ravulizumab) MAC oluşumunu bloke ettiği için Neisseria meningitidis aşısı zorunludur.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Williams Hematology (10. baskı)"
+  },
+  {
+    "id": "note_hem_003",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Hemoglobinopatiler — Orak Hücre & Talasemi",
+    "title": "Orak Hücreli Anemi ve Talasemiler: Kriz Yönetimi",
+    "readingMinutes": 2,
+    "frequencyTag": "Sık (2018–2026)",
+    "summaryLead": "Orak hücreli anemide akut göğüs sendromu ve hidroksiüre kullanımı ile talasemide şelasyon tedavisi kritik sınav odaklarıdır.",
+    "keyPoints": [
+      "Orak Hücre (HbSS): Beta-globin 6. kodon Glu→Val mutasyonu. Çocuklukta otosplenektomi → periferde Howell-Jolly cisimcikleri ve kapsüllü bakteri (S. pneumoniae, H. influenzae) riski.",
+      "Akut Göğüs Sendromu (yeni pulmoner infiltrat + ateş/göğüs ağrısı/hipoksi): Erişkin HbSS'de en sık ölüm nedenidir. Oksijen + analjezi + 3. kuşak sefalosporin + makrolid + eritrosit değişimi.",
+      "Hidroksiüre: HbF sentezini artırarak vazo-oklüzif kriz ve akut göğüs sendromu sıklığını anlamlı azaltır.",
+      "Orak hücreli hastada osteomiyelit etkenleri: S. aureus ve karakteristik olarak Salmonella türleri.",
+      "Beta-talasemi majör (Cooley): Ekstramedüller hematopoez (fırça saçlı kafa grafisi), düzenli transfüzyon + demir şelasyonu (Deferasiroks oral, Deferoksamin IV/SC)."
+    ],
+    "confusions": [
+      {
+        "title": "Aplastik vs Sekestrasyon Krizi",
+        "left": "Aplastik (Parvo B19): Retikülosit ↓, dalak büyümez",
+        "right": "Sekestrasyon: Retikülosit ↑, dalak ani büyür (şok!)"
+      },
+      {
+        "title": "Deferoksamin vs Deferasiroks",
+        "left": "Deferoksamin: Parenteral, Yersinia riski, ototoksisite",
+        "right": "Deferasiroks: Oral, nefrotoksisite"
+      }
+    ],
+    "trapNote": "Orak hücreli anemide tekrarlayan kan transfüzyonları sonrası en sık ölüm nedeni demir birikimine bağlı KARDİYOMİYOPATİDİR!",
+    "bridgeNote": "Hematoloji ↔ Mikrobiyoloji: Fonksiyonel asplenide kapsüllü bakteriler (S. pneumoniae, H. influenzae) ve osteomiyelitte Salmonella türleri öne çıkar.",
+    "reference": "Hoffman Hematology (8. baskı); Nelson Pediatrics (22. baskı)"
+  },
+  {
+    "id": "note_hem_004",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Kemik İliği Yetmezliği & MDS",
+    "title": "Aplastik Anemi ve Miyelodisplastik Sendrom (MDS)",
+    "readingMinutes": 2,
+    "frequencyTag": "Sık (2020–2026)",
+    "summaryLead": "Hiposelüler aplastik anemi ile displastik MDS ayrımı ve izole del(5q) sendromunda lenalidomid yanıtı ayırt edici sorulardır.",
+    "keyPoints": [
+      "Aplastik Anemi: Pansitopeni + retikülositopeni + hiposelüler kemik iliği (<%25) + organomegali/LAP YOKTUR.",
+      "Ağır Aplastik Anemi tedavisi: <40 yaş ve HLA uyumlu kardeş donör varsa Allojenik HKHN; yoksa ATG + Siklosporin + Eltrombopag.",
+      "Fanconi Anemisi (OR): Başparmak/radius anomalisi, café-au-lait lekeleri, boy kısalığı; tanı Diepoksibütan (DEB) kromozomal kırık testi.",
+      "MDS: İleri yaş, sitopeni + hiper/normoselüler displastik kemik iliği (Pelger-Huët nötrofil, ring sideroblast). Blast <%20.",
+      "İzole del(5q) MDS: Yaşlı kadın, makrositer anemi, TROMBOSİTOZ, hipolobüle megakaryosit → Lenalidomid. SF3B1+ ring sideroblastlı MDS → Luspatersept."
+    ],
+    "confusions": [
+      {
+        "title": "Aplastik Anemi vs MDS",
+        "left": "Aplastik: Kemik iliği BOŞ (hiposelüler), displazi yok",
+        "right": "MDS: Kemik iliği DOLU (hiperselüler), displazi var"
+      },
+      {
+        "title": "Pansitopeni + Splenomegali",
+        "left": "Aplastik anemi DEĞİL → Hairy Cell, Primer Miyelofibrozis, Hipersplenizm, Kala-azar düşün!",
+        "right": "Aplastik anemi DEĞİL → Hairy Cell, Primer Miyelofibrozis, Hipersplenizm, Kala-azar düşün!"
+      }
+    ],
+    "trapNote": "İzole del(5q) MDS'de trombositopeni değil TROMBOSİTOZ görülür ve Lenalidomid birinci basamaktır.",
+    "bridgeNote": "Hematoloji ↔ Farmakoloji: Eltrombopag TPO reseptör agonisti olarak multipotent kök hücreleri uyarır; Luspatersept SF3B1+ MDS'de etkilidir.",
+    "reference": "Harrison's Internal Medicine (21. baskı); WHO 5th Edition (2022)"
+  },
+  {
+    "id": "note_hem_005",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Akut Lösemiler — AML, APL & ALL",
+    "title": "Akut Lösemiler: AML, APL (t(15;17)) ve ALL Özeti",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "APL'de acil ATRA+ATO başlanması, diferansiyasyon sendromu yönetimi ve AML/ALL genetik prognoz belirteçleri her dönem yoklanır.",
+    "keyPoints": [
+      "AML tanısı: Kemik iliği/periferde ≥%20 miyeloblast (ancak t(8;21), inv(16), t(15;17), NPM1 gibi tanımlayıcı genetik varsa %20 eşiği aranmaz!).",
+      "İyi prognozlu AML: t(15;17) APL, t(8;21) RUNX1-RUNX1T1, inv(16) CBFB-MYH11, izole NPM1 mutasyonu. Kötü prognoz: FLT3-ITD, TP53, kompleks karyotip.",
+      "APL (t(15;17), PML-RARA): Faggot hücreleri + ağır DİK + HLA-DR(−)/CD34(−). Acil ATRA + Arsenik Trioksit! Diferansiyasyon sendromunda IV Deksametazon.",
+      "İleri yaş / yoğun kemoterapiye uygun olmayan AML: Azasitidin + Venetoklaks (BCL-2 inhibitörü). FLT3+ AML: Midostaurin / Gilteritinib.",
+      "ALL: Çocukta en sık malignite (TdT+, B-ALL'de CD19+/CD10+). İyi prognoz: Hiperdiploidi, t(12;21). Kötü prognoz: t(9;22) Ph+, KMT2A (MLL), hipodiploidi. SSS profilaksisi zorunludur."
+    ],
+    "confusions": [
+      {
+        "title": "AML vs ALL Belirteçleri",
+        "left": "AML: MPO+, Auer çubuğu, CD13/CD33/CD117",
+        "right": "ALL: TdT+, CD19/CD10 (B-ALL) veya CD3/CD7 (T-ALL)"
+      },
+      {
+        "title": "T-ALL Özelliği",
+        "left": "Adölesan erkek + ön mediastinal kitle (timik) + süperior vena kava sendromu",
+        "right": "Adölesan erkek + ön mediastinal kitle (timik) + süperior vena kava sendromu"
+      }
+    ],
+    "trapNote": "Diş eti hipertrofisi + cilt infiltrasyonu (leukemia cutis) = Monoblastik AML (M4/M5). Auer çubuğu demeti + DİK + HLA-DR(−) = APL (M3)!",
+    "bridgeNote": "Hematoloji ↔ Patoloji: APL blastları diğer AML alt tiplerinin aksine HLA-DR (−) ve CD34 (−) immünofenotip gösterir.",
+    "reference": "ELN AML Guidelines; Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_hem_006",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Miyeloproliferatif Neoplaziler",
+    "title": "KML, Polisitemia Vera, ET ve Primer Miyelofibrozis",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "KML'de T315I direnç tedavisi (ponatinib/asciminib), PV'de Hct <%45 hedefi ve PMF'te dry tap + dakriyosit paterni temeldir.",
+    "keyPoints": [
+      "KML: t(9;22) BCR-ABL1, masif splenomegali, bazofili, LAP skoru DÜŞÜK. Tedavi: İmatinib / 2. kuşak TKI (Dasatinib plevral efüzyon, Nilotinib QT uzaması/hiperglisemi).",
+      "KML T315I direnç mutasyonu: Yalnızca Ponatinib (3. kuşak) veya Asciminib (allosterik STAMP inhibitörü) etkilidir.",
+      "Polisitemia Vera (PV): JAK2 V617F (%95), EPO ↓, akuajenik pruritus, eritromelalji. Hedef Hct <%45 (flebotomi + aspirin); yüksek riskte Hidroksiüre veya Peg-IFN.",
+      "Esansiyel Trombositemi (ET): Trombosit ≥450.000, JAK2/CALR/MPL; aşırı trombositozda (>1 milyon) kazanılmış vWH'ye bağlı kanama gelişebilir!",
+      "Primer Miyelofibrozis (PMF): Kemik iliği fibrozisi ('dry tap'), periferde gözyaşı eritrositleri (dakriyosit) + lökoeritroblastozis; semptomatik splenomegalide Ruksolitinib (JAK1/2 inh)."
+    ],
+    "confusions": [
+      {
+        "title": "KML vs Lökemoid Reaksiyon",
+        "left": "KML: LAP ↓, bazofili (+), t(9;22)+",
+        "right": "Lökemoid: LAP ↑, toksik granülasyon (+), enfeksiyon"
+      },
+      {
+        "title": "PV vs Sekonder Polisitemi",
+        "left": "PV: EPO ↓, JAK2 (+), pansitoz",
+        "right": "Sekonder: EPO ↑, JAK2 (−), hipoksi/RCC"
+      }
+    ],
+    "trapNote": "ET'de trombosit >1.000.000–1.500.000/µL olunca büyük vWF multimerleri tüketilir ve paradoksal KANAMA (kazanılmış vWH) görülür — aspirin vermeden önce vWF kontrol et!",
+    "bridgeNote": "Hematoloji ↔ Farmakoloji: Asciminib BCR-ABL1'in miristoil cebine bağlanan ilk allosterik (STAMP) inhibitördür ve T315I mutasyonunda etkilidir.",
+    "reference": "Harrison's Internal Medicine (21. baskı); ELN CML Guidelines"
+  },
+  {
+    "id": "note_hem_007",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Lenfomalar & KLL",
+    "title": "KLL, Hodgkin ve Non-Hodgkin Lenfomalar",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Akım sitometrisinde CD5/CD10/CD23 ayrımı, KLL'de del(17p) prognozu ve Hodgkin lenfoma alt tipleri yüksek eleyici sorular üretir.",
+    "keyPoints": [
+      "KLL: CD5+/CD19+/CD23+, smudge hücreleri. Asemptomatik erken evrede İZLEM (Watch & Wait). En kötü prognoz: del(17p)/TP53 → BTK inh (Ibrutinib/Akalabrutinib) veya Venetoklaks.",
+      "Mantle Hücreli Lenfoma: CD5+/CD23−/Siklin D1+/SOX11+, t(11;14), GİS'te lenfomatöz polipozis.",
+      "Foliküler Lenfoma: t(14;18) BCL-2+, ağrısız dalgalı LAP. Burkitt Lenfoma: t(8;14) c-MYC+, BCL-2−, Ki-67 ~%100, yıldızlı gökyüzü, yüksek TLS riski.",
+      "Hairy Cell Lösemi: BRAF V600E+, CD11c/CD25/CD103+, TRAP+, masif splenomegali + dry tap + monositopeni → Kladribin (pürin analoğu).",
+      "Hodgkin Lenfoma: Klasik HL CD15+/CD30+ (en sık Nodüler Sklerozan — genç kadın, mediastinal kitle, laküner RS, alkolle ağrı). NLPHL: CD20+ popcorn hücresi."
+    ],
+    "confusions": [
+      {
+        "title": "KLL vs Mantle",
+        "left": "KLL: CD5+, CD23+, Siklin D1−",
+        "right": "Mantle: CD5+, CD23−, Siklin D1+, t(11;14)"
+      },
+      {
+        "title": "Foliküler vs Burkitt",
+        "left": "Foliküler: t(14;18), BCL-2+, yavaş",
+        "right": "Burkitt: t(8;14), c-MYC+, BCL-2−, çok agresif"
+      }
+    ],
+    "trapNote": "KLL'de izole del(13q) ve mutasyonlu IGHV İYİ prognozdur; del(17p)/TP53 en kötü prognozdur. Hızlı büyüyen asimetrik LAP + B semptomu = Richter Transformasyonu!",
+    "bridgeNote": "Hematoloji ↔ Patoloji: İleri evre Hodgkin lenfomada IPS (Hasenclever) skoru 7 parametreyle prognozu öngörür.",
+    "reference": "Robbins (10. baskı); Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_hem_008",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Plazma Hücre Diskrazileri",
+    "title": "Multipl Miyelom, MGUS ve Waldenström Makroglobulinemisi",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Multipl miyelomda SLiM-CRAB kriterleri ve normal ALP/soğuk sintigrafi tuzağı ile Waldenström hiperviskozite yönetimi sık sorulur.",
+    "keyPoints": [
+      "MGUS: M-proteini <3 g/dL, kemik iliği plazma hücresi <%10, CRAB/SLiM YOK. Yıllık miyeloma dönüşüm riski ~%1; tedavisiz izlenir.",
+      "Multipl Miyelom: CRAB (Hiperkalsemi, Renal, Anemi, Litik kemik) veya SLiM (≥%60 plazma, FLC oranı ≥100, MRG >1 fokal lezyon). Rulo formasyonu, normal ALP, soğuk sintigrafi.",
+      "Miyelom tedavi omurgası: Daratumumab (anti-CD38) + Bortezomib (proteazom inh — nöropati & zona profilaksisi!) + Lenalidomid + Deksametazon → uygun hastada Otolog HKHN.",
+      "Waldenström Makroglobulinemisi: IgM M-piki, MYD88 L265P (>%90), LAP/hepatosplenomegali VAR, litik kemik YOK. Retinal venlerde sosis dizilimi (hiperviskozite) → acil PLAZMAFEREZ!",
+      "AL Amiloidoz: Kongo kırmızısı ile polarize ışıkta elma yeşili çift kırılım; makroglossi, periorbital purpura (rakun gözü), nefrotik sendrom, restriktif kardiyomiyopati."
+    ],
+    "confusions": [
+      {
+        "title": "Multipl Miyelom vs Waldenström",
+        "left": "MM: IgG/IgA, litik kemik (+), LAP yok",
+        "right": "Waldenström: IgM, MYD88+, hiperviskozite, LAP/HSM (+), litik kemik yok"
+      },
+      {
+        "title": "ISS vs R-ISS",
+        "left": "ISS: β2-mikroglobulin + Albümin",
+        "right": "R-ISS: + LDH + del(17p)/t(4;14)/t(14;16)"
+      }
+    ],
+    "trapNote": "Waldenström'de hiperviskozite varken plazmaferez yapmadan doğrudan Rituksimab verirsen 'IgM flare' gelişir!",
+    "bridgeNote": "Hematoloji ↔ İmmünoloji: Daratumumab (anti-CD38) eritrosit yüzeyindeki CD38'e bağlanarak indirekt Coombs/cross-match testini bozabilir.",
+    "reference": "IMWG Criteria; Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_hem_009",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Trombosit & Koagülasyon Bozuklukları",
+    "title": "İTP, HİT, TTP, vWH ve Hemofili Hızlı Tablosu",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "HİT Tip 2'deki 3 kritik yasak, TTP'de plazmaferez + kaplasizumab ve vWH Tip 2B'de DDAVP kontrendikasyonu sınavın vazgeçilmezleridir.",
+    "keyPoints": [
+      "İTP: İzole trombositopeni (dışlama tanısı), periferde dev trombositler, megakaryositler artmış. <30.000 veya kanama varsa Steroid / IVIG; kronik dirençlide Eltrombopag/Romiplostim, Rituksimab, Splenektomi.",
+      "HİT Tip 2: Heparinden 5–10 gün sonra trombosit >%50 düşüş + TROMBOZ (anti-PF4/heparin). Tüm heparinleri kes → Argatroban / Bivalirudin / Fondaparinuks. DMAH, akut Varfarin ve trombosit YASAK!",
+      "TTP: ADAMTS13 <%10, şistosit + derin trombositopeni + normal PT/aPTT/fibrinojen + nöroloji. Acil Plazmaferez + Steroid + Kaplasizumab. Trombosit transfüzyonu YASAK!",
+      "von Willebrand Hastalığı (en sık kalıtsal): Mukozal kanama, PFA-100 ↑, aPTT hafif ↑. Tip 1 → DDAVP; Tip 2B → DDAVP KONTRENDİKE!; Tip 3 → vWF konsantresi.",
+      "Hemofili A (FVIII) & B (FIX): X'e bağlı resesif, hemartroz/derin doku kanaması, izole aPTT ↑ (karışım testinde düzelir). İnhibitörlü Hemofili A'da Emisizumab."
+    ],
+    "confusions": [
+      {
+        "title": "İzole PT ↑ vs İzole aPTT ↑",
+        "left": "İzole PT ↑: FVII eksikliği, erken Varfarin",
+        "right": "İzole aPTT ↑: FVIII/IX/XI/XII, vWH, Heparin, Lupus antikoagülan"
+      },
+      {
+        "title": "Bernard-Soulier vs Glanzmann",
+        "left": "Bernard-Soulier: GpIb (adezyon), dev trombosit, Ristosetin (−)",
+        "right": "Glanzmann: GpIIb/IIIa (agregasyon), Ristosetin (+)"
+      }
+    ],
+    "trapNote": "Faktör XII eksikliği ve Lupus Antikoagülanı aPTT'yi belirgin uzatır ama KANAMA YAPMAZ (Lupus antikoagülanı aksine tromboz yapar)!",
+    "bridgeNote": "Hematoloji ↔ Fizyoloji: vWF trombosit adezyonunu (GpIb), fibrinojen ise agregasyonu (GpIIb/IIIa) sağlar.",
+    "reference": "Williams Hematology (10. baskı); ASH/ISTH Guidelines"
+  },
+  {
+    "id": "note_hem_010",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Onkolojik Aciller & Transfüzyon",
+    "title": "Tümör Lizis Sendromu, Febril Nötropeni ve TRALI/TACO",
+    "readingMinutes": 2,
+    "frequencyTag": "Yüksek (2020–2026)",
+    "summaryLead": "Tümör lizis sendromunda Rasburikaz öncesi G6PD taraması, febril nötropeni 1 saat kuralı ve TRALI-TACO ayrımı acil hematoloji temelidir.",
+    "keyPoints": [
+      "Tümör Lizis Sendromu (TLS): Hiperürisemi + Hiperkalemi + Hiperfosfatemi + HİPOkalsemi. Tedavi: Agresif IV hidrasyon + Rasburikaz (G6PD kontrolü!) veya profilakside Allopurinol. Asemptomatik hipokalsemiye Ca verme!",
+      "Febril Nötropeni (MNS <500 + ateş ≥38,3 °C veya 1 saat ≥38 °C): Kültürler alındıktan sonra 1 saat içinde anti-psödomonal beta-laktam (Sefepim, Piperasilin-Tazobaktam veya Meropenem) başla.",
+      "TRALI (Transfüzyon İlişkili Akut Akciğer Hasarı): İlk 6 saatte hipoksemi + bilateral infiltrat + non-kardiyojenik (BNP normal, hipotansiyon) → Donör anti-HLA/HNA antikorları. Destek tedavisi (diüretik değil!).",
+      "TACO (Transfüzyon İlişkili Dolaşım Yüklenmesi): İlk 6 saatte dispne + hipertansiyon + yüksek BNP + JVD → Diüretik + transfüzyonu durdur.",
+      "Transfüzyon İlişkili GVHD: İmmünsüprese veya 1. derece akraba kanında risk yüksek → Önlemek için kan ürünlerinin GAMA IŞINLAMASI gerekir (lökosit filtresi tek başına yetmez!)."
+    ],
+    "confusions": [
+      {
+        "title": "TRALI vs TACO",
+        "left": "TRALI: Hipotansiyon, ateş, normal BNP, diüretik etkisiz",
+        "right": "TACO: Hipertansiyon, yüksek BNP, JVD, diüretiğe yanıt"
+      },
+      {
+        "title": "Işınlama vs Lökoredüksiyon",
+        "left": "Işınlama: TA-GVHD önler",
+        "right": "Lökoredüksiyon: Febril non-hemolitik reaksiyon ve CMV bulaşını azaltır"
+      }
+    ],
+    "trapNote": "TA-GVHD'yi önlemenin tek kesin yolu kan ürününü GAMA IŞINLAMAKTIR — sadece lökosit filtresi (lökoredüksiyon) T lenfositleri tamamen yok edemez!",
+    "bridgeNote": "Hematoloji ↔ Yoğun Bakım: TA-GVHD'yi önlemenin tek kesin yolu kan ürünlerinin gama ışınlamasıdır; lökosit filtresi tek başına yeterli değildir.",
+    "reference": "Harrison's Internal Medicine (21. baskı); IDSA Febrile Neutropenia Guidelines"
+  }
+]

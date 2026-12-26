@@ -27,6 +27,7 @@ CANONICAL_BRANCHES = [
     "Patoloji",
     "Farmakoloji",
     "Dahiliye",
+    "Hematoloji",
     "Pediatri",
     "Genel Cerrahi",
     "Kadın Doğum",
