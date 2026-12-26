@@ -18,9 +18,13 @@
   - `app/lib/data/` — Drift (SQLite) şeması, sürümlü `ContentSeeder`, tek seferlik `LegacyPrefsMigrator` ve SQL `GROUP BY` analitikli `StudyRepository`.
 - `tools/validate_content.py` — İçerik manifesti ve JSON dosyaları için şema, benzersizlik ve branş özeti doğrulama betiği.
 
-## Hazır APK İndirme (v1.0.0 Pilot)
+## Hazır APK İndirme
 
-- **[TUS-Pro-2027-v1.0.0-pilot-arm64-v8a.apk (17.1 MB — Modern Android telefonlar için önerilen)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.0.0-pilot-arm64-v8a.apk)**
+### v1.2.0 (Güncel — Drift/SQLite + Hap Föyler)
+- **[TUS-Pro-2027-v1.2.0-arm64-v8a.apk (19.7 MB — Modern Android telefonlar için önerilen)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.0-arm64-v8a.apk)**
+
+### v1.0.0 Pilot (Arşiv)
+- **[TUS-Pro-2027-v1.0.0-pilot-arm64-v8a.apk (17.1 MB)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.0.0-pilot-arm64-v8a.apk)**
 - **[TUS-Pro-2027-v1.0.0-pilot-universal.apk (47.9 MB — Tüm Android cihazlar ve emülatörler)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.0.0-pilot-universal.apk)**
 
 ## Yerel Kurulum ve APK Derleme
