@@ -1,5 +1,7 @@
+import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:tus_pro/data/db/tus_database.dart';
 import 'package:tus_pro/main.dart';
 import 'package:tus_pro/models/tus_models.dart';
 import 'package:tus_pro/services/study_store.dart';
@@ -8,8 +10,23 @@ import 'package:tus_pro/services/tus_score_calculator.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
+  final openDbs = <TusDatabase>[];
+
+  StudyStore createTestStore() {
+    final db = TusDatabase(NativeDatabase.memory());
+    openDbs.add(db);
+    return StudyStore(database: db);
+  }
+
   setUp(() {
     SharedPreferences.setMockInitialValues({});
+  });
+
+  tearDown(() async {
+    for (final db in openDbs) {
+      await db.close();
+    }
+    openDbs.clear();
   });
 
   test('ÖSYM 2026/2 score calculator calibration and 5% penalty', () {
@@ -38,7 +55,7 @@ void main() {
   test(
       'StudyStore loads 20 MCQs, 20 FSRS cards, 20 True/False items, and 21 study notes with valid schema',
       () async {
-    final store = StudyStore();
+    final store = createTestStore();
     await store.initialize();
 
     expect(store.mcqs.length, 20);
@@ -102,7 +119,7 @@ void main() {
 
   test('Branch and subtopic performance analytics aggregate MCQ and D/Y accurately',
       () async {
-    final store = StudyStore();
+    final store = createTestStore();
     await store.initialize();
 
     final dahiliyeMcqs =
@@ -175,7 +192,7 @@ void main() {
 
   testWidgets('App boots and navigates all 5 study tabs cleanly',
       (WidgetTester tester) async {
-    final store = StudyStore();
+    final store = createTestStore();
     await tester.runAsync(() async {
       await store.initialize();
     });
@@ -216,7 +233,7 @@ void main() {
   testWidgets(
       'Hap Föyler routes to filtered branch MCQs and Flashcards, and Analytics highlights weak areas',
       (WidgetTester tester) async {
-    final store = StudyStore();
+    final store = createTestStore();
     await tester.runAsync(() async {
       await store.initialize();
       final dahiliyeMcqs =
