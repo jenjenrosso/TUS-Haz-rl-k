@@ -78,7 +78,7 @@ class HomeScreen extends StatelessWidget {
                   ),
                   const Spacer(),
                   Text(
-                    'v1.1 • Faz 2',
+                    'v1.2 • Faz 2',
                     style: TextStyle(
                       color: AppColors.brandGold.withValues(alpha: 0.95),
                       fontSize: 12,
