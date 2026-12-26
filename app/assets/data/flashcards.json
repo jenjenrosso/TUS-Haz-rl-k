@@ -1,0 +1,222 @@
+[
+  {
+    "id": "fc_01",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "category": "Klinik Anatomi",
+    "frequencyTag": "Çok Sık",
+    "front": "Humerus ŞAFT (mid-diyafiz) kırığında sulcus nervi radialis düzeyinde yaralanan sinir ve karakteristik bulgusu nedir? Hangi kas bu seviyedeki yaralanmada genellikle KORUNUR?",
+    "back": "• Yaralanan sinir: N. radialis\n• Klinik bulgu: Düşük el (wrist drop) + el sırtı 1. web aralığı hipoestezisi\n• Korunan kas: M. triceps brachii (dalları sinirin daha proksimal, aksiller kısmından ayrılır)",
+    "comparisonTip": "Cerrahi boyun kırığı → N. axillaris (deltoid + regimental badge) | Medial epikondil → N. ulnaris (pençe el + Froment +)",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı)"
+  },
+  {
+    "id": "fc_02",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "category": "Nöroanatomi",
+    "frequencyTag": "Çok Sık",
+    "front": "Ligamentum hepatoduodenale (Winslow / foramen epiploicum ön duvarı) içinden geçen 3 ana yapı (portal triad) ve birbirine göre anatomik dizilimi nasıldır?",
+    "back": "• Sol önde: A. hepatica propria\n• Sağ önde: Ductus choledochus\n• Arkada (her ikisinin posteriorunda): V. portae hepatis\n• Pringle manevrasında bu ligaman sıkılarak karaciğer kanaması kontrol edilir.",
+    "comparisonTip": "Arka duvarda V. cava inferior bulunur; Pringle manevrasıyla kanama durmuyorsa kaynak hepatik venler veya retrohepatik VCI'dir!",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı)"
+  },
+  {
+    "id": "fc_03",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "category": "Spot Bilgi",
+    "frequencyTag": "Yüksek",
+    "front": "Fertilizasyonda polispermiyi engelleyen iki mekanizma (hızlı blok ve yavaş/zona reaksiyonu) nasıl gerçekleşir?",
+    "back": "• Hızlı blok: Oosit zarında Na+ akışıyla ani depolarizasyon\n• Yavaş blok (Zona reaksiyonu): Sitoplazmik Ca2+ artışı → kortikal granüllerin ekzositozu → ZP3 reseptörlerinin parçalanması ve zona pellusidanın sertleşmesi",
+    "comparisonTip": "Akrozom reaksiyonunu başlatan glikoprotein ZP3'tür; oosit 2. mayoz metafazında bekler, sperm girişiyle 2. mayozu tamamlar.",
+    "reference": "Langman's Medical Embryology (14. baskı)"
+  },
+  {
+    "id": "fc_04",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "category": "Mekanizma",
+    "frequencyTag": "Yüksek",
+    "front": "İkinci kalp sesinin (S2) fizyolojik çiftleşmesi hangi solunum fazında belirginleşir ve fizyolojik mekanizması nedir?",
+    "back": "• Faz: İNSPİRYUM\n• Mekanizma: Negatif intratorasik basınç → sağ kalbe venöz dönüş artışı → sağ ventrikül ejeksiyon süresinin uzaması → Pulmoner kapağın (P2) kapanmasının gecikmesi (A2 — P2 ayrışır).",
+    "comparisonTip": "Sabit çiftleşme = ASD | Paradoks çiftleşme (ekspiryumda artan) = Sol dal bloğu (LBBB), ciddi aort darlığı.",
+    "reference": "Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "fc_05",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Aminoasitler & Proteinler",
+    "frequencyTag": "Çok Sık",
+    "front": "Triptofan aminoasidinden sentezlenen 3 temel biyolojik ürün ve bu sentez için kritik olan iki koenzim/vitamin hangileridir?",
+    "back": "• Ürünler: 1) Serotonin (5-HT), 2) Melatonin, 3) Niasin (Vitamin B3 → NAD+/NADP+)\n• Kritik kofaktörler: Tetrahidrobiyopterin (BH4) ve Vitamin B6 (Piridoksal fosfat — PLP)",
+    "comparisonTip": "Hartnup hastalığı (triptofan emilim bozukluğu) ve karsinoid sendrom (triptofanın serotonine tükenmesi) → Pellagra (3D: Dermatit, Diyare, Demans)!",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "fc_06",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Preanalitik & Lab",
+    "frequencyTag": "2026 Yükselen",
+    "front": "Preanalitik evrede kan alma tüplerinin antikoagülan içerikleri ve kullanım eşleşmeleri nasıldır? (Mor, Mavi, Gri, Yeşil kapak)",
+    "back": "• Mor (EDTA): Hemogram / HbA1c (Ca2+ şelasyonu)\n• Mavi (Sodyum sitrat): Koagülasyon (PT/aPTT — reversible Ca2+ bağlar)\n• Gri (Sodyum florür + K-okzalat): Glukoz & Laktat (florür ENOLAZI inhibe ederek glikolizi durdurur!)\n• Yeşil (Heparin): Kan gazı / plazma biyokimya",
+    "comparisonTip": "TUS tuzağı: Mor tüpten (K2-EDTA) biyokimya çalışılırsa yalancı HİPERKALEMİ ve yalancı HİPOKALSEMİ çıkar!",
+    "reference": "Tietz Fundamentals of Clinical Chemistry (8. baskı)"
+  },
+  {
+    "id": "fc_07",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Bakteriyoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Seçici besiyeri hızlı eşleştirmesi: TCBS, BCYE, Regan-Lowe, Eaton, XLD agar hangi etkenler için kullanılır?",
+    "back": "• TCBS: Vibrio cholerae (sarı koloni — sükroz +)\n• BCYE (tamponlu kömür maya ekstraktı): Legionella pneumophila (demir + sistein ister)\n• Regan-Lowe / Bordet-Gengou: Bordetella pertussis\n• Eaton agar: Mycoplasma pneumoniae (kolesterol ister, 'sahanda yumurta' koloni)\n• XLD: Salmonella & Shigella ayrımı",
+    "comparisonTip": "Malassezia furfur (tinea versicolor) için lipofilik olduğundan zeytinyağlı Sabouraud agar gerekir!",
+    "reference": "Murray Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_08",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Viroloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Hepatit B (HBV) 'pencere dönemi'nde (window period) pozitif saptanan tek serolojik belirteç nedir? Aşılanmış kişide hangi profil görülür?",
+    "back": "• Pencere dönemi (HBsAg negatifleşmiş, Anti-HBs henüz oluşmamış): Yalnızca Anti-HBc IgM (+)\n• Aşılanmış kişi: Yalnızca Anti-HBs (+) (Anti-HBc NEGATİF!)\n• Geçirilmiş bağışıklık: Anti-HBs (+) ve Anti-HBc IgG (+)",
+    "comparisonTip": "HBV, DNA virüsü olmasına rağmen replikasyonunda RNA ara ürünü ve revers transkriptaz kullanan tek insan DNA virüsüdür (Hepadnaviridae).",
+    "reference": "Murray Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_09",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Genel Patoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Paraneoplastik hiperkalsemi en sık hangi hormon benzeri peptidle ve hangi akciğer kanseri alt tipiyle ilişkilidir?",
+    "back": "• Mediyatör: PTHrP (Paratiroid hormon ilişkili peptid)\n• En sık kanser: Akciğerin Skuamöz Hücreli Karsinomu (ayrıca Renal Hücreli Karsinom ve Meme ca)\n• Lab profili: Yüksek Ca2+, düşük fosfor, BASKILANMIŞ (düşük) intakt PTH!",
+    "comparisonTip": "Küçük hücreli akciğer kanseri → SIADH (ADH), Cushing (ACTH), Lambert-Eaton (anti-VGCC). Skuamöz → PTHrP!",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "fc_10",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "2026 Yeni İlaçlar",
+    "frequencyTag": "2026 Yükselen",
+    "front": "Hem IL-17A hem IL-17F'yi ikili bloke eden monoklonal antikor hangisidir? IL-17 inhibitörlerinin 2 klasik TUS yan etki tuzağı nedir?",
+    "back": "• İlaç: Bimekizumab (Sadece IL-17A: Sekukinumab, İksekizumab; IL-17RA: Brodalumab)\n• Tuzak 1: Mukokutanöz kandidiyazis risk artışı\n• Tuzak 2: İnflamatuvar bağırsak hastalığı (Crohn) alevlenmesi/tetiklenmesi!",
+    "comparisonTip": "TNF-alfa inhibitörleri (infliximab, adalimumab) → Latent tüberküloz reaktivasyonu (PPD/IGRA taraması şart) ve demiyelinizasyon!",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "fc_11",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "İlaç Etkileşimleri",
+    "frequencyTag": "Çok Sık",
+    "front": "Klasik güçlü CYP3A4 İNHİBİTÖRLERİ ve İNDÜKLEYİCİLERİ nelerdir? (Statin miyopatisi & oral kontraseptif başarısızlığı tuzağı)",
+    "back": "• Güçlü İnhibitörler: Ketokonazol/İtrakonazol, Klaritromisin/Eritromisin, Ritonavir, Greyfurt suyu, Verapamil/Diltiazem, Nefazodon (Simvastatin/Lovastatin ile RABDOMİYOLİZ!)\n• Güçlü İndükleyiciler: Rifampin, Karbamazepin, Fenitoin, Fenobarbital, Sarı kantaron (St. John's wort)",
+    "comparisonTip": "Azitromisin makrolid olmasına rağmen CYP3A4'ü inhibe ETMEZ! Pravastatin ve rosuvastatin CYP3A4'ten en az etkilenen statinlerdir.",
+    "reference": "Goodman & Gilman (14. baskı)"
+  },
+  {
+    "id": "fc_12",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "2026 Skorlama Kasası",
+    "frequencyTag": "2026 Yükselen",
+    "front": "Otoimmün Hepatit (AIH) Basitleştirilmiş Tanı Skorlamasının 4 temel parametresi nelerdir?",
+    "back": "1) Otoantikorlar (ANA, SMA, anti-LKM1 veya anti-SLA)\n2) Serum IgG düzeyi (>üst sınır veya >1,1× üst sınır)\n3) Karaciğer histolojisi (interface hepatit, plazma hücresi, rozet, emperipolezis)\n4) Viral hepatitlerin dışlanması (HBV, HCV negatif)",
+    "comparisonTip": "≥6 puan = Olası AIH, ≥7 puan = Kesin AIH. Tip 1 AIH: ANA/SMA (+); Tip 2 AIH (genç/çocuk): Anti-LKM1 / Anti-LC1 (+).",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_13",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "2026 Yeni İlaçlar",
+    "frequencyTag": "2026 Yükselen",
+    "front": "Tümör tipinden bağımsız (tümör-agnostik) olarak NTRK gen füzyonu pozitif solid tümörlerde kullanılan hedefe yönelik tirozin kinaz inhibitörleri hangileridir?",
+    "back": "• Larotrektinib ve Entrectinib (TRK inhibitörleri)\n• Diğer tümör-agnostik onay örneği: MSI-H / dMMR (Lynch sendromu vb.) solid tümörlerde Pembrolizumab (anti-PD-1).",
+    "comparisonTip": "Lynch sendromu (HNPCC): MLH1, MSH2, MSH6, PMS2 (DNA mismatch repair — MMR genleri) mutasyonu → Mikrosatellit instabilitesi (MSI-H).",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_14",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "category": "Enfeksiyon Hastalıkları",
+    "frequencyTag": "Çok Sık",
+    "front": "Tüberküloz tedavisinde standart antitüberküloz rejime ADJUVAN KORTİKOSTEROİD eklenmesinin mortaliteyi/komplikasyonu azalttığı 2 kesin endikasyon nedir?",
+    "back": "1) Tüberküloz Menenjiti (mortalite ve nörolojik sekel azalır)\n2) Tüberküloz Perikarditi (konstriktif perikardit riski azalır)\n• (Ayrıca adrenal yetmezlik ve masif hava yolu basısı yapan lenfadenopatide de kullanılır.)",
+    "comparisonTip": "Nörobruselloz tedavisi: Doksisiklin + Rifampin + Seftriakson (veya TMP-SMX) kombinasyonu — en az 3-6 ay!",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "fc_15",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "category": "İmmünoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "X'e bağlı Agamaglobulinemi (Bruton hastalığı) gen defekti, immünolojik tablosu ve fizik muayenedeki tipik ipucu nedir?",
+    "back": "• Gen/Enzim: BTK (Bruton tirozin kinaz) mutasyonu → Pre-B hücreden olgun B hücreye geçiş durur\n• Lab: Dolaşımda CD19+/CD20+ B hücresi YOK, tüm Ig'ler çok düşük, T hücreleri normal\n• Fizik muayene ipucu: Tonsiller ve lenf nodları HİPOPLAZİK/YOK; 6. aydan sonra (maternal IgG bitince) kapsüllü bakteri ve enterovirüs enfeksiyonları!",
+    "comparisonTip": "Bruton'da CANLI AŞILAR (özellikle OPV — polio) KONTRENDİKEDİR! Tedavi: Ömür boyu düzenli IVIG.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "fc_16",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "category": "Nefroloji",
+    "frequencyTag": "Yüksek",
+    "front": "Renal Tübüler Asidoz (RTA) tiplerinin (Tip 1, Tip 2, Tip 4) potasyum düzeyi, idrar pH'ı ve nefrolitiyazis farkı nedir?",
+    "back": "• Tip 1 (Distal — H+ atılım defekti): HİPOKALEMİ, idrar pH > 5,5, NEFROLİTİYAZİS / NEFROKALSİNOZİS (+, hipositratüri)\n• Tip 2 (Proksimal — HCO3− emilim defekti): HİPOKALEMİ, idrar pH < 5,5 (kararlı fazda), Fanconi sendromu / osteomalazi, taş yok\n• Tip 4 (Hipoaldosteronizm): HİPERKALEMİ, idrar pH < 5,5, diyabetik nefropati en sık neden!",
+    "comparisonTip": "Üçü de NORMAL ANYON AÇIKLI (hiperkloremik) metabolik asidoz yapar. Hiperkalemi görürsen direkt Tip 4 RTA!",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "fc_17",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "category": "Temel Cerrahi",
+    "frequencyTag": "Çok Sık",
+    "front": "Yara iyileşmesinin 3 evresi, yara kontraksiyonundan sorumlu hücre ve erken/geç dönemde baskın kollajen tipleri nelerdir?",
+    "back": "• Evreler: 1) İnflamasyon (0–3 gün; ana orkestra şefi: Makrofaj), 2) Proliferasyon (3 gün–3 hafta), 3) Remodeling/Matürasyon (3 hafta–1 yıl)\n• Yara kontraksiyonu: MİYOFİBROBLAST (alfa-düz kas aktini)\n• Kollajen: Erken (granülasyon) = Tip III → Geç (matür skar) = Tip I (maksimum gerilme gücü orijinalin ~%80'i)",
+    "comparisonTip": "C vitamini prolil/lizil hidroksilaz kofaktörüdür (eksikliğinde yara açılır); çinko kollajenaz ve epitelizasyon için gereklidir.",
+    "reference": "Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "fc_18",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "category": "Hepatobiliyer",
+    "frequencyTag": "Çok Sık",
+    "front": "Safra Taşı İleusu (Gallstone Ileus) patogenezi, klasik Rigler triadı ve taşın en sık tıkandığı anatomik seviye nedir?",
+    "back": "• Patogenez: Kronik kolesistit → Kolesistoduodenal fistül (en sık) → Büyük taşın (>2,5 cm) ince bağırsağa geçmesi\n• En sık tıkanma yeri: İleoçekal valv (terminal ileum)\n• Rigler Triadı: 1) Pnömobili (safra yollarında hava), 2) İnce bağırsak obstrüksiyonu, 3) Ektopik safra taşı",
+    "comparisonTip": "Taş pilor/duodenumu tıkarsa (mide çıkış obstrüksiyonu) adı Bouveret sendromu olur!",
+    "reference": "Sabiston Textbook of Surgery (21. baskı)"
+  },
+  {
+    "id": "fc_19",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "category": "Psikiyatri / Acil",
+    "frequencyTag": "Yüksek",
+    "front": "Trisiklik Antidepresan (TSA) zehirlenmesinde karakteristik toksidrom, en korkulan EKG bulgusu ve ilk tercih spesifik antidot/tedavi nedir?",
+    "back": "• Toksidrom: Antikolinerjik (kırmızı, sıcak, kuru, midriyazis, deliryum, idrar retansiyonu) + nöbet + hipotansiyon\n• Kritik EKG bulgusu: QRS genişlemesi (>100 ms → nöbet/aritmi riski; aVR'de R dalgası >3 mm)\n• İlk tercih tedavi: İntravenöz SODYUM BİKARBONAT (Na+ kanal blokajını aşar ve alkalinizasyonla serbest ilacı azaltır!)",
+    "comparisonTip": "TSA zehirlenmesinde Fizostigmin (antikolinerjik antidotu) KONTRENDİKEDİR — ağır bradikardi, asistol ve nöbeti tetikler!",
+    "reference": "Tintinalli's Emergency Medicine (9. baskı)"
+  },
+  {
+    "id": "fc_20",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "category": "2026 Skorlama / Kriterler",
+    "frequencyTag": "Çok Sık",
+    "front": "Polikistik Over Sendromu (PKOS) Rotterdam tanı kriterleri nelerdir ve tanı için kaç kriter gerekir?",
+    "back": "Benzer nedenler (KAH, hiperprolaktinemi, Cushing, tiroid) dışlandıktan sonra aşağıdaki 3 kriterden EN AZ 2'Sİ:\n1) Oligo-ovülasyon veya anovülasyon\n2) Klinik (hirsutizm/akne) ve/veya biyokimyasal hiperandrojenizm\n3) Ultrasonografide polikistik over morfolojisi",
+    "comparisonTip": "Klasik tuzak: LH/FSH oranının >2–3 olması veya insülin direnci PKOS'ta sıktır ancak Rotterdam tanı kriterleri içinde YER ALMAZ!",
+    "reference": "Williams Gynecology (4. baskı)"
+  }
+]

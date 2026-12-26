@@ -1,0 +1,182 @@
+[
+  {
+    "id": "tf_01",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "statement": "Tip I glikojen depo hastalığında (Von Gierke) glukoz-6-fosfataz eksikliği nedeniyle iskelet kasında yoğun glikojen birikimi ve egzersizle rabdomiyoliz gelişir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: İskelet kasında zaten glukoz-6-fosfataz yoktur; Von Gierke karaciğer ve böbreği tutar (açlık hipoglisemisi + laktik asidoz + hiperürisemi). Egzersizle rabdomiyoliz yapan Tip V (McArdle — kas fosforilaz eksikliği)dir.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_02",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "statement": "Düşük ejeksiyon fraksiyonlu kalp yetmezliğinde (HFrEF) mortaliteyi azalttığı kanıtlanmış üç klasik beta bloker; metoprolol süksinat, bisoprolol ve karvediloldür.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Kısa etkili metoprolol tartarat değil, uzun etkili metoprolol süksinat, bisoprolol ve karvedilol (ayrıca yaşlılarda nebivolol) HFrEF'te sağkalım avantajı gösterir.",
+    "reference": "Goodman & Gilman (14. baskı)"
+  },
+  {
+    "id": "tf_03",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "statement": "Subakut granülomatöz (De Quervain) tiroiditin erken tirotoksikoz evresinde radyoaktif iyot tutulumu (RAIU) belirgin şekilde artmıştır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Folikül yıkımıyla depolanmış hormon salındığı için yeni sentez artışı yoktur; RAIU belirgin DÜŞÜKTÜR (ağrılı tiroid + çok yüksek ESR eşlik eder).",
+    "reference": "Sabiston Textbook of Surgery (21. baskı)"
+  },
+  {
+    "id": "tf_04",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "statement": "Erişkinlerde medulla spinalis genellikle L1–L2 düzeyinde sonlanırken, subaraknoid aralık ve dura mater S2 vertebra düzeyine kadar uzanır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Bu anatomik fark sayesinde lomber ponksiyon L3–L4 veya L4–L5 aralığından medulla spinalise zarar vermeden güvenle yapılır.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı)"
+  },
+  {
+    "id": "tf_05",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "statement": "Monobaktam grubu antibiyotik olan aztreonam, penisilin alerjisi olan hastalarda güvenle kullanılabilir ve ana etki spektrumu aerobik Gram (−) basillerdir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Aztreonamın beta-laktamlarla çapraz alerjisi yok denecek kadar azdır (yalnız seftazidimle benzer yan zincir istisnası); Gram (+) ve anaeroblara etkisizdir.",
+    "reference": "Katzung Pharmacology (16. baskı)"
+  },
+  {
+    "id": "tf_06",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "statement": "Kresentik (hızlı ilerleyen) glomerülonefritte Bowman boşluğunda oluşan yarımay (kresent) yapısının ana hücresel bileşeni proliferasyona uğrayan pariyetal epitel hücreleri ve makrofajlardır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Glomerüler bazal membran rüptürüyle Bowman boşluğuna geçen fibrin, pariyetal epitel hücre proliferasyonunu ve monosit/makrofaj infiltrasyonunu tetikler.",
+    "reference": "Robbins Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "tf_07",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "statement": "Alport sendromu (hematüri, sensörinöral işitme kaybı ve lentikonus), Tip I kollajen alfa zincirlerini kodlayan genlerdeki mutasyonlara bağlı gelişir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Alport sendromu bazal membran kollajeni olan Tip IV kollajen (en sık X'e bağlı COL4A5) defektidir. Tip I kollajen defekti Osteogenezis İmperfekta yapar.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_08",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "statement": "Tiyazid diüretikleri distal tübülde kalsiyum geri emilimini artırarak hipokalsiüriye ve proksimal tübülde ürik asit sekresyonuyla yarışarak hiperürisemiye yol açar.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Tiyazidler kalsiyum taşlarını önler (Ca2+ tutar), ancak gut ataklarını tetikleyebilir ('HyperGLUC': Glisemi, Lipid, Ürik asit, Kalsiyum artışı).",
+    "reference": "Katzung Pharmacology (16. baskı)"
+  },
+  {
+    "id": "tf_09",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "statement": "Clostridium perfringens kanlı agarda çift zonlu hemoliz oluşturur ve başlıca virülans faktörü lesitinaz (fosfolipaz C) aktivitesine sahip alfa toksindir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Alfa toksin (lesitinaz) hücre zarını parçalayarak gazlı gangren (miyonekroz) ve hemolize yol açar; yumurta sarılı agarda Nagler reaksiyonu pozitiftir.",
+    "reference": "Murray Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "tf_10",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "statement": "Klasik hemofili A (Faktör VIII eksikliği) ve ekstrinsik koagülasyon yolunu başlatan doku faktörü (Faktör III) aktivasyonu, rutin koagülasyon testlerinden yalnız PT'yi uzatır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Doku faktörü (Faktör III) + Faktör VII ekstrinsik yoldur (PT uzar); ancak Faktör VIII (Hemofili A) intrinsik yoldadır ve izole aPTT uzamasına yol açar.",
+    "reference": "Guyton & Hall Physiology (14. baskı)"
+  },
+  {
+    "id": "tf_11",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "statement": "Hipertrigliseridemiye bağlı gelişen akut pankreatit olgularında serum amilaz düzeyi lipidemi interferansı nedeniyle yalancı olarak normal ölçülebilir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Serum trigliserid >1000 mg/dL olduğunda amilaz normal çıkabilir; bu durumda tanıda serum lipazı, seri dilüsyonlar ve abdominal BT yol göstericidir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_12",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "statement": "Akut gut artriti atağının ilk gününde allopurinol tedavisinin derhal başlanması eklem içi inflamasyonu hızla baskılayarak ağrıyı azaltır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Akut gut atağında ürik asit düşürücü (allopurinol/febuksostat) YENİ BAŞLANMAZ (ani ürat dalgalanması atağı alevlendirir). Akut atakta NSAİİ, kolşisin veya kortikosteroid verilir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_13",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "statement": "Silikozis maruziyeti makrofaj fagolizozom fonksiyonlarını bozduğu için aktif akciğer tüberkülozu gelişme riskini belirgin şekilde artırır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Silika kristalleri alveoler makrofajlar için toksiktir; silikozisli hastalarda üst lob nodülleri, yumurta kabuğu hiler kalsifikasyon ve yüksek TB riski görülür.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_14",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "statement": "Çocukluk çağı tipik absans epilepsisinde hiperventilasyonla kolayca tetiklenen nöbetlere EEG'de karakteristik 3 Hz diken-dalga kompleksi eşlik eder.",
+    "isTrue": true,
+    "explanation": "DOĞRU: İlk seçenek tedavi etosüksimiddir (T-tipi Ca2+ kanal blokeri); jeneralize tonik-klonik nöbet eşlik ediyorsa valproik asit tercih edilir.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "tf_15",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "statement": "Pediatrik diyabetik ketoasidoz (DKA) tedavisinde kan şekerini hızla düşürmek için sıvı resüsitasyonundan önce yüksek doz intravenöz insülin bolusu yapılmalıdır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: DKA'da ilk adım izotonik sıvı resüsitasyonudur; IV insülin bolusu çocuklarda SEREBRAL ÖDEM ve ciddi hipokalemi riskini artırdığı için YAPILMAZ (1 saat sıvı sonrası düşük doz infüzyon başlanır).",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "tf_16",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "statement": "Splenektomi sonrası gelişen ağır post-splenektomi sepsisi (OPSI) en sık kapsüllü bakteriler (özellikle Streptococcus pneumoniae) tarafından oluşturulur.",
+    "isTrue": true,
+    "explanation": "DOĞRU: S. pneumoniae, H. influenzae tip b ve N. meningitidis başlıca etkenlerdir; elektif splenektomiden en az 2 hafta önce (veya acilse postop 2. haftada) aşılanma zorunludur.",
+    "reference": "Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "tf_17",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "statement": "Karaciğerde santral skar içeren benign lezyon olan Fokal Nodüler Hiperplazi (FNH), yüksek rüptür ve malignleşme riski taşıdığı için tanı konur konmaz cerrahi olarak rezeke edilir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: FNH'nin malignleşme potansiyeli yoktur ve rüptür riski çok düşüktür; asemptomatik FNH konservatif izlenir. Rüptür ve malignleşme (özellikle >5 cm veya erkekte) riski taşıyan HEPATİK ADENOM'dur!",
+    "reference": "Sabiston Textbook of Surgery (21. baskı)"
+  },
+  {
+    "id": "tf_18",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "statement": "Meralgia parestetika, uyluk anterolateralinde yanma ve uyuşma ile giden, nervus cutaneus femoris lateralis'in inguinal ligaman altında sıkışmasıdır ve motor güç kaybı YAPMAZ.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Saf duyu siniridir (L2–L3); obezite, gebelik ve dar kemerle tetiklenir. Kuadriseps güçsüzlüğü ve patella refleks kaybı görülmez.",
+    "reference": "Adams & Victor's Principles of Neurology (12. baskı)"
+  },
+  {
+    "id": "tf_19",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "statement": "Pitriyazis rozea olgularında döküntü tipik olarak avuç içi ve ayak tabanlarını tutar ve ilk lezyon (herald/madalyon plak) genellikle yüzde ortaya çıkar.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Herald plak ve 'çam ağacı' paterni gövdede görülür; avuç içi ve ayak tabanı KORUNUR! Avuç içi/ayak tabanı tutulumu varsa mutlaka sekonder SİFİLİZ dışlanmalıdır.",
+    "reference": "Bolognia Dermatology (4. baskı)"
+  },
+  {
+    "id": "tf_20",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "statement": "Genital siğillere (kondiloma aküminatum) yol açan HPV tip 6 ve 11, invaziv serviks kanserinin en sık sorumlu yüksek riskli alt tipleridir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: HPV 6 ve 11 DÜŞÜK RİSKLİDİR (genital siğillerin %90'ı). İnvaziv serviks kanserinin ~%70'inden sorumlu yüksek riskli tipler HPV 16 (skuamöz) ve HPV 18 (adenokarsinom)dir.",
+    "reference": "Williams Gynecology (4. baskı)"
+  }
+]

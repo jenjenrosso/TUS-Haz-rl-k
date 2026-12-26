@@ -1,0 +1,582 @@
+[
+  {
+    "id": "mcq_01",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hematopatoloji — Lenfomalar",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "64 yaşında erkek hasta, 4 aydır süren yaygın ağrısız lenfadenopati, gece terlemesi ve kronik ishal yakınmalarıyla başvuruyor. Kolonoskopide tüm kolon mukozasında çok sayıda polipoid kitle (lenfomatöz polipozis) saptanıyor. Lenf nodu biyopsisinin immünohistokimyasal incelemesinde atipik hücrelerin CD19 (+), CD20 (+), CD5 (+), CD23 (−) ve SOX11 (+) olduğu raporlanıyor.\n\nBu hastada en olası tanı için karakteristik sitogenetik anomali ve aşırı eksprese olan protein eşleşmesi aşağıdakilerden hangisidir?",
+    "options": [
+      "t(14;18) — BCL-2",
+      "t(11;14) — Siklin D1",
+      "t(8;14) — c-MYC",
+      "t(9;22) — BCR-ABL1",
+      "BRAF V600E — Annexin A1"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: t(14;18) ve BCL-2 aşırı ekspresyonu Foliküler Lenfoma karakteristiğidir (CD10+, BCL-6+, CD5−).",
+      "Doğru: CD19+/CD20+/CD5+/CD23−/SOX11+ profili ve GİS'te lenfomatöz polipozis Mantle Hücreli Lenfoma (MCL) için tipiktir; genetik imzası t(11;14) ile Siklin D1 (BCL-1) aşırı yapımıdır.",
+      "Yanlış: t(8;14) ve c-MYC translokasyonu Burkitt Lenfoma imzasıdır (CD10+, BCL-2−, Ki-67 ~%100, yıldızlı gökyüzü).",
+      "Yanlış: t(9;22) Philadelphia kromozomu KML ve Ph+ ALL için karakteristiktir; masif splenomegali ve bazofili beklenir.",
+      "Yanlış: BRAF V600E ve Annexin A1 Saçlı Hücreli (Hairy Cell) Lösemi belirtecidir (CD11c+, CD25+, CD103+, dry tap)."
+    ],
+    "trapNote": "CD5 (+) görünce refleksle KLL/SLL'ye gitmeyin! KLL'de CD23 (+), Mantle Hücreli Lenfoma'da ise CD23 (−) ve Siklin D1/SOX11 (+) bulunur.",
+    "bridgeNote": "Patoloji ↔ Dahiliye (Hematoloji): Aberan CD5 ekspresyonu B-hücreli tümörlerde yalnızca KLL/SLL ve MCL'de görülür.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı); Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_02",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Meme Patolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Yüksek (2023–2026)",
+    "stem": "52 yaşında kadın hastada sol memede sınırları belirsiz endürasyon nedeniyle yapılan biyopside, desmoplastik stroma içinde tek tek sıralanmış (hint dizilimi / single-file), tübül oluşturmayan monomorfik tümör hücreleri izleniyor. İmmünohistokimyasal boyamada tümör hücre membranında belirli bir adezyon proteininin tamamen kaybolduğu görülüyor.\n\nBu tümörde kaybı saptanan adezyon proteini ve sorumlu tümör süpresör gen aşağıdakilerden hangisidir?",
+    "options": [
+      "E-kaderin — CDH1",
+      "Beta-katenin — APC",
+      "Fibrillin-1 — FBN1",
+      "Merlin — NF2",
+      "p53 — TP53"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: İnvaziv lobüler meme karsinomunda (ve herediter diffüz mide kanserinde) CDH1 mutasyonu sonucu E-kaderin kaybı olur; hücreler birbirinden koparak tek sıra (single-file) dizilim gösterir.",
+      "Yanlış: APC mutasyonu ve nükleer beta-katenin birikimi kolorektal adenom/FAP ve desmoid tümör patogenezinde rol oynar.",
+      "Yanlış: FBN1 mutasyonu bağ dokusu hastalığı olan Marfan sendromuna yol açar.",
+      "Yanlış: NF2 (merlin) kaybı bilateral vestibüler schwannom ve meningiom ile seyreden Nörofibromatozis Tip 2'ye neden olur.",
+      "Yanlış: TP53 mutasyonu Li-Fraumeni sendromu ve yüksek dereceli duktal karsinomlarda sıktır ancak lobüler tipte ayırt edici adezyon kaybı mekanizması değildir."
+    ],
+    "trapNote": "CDH1 (E-kaderin) kaybı hem İnvaziv Lobüler Meme Kanseri hem de Taşlı Yüzük Hücreli (Diffüz) Mide Kanseri için ortak moleküler köprüdür.",
+    "bridgeNote": "Patoloji ↔ Genel Cerrahi: Lobüler karsinomlar duktal karsinomlara göre daha sık bilateral/multisentriktir ve periton/over/meninks gibi atipik metastazlar yapar.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "mcq_03",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Aminoasitler ve Üre Döngüsü",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Doğum sonrası 4. günde beslenme reddi, letarji, kusma ve takipne gelişen erkek yenidoğanda belirgin hiperamonyemi, respiratuar alkaloz ve düşük plazma sitrülin düzeyi saptanıyor. İdrar organik asit analizinde orotik asit atılımının ileri derecede arttığı görülürken megaloblastik anemi saptanmıyor.\n\nBu bebekte eksikliği en olası olan enzim aşağıdakilerden hangisidir?",
+    "options": [
+      "Karbamoil fosfat sentetaz I (CPS-I)",
+      "Ornitin transkarbamoilaz (OTC)",
+      "Arjininosüksinat sentetaz",
+      "Üridin monofosfat (UMP) sentaz",
+      "N-asetilglutamat sentaz (NAGS)"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: CPS-I eksikliğinde hiperamonyemi olur fakat karbamoil fosfat üretilemediği için idrarda orotik asit ARTIŞI OLMAZ.",
+      "Doğru: OTC eksikliği en sık görülen ve X'e bağlı kalıtılan üre döngüsü bozukluğudur. Biriken mitokondriyal karbamoil fosfat sitozole geçip pirimidin sentezine girer ve orotik asitüriye yol açar.",
+      "Yanlış: Arjininosüksinat sentetaz eksikliğinde (sitrülinemi) plazma sitrülin düzeyi düşük değil, çok YÜKSEKTİR.",
+      "Yanlış: UMP sentaz eksikliğinde (herediter orotik asitüri) orotik asit artar ancak hiperamonyemi yoktur ve B12/folata yanıtsız megaloblastik anemi bulunur.",
+      "Yanlış: NAGS eksikliği CPS-I'i aktive edemediği için CPS-I eksikliği gibi davranır; orotik asit artışı görülmez."
+    ],
+    "trapNote": "Hiperamonyemi + Orotik asit (+) = OTC eksikliği; Hiperamonyemi + Orotik asit (−) = CPS-I veya NAGS eksikliği; Normal amonyak + Orotik asit (+) + Megaloblastik anemi = UMP sentaz eksikliği!",
+    "bridgeNote": "Biyokimya ↔ Pediatri (Metabolizma): Üre döngüsü defektlerinde amonyak solunum merkezini uyararak erken dönemde respiratuar alkaloza neden olur.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı); Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "mcq_04",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Yüksek (2023–2026)",
+    "stem": "2 yaşında çocuk hasta, kronik yağlı ishal (steatore), büyüme geriliği, ataksi ve retinitis pigmentosa bulgularıyla değerlendiriliyor. Periferik yaymada belirgin akantositoz, biyokimyada ise total kolesterol ve trigliserid düzeylerinin ölçülemeyecek kadar düşük olduğu saptanıyor. İnce bağırsak biyopsisinde enterositlerin lipit damlacıklarıyla dolu olduğu izleniyor.\n\nBu tabloda sentezlenemeyen veya dolaşıma salınamayan temel apolipoproteinler aşağıdakilerden hangisidir?",
+    "options": [
+      "ApoA-I ve ApoA-II",
+      "ApoC-II ve ApoE",
+      "ApoB-48 ve ApoB-100",
+      "ApoE ve Apo(a)",
+      "Yalnızca ApoC-III"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: ApoA-I eksikliği veya ABCA1 defekti (Tangier hastalığı) çok düşük HDL ve turuncu tonsillere yol açar; steatore ve akantositoz yapmaz.",
+      "Yanlış: ApoC-II eksikliği LPL aktivasyonunu bozarak Tip I hiperşilomikronemiye (aşırı yüksek trigliserid, pankreatit) neden olur.",
+      "Doğru: Abetalipoproteinemide MTTP (mikrozomal trigliserid transfer proteini) mutasyonu nedeniyle ApoB-48 (şilomikron) ve ApoB-100 (VLDL/LDL) içeren lipoproteinler oluşturulamaz; yağda eriyen vitamin (özellikle E vitamini) eksikliği nörolojik bulgular ve akantositoz yapar.",
+      "Yanlış: ApoE defekti Tip III disbetalipoproteinemiye (palmar ksantom, şilomikron/VLDL kalıntı birikimi) yol açar.",
+      "Yanlış: ApoC-III, LPL inhibitörüdür; eksikliği trigliserid düşüklüğü ve kardiyoproteksiyon sağlar, malabsorpsiyon yapmaz."
+    ],
+    "trapNote": "2026-TUS'ta akantositoz nedenleri ayrıca soruldu: Abetalipoproteinemi (Bassen-Kornzweig), ağır karaciğer hastalığı (spur cell anemi), nöroakantositoz ve McLeod sendromu!",
+    "bridgeNote": "Biyokimya ↔ Pediatri (Gastroenteroloji/Hematoloji): Tedavide yüksek doz yağda eriyen vitaminler (A, D, E, K) ve orta zincirli trigliseridler (MCT) verilir.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı); Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "mcq_05",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi — Yeni Sedatifler",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "2026 Yükselen Trend",
+    "stem": "Prosedürel sedasyon ve genel anestezi indüksiyonunda kullanılan, GABA-A reseptörlerine etki eden, sitokrom P450 enzimlerinden bağımsız olarak doku karboksilesterazları ile hızla inaktif metabolitine yıkılan ve etkisi flumazenil ile geri çevrilebilen ultra kısa etkili yeni nesil benzodiazepin aşağıdakilerden hangisidir?",
+    "options": [
+      "Midazolam",
+      "Remimazolam",
+      "Deksmedetomidin",
+      "Etomidat",
+      "Oksazepam"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Midazolam hepatik CYP3A4 ile metabolize olur ve aktif metaboliti (alfa-hidroksimidazolam) böbrek yetmezliğinde birikerek uzamış sedasyona yol açabilir.",
+      "Doğru: Remimazolam, remifentanile benzer şekilde doku esterazlarıyla (karboksilesteraz-1) hızla inaktif metabolitine (CNS 7054) yıkılan, karaciğer/böbrek yetmezliğinde bile öngörülebilir derlenme sağlayan yeni ultra kısa etkili benzodiazepindir.",
+      "Yanlış: Deksmedetomidin selektif santral alfa-2 adrenerjik agonisttir; GABA-A üzerinden etki etmez ve flumazenil ile antagonize edilmez.",
+      "Yanlış: Etomidat imidazol türevi IV anesteziktir; adrenal 11-beta-hidroksilazı inhibe eder ve flumazenil antidotu değildir.",
+      "Yanlış: Oksazepam (LOT: Lorazepam, Oksazepam, Temazepam) glukuronidasyonla yıkılan orta etkili oral benzodiazepindir; ultra kısa etkili IV ajan değildir."
+    ],
+    "trapNote": "Son TUS dönemlerinde klasik farmakoloji kitaplarının kenarındaki yeni onaylı moleküller (remimazolam, bimekizumab, pasireotid, larotrektinib) doğrudan zor soru kaynağıdır.",
+    "bridgeNote": "Farmakoloji ↔ Anesteziyoloji: 'Remi-' ön eki esterazlarla hızlı yıkımı hatırlatır (remifentanil + remimazolam).",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı); Goodman & Gilman (14. baskı)"
+  },
+  {
+    "id": "mcq_06",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kardiyovasküler / Hematoloji — Antikoagülan Antidotları",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Çok Sık (2023–2026)",
+    "stem": "Antikoagülan ilaçlar ve kanama durumunda kullanılan spesifik geri döndürme (antidot) ajanları ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "İdarusizumab, direkt trombin inhibitörü dabigatranın etkisini hızla geri çeviren monoklonal antikor fragmanıdır.",
+      "Andeksanet alfa, direkt faktör Xa inhibitörleri olan rivaroksaban ve apiksabanın antidotudur.",
+      "Protamin sülfat, unfraksiyone heparinin etkisini tam olarak nötralize eder.",
+      "Protamin sülfat, pentasakkarid yapılı fondaparinuksun antikoagülan etkisini tam olarak geri çevirir.",
+      "Varfarin aşırı dozuna bağlı ciddi kanamada 4 faktörlü protrombin kompleks konsantresi (4F-PCC) ve IV K1 vitamini uygulanır."
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: İdarusizumab, dabigatrana trombinden ~350 kat yüksek afiniteyle bağlanan insanlaştırılmış Fab fragmanıdır.",
+      "Doğru ifade: Andeksanet alfa, rekombinant inaktif faktör Xa analoğu olarak apiksaban ve rivaroksabanı bağlayıp nötralize eder.",
+      "Doğru ifade: Pozitif yüklü protamin sülfat, negatif yüklü unfraksiyone heparine (UFH) bağlanarak tam nötralizasyon sağlar (1 mg protamin ≈ 100 IU UFH).",
+      "YANLIŞ İFADE (Doğru cevap): Fondaparinuks yalnızca 5 şeker ünitesinden oluşan kısa bir sentetik pentasakkariddir; protamin sülfat fondaparinuksa bağlanamaz ve etkisini GERİ ÇEVİREMEZ!",
+      "Doğru ifade: Varfarin ilişkili yaşamı tehdit eden kanamada en hızlı INR düzeltmesi 4F-PCC + IV K1 vitamini kombinasyonuyla sağlanır."
+    ],
+    "trapNote": "Olumsuz kök tuzağı! Protamin sülfat UFH'yi TAM, DMAH'yi (enoksaparin) KISMİ geri çevirir; Fondaparinuksu HİÇ geri çevirmez.",
+    "bridgeNote": "Farmakoloji ↔ Acil Tıp / Dahiliye: Fondaparinuks ayrıca HIT (heparin ilişkili trombositopeni) riskini neredeyse hiç oluşturmamasıyla öne çıkar.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "mcq_07",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Gram Pozitif Basiller",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "68 yaşında, böbrek nakli sonrası immünsüpresif tedavi alan hasta ateş, ense sertliği ve bilinç bulanıklığıyla acil servise getiriliyor. BOS incelemesinde nötrofil ağırlıklı pleositoz, düşük glukoz ve Gram boyamada hücre içi/dışı kısa Gram (+) basiller görülüyor. Kültürde kanlı agarda dar zonlu beta-hemoliz yapan, katalaz (+), 22 °C'de takla atar tarzda (tumbling) hareketli koloniler ürüyor.\n\nBu etkenle gelişen menenjitte ampirik tedaviye mutlaka eklenmesi gereken antibiyotik aşağıdakilerden hangisidir?",
+    "options": [
+      "Seftriakson",
+      "Sefepim",
+      "Ampisilin",
+      "Aztreonam",
+      "Klindamisin"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Listeria monocytogenes tüm sefalosporinlere DOĞAL DİRENÇLİDİR; seftriakson tek başına tedavi başarısızlığına yol açar.",
+      "Yanlış: 4. kuşak sefalosporin olan sefepim de Listeria'ya karşı etkisizdir.",
+      "Doğru: Tanı Listeria monocytogenes menenjitidir. 50 yaş üstü, yenidoğan, gebe ve immünsüprese menenjitlerinde seftriakson + vankomisin rejimine mutlaka ampisilin eklenir (sinerji için gentamisin de kombine edilebilir).",
+      "Yanlış: Aztreonam yalnızca aerobik Gram (−) basillere etkilidir; Gram (+) bakterilere karşı aktivitesi yoktur.",
+      "Yanlış: Klindamisin BOS'a yetersiz geçer ve Listeria menenjiti tedavisinde kullanılmaz."
+    ],
+    "trapNote": "Listeria üçlüsü: Soğukta (+4 °C) üreme + 22 °C'de takla atma hareketi + Sefalosporinlere doğal direnç (penisilin alerjisinde alternatif: TMP-SMX).",
+    "bridgeNote": "Mikrobiyoloji ↔ Dahiliye (Enfeksiyon): Aktin kuyruğu (ActA proteini) ile hücreden hücreye geçiş yapar; bu nedenle hücresel immünite (T lenfosit) bozukluğunda ağır seyreder.",
+    "reference": "Murray Medical Microbiology (9. baskı); Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_08",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Mikoloji — Fırsatçı Mantarlar",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Yüksek (2018–2026)",
+    "stem": "CD4 T lenfosit sayısı 45/µL olan HIV (+) erkek hasta 2 haftadır ilerleyen baş ağrısı, çift görme ve hafif ateşle başvuruyor. Lomber ponksiyonda açılış basıncı 340 mmH2O ölçülüyor. BOS'un çini mürekkebi (Hint mürekkebi) incelemesinde geniş, saydam haleyle çevrili tomurcuklanan maya hücreleri görülüyor.\n\nBu mikroorganizmanın en önemli virülans faktörü ve indüksiyon tedavisinde ilk seçenek kombinasyonu aşağıdakilerden hangisidir?",
+    "options": [
+      "Glukuronoksilomannan kapsül — Amfoterisin B + Flusitozin",
+      "Beta-1,3-glukan duvarı — Kaspofungin + Flukonazol",
+      "Ergosterol — Tek başına oral İtrakonazol",
+      "Melanin pigmenti — Vorikonazol + Terbinafin",
+      "Aflatoksin — Lipozomal Amfoterisin B + Metronidazol"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Cryptococcus neoformans'ın temel virülans faktörü antifagositik polisakkarid (glukuronoksilomannan) kapsülüdür (müsikarmin ile kırmızı boyanır). Menenjitte indüksiyon tedavisi Lipozomal Amfoterisin B + Flusitozin, ardından konsolidasyon/idamede Flukonazoldür.",
+      "Yanlış: Ekinokandinler (kaspofungin, mikafungin) Cryptococcus türlerine karşı DOĞAL OLARAK ETKİSİZDİR (klasik TUS tuzağı!).",
+      "Yanlış: Tek başına itrakonazol BOS'a geçişi düşük olduğundan kriptokokal menenjit indüksiyonunda kullanılmaz.",
+      "Yanlış: Cryptococcus'ta fenoloksidaz/melanin virülansa katkı sağlar ancak ana tanımlayıcı faktör kapsüldür ve terbinafin/vorikonazol ilk seçenek değildir.",
+      "Yanlış: Aflatoksin Aspergillus flavus toksinidir; metronidazol antifungal değildir."
+    ],
+    "trapNote": "Ekinokandinler (kaspofungin) Cryptococcus ve Mucorales'e ETKİSİZDİR! Ayrıca kriptokokal menenjitte en duyarlı tanı testi Hint mürekkebi değil, BOS Kriptokokal Antijen (CrAg) testidir.",
+    "bridgeNote": "Mikrobiyoloji ↔ Farmakoloji / Enfeksiyon: Çok yüksek BOS açılış basıncı nedeniyle seri terapötik lomber ponksiyonlar mortaliteyi azaltır.",
+    "reference": "Murray Medical Microbiology (9. baskı); Mandell Principles of Infectious Diseases"
+  },
+  {
+    "id": "mcq_09",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Dolaşım & Ürogenital Klinik Anatomi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "2026 TUS Formatı (Klinik Vaka)",
+    "stem": "21 yaşında ince yapılı erkek hasta, egzersiz sonrası artan makroskopik hematüri, sol yan ağrısı ve sol skrotumda dolgunluk hissiyle başvuruyor. Fizik muayenede sol tarafta belirgin varikosel saptanıyor. Abdominal BT anjiyografide bir venöz yapının abdominal aorta ile anteriorundaki büyük bir visseral arter arasında sıkıştığı görülüyor.\n\nBu sendromda (Nutcracker / Fındıkkıran sendromu) sıkışan venöz yapı ve sıkışmaya neden olan anterior arter aşağıdakilerden hangisidir?",
+    "options": [
+      "V. renalis dextra — A. mesenterica inferior",
+      "V. renalis sinistra — A. mesenterica superior",
+      "V. testicularis sinistra — A. iliaca communis sinistra",
+      "V. cava inferior — Truncus coeliacus",
+      "V. mesenterica inferior — A. renalis sinistra"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Sağ renal ven kısadır ve doğrudan V. cava inferior'a açılır; aort-AMS kıskacından geçmez.",
+      "Doğru: Sol renal ven, abdominal aorta ile A. mesenterica superior (AMS) arasındaki açıdan geçerek VCI'ye dökülür. Bu kıskaçta sıkışması (Nutcracker sendromu) sol renal venöz hipertansiyona, hematüriye ve sol renal vene dik açıyla dökülen V. testicularis sinistra üzerinden sol varikosele yol açar.",
+      "Yanlış: Sol common iliak venin sağ common iliak arter tarafından sıkıştırılması May-Thurner sendromudur (sol alt ekstremite DVT).",
+      "Yanlış: V. cava inferior aorta sağında seyreder; truncus coeliacus ile kıskaç oluşturmaz.",
+      "Yanlış: V. mesenterica inferior splenik vene dökülür; renal arterle sıkışma sendromu yapmaz."
+    ],
+    "trapNote": "Aort ile AMS (SMA) arasından geçen 2 kritik yapı: 1) V. renalis sinistra (Nutcracker sendromu) ve 2) Duodenumun 3. (horizontal) parçası (SMA / Wilkie sendromu)!",
+    "bridgeNote": "Anatomi ↔ Üroloji / Genel Cerrahi: Sol testiküler ven sol renal vene dik açıyla, sağ testiküler ven ise doğrudan VCI'ye oblik açıyla açıldığı için varikosel %90 soldadır.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı)"
+  },
+  {
+    "id": "mcq_10",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Üriner Sistem — GFR Düzenlenmesi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Yüksek (2018–2026)",
+    "stem": "Bir nefronda Henle kulpunun çıkan kalın kolundan geçerek makula densa hücrelerine ulaşan NaCl yükünün belirgin şekilde ARTMASI durumunda (tübüloglomerüler geri bildirim), aşağıdakilerden hangisinin gerçekleşmesi beklenir?",
+    "options": [
+      "Afferent arteriyol vazodilatasyonu ve GFR artışı",
+      "Afferent arteriyol vazokonstriksiyonu, GFR azalması ve renin salınımında azalma",
+      "Efferent arteriyol vazodilatasyonu ve renin salınımında belirgin artış",
+      "Jukstaglomerüler hücrelerden anjiyotensinojen salınımının artması",
+      "Mezangial hücre gevşemesi ve filtrasyon katsayısı (Kf) artışı"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Makula densaya yüksek NaCl ulaşması aşırı filtrasyon sinyali verir; vazodilatasyon değil vazokonstriksiyon tetiklenir.",
+      "Doğru: Makula densada NKCC2 üzerinden artan NaCl alımı ATP/adenozin salınımını uyarır; adenozin (A1 reseptörü) afferent arteriyolde vazokonstriksiyon yaparak GFR'yi düşürür ve jukstaglomerüler hücrelerden renin salınımını inhibe eder.",
+      "Yanlış: Tübüloglomerüler geri bildirimin ana hedefi afferent arteriyoldür ve yüksek NaCl renini artır değil, azaltır.",
+      "Yanlış: Anjiyotensinojen karaciğerden sentezlenir, jukstaglomerüler hücreler renin salgılar.",
+      "Yanlış: Mezangial hücre gevşemesi filtrasyon yüzeyini artırır; yüksek NaCl yüküne yanıt olarak GFR düşürülmek istenir."
+    ],
+    "trapNote": "Makula densaya NaCl AZ giderse (ör. renal arter stenozu, hipovolemi): Prostaglandin artar → Afferent vazodilatasyon + Renin ARTIŞI. NaCl ÇOK giderse: Adenozin artar → Afferent vazokonstriksiyon + Renin AZALMASI.",
+    "bridgeNote": "Fizyoloji ↔ Farmakoloji / Nefroloji: SGLT2 inhibitörleri (empagliflozin) proksimal Na+ emilimini azaltarak makula densaya NaCl ulaşımını artırır ve diyabetik hiperfiltrasyonu (glomerüler basıncı) bu mekanizmayla korur!",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "mcq_11",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hematoloji — Prognostik Skorlama",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "2026 Sınav Eleyicisi (Skorlama)",
+    "stem": "İleri evre (Evre III–IV) Hodgkin lenfomada prognozu belirlemek amacıyla kullanılan Uluslararası Prognostik Skor (IPS / Hasenclever indeksi) kriterleri arasında aşağıdakilerden hangisi YER ALMAZ?",
+    "options": [
+      "Serum albümin < 4 g/dL",
+      "Hemoglobin < 10,5 g/dL",
+      "Erkek cinsiyet",
+      "Serum LDH yüksekliği",
+      "Yaş ≥ 45 yıl"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "IPS kriteridir: Albümin < 4 g/dL (7 kriterden biri).",
+      "IPS kriteridir: Hemoglobin < 10,5 g/dL (7 kriterden biri).",
+      "IPS kriteridir: Erkek cinsiyet (7 kriterden biri).",
+      "YER ALMAZ (Doğru cevap): Serum LDH yüksekliği Non-Hodgkin Lenfoma'da kullanılan IPI (International Prognostic Index) kriteridir; Hodgkin IPS'nin 7 kriteri arasında yer ALMAZ!",
+      "IPS kriteridir: Yaş ≥ 45 yıl (7 kriterden biri; diğer üçü Evre IV, Lökosit ≥ 15.000/mm³ ve Lenfosit < 600/mm³ veya <%8)."
+    ],
+    "trapNote": "Hodgkin IPS 7 kriteri (A-H-E-Y-4-L-L): Albümin <4, Hb <10,5, Erkek, Yaş ≥45, Evre IV, Lökosit ≥15.000, Lenfosit <600 (%8). LDH ve ECOG performans skoru NHL-IPI'dedir!",
+    "bridgeNote": "Dahiliye (Hematoloji) ↔ Patoloji: 2026-TUS'ta doğrudan en zor soru olarak sorulan skorlama ayrımı; IPI vs IPS vs FLIPI farkı mutlaka tablo halinde bilinmelidir.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_12",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji — Hipofiz & Yeni İlaçlar",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "2026 Yükselen Trend (Yeni İlaç)",
+    "stem": "Transsfenoidal cerrahi sonrası kür sağlanamayan ve birinci kuşak somatostatin reseptör ligandına (oktreotid LAR) rağmen IGF-1 düzeyi yüksek seyreden akromegali hastasında, özellikle somatostatin reseptör alt tipi 5'e (SSTR5) yüksek afinite gösteren ikinci kuşak somatostatin analoğuna geçiliyor.\n\nBu ilacın adı ve tedavi süresince en sık yakından izlenmesi gereken metabolik yan etkisi aşağıdakilerden hangisidir?",
+    "options": [
+      "Pegvisomant — Ciddi hipoglisemi",
+      "Pasireotid — Hiperglisemi ve diyabet gelişimi",
+      "Kabergolin — Hipokalsemi",
+      "Lanreotid — Hipotiroksinemi",
+      "Mifepriston — Hiperkalemi"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Pegvisomant GH reseptör antagonistidir (somatostatin analoğu değil); glukoz toleransını bozmaz, aksine iyileştirir (karaciğer enzimleri izlenir).",
+      "Doğru: Pasireotid, SSTR1, 2, 3 ve özellikle SSTR5'e yüksek afiniteli ikinci kuşak somatostatin analoğudur. Pankreatik beta hücrelerindeki SSTR5'i baskılayarak insülin ve inkretin salınımını azaltır; bu nedenle belirgin hiperglisemi/diyabet (%50–70) yapar.",
+      "Yanlış: Kabergolin dopamin D2 agonistidir; prolaktinoma ve hafif akromegalide kullanılır, yüksek dozda kalp kapak fibrozu riski taşır.",
+      "Yanlış: Lanreotid (oktreotid gibi) birinci kuşak SSTR2 ağırlıklı analogdur.",
+      "Yanlış: Mifepriston glukokortikoid reseptör antagonistidir; Cushing sendromunda hiperglisemi kontrolünde kullanılır ve hipokalemiye yol açar."
+    ],
+    "trapNote": "Akromegali basamakları: 1) Transsfenoidal cerrahi → 2) SSTR2 analogları (oktreotid/lanreotid) → 3) Dirençlide Pasireotid (SSTR5, hiperglisemi!) veya Pegvisomant (GH-R antagonisti, IGF-1 ile izlenir, GH ile DEĞİL!).",
+    "bridgeNote": "Dahiliye (Endokrinoloji) ↔ Farmakoloji: Pasireotid aynı zamanda cerrahi yapılamayan veya nüks Cushing hastalığında da (kortikotrop adenomlarda SSTR5 baskındır) onaylıdır.",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı); Williams Textbook of Endocrinology (14. baskı)"
+  },
+  {
+    "id": "mcq_13",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji / Kardiyoloji — Sınıflama",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "2026 Sınav Eleyicisi (Sınıflama)",
+    "stem": "Uzun süredir Evre 4 kronik böbrek hastalığı (eGFR 22 mL/dk/1,73 m²) nedeniyle takip edilen 67 yaşında hastada, kronik volüm yüklenmesi, anemi ve üremik kardiyomiyopati zemininde progresif sol ventrikül hipertrofisi ve diyastolik kalp yetmezliği gelişiyor.\n\nADQI (Acute Dialysis Quality Initiative) sınıflamasına göre bu klinik tablo hangi tip kardiyorenal sendromdur?",
+    "options": [
+      "Tip 1 (Akut kardiyorenal sendrom)",
+      "Tip 2 (Kronik kardiyorenal sendrom)",
+      "Tip 3 (Akut renokardiyak sendrom)",
+      "Tip 4 (Kronik renokardiyak sendrom)",
+      "Tip 5 (Sekonder kardiyorenal sendrom)"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Tip 1, akut kalp yetmezliği/kardiyojenik şokun akut böbrek hasarına (ABH) yol açmasıdır (Akut Kalp → Böbrek).",
+      "Yanlış: Tip 2, kronik kalp yetmezliğinin kronik böbrek hastalığına (KBH) yol açmasıdır (Kronik Kalp → Böbrek).",
+      "Yanlış: Tip 3, akut böbrek hasarının (ör. kontrast nefropatisi, akut glomerülonefrit) akut kalp yetmezliği/aritmiye yol açmasıdır (Akut Böbrek → Kalp).",
+      "Doğru: Tip 4 (Kronik renokardiyak sendrom), primer kronik böbrek hastalığının zaman içinde LVH, diyastolik disfonksiyon ve artmış kardiyovasküler olaylara neden olmasıdır (Kronik Böbrek → Kalp).",
+      "Yanlış: Tip 5, sepsis, amiloidoz, SLE veya diyabet gibi sistemik bir hastalığın her iki organı eş zamanlı tutmasıdır."
+    ],
+    "trapNote": "Kolay kodlama: 1–2 Kalp başlatır (1 Akut, 2 Kronik); 3–4 Böbrek başlatır (3 Akut, 4 Kronik); 5 Sistemik hastalık ikisini birden vurur!",
+    "bridgeNote": "Dahiliye (Nefroloji ↔ Kardiyoloji): KBH hastalarında en sık ölüm nedeni böbrek yetmezliği değil, kardiyovasküler hastalıklardır (Tip 4 CRS).",
+    "reference": "Harrison's Principles of Internal Medicine (21. baskı); Brenner & Rector's The Kidney (11. baskı)"
+  },
+  {
+    "id": "mcq_14",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Pediatrik Kardiyoloji — Siyanotik KKH",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "2 aylık erkek bebek, doğumdan beri hafif siyanoz, emerken çabuk yorulma ve kilo alamama şikâyetleriyle getiriliyor. Fizik muayenede S2 geniş ve sabit çiftleşmiş, akciğer alanlarında kanlanma artışı mevcut. Çekilen arka-ön akciğer grafisinde üst mediastende genişleme ile birlikte klasik 'kardan adam' (snowman / 8 rakamı) kardiyak silüeti izleniyor.\n\nBu hastada en olası konjenital kalp anomalisi aşağıdakilerden hangisidir?",
+    "options": [
+      "Fallot tetralojisi",
+      "Büyük arterlerin transpozisyonu (TGA)",
+      "Total anormal pulmoner venöz dönüş (TAPVD — Suprakardiyak tip)",
+      "Ebstein anomalisi",
+      "Triküspit atrezisi"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Fallot tetralojisinde akciğer kanlanması azalmıştır ve grafide 'tahta ayakkabı' (coeur en sabot) görünümü olur.",
+      "Yanlış: TGA'da grafide 'ip üstünde yumurta' (egg-on-a-string) görünümü ve dar üst mediasten izlenir.",
+      "Doğru: Suprakardiyak TAPVD'de pulmoner venler vertikal ven → sol brakiyosefalik ven → V. cava superior yoluyla sağ atriyuma dökülür; genişlemiş bu venöz halka grafide 'kardan adam' görünümü verir. Yaşam için ASD/PFO şarttır.",
+      "Yanlış: Ebstein anomalisinde triküspit kapağın apikale yerleşimi nedeniyle 'kutu şeklinde' (box-shaped) masif kardiyomegali görülür (lityum maruziyeti!).",
+      "Yanlış: Triküspit atrezisinde sol aks deviasyonu ve sol ventrikül hipertrofisi tipiktir; kardan adam silüeti görülmez."
+    ],
+    "trapNote": "Pediatrik KKH radyoloji 4'lüsü: Tahta ayakkabı = TOF | İp üstünde yumurta = TGA | Kardan adam = Suprakardiyak TAPVD | Kutu kalp = Ebstein.",
+    "bridgeNote": "Pediatri ↔ Radyoloji / Anatomi: TAPVD'nin obstrüktif (en sık infrakardiyak) tipi doğum sonrası saatler içinde şiddetli pulmoner ödem ve ağır siyanozla acil cerrahi gerektirir.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "mcq_15",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Metabolik Hastalıklar — Yenidoğan",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Anne sütüyle beslenen 9 günlük term yenidoğan; uzamış konjuge hiperbilirubinemi, hepatomegali, kusma, hipoglisemi ve oftalmolojik muayenede bilateral 'yağ damlası' katarakt bulgularıyla hastaneye yatırılıyor. İdrar tetkikinde indirgeyici madde (+) saptanırken glukoz oksidaz testi (−) bulunuyor. Kan kültüründe Escherichia coli ürüyor.\n\nBu hastada eksik olan enzim ve acil beslenme yönetimi aşağıdakilerden hangisidir?",
+    "options": [
+      "Galaktokinaz — Yalnızca fruktozun diyetten çıkarılması",
+      "Galaktoz-1-fosfat üridiltransferaz (GALT) — Anne sütü ve laktozun derhal kesilmesi",
+      "Aldolaz B — Sükroz ve fruktozun kesilmesi, anne sütüne devam",
+      "Glukoz-6-fosfataz — Sık çiğ mısır nişastası verilmesi",
+      "Fruktokinaz — Özel diyet gerekmez"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Galaktokinaz eksikliği yalnız izole katarakt yapar; karaciğer yetmezliği, hipoglisemi ve E. coli sepsisi beklenmez.",
+      "Doğru: Klasik galaktozemide GALT eksikliği sonucu galaktoz-1-fosfat (karaciğer/böbrek/beyin toksisitesi) ve galaktitol (katarakt) birikir; E. coli sepsisi klasik komplikasyondur. Anne sütü KESİN KONTRENDİKEDİR, derhal laktozsuz/soya bazlı mamaya geçilir.",
+      "Yanlış: Aldolaz B eksikliği herediter fruktoz intoleransıdır; anne sütü fruktoz değil laktoz içerdiği için anne sütüyle değil, meyve/ek gıdaya geçişte bulgu verir!",
+      "Yanlış: Glukoz-6-fosfataz eksikliği Tip I glikojen depo hastalığıdır (Von Gierke); katarakt ve idrarda glukoz dışı indirgeyici madde yapmaz.",
+      "Yanlış: Fruktokinaz eksikliği (esansiyel fruktozüri) tamamen benign, asemptomatik bir durumdur."
+    ],
+    "trapNote": "Anne sütü kesin kontrendikasyonu olan 2 klasik metabolik hastalık: 1) Klasik Galaktozemi (GALT eksikliği) ve 2) Anne sütü değil ama annede aktif tedavi edilmemiş HIV/HTLV/açık aktif tüberküloz durumları. (Fenilketonüride ise kontrollü/kısmi anne sütü verilebilir!)",
+    "bridgeNote": "Pediatri ↔ Biyokimya: Klasik Galaktozemi vs Herediter Fruktoz İntoleransı farkı = Anne sütünde başlayan semptom (Galaktozemi) vs ek gıda/meyve suyuyla başlayan semptom (Aldolaz B).",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "mcq_16",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Kolorektal — Modifiye Hinchey Sınıflaması",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "2026 Sınav Eleyicisi (Sınıflama)",
+    "stem": "61 yaşında erkek hasta 4 gündür süren sol alt kadran ağrısı ve 38,6 °C ateşle başvuruyor. Hemodinamisi stabil ve yaygın peritonit bulgusu yok. Kontrastlı abdominal BT'de sigmoid kolonda divertikülit bulgularına ek olarak pelviste, primer kolonik inflamasyondan uzak yerleşimli 5,5 cm çapında apse koleksiyonu saptanıyor.\n\nModifiye Hinchey sınıflamasına göre bu hastanın evresi ve ilk tercih tedavi yaklaşımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Evre Ia — Yalnızca oral antibiyotik ile ayaktan takip",
+      "Evre Ib — Acil Hartmann prosedürü",
+      "Evre II — IV antibiyotik + BT eşliğinde perkütan drenaj",
+      "Evre III — Acil laparotomi ve primer anastomoz",
+      "Evre IV — Yalnızca IV antibiyotik ve bağırsak istirahati"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Evre Ia yalnızca perikolik inflamasyon/flegmondur; apse bulunmaz.",
+      "Yanlış: Evre Ib perikolik veya mezokolik sınırlı apsedir; ayrıca Evre Ib'de stabil hastada acil Hartmann yapılmaz.",
+      "Doğru: Modifiye Hinchey Evre II, uzak intraabdominal, pelvik veya retroperitoneal apse varlığını tanımlar. ≥4 cm apselerde stabil hastada ilk yaklaşım IV geniş spektrumlu antibiyotik + BT/USG eşliğinde perkütan drenajdır.",
+      "Yanlış: Evre III yaygın pürülan peritonittir (serbest perforasyon + akut batın).",
+      "Yanlış: Evre IV yaygın fekaloid peritonittir; konservatif izlenemez, acil cerrahi (genellikle Hartmann) gerektirir."
+    ],
+    "trapNote": "Modifiye Hinchey özeti: Ia = Flegmon | Ib = Perikolik apse | II = Pelvik/uzak apse | III = Pürülan peritonit | IV = Fekaloid peritonit. Akut divertikülitte erken dönemde kolonoskopi perforasyon riski nedeniyle KONTRENDİKEDİR (6–8 hafta sonra yapılır).",
+    "bridgeNote": "Genel Cerrahi ↔ Radyoloji: Akut divertikülit tanısında altın standart görüntüleme IV/oral kontrastlı abdominal BT'dir.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "mcq_17",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Meme Hastalıkları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Her Sınav 2 Soru (Meme)",
+    "stem": "49 yaşında kadın hasta, 6 hafta içinde hızla gelişen sağ memede yaygın kızarıklık, ısı artışı, portakal kabuğu (peau d'orange) görünümü ve aksiller lenfadenopatiyle başvuruyor. 10 günlük antibiyotik tedavisine yanıt alınamıyor. Yapılan kor iğne ve cilt punch biyopsisinde invaziv duktal karsinom ile birlikte dermal lenfatiklerde tümör embolileri saptanıyor. Sistemik evrelemede uzak metastaz bulunmuyor.\n\nBu hastada tanı kesinleştikten sonra uygulanması gereken İLK tedavi basamağı aşağıdakilerden hangisidir?",
+    "options": [
+      "Acil modifiye radikal mastektomi",
+      "Meme koruyucu cerrahi + sentinel lenf nodu biyopsisi",
+      "Neoadjuvan sistemik kemoterapi",
+      "Tek başına göğüs duvarı radyoterapisi",
+      "Aksiller lenf nodu diseksiyonu sonrası hormonoterapi"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: İnflamatuvar meme kanserinde (Evre IIIB/T4d) primer cerrahi yüksek lokal nüks ve kötü sağkalım nedeniyle KONTRENDİKEDİR.",
+      "Yanlış: İnflamatuvar meme kanserinde meme koruyucu cerrahi ve sentinel lenf nodu biyopsisi uygun değildir (dermal lenfatik tutulum yaygındır).",
+      "Doğru: İnflamatuvar meme kanserinde standart trimodal tedavi sırası: 1) Neoadjuvan sistemik kemoterapi (+ HER2+ ise anti-HER2) → 2) Modifiye radikal mastektomi (aksiller diseksiyonla) → 3) Postmastektomi radyoterapi (+ reseptör+ ise endokrin tedavi).",
+      "Yanlış: Sistemik mikrometastaz riski çok yüksek olduğu için tek başına radyoterapi yetersizdir.",
+      "Yanlış: İlk adım cerrahi değil sistemik neoadjuvan tedavidir."
+    ],
+    "trapNote": "İnflamatuvar meme kanseri (T4d) = Dermal lenfatik tümör embolisi + peau d'orange. Tedavi sırası her zaman: Neoadjuvan KT → Modifiye Radikal Mastektomi → RT!",
+    "bridgeNote": "Genel Cerrahi ↔ Patoloji: Meme hastalıkları 2018–2026 arasında neredeyse her TUS'ta istisnasız 2 soru getirmiştir.",
+    "reference": "Schwartz's Principles of Surgery (11. baskı); Sabiston Textbook of Surgery (21. baskı)"
+  },
+  {
+    "id": "mcq_18",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Nöroloji — Beyin Sapı Sendromları",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (Nöroloji #1 KS)",
+    "stem": "58 yaşında hipertansif erkek hasta ani gelişen bilinç değişikliği şüphesiyle yoğun bakıma alınıyor. Nörolojik muayenede hastanın dört ekstremitesinde tam paralizi (kuadripleji), afoni ve horizontal göz hareketlerinin tamamen kaybolduğu görülüyor; ancak hastanın uyanık olduğu, sorulan sorulara göz kırparak ve vertikal (yukarı-aşağı) göz hareketleriyle doğru yanıt verdiği fark ediliyor.\n\nBu klinik sendromun (Locked-in / Kilitlenme sendromu) anatomik lokalizasyonu ve en sık sorumlu vasküler oklüzyonu aşağıdakilerden hangisidir?",
+    "options": [
+      "Lateral medulla — A. cerebelli inferior posterior (PICA)",
+      "Ventral pons — A. basilaris",
+      "Mezensefalon tegmentumu — A. cerebri posterior",
+      "Medial medulla — A. spinalis anterior",
+      "Serebellar hemisfer — A. cerebelli superior (SCA)"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Lateral medulla / PICA tıkanıklığı Wallenberg sendromuna yol açar (disfaji, Horner, ataksi, çapraz ağrı-ısı kaybı; motor güç korunur).",
+      "Doğru: Baziler arter tıkanıklığıyla gelişen bilateral ventral pons infarktı kortikospinal ve kortikobulber yolları (kuadripleji, anartri) ile PPRF'yi (horizontal bakış) bozarken, mezensefalik vertikal bakış merkezi (riMLF/CN III) ve dorsal retiküler aktive edici sistem (uyanıklık) korunur.",
+      "Yanlış: Mezensefalon / PCA tutulumunda Weber veya Benedikt sendromu görülür; 3. sinir tutulduğu için vertikal bakış ve göz kapağı bozulur.",
+      "Yanlış: Medial medulla / anterior spinal arter tıkanıklığı Dejerine sendromuna (kontralateral hemiparezi + derin duyu kaybı, ipsilateral dil deviasyonu) yol açar.",
+      "Yanlış: SCA infarktı şiddetli ipsilateral ataksi ve vertigo ile gider; kuadripleji yapmaz."
+    ],
+    "trapNote": "Locked-in sendromunda KORUNAN 3 şey: 1) Bilinç/uyanıklık (RAS dorsalde), 2) Vertikal göz hareketleri (mezensefalonda), 3) Göz kırpma. Ayrıca santral pontin miyelinolizis (hızlı hiponatremi düzeltmesi) de aynı tabloyu yapabilir!",
+    "bridgeNote": "Küçük Stajlar (Nöroloji) ↔ Anatomi: Nöroloji her sınavda 2–3 soru ile Küçük Stajlar'ın en yüksek getirili dalıdır.",
+    "reference": "Adams and Victor's Principles of Neurology (12. baskı)"
+  },
+  {
+    "id": "mcq_19",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Dermatoloji — Büllöz Hastalıklar",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Her Sınav 2 Soru (Dermatoloji)",
+    "stem": "74 yaşında kadın hasta, gövde ve fleksör yüzlerde kaşıntılı ürtikeryal plaklar üzerinde gelişen çok sayıda gergin, kolay patlamayan büllerle başvuruyor. Oral mukoza tamamen normal olup Nikolsky bulgusu negatif saptanıyor. Lezyon çevresi deriden alınan biyopsinin direkt immünofloresan (DİF) incelemesinde dermoepidermal bileşkede lineer IgG ve C3 birikimi izleniyor.\n\nBu hastada en olası tanı ve hedef alınan yapısal bileşen aşağıdakilerden hangisidir?",
+    "options": [
+      "Pemfigus vulgaris — Desmoglein 3 (desmozom)",
+      "Büllöz pemfigoid — BP180 / BP230 (hemidesmozom)",
+      "Dermatitis herpetiformis — Epidermal transglutaminaz (dermal papilla granüler IgA)",
+      "Pemfigus foliaseus — Desmoglein 1",
+      "Lineer IgA dermatozu — Tip VII kollajen"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Pemfigus vulgaris intraepidermal/suprabazal akantoliz yapar; gevşek büller, sık oral mukoza tutulumu, Nikolsky (+), DİF'te balık ağı (retiküler) IgG görülür.",
+      "Doğru: Büllöz pemfigoid ileri yaşta en sık otoimmün büllöz hastalıktır; subepidermal ayrışma nedeniyle büller GERGİNDİR, Nikolsky (−), oral tutulum nadirdir. Hemidesmozom proteinleri BP180 (tip XVII kollajen) ve BP230 hedeflenir; DİF'te bazal membranda lineer IgG ve C3 birikir.",
+      "Yanlış: Dermatitis herpetiformis çölyak hastalığıyla ilişkilidir; ekstansör yüzlerde kaşıntılı veziküller ve DİF'te dermal papillalarda GRANÜLER IgA görülür.",
+      "Yanlış: Pemfigus foliaseus yüzeyel subkorneal büller ve kabuklanmalar yapar (desmoglein 1); oral tutulum yoktur ancak DİF retiküler/intercellülerdir.",
+      "Yanlış: Tip VII kollajen hedefi Epidermolizis Bülloza Aquisita'dır; Lineer IgA dermatozunda (vankomisin tetikleyebilir) bazal membranda lineer IgA birikir."
+    ],
+    "trapNote": "Hemidesmozom (Büllöz Pemfigoid) = Gergin bül + Nikolsky (−) + Lineer IgG/C3 + İleri yaş. Desmozom (Pemfigus Vulgaris) = Gevşek bül + Nikolsky (+) + Oral mukoza (+) + Balık ağı IgG.",
+    "bridgeNote": "Küçük Stajlar (Dermatoloji) ↔ Histoloji: 2026-TUS 2. Dönem Histoloji sorusunda da hemidesmozom–büllöz pemfigoid ilişkisi doğrudan soruldu!",
+    "reference": "Bolognia Dermatology (4. baskı); Fitzpatrick's Dermatology"
+  },
+  {
+    "id": "mcq_20",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Obstetri — Postpartum Kanama Yönetimi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (Obstetri %40 Pay)",
+    "stem": "Ağır preeklampsi tanısıyla takip edilen 31 yaşında multipar gebenin vajinal doğumu sonrasında, kan basıncı 170/110 mmHg iken uterin atoniye bağlı masif postpartum kanama gelişiyor. Uterin masaj ve intravenöz oksitosin infüzyonuna rağmen kanama devam ediyor.\n\nBu hastada ikinci basamak uterotonik seçiminde hipertansif kriz ve serebrovasküler olay riski nedeniyle KESİN KONTRENDİKE olan ajan aşağıdakilerden hangisidir?",
+    "options": [
+      "Mizoprostol (PGE1 analoğu)",
+      "Metilergonovin (Ergot alkaloidi)",
+      "Traneksamik asit",
+      "Karbetosin",
+      "Oksitosin yüksek doz infüzyonu"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Mizoprostol (PGE1) hipertansiyonda kontrendike değildir; en sık yan etkisi ateş ve titreme (hipertermi)dir.",
+      "Doğru: Metilergonovin (ergometrin) güçlü alfa-adrenerjik vazokonstriksiyon yaparak ciddi hipertansiyon, koroner vazospazm ve inme riski oluşturur; preeklampsi ve hipertansiyonda KESİN KONTRENDİKEDİR.",
+      "Yanlış: Traneksamik asit antifibrinolitiktir; doğumdan sonraki ilk 3 saatte verildiğinde postpartum kanama mortalitesini azaltır (WOMAN çalışması) ve hipertansiyonda kontrendike değildir.",
+      "Yanlış: Karbetosin uzun etkili oksitosin analoğudur; vazokonstriktif hipertansif kriz yapmaz.",
+      "Yanlış: Oksitosin yüksek dozda vazodilatasyon/hipotansiyon ve ADH benzeri su intoksikasyonu yapabilir; hipertansif kriz kontrendikasyonu yoktur."
+    ],
+    "trapNote": "Uterotonik kontrendikasyon ikilisi: Hipertansiyon / Preeklampsi = Metilergonovin YASAK! Astım = Karboprost (15-metil PGF2-alfa) YASAK!",
+    "bridgeNote": "Kadın Doğum ↔ Farmakoloji: Postpartum kanamanın 4T nedeni: Tonus (%70-80 en sık), Travma, Doku (plasenta retansiyonu), Trombin (koagülopati).",
+    "reference": "Williams Obstetrics (26. baskı)"
+  }
+]

@@ -1,0 +1,18 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Release binaries (distributed via GitHub Releases)
+releases/*.apk
+releases/*.aab
+*.jks
+*.keystore
+
+# Flutter / Android local artifacts
+app/build/
+app/.dart_tool/
+app/android/.gradle/
+app/android/local.properties
