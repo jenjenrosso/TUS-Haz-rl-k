@@ -4,6 +4,7 @@ import 'screens/analytics_screen.dart';
 import 'screens/flashcard_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/mcq_screen.dart';
+import 'screens/study_notes_screen.dart';
 import 'screens/true_false_screen.dart';
 import 'services/study_store.dart';
 import 'theme/app_theme.dart';
@@ -72,23 +73,80 @@ class MainShell extends StatefulWidget {
 class _MainShellState extends State<MainShell> {
   int _tabIndex = 0;
   McqFilter _mcqInitialFilter = McqFilter.all;
+  String? _mcqInitialBranch;
+  String? _cardInitialBranch;
+  String? _tfInitialBranch;
+  int _mcqFilterRequestId = 0;
+  int _cardFilterRequestId = 0;
+  int _tfFilterRequestId = 0;
 
   static const _titles = [
     'TUS Pro 2027 • Nöbet Kokpiti',
     'Çoktan Seçmeli (20 Soru)',
     'FSRS Akıllı Kartlar (20)',
     'Doğru / Yanlış Sprinti (20)',
-    'Puan Pusulası & Analiz',
+    'Performans & Puan Pusulası',
   ];
 
-  void _navigateToTab(int index, {bool wrongPoolOnly = false}) {
+  void _navigateToTab(
+    int index, {
+    bool wrongPoolOnly = false,
+    String? branch,
+  }) {
     setState(() {
       if (index == 1) {
         _mcqInitialFilter =
             wrongPoolOnly ? McqFilter.wrongPool : McqFilter.all;
+        _mcqInitialBranch = branch;
+        _mcqFilterRequestId++;
+      } else if (index == 2) {
+        _cardInitialBranch = branch;
+        _cardFilterRequestId++;
+      } else if (index == 3) {
+        _tfInitialBranch = branch;
+        _tfFilterRequestId++;
       }
       _tabIndex = index;
     });
+  }
+
+  void _openStudyNotes({String? branch, String? subtopic}) {
+    if (branch != null && subtopic != null) {
+      final matched = widget.store.findNoteFor(
+        branch: branch,
+        subtopic: subtopic,
+      );
+      if (matched != null) {
+        Navigator.of(context).push(
+          MaterialPageRoute<void>(
+            builder: (_) => StudyNoteDetailScreen(
+              store: widget.store,
+              note: matched,
+              onSolveBranchMcqs: (b) {
+                Navigator.of(context).popUntil((route) => route.isFirst);
+                _navigateToTab(1, branch: b);
+              },
+              onStudyBranchCards: (b) {
+                Navigator.of(context).popUntil((route) => route.isFirst);
+                _navigateToTab(2, branch: b);
+              },
+            ),
+          ),
+        );
+        return;
+      }
+    }
+
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => StudyNotesScreen(
+          store: widget.store,
+          initialBranch: branch,
+          onSolveBranchMcqs: (b) => _navigateToTab(1, branch: b),
+          onStudyBranchCards: (b) => _navigateToTab(2, branch: b),
+        ),
+      ),
+    );
   }
 
   @override
@@ -109,11 +167,36 @@ class _MainShellState extends State<MainShell> {
     }
 
     final screens = [
-      HomeScreen(store: widget.store, onNavigateTab: _navigateToTab),
-      McqScreen(store: widget.store, initialFilter: _mcqInitialFilter),
-      FlashcardScreen(store: widget.store),
-      TrueFalseScreen(store: widget.store),
-      AnalyticsScreen(store: widget.store),
+      HomeScreen(
+        store: widget.store,
+        onNavigateTab: _navigateToTab,
+        onOpenNotes: ({String? branch}) => _openStudyNotes(branch: branch),
+      ),
+      McqScreen(
+        store: widget.store,
+        initialFilter: _mcqInitialFilter,
+        initialBranch: _mcqInitialBranch,
+        filterRequestId: _mcqFilterRequestId,
+      ),
+      FlashcardScreen(
+        store: widget.store,
+        initialBranch: _cardInitialBranch,
+        filterRequestId: _cardFilterRequestId,
+      ),
+      TrueFalseScreen(
+        store: widget.store,
+        initialBranch: _tfInitialBranch,
+        filterRequestId: _tfFilterRequestId,
+      ),
+      AnalyticsScreen(
+        store: widget.store,
+        onOpenNotes: _openStudyNotes,
+        onSolveBranchMcqs: ({
+          required String branch,
+          required bool wrongPoolOnly,
+        }) =>
+            _navigateToTab(1, wrongPoolOnly: wrongPoolOnly, branch: branch),
+      ),
     ];
 
     return Scaffold(
@@ -123,6 +206,11 @@ class _MainShellState extends State<MainShell> {
           style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17),
         ),
         actions: [
+          IconButton(
+            tooltip: 'Hap Föyler (Özet Notlar)',
+            onPressed: () => _openStudyNotes(),
+            icon: const Icon(Icons.menu_book_rounded),
+          ),
           IconButton(
             tooltip: widget.store.isDarkMode
                 ? 'Aydınlık Moda Geç'

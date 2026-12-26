@@ -5,9 +5,16 @@ import '../services/study_store.dart';
 import '../theme/app_theme.dart';
 
 class TrueFalseScreen extends StatefulWidget {
-  const TrueFalseScreen({super.key, required this.store});
+  const TrueFalseScreen({
+    super.key,
+    required this.store,
+    this.initialBranch,
+    this.filterRequestId = 0,
+  });
 
   final StudyStore store;
+  final String? initialBranch;
+  final int filterRequestId;
 
   @override
   State<TrueFalseScreen> createState() => _TrueFalseScreenState();
@@ -15,18 +22,71 @@ class TrueFalseScreen extends StatefulWidget {
 
 class _TrueFalseScreenState extends State<TrueFalseScreen> {
   String _sessionFilter = 'ALL'; // ALL, TTBT, KTBT
+  String? _branchFilter;
   int _index = 0;
   bool? _selectedAnswer;
   int _currentStreak = 0;
+  final Stopwatch _itemStopwatch = Stopwatch();
 
-  List<TrueFalseItem> _items() {
+  @override
+  void initState() {
+    super.initState();
+    _branchFilter = widget.initialBranch;
+    _restartStopwatch();
+  }
+
+  @override
+  void didUpdateWidget(covariant TrueFalseScreen oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.initialBranch != widget.initialBranch ||
+        oldWidget.filterRequestId != widget.filterRequestId) {
+      setState(() {
+        _sessionFilter = 'ALL';
+        _branchFilter = widget.initialBranch;
+        _index = 0;
+        _selectedAnswer = null;
+        _restartStopwatch();
+      });
+    }
+  }
+
+  void _restartStopwatch() {
+    _itemStopwatch
+      ..reset()
+      ..start();
+  }
+
+  List<TrueFalseItem> _baseItems() {
     final all = widget.store.trueFalses;
     if (_sessionFilter == 'ALL') return all;
     return all.where((e) => e.session == _sessionFilter).toList();
   }
 
+  List<String> _availableBranches(List<TrueFalseItem> base) {
+    final map = <String, String>{};
+    for (final t in base) {
+      map.putIfAbsent(t.branch, () => t.session);
+    }
+    final list = map.keys.toList();
+    list.sort((a, b) {
+      final sA = map[a] == 'TTBT' ? 0 : 1;
+      final sB = map[b] == 'TTBT' ? 0 : 1;
+      if (sA != sB) return sA.compareTo(sB);
+      return a.compareTo(b);
+    });
+    return list;
+  }
+
+  List<TrueFalseItem> _items() {
+    final base = _baseItems();
+    if (_branchFilter == null) return base;
+    return base.where((e) => e.branch == _branchFilter).toList();
+  }
+
   Future<void> _answer(TrueFalseItem item, bool userChoice) async {
     if (_selectedAnswer != null) return;
+    _itemStopwatch.stop();
+    final elapsedSec = _itemStopwatch.elapsed.inSeconds.clamp(1, 300);
     final isCorrect = userChoice == item.isTrue;
     final nextStreak = isCorrect ? _currentStreak + 1 : 0;
     setState(() {
@@ -37,13 +97,172 @@ class _TrueFalseScreenState extends State<TrueFalseScreen> {
       itemId: item.id,
       isCorrect: isCorrect,
       currentStreak: nextStreak,
+      secondsSpent: elapsedSec,
     );
   }
 
   @override
   Widget build(BuildContext context) {
+    final baseItems = _baseItems();
+    final branches = _availableBranches(baseItems);
     final items = _items();
     final cs = Theme.of(context).colorScheme;
+
+    Widget buildFilterHeader() {
+      return Column(
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
+            child: Row(
+              children: [
+                Expanded(
+                  child: SingleChildScrollView(
+                    scrollDirection: Axis.horizontal,
+                    child: Row(
+                      children: [
+                        ChoiceChip(
+                          label: Text(
+                              'Tümü (${widget.store.trueFalses.length})'),
+                          selected: _sessionFilter == 'ALL',
+                          onSelected: (_) => setState(() {
+                            _sessionFilter = 'ALL';
+                            _index = 0;
+                            _selectedAnswer = null;
+                            _restartStopwatch();
+                          }),
+                        ),
+                        const SizedBox(width: 6),
+                        ChoiceChip(
+                          label: const Text('TTBT'),
+                          selected: _sessionFilter == 'TTBT',
+                          onSelected: (_) => setState(() {
+                            _sessionFilter = 'TTBT';
+                            if (_branchFilter != null &&
+                                !_baseItems()
+                                    .any((e) => e.branch == _branchFilter)) {
+                              _branchFilter = null;
+                            }
+                            _index = 0;
+                            _selectedAnswer = null;
+                            _restartStopwatch();
+                          }),
+                        ),
+                        const SizedBox(width: 6),
+                        ChoiceChip(
+                          label: const Text('KTBT'),
+                          selected: _sessionFilter == 'KTBT',
+                          onSelected: (_) => setState(() {
+                            _sessionFilter = 'KTBT';
+                            if (_branchFilter != null &&
+                                !_baseItems()
+                                    .any((e) => e.branch == _branchFilter)) {
+                              _branchFilter = null;
+                            }
+                            _index = 0;
+                            _selectedAnswer = null;
+                            _restartStopwatch();
+                          }),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Container(
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                  decoration: BoxDecoration(
+                    color: AppColors.amber.withValues(alpha: 0.16),
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const Icon(Icons.local_fire_department_rounded,
+                          size: 16, color: AppColors.amber),
+                      const SizedBox(width: 4),
+                      Text(
+                        '$_currentStreak',
+                        style: const TextStyle(
+                          color: AppColors.amber,
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+          SizedBox(
+            height: 44,
+            child: ListView(
+              scrollDirection: Axis.horizontal,
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 6),
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(right: 8),
+                  child: ChoiceChip(
+                    label: Text('Tüm Branşlar (${baseItems.length})',
+                        style: const TextStyle(fontSize: 12)),
+                    selected: _branchFilter == null,
+                    visualDensity: VisualDensity.compact,
+                    onSelected: (_) => setState(() {
+                      _branchFilter = null;
+                      _index = 0;
+                      _selectedAnswer = null;
+                      _restartStopwatch();
+                    }),
+                  ),
+                ),
+                ...branches.map((branch) {
+                  final count =
+                      baseItems.where((e) => e.branch == branch).length;
+                  return Padding(
+                    padding: const EdgeInsets.only(right: 8),
+                    child: ChoiceChip(
+                      label: Text('$branch ($count)',
+                          style: const TextStyle(fontSize: 12)),
+                      selected: _branchFilter == branch,
+                      visualDensity: VisualDensity.compact,
+                      onSelected: (_) => setState(() {
+                        _branchFilter = _branchFilter == branch ? null : branch;
+                        _index = 0;
+                        _selectedAnswer = null;
+                        _restartStopwatch();
+                      }),
+                    ),
+                  );
+                }),
+              ],
+            ),
+          ),
+        ],
+      );
+    }
+
+    if (items.isEmpty) {
+      return Column(
+        children: [
+          buildFilterHeader(),
+          Expanded(
+            child: Center(
+              child: FilledButton(
+                onPressed: () => setState(() {
+                  _sessionFilter = 'ALL';
+                  _branchFilter = null;
+                  _index = 0;
+                  _selectedAnswer = null;
+                  _restartStopwatch();
+                }),
+                child: const Text('Tüm İfadelere Dön'),
+              ),
+            ),
+          ),
+        ],
+      );
+    }
+
     final safeIdx = _index.clamp(0, items.length - 1);
     final item = items[safeIdx];
     final answered = _selectedAnswer != null;
@@ -51,67 +270,7 @@ class _TrueFalseScreenState extends State<TrueFalseScreen> {
 
     return Column(
       children: [
-        // Top Filter + Live Combo Strip
-        Padding(
-          padding: const EdgeInsets.fromLTRB(16, 10, 16, 6),
-          child: Row(
-            children: [
-              ChoiceChip(
-                label: const Text('Tümü (20)'),
-                selected: _sessionFilter == 'ALL',
-                onSelected: (_) => setState(() {
-                  _sessionFilter = 'ALL';
-                  _index = 0;
-                  _selectedAnswer = null;
-                }),
-              ),
-              const SizedBox(width: 6),
-              ChoiceChip(
-                label: const Text('TTBT'),
-                selected: _sessionFilter == 'TTBT',
-                onSelected: (_) => setState(() {
-                  _sessionFilter = 'TTBT';
-                  _index = 0;
-                  _selectedAnswer = null;
-                }),
-              ),
-              const SizedBox(width: 6),
-              ChoiceChip(
-                label: const Text('KTBT'),
-                selected: _sessionFilter == 'KTBT',
-                onSelected: (_) => setState(() {
-                  _sessionFilter = 'KTBT';
-                  _index = 0;
-                  _selectedAnswer = null;
-                }),
-              ),
-              const Spacer(),
-              Container(
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-                decoration: BoxDecoration(
-                  color: AppColors.amber.withValues(alpha: 0.16),
-                  borderRadius: BorderRadius.circular(12),
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    const Icon(Icons.local_fire_department_rounded,
-                        size: 16, color: AppColors.amber),
-                    const SizedBox(width: 4),
-                    Text(
-                      '$_currentStreak',
-                      style: const TextStyle(
-                        color: AppColors.amber,
-                        fontWeight: FontWeight.w800,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
+        buildFilterHeader(),
 
         Expanded(
           child: ListView(
@@ -290,6 +449,7 @@ class _TrueFalseScreenState extends State<TrueFalseScreen> {
                     onPressed: () => setState(() {
                       _index = (safeIdx + 1) % items.length;
                       _selectedAnswer = null;
+                      _restartStopwatch();
                     }),
                     style: FilledButton.styleFrom(
                       padding: const EdgeInsets.symmetric(vertical: 15),

@@ -8,10 +8,13 @@ class HomeScreen extends StatelessWidget {
     super.key,
     required this.store,
     required this.onNavigateTab,
+    required this.onOpenNotes,
   });
 
   final StudyStore store;
-  final void Function(int tabIndex, {bool wrongPoolOnly}) onNavigateTab;
+  final void Function(int tabIndex, {bool wrongPoolOnly, String? branch})
+      onNavigateTab;
+  final void Function({String? branch}) onOpenNotes;
 
   int _daysUntilTus2027() {
     final target = DateTime(2027, 3, 27);
@@ -26,6 +29,8 @@ class HomeScreen extends StatelessWidget {
     final solved = store.totalSolvedToday;
     final progress = (solved / 60.0).clamp(0.0, 1.0);
     final wrongCount = store.wrongPoolQuestions.length;
+    final readNotes = store.readNotesCount;
+    final totalNotes = store.studyNotes.length;
 
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 12, 16, 28),
@@ -73,11 +78,11 @@ class HomeScreen extends StatelessWidget {
                   ),
                   const Spacer(),
                   Text(
-                    'v1.0 Pilot',
+                    'v1.1 • Faz 2',
                     style: TextStyle(
-                      color: Colors.white.withValues(alpha: 0.75),
+                      color: AppColors.brandGold.withValues(alpha: 0.95),
                       fontSize: 12,
-                      fontWeight: FontWeight.w600,
+                      fontWeight: FontWeight.w700,
                     ),
                   ),
                 ],
@@ -216,11 +221,24 @@ class HomeScreen extends StatelessWidget {
         const SizedBox(height: 10),
 
         _ModuleTile(
+          icon: Icons.menu_book_rounded,
+          accent: Theme.of(context).brightness == Brightness.dark
+              ? AppColors.brandGold
+              : AppColors.brandNavy,
+          title: 'Hap Föyler (Kısa Özet Notlar)',
+          subtitle:
+              '12 TUS branşı • 1–2 dk özet, sık karıştırılanlar & tuzak kutuları',
+          badge: '$readNotes/$totalNotes okundu',
+          onTap: () => onOpenNotes(),
+        ),
+        const SizedBox(height: 10),
+
+        _ModuleTile(
           icon: Icons.quiz_rounded,
           accent: AppColors.teal,
           title: 'ÖSYM-2026 Vaka & Soru Bankası',
           subtitle:
-              '20 özgün soru • 5 şık açıklamalı • Şık eleme & 4D Hata Otopsisi',
+              '20 özgün soru • Branş filtresi • Şık eleme & 4D Hata Otopsisi',
           badge: '${store.mcqAttempts.length}/20',
           onTap: () => onNavigateTab(1),
         ),
@@ -263,10 +281,10 @@ class HomeScreen extends StatelessWidget {
         _ModuleTile(
           icon: Icons.calculate_rounded,
           accent: AppColors.emerald,
-          title: '2026/2 Puan & Sıralama Pusulası',
+          title: 'Performans Karnesi & Puan Pusulası',
           subtitle:
-              '0,4/0,6 güncel ağırlık, %5 kesinti & açılan uzmanlık dalları',
-          badge: 'K / T',
+              'Branş güçlü/zayıf analizi, 0,4/0,6 K/T puanı & %5 kesinti',
+          badge: 'Karne',
           onTap: () => onNavigateTab(4),
         ),
         const SizedBox(height: 20),

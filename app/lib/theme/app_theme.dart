@@ -18,6 +18,11 @@ class AppColors {
   static const coral = Color(0xFFEF4444);
   static const indigo = Color(0xFF6366F1);
   static const sky = Color(0xFF38BDF8);
+
+  // Approved brand identity palette (Seljuk knotted serpent & open book)
+  static const brandNavy = Color(0xFF1A2948);
+  static const brandIvory = Color(0xFFF4F1E6);
+  static const brandGold = Color(0xFFE6BE8A);
 }
 
 class AppTheme {

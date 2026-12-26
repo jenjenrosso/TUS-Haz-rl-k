@@ -35,7 +35,8 @@ void main() {
     expect(penalized.kScore, closeTo(top1000.kScore * 0.95, 0.05));
   });
 
-  test('StudyStore loads exactly 20 MCQs, 20 FSRS cards, and 20 True/False items with valid schema',
+  test(
+      'StudyStore loads 20 MCQs, 20 FSRS cards, 20 True/False items, and 21 study notes with valid schema',
       () async {
     final store = StudyStore();
     await store.initialize();
@@ -43,6 +44,7 @@ void main() {
     expect(store.mcqs.length, 20);
     expect(store.flashcards.length, 20);
     expect(store.trueFalses.length, 20);
+    expect(store.studyNotes.length, 21);
 
     for (final q in store.mcqs) {
       expect(q.options.length, 5, reason: '${q.id} must have 5 options');
@@ -52,6 +54,11 @@ void main() {
       expect(q.trapNote.trim(), isNotEmpty);
       expect(q.bridgeNote.trim(), isNotEmpty);
       expect(q.reference.trim(), isNotEmpty);
+
+      // Every MCQ branch/subtopic must map to a study note
+      final matched = store.findNoteFor(branch: q.branch, subtopic: q.subtopic);
+      expect(matched, isNotNull,
+          reason: 'Missing study note for ${q.branch} / ${q.subtopic}');
     }
 
     for (final c in store.flashcards) {
@@ -60,15 +67,110 @@ void main() {
       expect(c.reference.trim(), isNotEmpty);
     }
 
+    for (final n in store.studyNotes) {
+      expect(n.title.trim(), isNotEmpty);
+      expect(n.summaryLead.trim(), isNotEmpty);
+      expect(n.keyPoints, isNotEmpty);
+      expect(n.confusions, isNotEmpty);
+      expect(n.trapNote.trim(), isNotEmpty);
+      expect(n.reference.trim(), isNotEmpty);
+      expect(n.readingMinutes, inInclusiveRange(1, 3));
+    }
+
+    // All 12 branches present across data files are covered by study notes
+    final noteBranchSet = store.noteBranches.toSet();
+    expect(noteBranchSet, containsAll(store.allBranches));
+    expect(noteBranchSet.length, 12);
+
     final trueCount = store.trueFalses.where((e) => e.isTrue).length;
     final falseCount = store.trueFalses.where((e) => !e.isTrue).length;
     expect(trueCount, greaterThanOrEqualTo(8));
     expect(falseCount, greaterThanOrEqualTo(8));
 
     // Verify FSRS scheduling works
-    final review = await store.rateFlashcard(store.flashcards.first.id, FsrsRating.good);
+    final review =
+        await store.rateFlashcard(store.flashcards.first.id, FsrsRating.good);
     expect(review.reps, 1);
     expect(review.stabilityDays, 3.0);
+
+    // Verify read note tracking and reset
+    await store.markNoteRead(store.studyNotes.first.id);
+    expect(store.readNotesCount, 1);
+    await store.toggleNoteRead(store.studyNotes.first.id);
+    expect(store.readNotesCount, 0);
+  });
+
+  test('Branch and subtopic performance analytics aggregate MCQ and D/Y accurately',
+      () async {
+    final store = StudyStore();
+    await store.initialize();
+
+    final dahiliyeMcqs =
+        store.mcqs.where((q) => q.branch == 'Dahiliye').toList();
+    final patolojiMcqs =
+        store.mcqs.where((q) => q.branch == 'Patoloji').toList();
+    final dahiliyeTf =
+        store.trueFalses.firstWhere((t) => t.branch == 'Dahiliye');
+    final patolojiTf =
+        store.trueFalses.firstWhere((t) => t.branch == 'Patoloji');
+
+    // Dahiliye: 3 correct MCQ + 1 correct D/Y => 4/4 (100% Güçlü), avg time (30+40+50+8)/4 = 32s
+    for (var i = 0; i < dahiliyeMcqs.length; i++) {
+      final q = dahiliyeMcqs[i];
+      await store.recordMcqAttempt(
+        question: q,
+        selectedIndex: q.correctIndex,
+        eliminatedCount: 2,
+        secondsSpent: 30 + (i * 10),
+      );
+    }
+    await store.recordTrueFalse(
+      itemId: dahiliyeTf.id,
+      isCorrect: true,
+      currentStreak: 1,
+      secondsSpent: 8,
+    );
+
+    // Patoloji: 1 correct MCQ + 1 wrong MCQ + 1 wrong D/Y => 1/3 (33% Kritik Zayıf)
+    await store.recordMcqAttempt(
+      question: patolojiMcqs[0],
+      selectedIndex: patolojiMcqs[0].correctIndex,
+      eliminatedCount: 0,
+      secondsSpent: 60,
+    );
+    await store.recordMcqAttempt(
+      question: patolojiMcqs[1],
+      selectedIndex: (patolojiMcqs[1].correctIndex + 1) % 5,
+      eliminatedCount: 1,
+      secondsSpent: 90,
+    );
+    await store.recordTrueFalse(
+      itemId: patolojiTf.id,
+      isCorrect: false,
+      currentStreak: 0,
+      secondsSpent: 12,
+    );
+
+    // Tier boundary checks
+    expect(PerformanceTier.fromAccuracy(0.75), PerformanceTier.strong);
+    expect(PerformanceTier.fromAccuracy(0.74), PerformanceTier.developing);
+    expect(PerformanceTier.fromAccuracy(0.50), PerformanceTier.developing);
+    expect(PerformanceTier.fromAccuracy(0.49), PerformanceTier.weak);
+
+    final strongest = store.strongestBranch!;
+    final weakest = store.weakestBranch!;
+    expect(strongest.branch, 'Dahiliye');
+    expect(strongest.accuracyPercent, 100);
+    expect(strongest.tier, PerformanceTier.strong);
+    expect(strongest.avgSeconds, closeTo(32.0, 0.01));
+
+    expect(weakest.branch, 'Patoloji');
+    expect(weakest.correctCount, 1);
+    expect(weakest.wrongCount, 2);
+    expect(weakest.accuracyPercent, 33);
+    expect(weakest.tier, PerformanceTier.weak);
+    expect(weakest.avgSeconds, closeTo(54.0, 0.01));
+    expect(weakest.subtopics.length, 2);
   });
 
   testWidgets('App boots and navigates all 5 study tabs cleanly',
@@ -82,6 +184,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('2027-TUS 1. Dönem'), findsOneWidget);
+    expect(find.text('Hap Föyler (Kısa Özet Notlar)'), findsOneWidget);
 
     // Navigate to Sorular tab (uses live 1s tempo timer, so use bounded pump)
     await tester.tap(find.text('Sorular'));
@@ -106,6 +209,73 @@ void main() {
     // Navigate to Pusula tab
     await tester.tap(find.text('Pusula'));
     await tester.pumpAndSettle();
+    expect(find.text('Branş & Alt Konu Karnesi'), findsOneWidget);
     expect(find.text('2026/2 Puan & Sıralama Pusulası'), findsOneWidget);
+  });
+
+  testWidgets(
+      'Hap Föyler routes to filtered branch MCQs and Flashcards, and Analytics highlights weak areas',
+      (WidgetTester tester) async {
+    final store = StudyStore();
+    await tester.runAsync(() async {
+      await store.initialize();
+      final dahiliyeMcqs =
+          store.mcqs.where((q) => q.branch == 'Dahiliye').toList();
+      for (final q in dahiliyeMcqs) {
+        await store.recordMcqAttempt(
+          question: q,
+          selectedIndex: q.correctIndex,
+          eliminatedCount: 2,
+          secondsSpent: 45,
+        );
+      }
+      final patolojiMcq =
+          store.mcqs.firstWhere((q) => q.branch == 'Patoloji');
+      await store.recordMcqAttempt(
+        question: patolojiMcq,
+        selectedIndex: (patolojiMcq.correctIndex + 1) % 5,
+        eliminatedCount: 0,
+        secondsSpent: 90,
+      );
+    });
+
+    await tester.pumpWidget(TusProApp(store: store));
+    await tester.pumpAndSettle();
+
+    // Open Hap Föyler from HomeScreen tile
+    await tester.tap(find.text('Hap Föyler (Kısa Özet Notlar)'));
+    await tester.pumpAndSettle();
+    expect(find.text('Hap Föyler • Kısa Özet Notlar'), findsOneWidget);
+
+    // Open first note (Patoloji) and jump to branch MCQs
+    await tester.tap(find.text('B-Hücreli Lenfomalar: CD Profilleri & Translokasyonlar'));
+    await tester.pumpAndSettle();
+    expect(find.text('Çekirdek Mekanizma & Tanı Kriterleri'), findsOneWidget);
+    expect(find.text('Bu Branşın Sorularını Çöz (2)'), findsOneWidget);
+    await tester.tap(find.text('Bu Branşın Sorularını Çöz (2)'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.text('Soru 1 / 2'), findsOneWidget);
+
+    // Open Hap Föyler via AppBar button and jump to branch Flashcards
+    await tester.tap(find.byTooltip('Hap Föyler (Özet Notlar)'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('B-Hücreli Lenfomalar: CD Profilleri & Translokasyonlar'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Bu Branşın Kartlarını Çalış (1)'));
+    await tester.pumpAndSettle();
+    expect(find.text('Kart 1 / 1'), findsOneWidget);
+
+    // Verify Pusula shows personal summary banner + weak shortcuts
+    await tester.tap(find.text('Pusula'));
+    await tester.pumpAndSettle();
+    expect(
+      find.text(
+        'En güçlü alanın: Dahiliye (%100) · En kritik alanın: Patoloji (%0)',
+      ),
+      findsOneWidget,
+    );
+    expect(find.text('Zayıf Soruları Çöz'), findsOneWidget);
+    expect(find.text('Özeti Oku'), findsWidgets);
   });
 }

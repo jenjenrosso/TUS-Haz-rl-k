@@ -16,9 +16,16 @@ enum CardFilter {
 }
 
 class FlashcardScreen extends StatefulWidget {
-  const FlashcardScreen({super.key, required this.store});
+  const FlashcardScreen({
+    super.key,
+    required this.store,
+    this.initialBranch,
+    this.filterRequestId = 0,
+  });
 
   final StudyStore store;
+  final String? initialBranch;
+  final int filterRequestId;
 
   @override
   State<FlashcardScreen> createState() => _FlashcardScreenState();
@@ -26,10 +33,31 @@ class FlashcardScreen extends StatefulWidget {
 
 class _FlashcardScreenState extends State<FlashcardScreen> {
   CardFilter _filter = CardFilter.all;
+  String? _branchFilter;
   int _index = 0;
   bool _showBack = false;
 
-  List<FlashcardItem> _filteredCards() {
+  @override
+  void initState() {
+    super.initState();
+    _branchFilter = widget.initialBranch;
+  }
+
+  @override
+  void didUpdateWidget(covariant FlashcardScreen oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.initialBranch != widget.initialBranch ||
+        oldWidget.filterRequestId != widget.filterRequestId) {
+      setState(() {
+        _filter = CardFilter.all;
+        _branchFilter = widget.initialBranch;
+        _index = 0;
+        _showBack = false;
+      });
+    }
+  }
+
+  List<FlashcardItem> _baseFilteredCards() {
     final all = widget.store.flashcards;
     final now = DateTime.now();
     return switch (_filter) {
@@ -45,6 +73,27 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
               c.category.contains('2026') || c.frequencyTag.contains('2026'))
           .toList(),
     };
+  }
+
+  List<String> _availableBranches(List<FlashcardItem> base) {
+    final map = <String, String>{};
+    for (final c in base) {
+      map.putIfAbsent(c.branch, () => c.session);
+    }
+    final list = map.keys.toList();
+    list.sort((a, b) {
+      final sA = map[a] == 'TTBT' ? 0 : 1;
+      final sB = map[b] == 'TTBT' ? 0 : 1;
+      if (sA != sB) return sA.compareTo(sB);
+      return a.compareTo(b);
+    });
+    return list;
+  }
+
+  List<FlashcardItem> _filteredCards() {
+    final base = _baseFilteredCards();
+    if (_branchFilter == null) return base;
+    return base.where((c) => c.branch == _branchFilter).toList();
   }
 
   Future<void> _rateCard(
@@ -66,6 +115,8 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final baseCards = _baseFilteredCards();
+    final branches = _availableBranches(baseCards);
     final cards = _filteredCards();
     final cs = Theme.of(context).colorScheme;
 
@@ -73,10 +124,10 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
       children: [
         // Filter chips
         SizedBox(
-          height: 50,
+          height: 46,
           child: ListView(
             scrollDirection: Axis.horizontal,
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
             children: CardFilter.values.map((f) {
               return Padding(
                 padding: const EdgeInsets.only(right: 8),
@@ -85,12 +136,60 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
                   selected: _filter == f,
                   onSelected: (_) => setState(() {
                     _filter = f;
+                    final nextBase = _baseFilteredCards();
+                    if (_branchFilter != null &&
+                        !nextBase.any((c) => c.branch == _branchFilter)) {
+                      _branchFilter = null;
+                    }
                     _index = 0;
                     _showBack = false;
                   }),
                 ),
               );
             }).toList(),
+          ),
+        ),
+
+        // Branch filter chips
+        SizedBox(
+          height: 44,
+          child: ListView(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 6),
+            children: [
+              Padding(
+                padding: const EdgeInsets.only(right: 8),
+                child: ChoiceChip(
+                  label: Text('Tüm Branşlar (${baseCards.length})',
+                      style: const TextStyle(fontSize: 12)),
+                  selected: _branchFilter == null,
+                  visualDensity: VisualDensity.compact,
+                  onSelected: (_) => setState(() {
+                    _branchFilter = null;
+                    _index = 0;
+                    _showBack = false;
+                  }),
+                ),
+              ),
+              ...branches.map((branch) {
+                final count =
+                    baseCards.where((c) => c.branch == branch).length;
+                return Padding(
+                  padding: const EdgeInsets.only(right: 8),
+                  child: ChoiceChip(
+                    label: Text('$branch ($count)',
+                        style: const TextStyle(fontSize: 12)),
+                    selected: _branchFilter == branch,
+                    visualDensity: VisualDensity.compact,
+                    onSelected: (_) => setState(() {
+                      _branchFilter = _branchFilter == branch ? null : branch;
+                      _index = 0;
+                      _showBack = false;
+                    }),
+                  ),
+                );
+              }),
+            ],
           ),
         ),
 
@@ -105,10 +204,12 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
                     const Icon(Icons.task_alt_rounded,
                         size: 56, color: AppColors.emerald),
                     const SizedBox(height: 12),
-                    const Text(
-                      'Bugünkü tüm FSRS tekrarların bitti!',
-                      style:
-                          TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
+                    Text(
+                      _branchFilter != null
+                          ? '$_branchFilter için bekleyen kart kalmadı!'
+                          : 'Bugünkü tüm FSRS tekrarların bitti!',
+                      style: const TextStyle(
+                          fontSize: 17, fontWeight: FontWeight.w700),
                       textAlign: TextAlign.center,
                     ),
                     const SizedBox(height: 6),
@@ -122,6 +223,7 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
                     FilledButton(
                       onPressed: () => setState(() {
                         _filter = CardFilter.all;
+                        _branchFilter = null;
                         _index = 0;
                         _showBack = false;
                       }),

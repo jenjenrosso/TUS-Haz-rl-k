@@ -1,0 +1,658 @@
+[
+  {
+    "id": "note_01",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hematopatoloji — Lenfomalar",
+    "title": "B-Hücreli Lenfomalar: CD Profilleri & Translokasyonlar",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Olgun B-hücreli lenfomaları birbirinden ayıran anahtar, aberran CD5/CD10/CD23 belirteçlerini doğru translokasyon ve klinik sunumla eşleştirmektir.",
+    "keyPoints": [
+      "Mantle Hücreli Lenfoma (MCL): CD19+, CD20+, CD5+, CD23−, SOX11+ ve t(11;14) → Siklin D1 (BCL-1) aşırı ekspresyonu; GİS'te lenfomatöz polipozis tipiktir.",
+      "KLL / SLL: CD5+, CD23+, hafif zincir/yüzey Ig zayıf ekspresyon; periferik yaymada ezilme (smudge) hücreleri sık görülür.",
+      "Foliküler Lenfoma: CD10+, BCL-6+, BCL-2+ ve t(14;18); reaktif foliküler hiperplaziden ayrımını BCL-2 pozitifliği sağlar (germinal merkezde normalde negatiftir).",
+      "Burkitt Lenfoma: CD10+, BCL-6+, BCL-2−, Ki-67 ~%100 ve t(8;14) → c-MYC; 'yıldızlı gökyüzü' (tingible body makrofaj) paterni karakteristiktir.",
+      "Saçlı Hücreli Lösemi (HCL): BRAF V600E, Annexin A1+, CD11c+, CD25+, CD103+, TRAP+; kemik iliği aspirasyonunda 'dry tap' ve masif splenomegali izlenir."
+    ],
+    "confusions": [
+      {
+        "title": "CD5 (+) B-Hücreli Lenfoma Ayrımı",
+        "left": "KLL / SLL: CD5 (+) ve CD23 (+), Siklin D1 (−), yavaş seyirli",
+        "right": "Mantle (MCL): CD5 (+) ve CD23 (−), SOX11 (+), t(11;14) Siklin D1 (+), daha agresif"
+      },
+      {
+        "title": "BCL-2 Ekspresyon Tuzağı",
+        "left": "Foliküler Lenfoma: BCL-2 (+) — apoptoz inhibisyonu",
+        "right": "Burkitt & Reaktif Folikül: Germinal merkezde BCL-2 (−)"
+      }
+    ],
+    "trapNote": "CD5 (+) görünce refleks olarak KLL/SLL işaretlemeyin! CD23 (−) ve SOX11 (+) eşlik ediyorsa veya olguda lenfomatöz polipozis varsa yanıt Mantle Hücreli Lenfoma ve t(11;14)'tür.",
+    "bridgeNote": "Patoloji ↔ Dahiliye (Hematoloji): Aberran CD5 ekspresyonu B-hücreli tümörlerde pratikte yalnızca KLL/SLL ve MCL'de görülür.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı); Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_02",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Meme Patolojisi",
+    "title": "İnvaziv Lobüler vs Duktal Karsinom & CDH1",
+    "readingMinutes": 1,
+    "frequencyTag": "Yüksek (2023–2026)",
+    "summaryLead": "Adezyon proteini E-kaderin kaybı, lobüler meme kanserinin hem mikroskopik dizilimini hem de atipik metastaz davranışını açıklar.",
+    "keyPoints": [
+      "İnvaziv Lobüler Karsinom (ILC): CDH1 tümör süpresör gen mutasyonu → E-kaderin kaybı; hücreler kohezyonunu yitirip stroma içinde tek sıra ('hint dizilimi / single-file') dizilir.",
+      "İnvaziv Duktal Karsinom (IDC): En sık invaziv meme kanseri; E-kaderin korunmuştur, tübül/kordon oluşturma ve belirgin desmoplastik reaksiyon tipiktir.",
+      "ILC'de bilateralite ve multisentrisite daha sıktır; periton, over, retroperiton, GİS ve meninks gibi atipik alanlara metastaz yapabilir.",
+      "CDH1 (E-kaderin) kaybı, ailesel diffüz (taşlı yüzük hücreli) mide kanseri ile ortak moleküler köprüdür."
+    ],
+    "confusions": [
+      {
+        "title": "Adezyon Geni ve Tümör İlişkisi",
+        "left": "CDH1 (E-kaderin): İnvaziv lobüler meme ca + diffüz mide ca",
+        "right": "APC (Beta-katenin): FAP / kolorektal adenokarsinom + desmoid tümör"
+      },
+      {
+        "title": "Histolojik Büyüme Paterni",
+        "left": "ILC: Tübül oluşturmaz, tek sıra (single-file), sıklıkla belirsiz kitle",
+        "right": "IDC: Tübül oluşturur, sert/stellat kitle, mikrokalsifikasyon daha belirgin"
+      }
+    ],
+    "trapNote": "Sınırları belirsiz kitle ve memede mamografi duyarlılığının görece düşük olduğu lobüler karsinomda MRG ve diğer memenin taranması kritik önem taşır.",
+    "bridgeNote": "Patoloji ↔ Genel Cerrahi: Ailesinde diffüz mide kanseri ve lobüler meme kanseri öyküsü bulunanlarda CDH1 taraması düşünülür.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı); Sabiston Textbook of Surgery (21. baskı)"
+  },
+  {
+    "id": "note_03",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Aminoasitler ve Üre Döngüsü",
+    "title": "Hiperamonyemi ve Orotik Asit Ayırıcı Tanısı",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Yenidoğanda hiperamonyemi saptandığında ilk sorulacak iki laboratuvar anahtarı plazma sitrülin ve idrar orotik asit düzeyidir.",
+    "keyPoints": [
+      "En sık üre döngüsü bozukluğu OTC (Ornitin transkarbamoilaz) eksikliğidir ve X'e bağlı kalıtılır; diğerleri otozomal resesiftir.",
+      "OTC eksikliği: Mitokondride biriken karbamoil fosfat sitozole kaçar ve pirimidin sentezine girer → ↑ amonyak, ↓ sitrülin, ↑↑ orotik asit; megaloblastik anemi YOKTUR.",
+      "CPS-I veya NAGS eksikliği: Karbamoil fosfat hiç üretilemez → ↑ amonyak, ↓ sitrülin, orotik asit ARTIŞI YOK.",
+      "Sitrülinemi (Arjininosüksinat sentetaz eksikliği): Plazma sitrülin düzeyi çok YÜKSEKTİR.",
+      "Herediter orotik asitüri (UMP sentaz eksikliği): Üre döngüsü sağlamdır; amonyak NORMAL, orotik asit ↑ ve B12/folata yanıtsız megaloblastik anemi vardır."
+    ],
+    "confusions": [
+      {
+        "title": "İdrarda Orotik Asit Pozitif İki Tablo",
+        "left": "OTC Eksikliği: Hiperamonyemi (+), respiratuar alkaloz, anemi (−)",
+        "right": "UMP Sentaz Eksikliği: Normal amonyak, B12/folat dirençli megaloblastik anemi (+)"
+      },
+      {
+        "title": "Orotik Asit Negatif Hiperamonyemi",
+        "left": "CPS-I / NAGS Eksikliği: ↓ sitrülin, orotik asit (−)",
+        "right": "Sitrülinemi (ASS): ↑↑ sitrülin"
+      }
+    ],
+    "trapNote": "Amonyak solunum merkezini doğrudan uyardığı için üre döngüsü defektlerinde erken dönemde klasik metabolik asidoz değil, respiratuar alkaloz beklenir!",
+    "bridgeNote": "Biyokimya ↔ Pediatri (Metabolizma): Akut hiperamonyemide amonyak bağlayıcılar (sodyum benzoat, fenilbütirat), arjinin desteği ve ağır olgularda hemodiyaliz uygulanır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı); Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "note_04",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "title": "Apolipoprotein Bozuklukları ve Akantositoz",
+    "readingMinutes": 2,
+    "frequencyTag": "Yüksek (2023–2026)",
+    "summaryLead": "Steatore, çok düşük kolesterol/TG ve akantositoz üçlüsü doğrudan ApoB-48 ve ApoB-100 montaj defektini işaret eder.",
+    "keyPoints": [
+      "Abetalipoproteinemi (Bassen-Kornzweig): MTTP gen mutasyonu sonucu ApoB-48 (şilomikron) ve ApoB-100 (VLDL/LDL) içeren lipoproteinler salgılanamaz.",
+      "Enterositler lipit damlacıklarıyla doludur; yağda eriyen vitamin (özellikle E vitamini) eksikliği spinoserebellar ataksi, retinitis pigmentosa ve akantositoz yapar.",
+      "Tangier hastalığı: ABCA1 defekti / ApoA-I yıkımı → aşırı düşük HDL, kolesterol ester birikimi ve turuncu-sarı tonsiller.",
+      "Tip I Hiperşilomikronemi: LPL veya ApoC-II eksikliği → çok yüksek trigliserid, tekrarlayan akut pankreatit ve erüptif ksantom."
+    ],
+    "confusions": [
+      {
+        "title": "Çok Düşük Lipit Tabloları",
+        "left": "Abetalipoproteinemi: ApoB-48/100 yok, kolesterol & TG ≈ 0, akantositoz + steatore",
+        "right": "Tangier: ABCA1 defekti, izole çok düşük HDL, turuncu tonsil"
+      },
+      {
+        "title": "ApoC-II vs ApoC-III",
+        "left": "ApoC-II: LPL aktivatörü → eksikliğinde ↑↑ TG ve pankreatit",
+        "right": "ApoC-III: LPL inhibitörü → eksikliğinde düşük TG ve kardiyoproteksiyon"
+      }
+    ],
+    "trapNote": "Akantositoz (spur cell) ayırıcı tanısı: Abetalipoproteinemi, ağır siroz, nöroakantositoz ve McLeod sendromu 2026 sınavlarının gözde eşleştirmesidir.",
+    "bridgeNote": "Biyokimya ↔ Pediatri: Abetalipoproteinemi tedavisinde orta zincirli trigliseridler (MCT — doğrudan portal vene geçer) ve yüksek doz A, D, E, K vitaminleri verilir.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı); Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "note_05",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi — Yeni Sedatifler",
+    "title": "Yeni Sedatifler (Remimazolam) & IV Anestezikler",
+    "readingMinutes": 1,
+    "frequencyTag": "2026 Yükselen",
+    "summaryLead": "Yeni ruhsatlanan moleküller klasik ders kitaplarında kısa geçtiği için 2026/2 Farmakoloji sınavının en sert eleyici başlıklarından biridir.",
+    "keyPoints": [
+      "Remimazolam: Ultra kısa etkili yeni nesil benzodiazepin (GABA-A reseptör agonisti). Prosedürel sedasyon ve anestezi indüksiyonunda kullanılır.",
+      "Karaciğer CYP sistemine değil, karaciğer dışı doku esterazlarına (karboksilesteraz-1) bağımlı yıkılır; inaktif metabolite döner → böbrek/karaciğer yetmezliğinde birikmez.",
+      "Benzodiazepin olduğu için etkisi flumazenil ile hızla geri döndürülebilir; hemodinamik stabilitesi propofolden daha iyidir.",
+      "Midazolam ise CYP3A4 ile metabolize olur ve böbrekten atılan aktif metaboliti (1-hidroksimidazolam) böbrek yetmezliğinde sedasyonu uzatabilir."
+    ],
+    "confusions": [
+      {
+        "title": "Remimazolam vs Midazolam",
+        "left": "Remimazolam: Doku esterazı, inaktif metabolit, organ yetmezliğinde güvenli",
+        "right": "Midazolam: CYP3A4, aktif metabolit (böbrek atılımlı), birikim riski"
+      },
+      {
+        "title": "Esteraz Yıkımlı Diğer İlaç Örnekleri",
+        "left": "Remifentanil (opioid) & Esmolol (β1-bloker): Plazma/doku esterazları",
+        "right": "Propofol: Hepatik konjugasyon + ekstrahepatik klirens; PRIS riski"
+      }
+    ],
+    "trapNote": "Soru kökünde 'ultra kısa etkili benzodiazepin + organ bağımsız esteraz yıkımı + flumazenil ile antagonize' geçiyorsa yanıt remimazolamdır (remifentanil opioid olduğu için naloksonla döner!).",
+    "bridgeNote": "Farmakoloji ↔ Anesteziyoloji: Yüksek riskli veya yaşlı hastalarda hemodinamik depresyonun az olması nedeniyle remimazolam kullanımı artmaktadır.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı); Goodman & Gilman (14. baskı)"
+  },
+  {
+    "id": "note_06",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kardiyovasküler / Hematoloji — Antikoagülan Antidotları",
+    "title": "Antikoagülanların Özgül Antidotları",
+    "readingMinutes": 1,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Acil kanama yönetiminde her antikoagülanın spesifik antagonisti ve etki başlangıç hızı doğrudan sınav sorusudur.",
+    "keyPoints": [
+      "Dabigatran (direkt trombin / FIIa inhibitörü): İdarusizumab (monoklonal antikor fragmanı — Fab) ile dakikalar içinde geri çevrilir.",
+      "Apiksaban ve Rivaroksaban (direkt Faktör Xa inhibitörleri): Andeksanet alfa (katalitik olarak inaktif rekombinant FXa 'tuzak' proteini).",
+      "Fraksiyone Olmayan Heparin (UFH): Protamin sülfat (pozitif yüklü bazik protein, negatif yüklü heparini nötralize eder; LMWH'yi yalnızca kısmen geri çevirir).",
+      "Warfarin: Yaşamı tehdit eden acil kanamada 4 faktörlü protrombin kompleks konsantresi (4F-PCC: II, VII, IX, X) + IV K vitamini birlikte verilir."
+    ],
+    "confusions": [
+      {
+        "title": "DOAC Antidot Eşleşmesi",
+        "left": "Dabigatran (FIIa) → İdarusizumab",
+        "right": "Apiksaban / Rivaroksaban / Edoksaban (FXa) → Andeksanet alfa"
+      },
+      {
+        "title": "Warfarin Acil vs Elektif",
+        "left": "Hayatı tehdit eden kanama: 4F-PCC + IV K vitamini (dakikalar içinde etki)",
+        "right": "Yüksek INR, kanama yok: Sadece doz atlama ± oral K vitamini"
+      }
+    ],
+    "trapNote": "IV K vitamini yeni faktör sentezi gerektirdiğinden etkisini 12–24 saatte gösterir; akut intrakraniyal kanamada tek başına K vitamini verilmez, mutlaka 4F-PCC eklenir!",
+    "bridgeNote": "Farmakoloji ↔ Acil Tıp / Hematoloji: Dabigatran renal atılımı en yüksek DOAC'tır (~%80); ağır overdose'ta hemodiyalizle uzaklaştırılabilir.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı); Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_07",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Gram Pozitif Basiller",
+    "title": "Klinik Önemi Yüksek Gram (+) Basiller",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "İmmünsüprese/gebe menenjiti, soğukta üreme ve toksin aracılı doku nekrozu Gram (+) basil sorularının klasik ipuçlarıdır.",
+    "keyPoints": [
+      "Listeria monocytogenes: Katalaz+, β-hemolitik, fakültatif intrasellüler; 22°C'de takla atma (tumbling) hareketi yapar, 4°C buzdolabında ürer.",
+      "Listeria sefalosporinlere doğal olarak DİRENÇLİDİR! Gebe, yenidoğan ve >50 yaş menenjitinde ampirik tedaviye ampisilin eklenir.",
+      "Corynebacterium diphtheriae: Tellüritli/Löffler besiyerinde ürer, metakromatik granüllüdür; toksini EF-2'yi ADP-ribozilleyerek protein sentezini durdurur.",
+      "Clostridium perfringens: Zorunlu anaerob, kanlı agarda çift zonlu hemoliz, alfa toksin (lesitinaz / fosfolipaz C) ve pozitif Nagler reaksiyonu (gazlı gangren)."
+    ],
+    "confusions": [
+      {
+        "title": "Hücre İçi Yayılım & Hareket",
+        "left": "Listeria: 22°C'de hareketli, aktin roketi ile hücreden hücreye geçiş, katalaz (+)",
+        "right": "Bacillus anthracis: Hareketsiz, poliglutamat kapsül, 'medusa başı' koloni"
+      },
+      {
+        "title": "EF-2 İnhibisyonu Yapan İki Toksin",
+        "left": "Difteri toksini (C. diphtheriae): Miyokardit + psödomembran",
+        "right": "Ekzotoksin A (P. aeruginosa): Fırsatçı / nozokomiyal enfeksiyon"
+      }
+    ],
+    "trapNote": "Büyük β-laktamlara güvenip menenjitte sadece seftriakson + vankomisin başlamak >50 yaş, gebe veya immünsüprese hastada Listeria'yı kaçırır; ampisilin zorunludur!",
+    "bridgeNote": "Mikrobiyoloji ↔ Enfeksiyon Hastalıkları: Pastörize edilmemiş süt ve yumuşak peynir öyküsü Listeria için klasik bulaş ipucudur.",
+    "reference": "Murray Medical Microbiology (9. baskı); Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_08",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Mikoloji — Fırsatçı Mantarlar",
+    "title": "Fırsatçı Mantarlar: Hif Morfolojisi & Tedavi",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Mikroskopide hif açısı ve septa varlığı, doğru antifungalin seçimi için yaşam kurtarıcı ayrımdır.",
+    "keyPoints": [
+      "Mucorales (Mucor / Rhizopus): Geniş, şerit benzeri, septasız/pausiseptalı, 90° dik açıyla dallanan hifler. Kontrolsüz DKA ve nötropenide rinoserebral tutulum (siyah nekrotik eskar) yapar.",
+      "Mucorales tedavisinde ilk tercih lipozomal Amfoterisin B + acil cerrahi debridmandır (vorikonazol ve ekinokandinlere DOĞAL dirençlidir!).",
+      "Aspergillus: İnce, düzenli septalı, 45° dar açı (dikotom) dallanan hifler; galaktomannan pozitifliği tanıyı destekler. İnvaziv aspergillozda ilk tercih vorikonazoldür.",
+      "Cryptococcus neoformans: Geniş polisakkarit kapsül (Hindistan mürekkebi), üreaz+, güvercin dışkısı teması; AIDS'te menenjit yapar (CrAg+, Amfoterisin B + flusitozin)."
+    ],
+    "confusions": [
+      {
+        "title": "Mucorales vs Aspergillus",
+        "left": "Mucorales: Septasız geniş hif, 90° dallanma, DKA + siyah damak eskarı → Amfoterisin B",
+        "right": "Aspergillus: Septalı ince hif, 45° dallanma, halo/hilal işareti → Vorikonazol"
+      },
+      {
+        "title": "Vorikonazol Tuzağı",
+        "left": "Aspergillus: Vorikonazol altın standart ilk seçenek",
+        "right": "Mucorales: Vorikonazol ETKİSİZ (profilaksi alan hastada kırılım enfeksiyonu yapabilir!)"
+      }
+    ],
+    "trapNote": "Aspergillus için vorikonazol profilaksisi alan nötropenik hastada yeni gelişen nekrotizan sinüzit veya pulmoner nodül görülürse ilk akla Mucorales gelmelidir.",
+    "bridgeNote": "Mikrobiyoloji ↔ Dahiliye/Endokrinoloji: DKA'da serbest demir artışı ve asidoz Rhizopus üremesini hızlandırır; asidozun düzeltilmesi tedavinin parçasıdır.",
+    "reference": "Murray Medical Microbiology (9. baskı); Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "note_09",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Dolaşım & Ürogenital Klinik Anatomi",
+    "title": "Klinik Vaka Anatomisi: Nutcracker, SMA & Pringle",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2023–2026)",
+    "summaryLead": "Güncel TUS'ta Anatomi sorularının yaklaşık %69'u vaka tabanlıdır; damar-organ komşuluğu doğrudan klinik sendroma bağlanır.",
+    "keyPoints": [
+      "Nutcracker (Fındıkkıran) Sendromu: Sol renal ven, abdominal aorta (arkada) ile A. mesenterica superior — SMA (önde) arasındaki açıda sıkışır.",
+      "Nutcracker kliniği: Mikro/makroskopik hematüri, sol yan ağrısı, proteinüri ve sol renal vene dökülen sol gonadal ven konjesyonuna bağlı sol varikosel / pelvik konjesyon.",
+      "SMA (Wilkie) Sendromu: Aynı aortomezenterik açıda bu kez duodenumun 3. (horizontal) parçası sıkışır → hızlı kilo kaybı sonrası postprandiyal kusma.",
+      "Ligamentum hepatoduodenale (Pringle manevrası): Sol önde A. hepatica propria, sağ önde Ductus choledochus, ikisinin arkasında V. portae hepatis bulunur."
+    ],
+    "confusions": [
+      {
+        "title": "Aortomezenterik Açıda Sıkışan İki Yapı",
+        "left": "Sol Renal Ven sıkışması → Nutcracker (hematüri, sol varikosel)",
+        "right": "Duodenum 3. parça sıkışması → SMA / Wilkie sendromu (safralı kusma)"
+      },
+      {
+        "title": "Sağ vs Sol Gonadal Ven Drenajı",
+        "left": "Sol Testiküler/Ovaryan Ven → Sol Renal Vene dik (90°) açıyla açılır",
+        "right": "Sağ Testiküler/Ovaryan Ven → Doğrudan V. cava inferior'a eğik açıyla açılır"
+      }
+    ],
+    "trapNote": "Pringle manevrasında lig. hepatoduodenale klemplendiği halde karaciğer kanaması durmuyorsa kaynak portal triad değil, hepatik venler veya retrohepatik V. cava inferior'dur.",
+    "bridgeNote": "Anatomi ↔ Üroloji / Genel Cerrahi: Ani başlayan izole sol varikoselde retroperitoneal kitle/sol renal hücreli karsinom ven invazyonu da dışlanmalıdır.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Sabiston Textbook of Surgery (21. baskı)"
+  },
+  {
+    "id": "note_10",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Üriner Sistem — GFR Düzenlenmesi",
+    "title": "GFR Regülasyonu: Afferent vs Efferent Arteriyol",
+    "readingMinutes": 1,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Glomerüler kapiller basınç (P_GC), renal plazma akımı (RPF) ve filtrasyon fraksiyonu (FF = GFR/RPF) ok yönleri ezber değil mekanizma sorusudur.",
+    "keyPoints": [
+      "Afferent vazodilatasyon (prostaglandinler PGE2/PGI2, ANP): RPF ↑, P_GC ↑, GFR ↑; filtrasyon fraksiyonu (FF) değişmez.",
+      "Afferent vazokonstriksiyon (NSAİİ'lerin PG blokajı, sempatik uyarı): RPF ↓, P_GC ↓, GFR ↓; FF değişmez.",
+      "Efferent vazokonstriksiyon (Anjiyotensin II): RPF ↓ ancak P_GC ↑ → GFR korunur veya artar, FF ↑ (GFR/RPF).",
+      "Efferent vazodilatasyon (ACE inhibitörleri / ARB'ler): RPF ↑ ancak P_GC ↓ → GFR ↓ ve FF ↓; intraglomerüler hipertansiyonu azaltarak proteinüriyi düşürür."
+    ],
+    "confusions": [
+      {
+        "title": "Afferent Blok vs Efferent Blok",
+        "left": "NSAİİ (afferent daralma): RPF ↓, GFR ↓, FF aynı",
+        "right": "ACEi / ARB (efferent genişleme): RPF ↑, GFR ↓, FF ↓"
+      },
+      {
+        "title": "İkili Tehlike: Bilateral Renal Arter Stenozu",
+        "left": "GFR burada efferent vazokonstriksiyonla (AT-II) ayakta tutulur",
+        "right": "ACEi/ARB eklenirse efferent direnç çöker → akut böbrek hasarı gelişir!"
+      }
+    ],
+    "trapNote": "Filtrasyon fraksiyonunu (FF) değiştiren ana müdahale efferent arteriyoldür! Afferent arteriyol değişikliklerinde GFR ve RPF aynı yönde değiştiği için FF sabit kalır.",
+    "bridgeNote": "Fizyoloji ↔ Nefroloji/Farmakoloji: 'Triple whammy' (ACEi/ARB + diüretik + NSAİİ) kombinasyonu pre-renal ABH'nin en sık iyatrojenik nedenlerindendir.",
+    "reference": "Costanzo Physiology (7. baskı); Guyton & Hall Textbook of Medical Physiology (14. baskı)"
+  },
+  {
+    "id": "note_11",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Embriyoloji — Fertilizasyon ve Erken Gelişim",
+    "title": "Fertilizasyon, Polispermi Blokları & İmplantasyon",
+    "readingMinutes": 1,
+    "frequencyTag": "Yüksek (2018–2026)",
+    "summaryLead": "Histoloji-Embriyoloji en yüksek net/emek oranına sahip TUS dersidir; mayoz duraklamaları ve zona reaksiyonu yüksek getirili klasiklerdir.",
+    "keyPoints": [
+      "Sekonder oosit ovulasyonda 2. mayoz metafazında bekler; ancak fertilizasyon gerçekleşirse 2. mayozu tamamlar (1. mayoz ise ovulasyondan hemen önce biter).",
+      "Akrozom reaksiyonunu başlatan zona pellusida glikoproteini ZP3'tür.",
+      "Hızlı polispermi bloğu: Oosit membranına Na+ girişiyle oluşan ani depolarizasyon.",
+      "Yavaş polispermi bloğu (Zona reaksiyonu): Sitoplazmik Ca2+ artışı → kortikal granül ekzositozu → ZP3 reseptörlerinin parçalanması ve zona pellusidanın sertleşmesi.",
+      "İmplantasyon fertilizasyondan yaklaşık 6–7 gün sonra blastokist evresinde, sinsityotrofoblast öncülüğünde en sık uterus arka-üst duvarında gerçekleşir."
+    ],
+    "confusions": [
+      {
+        "title": "Mayoz Duraklama Evreleri",
+        "left": "Primordiyal folikül (doğum): 1. mayoz profaz I (diploten)",
+        "right": "Ovulasyondaki sekonder oosit: 2. mayoz metafaz II"
+      },
+      {
+        "title": "Hızlı vs Yavaş Polispermi Bloğu",
+        "left": "Hızlı blok: Na+ akışı ile membran depolarizasyonu",
+        "right": "Yavaş blok: Ca2+ artışı + kortikal granüller + ZP3 yıkımı"
+      }
+    ],
+    "trapNote": "Zona pellusida blastokist implantasyondan önce 'hatching' (çatlama) ile dökülür; tubada erken kaybolursa ektopik gebelik riski artar!",
+    "bridgeNote": "Embriyoloji ↔ Kadın Doğum: Sinsityotrofoblast 2. haftada β-hCG üretmeye başlar ve korpus luteumu canlı tutarak progesteron desteğini sürdürür.",
+    "reference": "Langman's Medical Embryology (14. baskı); Junqueira's Basic Histology (16. baskı)"
+  },
+  {
+    "id": "note_12",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hematoloji — Prognostik Skorlama",
+    "title": "Hodgkin Lenfoma IPS & Sık Sorulan Skorlamalar",
+    "readingMinutes": 2,
+    "frequencyTag": "2026 Yükselen",
+    "summaryLead": "2026/2 Dahiliye sınavının zorluk merkezi nadir sendromlar değil, IPS, Child-Pugh ve MELD gibi prognostik skor kriterleridir.",
+    "keyPoints": [
+      "Hodgkin Lenfoma IPS (Hasenclever — 7 olumsuz faktör, ileri evre): Serum albümin <4 g/dL, Hemoglobin <10,5 g/dL, Erkek cinsiyet, Evre IV, Yaş ≥45, Lökosit ≥15.000/mm³, Lenfopeni (<600/mm³ veya <%8).",
+      "IPS'de ESR yüksekliği, B semptomları ve trombosit sayısı YER ALMAZ (ESR erken evrede risk faktörüdür).",
+      "Child-Pugh (BEATA): Bilirubin, Ensefalopati, Asit, PT/INR, Albümin. (A: 5–6, B: 7–9, C: 10–15).",
+      "MELD Skoru: Bilirubin, INR ve Kreatinin kullanır (MELD-Na sürümünde serum sodyumu eklenir); karaciğer nakli önceliğini belirler."
+    ],
+    "confusions": [
+      {
+        "title": "Hodgkin IPS vs Erken Evre Risk",
+        "left": "IPS (İleri Evre): Alb<4, Hb<10,5, Erkek, Evre IV, Yaş≥45, WBC≥15K, Lenf<600",
+        "right": "Erken Evre Kötü Risk: Bulky kitle, ≥3–4 nodal alan, ESR yüksekliği, B semptomu"
+      },
+      {
+        "title": "Child-Pugh vs MELD",
+        "left": "Child-Pugh: Subjektif klinik bulgu içerir (asit, ensefalopati)",
+        "right": "MELD: Tamamen objektif lab parametreleri (bilirubin, INR, kreatinin ± Na)"
+      }
+    ],
+    "trapNote": "Sınavda IPS parametrelerini sorarken çeldirici olarak genellikle 'trombositopeni', 'yüksek LDH' veya 'yüksek ESR' konulur — hiçbiri IPS içinde değildir!",
+    "bridgeNote": "Dahiliye ↔ Patoloji: Klasik Hodgkin lenfoma Reed-Sternberg hücreleri CD15 (+), CD30 (+), CD45 (−) ve CD20 genellikle (−) boyanır.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Williams Hematology (10. baskı)"
+  },
+  {
+    "id": "note_13",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji — Hipofiz & Yeni İlaçlar",
+    "title": "Akromegali Tanısı & Dirençli Olguda Pasireotid",
+    "readingMinutes": 2,
+    "frequencyTag": "2026 Yükselen",
+    "summaryLead": "Akromegali medikal tedavisinde reseptör alt tipi (SST2 vs SST5) ve karakteristik yan etkiler 2026'nın belirleyici soruları arasındadır.",
+    "keyPoints": [
+      "İlk tarama testi: Serum IGF-1 (pulsatil salınmadığı için en duyarlı). Doğrulama: 75 g OGTT ile GH baskılanamaması.",
+      "İlk basamak tedavi çoğu hastada transsfenoidal hipofiz cerrahisidir.",
+      "1. kuşak somatostatin analogları (oktreotid, lanreotid): Esas olarak SST2 reseptörüne bağlanır.",
+      "Pasireotid (2. kuşak multireseptör SSA): SST1, SST2, SST3 ve özellikle SST5'e yüksek afinite gösterir; dirençli akromegalide (ve Cushing hastalığında) etkilidir ancak hiperglisemi/diyabet riski çok yüksektir.",
+      "Pegvisomant: GH reseptör antagonistidir; IGF-1'i güçlü düşürür ancak GH düzeyi artar ve tümör boyutunu küçültmez."
+    ],
+    "confusions": [
+      {
+        "title": "Pasireotid vs Pegvisomant",
+        "left": "Pasireotid: SST5 yüksek afinite, tümör küçültebilir, sık hiperglisemi/DM",
+        "right": "Pegvisomant: GH-R antagonisti, ↓ IGF-1, ↑ GH, tümör boyutunu küçültmez"
+      },
+      {
+        "title": "Tarama vs Doğrulama Testi",
+        "left": "Tarama: IGF-1 (yaş/cinsiyete göre normal aralıkta yorumlanır)",
+        "right": "Doğrulama: OGTT sonrası GH baskılanma testi"
+      }
+    ],
+    "trapNote": "Oktreotid/lanreotide dirençli akromegali hastasında pasireotid başlanırken açlık kan şekeri ve HbA1c yakın izlenmelidir (pankreas beta hücresinde SST5 baskılanması → insülin azalması).",
+    "bridgeNote": "Dahiliye ↔ Farmakoloji: Dopamin agonistleri (kabergolin) hafif IGF-1 yüksekliğinde veya prolaktin ko-sekrete eden adenomlarda oral seçenek olarak eklenebilir.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "note_14",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji / Kardiyoloji — Sınıflama",
+    "title": "Kardiyorenal Sendrom (CRS Tip 1–5) & HFrEF",
+    "readingMinutes": 1,
+    "frequencyTag": "2026 Yükselen",
+    "summaryLead": "Kardiyorenal sendrom tiplendirmesini 'hangi organ önce bozuldu?' ve 'akut mu kronik mi?' iki sorusuyla saniyeler içinde çözebilirsin.",
+    "keyPoints": [
+      "Tip 1 (Akut Kardiyorenal): Akut kalp olayı (ADKY, kardiyojenik şok) → Akut böbrek hasarı.",
+      "Tip 2 (Kronik Kardiyorenal): Kronik kalp yetmezliği → Kronik böbrek hastalığı (progresif GFR kaybı).",
+      "Tip 3 (Akut Renokardiyak): Akut böbrek hasarı (ör. hipervolemi/hiperkalemi) → Akut kalp yetmezliği/aritmi.",
+      "Tip 4 (Kronik Renokardiyak): Kronik böbrek hastalığı → LVH, diyastolik disfonksiyon ve artmış KV mortalite.",
+      "Tip 5 (Sekonder): Sistemik bir hastalık (sepsis, amiloidoz, SLE) eş zamanlı hem kalbi hem böbreği tutar."
+    ],
+    "confusions": [
+      {
+        "title": "Tip 1–2 vs Tip 3–4",
+        "left": "Tip 1 & 2 (1=Akut, 2=Kronik): Önce KALP bozulur",
+        "right": "Tip 3 & 4 (3=Akut, 4=Kronik): Önce BÖBREK bozulur"
+      },
+      {
+        "title": "HFrEF Mortalite Azaltan Beta Bloker",
+        "left": "Kanıtlanmış 3 klasik: Metoprolol süksinat, Bisoprolol, Karvedilol",
+        "right": "Tuzak: Kısa etkili metoprolol tartarat mortalite kanıtına sahip değildir"
+      }
+    ],
+    "trapNote": "HFrEF'de sağkalım sağlayan 4 temel sütunu unutmayın: ARNI (veya ACEi/ARB), kanıtlı Beta Bloker, MRA ve SGLT2 inhibitörü.",
+    "bridgeNote": "Dahiliye ↔ Farmakoloji: Loop diüretikleri (furosemid) konjesyon semptomlarını hızla düzeltir ancak tek başlarına mortalite azaltmazlar.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Braunwald's Heart Disease (12. baskı)"
+  },
+  {
+    "id": "note_15",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Pediatrik Kardiyoloji — Siyanotik KKH",
+    "title": "Siyanotik Konjenital Kalp Hastalıkları (5T)",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Yenidoğan ve süt çocuğunda siyanozu akciğer akımı (azalmış vs artmış) ve tipik telekardiyografi görünümüyle hızla ayır.",
+    "keyPoints": [
+      "Fallot Tetralojisi (TOF): Pulmoner stenoz + VSD + ata binen aorta + sağ ventrikül hipertrofisi; grafide 'tahta ayakkabı / çizme kalp'. Akım azalmıştır.",
+      "Hipersiyanotik nöbet ('tet spell'): Ağlama/beslenme sonrası infundibuler spazm → tedavi: diz-göğüs pozisyonu (SVR↑), O2, morfin, sıvı bolusu, fenilefrin/β-bloker.",
+      "Büyük Arter Transpozisyonu (TGA): Aorta RV'den, pulmoner arter LV'den çıkar (paralel dolaşım). Grafide 'ipli yumurta (egg on a string)'. Acil: PGE1 + balon atriyal septostomi.",
+      "Total Anormal Pulmoner Venöz Dönüş (TAPVD): Suprakardiyak tipte 'kardan adam / 8 işareti'. Trunkus Arteriyozus: Tek trunkal damar ve sıklıkla 22q11 delesyonu (DiGeorge)."
+    ],
+    "confusions": [
+      {
+        "title": "En Sık Siyanotik KKH Zamanlaması",
+        "left": "İlk 24 saat / yenidoğan dönemi: Büyük Arter Transpozisyonu (TGA)",
+        "right": "Süt çocukluğu / genel toplam (>1 ay): Fallot Tetralojisi (TOF)"
+      },
+      {
+        "title": "Akciğer Vaskülaritesi",
+        "left": "Azalmış (oligemi): Fallot Tetralojisi, Triküspit atrezisi, Pulmoner atrezi",
+        "right": "Artmış (pletor): TGA, Trunkus arteriyozus, obstrüksiyonsuz TAPVD"
+      }
+    ],
+    "trapNote": "Obstrüksiyonlu (infrakardiyak) TAPVD ve duktus bağımlı lezyonlarda PGE1 verilirken en önemli yan etki olan APNE için entübasyon hazırlığı şarttır.",
+    "bridgeNote": "Pediatri ↔ Embriyoloji: Diyabetik anne bebeğinde TGA ve ventriküler septal defekt; DiGeorge (22q11) sendromunda Trunkus arteriyozus ve kesintili arkus aorta riski yüksektir.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı); Park's Pediatric Cardiology (7. baskı)"
+  },
+  {
+    "id": "note_16",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Metabolik Hastalıklar — Yenidoğan",
+    "title": "Yenidoğan Metabolik Acilleri: Asit-Baz & Koku",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2023–2026)",
+    "summaryLead": "Beslenmeye başladıktan 2–5 gün sonra kötüleşen yenidoğanda kan gazı + amonyak + idrar ketonu üçlüsü ilk ayrımı dakikalar içinde verir.",
+    "keyPoints": [
+      "Üre Döngüsü Defekti: Belirgin hiperamonyemi + respiratuar alkaloz (metabolik asidoz ve keton YOK).",
+      "Organik Asidemiler (MMA, PA, İVA): Yüksek anyon açığı metabolik asidoz + ketozis + hiperamonyemi + nötropeni/trombositopeni.",
+      "MSUD (Akçaağaç Şurubu İdrar Hastalığı): Dallı zincirli α-ketoasit dehidrogenaz defekti (lösin, izolösin, valin ↑); tatlı/yanık şeker kokusu, ketozis, normal amonyak, tiamin yanıtlı form.",
+      "Klasik Galaktozemi: GALT eksikliği; sarılık, hepatomegali, katarakt, indirgeyici madde (+), glukoz oksidaz (−) ve gram (−) E. coli sepsisi yatkınlığı."
+    ],
+    "confusions": [
+      {
+        "title": "Hiperamonyemi + Kan Gazı",
+        "left": "Üre Döngüsü: Hiperamonyemi + Respiratuar alkaloz + Keton (−)",
+        "right": "Organik Asidemi: Hiperamonyemi + Metabolik asidoz (↑ AG) + Keton (+)"
+      },
+      {
+        "title": "Galaktozemi vs Herediter Fruktoz İntoleransı",
+        "left": "Galaktozemi: Yenidoğanda anne sütü/laktozla başlar (E. coli sepsisi, katarakt)",
+        "right": "HFİ: Ek gıda (meyve/sükroz) başlanınca ortaya çıkar (aldolaz B eksikliği)"
+      }
+    ],
+    "trapNote": "Akut metabolik kriz şüphesinde kesin tanı beklenmeden oral protein/laktoz alımı hemen kesilir, yüksek dekstrozlu IV sıvı başlanarak katabolizma durdurulur.",
+    "bridgeNote": "Pediatri ↔ Biyokimya: İzovalerik asidemide 'terli ayak' kokusu, tirozinemide 'haşlanmış lahana', fenilketonüride 'fare idrarı' kokusu ayırt edici ipuçlarıdır.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı); Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "note_17",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Kolorektal — Modifiye Hinchey Sınıflaması",
+    "title": "Akut Divertikülit: Modifiye Hinchey & Yönetim",
+    "readingMinutes": 1,
+    "frequencyTag": "2026 Yükselen",
+    "summaryLead": "Sol alt kadran ağrılı akut divertikülitte tedavi stratejisini belirleyen tek standart çerçeve BT temelli Modifiye Hinchey evrelemesidir.",
+    "keyPoints": [
+      "Evre 0: Hafif klinik divertikülit. Evre Ia: Sınırlı perikolik inflamasyon / flegmon (konservatif / seçilmiş olguda antibiyotik).",
+      "Evre Ib: Sınırlı perikolik abse. Evre II: Uzak, pelvik veya retroperitoneal abse.",
+      "Abse boyutu <3–4 cm ise genellikle tek başına antibiyotik yeterli; ≥3–4 cm ise BT/USG eşliğinde perkütan drenaj + antibiyotik uygulanır.",
+      "Evre III: Jeneralize PÜRÜLAN peritonit. Evre IV: Jeneralize FEKAL peritonit → Her ikisinde de acil cerrahi gerekir (stabil olmayan/ağır kontamine hastada Hartmann prosedürü)."
+    ],
+    "confusions": [
+      {
+        "title": "Hinchey Evre Ib vs II",
+        "left": "Evre Ib: Perikolik alanda sınırlı abse",
+        "right": "Evre II: Pelvik, uzak karın içi veya retroperitoneal abse"
+      },
+      {
+        "title": "Hinchey Evre III vs IV",
+        "left": "Evre III: Pürülan peritonit (seçilmiş stabil olguda rezeksiyon + primer anastomoz opsiyonu)",
+        "right": "Evre IV: Fekal peritonit (yüksek mortalite — acil laparotomi, sıklıkla Hartmann)"
+      }
+    ],
+    "trapNote": "Akut divertikülit atağı sırasında perforasyon riski nedeniyle kolonoskopi ve baryumlu grafi KONTRENDİKEDİR; tanı BT ile konur, kolonoskopi 6–8 hafta sonra malignite dışlamak için yapılır.",
+    "bridgeNote": "Genel Cerrahi ↔ Radyoloji: Kontrastlı abdomen/pelvis BT akut divertikülit için hem tanısal hem evreleme altın standardıdır.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "note_18",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Meme Hastalıkları",
+    "title": "Meme Karsinomu Alt Tipleri & Cerrahi İlkeler",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Meme hastalıkları 2018–2026 arasında neredeyse istisnasız her TUS sınavında düzenli 2 soru getiren kaya gibi sabit bir çekirdektir.",
+    "keyPoints": [
+      "DCIS (Duktal Karsinom In Situ): Gerçek prekürsör lezyondur; en sık mikrokalsifikasyonla yakalanır. Temiz cerrahi sınırla eksizyon + genellikle adjuvan radyoterapi uygulanır.",
+      "LCIS (Lobüler Karsinom In Situ): Kitle/kalsifikasyon yapmaz, insidental saptanır; her iki meme için invaziv kanser risk belirtecidir (klasik LCIS'te rutin sentinel lenf nodu biyopsisi yapılmaz).",
+      "İnflamatuvar Meme Kanseri (T4d): Dermal lenfatik tümör embolileri → peau d'orange ve eritem; ilk adım mastektomi değil, neoadjuvan kemoterapi ardından modifiye radikal mastektomidir.",
+      "Aksiller yönetim: Klinik olarak negatif aksillada (cN0) invaziv kanserlerde ilk tercih sentinel lenf nodu biyopsisidir (SLNB)."
+    ],
+    "confusions": [
+      {
+        "title": "DCIS vs Klasik LCIS",
+        "left": "DCIS: Gerçek prekürsör, mikrokalsifikasyon (+), sınır negatif eksizyon + RT",
+        "right": "LCIS: Risk belirteci, kalsifikasyon (−), bilateral takip ± kemoprevansiyon (tamoksifen)"
+      },
+      {
+        "title": "İnflamatuvar Meme Ca vs Akut Mastit",
+        "left": "İnflamatuvar Ca (T4d): Antibiyotiğe yanıtsız eritem + ödem + kalınlaşma → biyopsi",
+        "right": "Akut Mastit: Laktasyon, ateş, ağrılı lokalize eritem → antibiyotik + emzirmeye devam"
+      }
+    ],
+    "trapNote": "Memede >1–2 haftalık antibiyotik tedavisine yanıt vermeyen eritem/peau d'orange görünümünde mutlaka cilt (punch) biyopsisi alınarak inflamatuvar kanser dışlanmalıdır!",
+    "bridgeNote": "Genel Cerrahi ↔ Patoloji: ER/PR (+) ve HER2 (−) tümörler en iyi prognozlu Luminal A grubunu, üçlü negatif (TNBC) ise BRCA1 ilişkili agresif grubu oluşturur.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "note_19",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Nöroloji — Beyin Sapı Sendromları",
+    "title": "Beyin Sapı Sendromları: Wallenberg (PICA) & Weber",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Çapraz duyu/motor kayıpları ve kranial sinir düzeyi bilindiğinde beyin sapı lokalizasyon soruları en hızlı çözülen sorulardır.",
+    "keyPoints": [
+      "Wallenberg (Lateral Medüller — PICA): Disfaji, disfoni, öğürme refleksi kaybı (n. ambiguus — IX/X), ipsilateral Horner, ipsilateral ataksi, vertigo/nistagmus ve çapraz ağrı-ısı kaybı (ipsilateral yüz / kontralateral vücut).",
+      "Wallenberg'de kortikospinal traktus mediale yerleştiği için HEMİPAREZİ OLMAZ ve dil deviasyonu beklenmez!",
+      "Lateral Pontin (AICA): Wallenberg bulgularına ek olarak ipsilateral periferik fasiyal paralizi (CN VII) ve işitme kaybı (CN VIII) eklenir.",
+      "Medial Medüller (ASA): Kontralateral hemiparezi + derin duyu/propriosepsiyon kaybı + ipsilateral dil deviasyonu (CN XII)."
+    ],
+    "confusions": [
+      {
+        "title": "PICA (Wallenberg) vs AICA",
+        "left": "PICA (Bulbus): Disfaji/ses kısıklığı (n. ambiguus) + Horner; VII–VIII korunur",
+        "right": "AICA (Pons): İpsilateral CN VII (yüz felci) + CN VIII (sağırlık) tutulumu"
+      },
+      {
+        "title": "Medial vs Lateral Medüller",
+        "left": "Lateral (PICA): Motor güç sağlam, ağrı-ısı kaybı çapraz",
+        "right": "Medial (ASA): Kontralateral hemiparezi, derin duyu kaybı, CN XII tutulumu"
+      }
+    ],
+    "trapNote": "Wallenberg olgularında inatçı hıçkırık oldukça tipiktir; 'hemiparezi' veya 'dil deviasyonu' seçeneğini görürseniz lateral değil medial medüller sendromu düşünün.",
+    "bridgeNote": "Nöroloji ↔ Anatomi: '4 M' kuralı medial beyin sapında yer alır — Motor yol (kortikospinal), Medial lemniskus, Medial longitudinal fasikül, Motor kraniyal nukleuslar (III, IV, VI, XII).",
+    "reference": "Adams & Victor's Principles of Neurology (12. baskı); Moore's Clinically Oriented Anatomy (9. baskı)"
+  },
+  {
+    "id": "note_20",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Dermatoloji — Büllöz Hastalıklar",
+    "title": "Otoimmün Büllöz Hastalıklar: Pemfigus vs Pemfigoid",
+    "readingMinutes": 1,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Dermatoloji her sınavda düzenli 2 soru getirir; bülün anatomik seviyesi, Nikolsky bulgusu ve direkt immünofloresan paterni tüm soruyu çözer.",
+    "keyPoints": [
+      "Pemfigus Vulgaris: Anti-desmoglein 3 (±1) antikorları → intraepidermal/suprabazal akantoliz, bazal hücrelerde 'mezar taşı' dizilimi. Gevşek büller, oral mukoza tutulumu sık, Nikolsky (+).",
+      "Pemfigus Vulgaris DİF: Epidermis hücreler arası alanda 'ağsı / bal peteği' IgG ve C3 birikimi.",
+      "Büllöz Pemfigoid: Anti-BP180 / BP230 (hemidesmozom) → subepidermal ayrışma. Gergin büller, ileri yaş, oral mukoza nadir, Nikolsky (−). DİF: Bazal membranda lineer IgG ve C3.",
+      "Dermatitis Herpetiformis: Çölyak ilişkili, kaşıntılı simetrik ekstansör veziküller; DİF'te dermal papillalarda granüler IgA birikimi."
+    ],
+    "confusions": [
+      {
+        "title": "Pemfigus Vulgaris vs Büllöz Pemfigoid",
+        "left": "Pemfigus: İntraepidermal, gevşek bül, oral (+), Nikolsky (+), ağsı IgG",
+        "right": "Pemfigoid: Subepidermal, gergin bül, oral nadir, Nikolsky (−), lineer IgG/C3"
+      },
+      {
+        "title": "IgA Birikimli Büllöz Tablo",
+        "left": "Dermatitis herpetiformis: Dermal papillada GRANÜLER IgA + glutensiz diyet/dapson",
+        "right": "Lineer IgA hastalığı: Bazal membranda lineer IgA (vankomisin tetikleyebilir)"
+      }
+    ],
+    "trapNote": "Soru kökünde 'oral erozyonlarla başlayan + kolay rüptüre olan gevşek bül + Tzanck testinde akantolitik hücre' geçiyorsa tanı Pemfigus Vulgaris'tir.",
+    "bridgeNote": "Dermatoloji ↔ Patoloji: Desmozomlar (desmoglein) hücre-hücre tutunmasını sağlarken, hemidesmozomlar (BP180/BP230) bazal hücreyi bazal membrana bağlar.",
+    "reference": "Bolognia Dermatology (5. baskı); Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "note_21",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Obstetri — Postpartum Kanama Yönetimi",
+    "title": "Postpartum Kanama: 4T & Uterotonik Kontrendikasyonları",
+    "readingMinutes": 1,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Postpartum kanama (PPK) yönetiminde uterotonik ilaçların hastalık bazlı kontrendikasyonları TUS'un en klasik tuzak alanıdır.",
+    "keyPoints": [
+      "4T Etyolojisi: Tone (uterus atonisi — %70–80 en sık), Trauma (yırtık/hematom), Tissue (plasenta retansiyonu), Thrombin (koagülopati).",
+      "İlk basamak medikal tedavi: Uterus masajı + IV Oksitosin infüzyonu (ayrıca ilk 3 saatte Traneksamik asit mortaliteyi azaltır).",
+      "Metilergonovin (ergot alkaloidi): Şiddetli vazokonstriksiyon yapar → HİPERTANSİYON / preeklampside KONTRENDİKEDİR!",
+      "Karboprost (15-metil PGF2α): Güçlü bronkokonstriksiyon yapar → ASTIM hastasında KONTRENDİKEDİR! (Yan etki: ishal, ateş, bulantı)."
+    ],
+    "confusions": [
+      {
+        "title": "İki Klasik Uterotonik Kontrendikasyonu",
+        "left": "Metilergonovin → Hipertansiyon / Preeklampside kontrendike",
+        "right": "Karboprost (PGF2α) → Astımda kontrendike"
+      },
+      {
+        "title": "İlaçlara Yanıtsız Atoni Sıralaması",
+        "left": "Konservatif: Bimanuel masaj → Balon tamponad (Bakri) → B-Lynch kompresyon sütürü",
+        "right": "Vasküler/Radikal: Uterin/internal iliak arter ligasyonu → Peripartum histerektomi"
+      }
+    ],
+    "trapNote": "Preeklampsi öykülü veya astımlı bir annede atoni gelişirse ilk seçenek oksitosin ve gerekirse misoprostol (PGE1) olur; metilergonovin (HT) ve karboprost (astım) tuzağına düşmeyin!",
+    "bridgeNote": "Kadın Doğum ↔ Farmakoloji: Oksitosin hızlı IV bolus verilirse hipotansiyon ve taşikardi yapabilir; bu nedenle dilüe infüzyon şeklinde uygulanır.",
+    "reference": "Williams Obstetrics (26. baskı); Katzung Basic & Clinical Pharmacology (16. baskı)"
+  }
+]

@@ -21,10 +21,14 @@ class McqScreen extends StatefulWidget {
     super.key,
     required this.store,
     this.initialFilter = McqFilter.all,
+    this.initialBranch,
+    this.filterRequestId = 0,
   });
 
   final StudyStore store;
   final McqFilter initialFilter;
+  final String? initialBranch;
+  final int filterRequestId;
 
   @override
   State<McqScreen> createState() => _McqScreenState();
@@ -32,6 +36,7 @@ class McqScreen extends StatefulWidget {
 
 class _McqScreenState extends State<McqScreen> {
   late McqFilter _filter;
+  String? _branchFilter;
   int _currentIndex = 0;
   final Set<int> _eliminatedOptions = {};
   int? _selectedOption;
@@ -42,15 +47,19 @@ class _McqScreenState extends State<McqScreen> {
   void initState() {
     super.initState();
     _filter = widget.initialFilter;
+    _branchFilter = widget.initialBranch;
     _startQuestionTimer();
   }
 
   @override
   void didUpdateWidget(covariant McqScreen oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (oldWidget.initialFilter != widget.initialFilter) {
+    if (oldWidget.initialFilter != widget.initialFilter ||
+        oldWidget.initialBranch != widget.initialBranch ||
+        oldWidget.filterRequestId != widget.filterRequestId) {
       setState(() {
         _filter = widget.initialFilter;
+        _branchFilter = widget.initialBranch;
         _currentIndex = 0;
         _resetQuestionLocalState();
       });
@@ -80,7 +89,7 @@ class _McqScreenState extends State<McqScreen> {
     _startQuestionTimer();
   }
 
-  List<McqQuestion> _filteredQuestions() {
+  List<McqQuestion> _baseFilteredQuestions() {
     final all = widget.store.mcqs;
     return switch (_filter) {
       McqFilter.all => all,
@@ -88,6 +97,27 @@ class _McqScreenState extends State<McqScreen> {
       McqFilter.ktbt => all.where((q) => q.session == 'KTBT').toList(),
       McqFilter.wrongPool => widget.store.wrongPoolQuestions,
     };
+  }
+
+  List<String> _availableBranches(List<McqQuestion> base) {
+    final map = <String, String>{};
+    for (final q in base) {
+      map.putIfAbsent(q.branch, () => q.session);
+    }
+    final list = map.keys.toList();
+    list.sort((a, b) {
+      final sA = map[a] == 'TTBT' ? 0 : 1;
+      final sB = map[b] == 'TTBT' ? 0 : 1;
+      if (sA != sB) return sA.compareTo(sB);
+      return a.compareTo(b);
+    });
+    return list;
+  }
+
+  List<McqQuestion> _filteredQuestions() {
+    final base = _baseFilteredQuestions();
+    if (_branchFilter == null) return base;
+    return base.where((q) => q.branch == _branchFilter).toList();
   }
 
   Future<void> _selectOption(McqQuestion question, int index) async {
@@ -118,6 +148,7 @@ class _McqScreenState extends State<McqScreen> {
     final cs = Theme.of(context).colorScheme;
 
     if (questions.isEmpty) {
+      final isBranchEmpty = _branchFilter != null;
       return Column(
         children: [
           _buildFilterBar(),
@@ -131,26 +162,52 @@ class _McqScreenState extends State<McqScreen> {
                     const Icon(Icons.verified_rounded,
                         size: 56, color: AppColors.emerald),
                     const SizedBox(height: 12),
-                    const Text(
-                      'Yanlış havuzun tertemiz!',
-                      style:
-                          TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
+                    Text(
+                      _filter == McqFilter.wrongPool
+                          ? isBranchEmpty
+                              ? '$_branchFilter yanlış havuzu tertemiz!'
+                              : 'Yanlış havuzun tertemiz!'
+                          : 'Bu filtrede soru bulunamadı',
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(
+                          fontSize: 17, fontWeight: FontWeight.w700),
                     ),
                     const SizedBox(height: 6),
                     Text(
-                      'Henüz yanlış yaptığın soru bulunmuyor. Tüm sorulardan çözmeye devam edebilirsin.',
+                      _filter == McqFilter.wrongPool
+                          ? isBranchEmpty
+                              ? 'Bu branşta yanlış yaptığın soru yok. İstersen tüm branş sorularını çözebilirsin.'
+                              : 'Henüz yanlış yaptığın soru bulunmuyor. Tüm sorulardan çözmeye devam edebilirsin.'
+                          : 'Başka bir branş veya oturum filtresi seçebilirsin.',
                       textAlign: TextAlign.center,
                       style:
                           TextStyle(color: cs.onSurface.withValues(alpha: 0.7)),
                     ),
                     const SizedBox(height: 16),
-                    FilledButton(
-                      onPressed: () => setState(() {
-                        _filter = McqFilter.all;
-                        _currentIndex = 0;
-                        _resetQuestionLocalState();
-                      }),
-                      child: const Text('Tüm Sorulara Dön'),
+                    Wrap(
+                      spacing: 8,
+                      runSpacing: 8,
+                      alignment: WrapAlignment.center,
+                      children: [
+                        if (isBranchEmpty && _filter == McqFilter.wrongPool)
+                          FilledButton(
+                            onPressed: () => setState(() {
+                              _filter = McqFilter.all;
+                              _currentIndex = 0;
+                              _resetQuestionLocalState();
+                            }),
+                            child: Text('$_branchFilter Sorularını Çöz'),
+                          ),
+                        OutlinedButton(
+                          onPressed: () => setState(() {
+                            _filter = McqFilter.all;
+                            _branchFilter = null;
+                            _currentIndex = 0;
+                            _resetQuestionLocalState();
+                          }),
+                          child: const Text('Tüm Sorulara Dön'),
+                        ),
+                      ],
                     ),
                   ],
                 ),
@@ -495,35 +552,87 @@ class _McqScreenState extends State<McqScreen> {
   }
 
   Widget _buildFilterBar() {
-    return SizedBox(
-      height: 50,
-      child: ListView(
-        scrollDirection: Axis.horizontal,
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-        children: McqFilter.values.map((f) {
-          final selected = _filter == f;
-          final count = switch (f) {
-            McqFilter.all => widget.store.mcqs.length,
-            McqFilter.ttbt =>
-              widget.store.mcqs.where((q) => q.session == 'TTBT').length,
-            McqFilter.ktbt =>
-              widget.store.mcqs.where((q) => q.session == 'KTBT').length,
-            McqFilter.wrongPool => widget.store.wrongPoolQuestions.length,
-          };
-          return Padding(
-            padding: const EdgeInsets.only(right: 8),
-            child: ChoiceChip(
-              label: Text('${f.label} ($count)'),
-              selected: selected,
-              onSelected: (_) => setState(() {
-                _filter = f;
-                _currentIndex = 0;
-                _resetQuestionLocalState();
+    final baseQuestions = _baseFilteredQuestions();
+    final branches = _availableBranches(baseQuestions);
+    return Column(
+      children: [
+        SizedBox(
+          height: 46,
+          child: ListView(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+            children: McqFilter.values.map((f) {
+              final selected = _filter == f;
+              final count = switch (f) {
+                McqFilter.all => widget.store.mcqs.length,
+                McqFilter.ttbt =>
+                  widget.store.mcqs.where((q) => q.session == 'TTBT').length,
+                McqFilter.ktbt =>
+                  widget.store.mcqs.where((q) => q.session == 'KTBT').length,
+                McqFilter.wrongPool => widget.store.wrongPoolQuestions.length,
+              };
+              return Padding(
+                padding: const EdgeInsets.only(right: 8),
+                child: ChoiceChip(
+                  label: Text('${f.label} ($count)'),
+                  selected: selected,
+                  onSelected: (_) => setState(() {
+                    _filter = f;
+                    final nextBase = _baseFilteredQuestions();
+                    if (_branchFilter != null &&
+                        !nextBase.any((q) => q.branch == _branchFilter)) {
+                      _branchFilter = null;
+                    }
+                    _currentIndex = 0;
+                    _resetQuestionLocalState();
+                  }),
+                ),
+              );
+            }).toList(),
+          ),
+        ),
+        SizedBox(
+          height: 44,
+          child: ListView(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 6),
+            children: [
+              Padding(
+                padding: const EdgeInsets.only(right: 8),
+                child: ChoiceChip(
+                  label: Text('Tüm Branşlar (${baseQuestions.length})',
+                      style: const TextStyle(fontSize: 12)),
+                  selected: _branchFilter == null,
+                  visualDensity: VisualDensity.compact,
+                  onSelected: (_) => setState(() {
+                    _branchFilter = null;
+                    _currentIndex = 0;
+                    _resetQuestionLocalState();
+                  }),
+                ),
+              ),
+              ...branches.map((branch) {
+                final count =
+                    baseQuestions.where((q) => q.branch == branch).length;
+                return Padding(
+                  padding: const EdgeInsets.only(right: 8),
+                  child: ChoiceChip(
+                    label: Text('$branch ($count)',
+                        style: const TextStyle(fontSize: 12)),
+                    selected: _branchFilter == branch,
+                    visualDensity: VisualDensity.compact,
+                    onSelected: (_) => setState(() {
+                      _branchFilter = _branchFilter == branch ? null : branch;
+                      _currentIndex = 0;
+                      _resetQuestionLocalState();
+                    }),
+                  ),
+                );
               }),
-            ),
-          );
-        }).toList(),
-      ),
+            ],
+          ),
+        ),
+      ],
     );
   }
 

@@ -270,3 +270,147 @@ class TusScoreResult {
   final bool passedThreshold;
   final String unlockedBand;
 }
+
+class NoteConfusion {
+  const NoteConfusion({
+    required this.title,
+    required this.left,
+    required this.right,
+  });
+
+  final String title;
+  final String left;
+  final String right;
+
+  factory NoteConfusion.fromJson(Map<String, dynamic> json) {
+    return NoteConfusion(
+      title: json['title'] as String,
+      left: json['left'] as String,
+      right: json['right'] as String,
+    );
+  }
+}
+
+class StudyNote {
+  const StudyNote({
+    required this.id,
+    required this.session,
+    required this.branch,
+    required this.subtopic,
+    required this.title,
+    required this.readingMinutes,
+    required this.frequencyTag,
+    required this.summaryLead,
+    required this.keyPoints,
+    required this.confusions,
+    required this.trapNote,
+    required this.bridgeNote,
+    required this.reference,
+  });
+
+  final String id;
+  final String session; // TTBT or KTBT
+  final String branch;
+  final String subtopic;
+  final String title;
+  final int readingMinutes;
+  final String frequencyTag;
+  final String summaryLead;
+  final List<String> keyPoints;
+  final List<NoteConfusion> confusions;
+  final String trapNote;
+  final String bridgeNote;
+  final String reference;
+
+  factory StudyNote.fromJson(Map<String, dynamic> json) {
+    return StudyNote(
+      id: json['id'] as String,
+      session: json['session'] as String,
+      branch: json['branch'] as String,
+      subtopic: json['subtopic'] as String,
+      title: json['title'] as String,
+      readingMinutes: (json['readingMinutes'] as num?)?.toInt() ?? 2,
+      frequencyTag: json['frequencyTag'] as String,
+      summaryLead: json['summaryLead'] as String,
+      keyPoints: List<String>.from(json['keyPoints'] as List),
+      confusions: (json['confusions'] as List)
+          .map((e) => NoteConfusion.fromJson(e as Map<String, dynamic>))
+          .toList(),
+      trapNote: json['trapNote'] as String,
+      bridgeNote: (json['bridgeNote'] as String?) ?? '',
+      reference: json['reference'] as String,
+    );
+  }
+}
+
+enum PerformanceTier {
+  strong('Güçlü'),
+  developing('Gelişmeli'),
+  weak('Kritik Zayıf');
+
+  const PerformanceTier(this.label);
+  final String label;
+
+  static PerformanceTier fromAccuracy(double accuracy) {
+    if (accuracy >= 0.75) return PerformanceTier.strong;
+    if (accuracy >= 0.50) return PerformanceTier.developing;
+    return PerformanceTier.weak;
+  }
+}
+
+class SubtopicPerformance {
+  const SubtopicPerformance({
+    required this.branch,
+    required this.subtopic,
+    required this.correctCount,
+    required this.wrongCount,
+    required this.avgSeconds,
+  });
+
+  final String branch;
+  final String subtopic;
+  final int correctCount;
+  final int wrongCount;
+  final double? avgSeconds;
+
+  int get totalCount => correctCount + wrongCount;
+  double get accuracy => totalCount == 0 ? 0.0 : correctCount / totalCount;
+  int get accuracyPercent => (accuracy * 100).round();
+  PerformanceTier get tier => PerformanceTier.fromAccuracy(accuracy);
+  bool get isWeak => accuracy < 0.75;
+}
+
+class BranchPerformance {
+  const BranchPerformance({
+    required this.session,
+    required this.branch,
+    required this.correctCount,
+    required this.wrongCount,
+    required this.mcqCorrectCount,
+    required this.mcqWrongCount,
+    required this.tfCorrectCount,
+    required this.tfWrongCount,
+    required this.avgSeconds,
+    required this.subtopics,
+  });
+
+  final String session;
+  final String branch;
+  final int correctCount;
+  final int wrongCount;
+  final int mcqCorrectCount;
+  final int mcqWrongCount;
+  final int tfCorrectCount;
+  final int tfWrongCount;
+  final double? avgSeconds;
+  final List<SubtopicPerformance> subtopics;
+
+  int get totalCount => correctCount + wrongCount;
+  int get mcqTotalCount => mcqCorrectCount + mcqWrongCount;
+  int get tfTotalCount => tfCorrectCount + tfWrongCount;
+  double get accuracy => totalCount == 0 ? 0.0 : correctCount / totalCount;
+  int get accuracyPercent => (accuracy * 100).round();
+  PerformanceTier get tier => PerformanceTier.fromAccuracy(accuracy);
+  bool get isWeak => accuracy < 0.75;
+}
+
