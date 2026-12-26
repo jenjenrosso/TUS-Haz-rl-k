@@ -4,7 +4,7 @@
 
 - **Teknoloji Yığını:** **Flutter 3.50 (Dart 3.14) — Android-Öncelikli, Offline-First Mimari**
   - *Neden Flutter?* Google Play Store için doğrudan optimize edilmiş yüksek performanslı native ARM APK/AAB üretirken, 2. fazda tek kod tabanıyla iOS (App Store) çıkışına hazır kalır.
-  - *Offline-First:* Tüm soru bankası, FSRS akıllı kartlar ve Doğru/Yanlış setleri uygulama içine gömülü JSON varlıkları (`assets/data/`) olarak paketlenir; ilerleme, FSRS tekrar tarihleri, eleme istatistikleri ve hata otopsisi `shared_preferences` ile tamamen internetsiz (nöbet odası/bodrum kat uyumlu) saklanır.
+  - *Offline-First:* Tüm soru bankası, FSRS akıllı kartlar, Doğru/Yanlış setleri ve Hap Föyler `assets/data/content_manifest.json` üzerinden sürümlü olarak **Drift (SQLite)** yerel veritabanına tohumlanır; kullanıcı ilerlemesi (MCQ denemeleri + ekleme-yalnız geçmiş, kart tekrarları, D/Y süreleri, okunan föyler) indeksli SQLite tablolarında, tema/hedef/en iyi seri ayarları ise `shared_preferences` içinde tamamen internetsiz (nöbet odası/bodrum kat uyumlu) saklanır. Branş ve alt konu analitiği SQL `GROUP BY` sorgularıyla hesaplanır.
 - **Tıbbi ve Hukuki Güvenlik:**
   - %100 **özgün, ÖSYM-2026 format ikizi** içerik + ders kitabı referansı (*Harrison, Robbins, Katzung, Moore, Nelson, Schwartz, Williams, Lippincott*). ÖSYM telif ihlali yok.
   - Uygulama içinde açık *Eğitim Amaçlıdır / Tıbbi Tavsiye Değildir / ÖSYM ile Resmi Bağ Yoktur* yasal bildirimi.
@@ -27,6 +27,10 @@
 
 ## 4. Üretim Fazları
 
-1. **Faz 1 (Bu Derleme — Pilot APK):** Flutter mimarisi, 60 özgün yüksek getirili öğe (20+20+20), tüm çekirdek ekranlar, birim/widget testleri, imzalı kurulum APK'sı.
-2. **Faz 2 (Kapalı Beta — Google Play Test):** 1.500 soru + 2.000 FSRS kart + 50–100 intörn/pratisyen hekim ile 14 günlük Google Play kapalı testi + hekim doğrulama rozeti sistemi.
+1. **Faz 1 (`v1.0.0-pilot`) ✅:** Flutter mimarisi, 60 özgün yüksek getirili öğe (20+20+20), tüm çekirdek ekranlar, birim/widget testleri, imzalı kurulum APK'sı.
+2. **Faz 2 (Çekirdek UX + Kapalı Beta):**
+   - **Adım 1 (`v1.1.0`) ✅:** Hap Föyler (21 özet not, 12 branş), branş filtre çipleri ve Branş & Alt Konu Karnesi.
+   - **Adım 2 (`v1.2.0`) ✅:** Drift (SQLite) yerel veritabanı göçü, `content_manifest.json`, tek seferlik kayıpsız prefs göçü, SQL `GROUP BY` analitiği ve `tools/validate_content.py`.
+   - **Adım 3 (Sırada):** Katman 1 içerik üretimi (TTBT 4 Büyük + Dahiliye → ilk 1.500 MCQ + 2.000 FSRS kart + 500 D/Y).
+   - **Adım 4:** 50–100 intörn/pratisyen hekim ile 14 günlük Google Play kapalı testi + hekim doğrulama rozeti sistemi.
 3. **Faz 3 (v1.0 Play Store Lansmanı):** 3.000+ soru, 100+100 tam denemeler, Google Play Billing (6 aylık TUS Dönem Paketi), Görsel/Lab Stüdyosu.

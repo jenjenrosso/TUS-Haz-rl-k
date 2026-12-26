@@ -1,23 +1,38 @@
-import 'dart:convert';
+import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../data/content_seeder.dart';
+import '../data/db/tus_database.dart';
+import '../data/legacy_prefs_migrator.dart';
+import '../data/study_repository.dart';
 import '../models/tus_models.dart';
 
 class StudyStore extends ChangeNotifier {
-  static const _kMcqAttemptsKey = 'tus_pro_mcq_attempts_v1';
-  static const _kCardReviewsKey = 'tus_pro_card_reviews_v1';
-  static const _kTfResultsKey = 'tus_pro_tf_results_v1';
-  static const _kTfTimesKey = 'tus_pro_tf_times_v1';
-  static const _kReadNotesKey = 'tus_pro_read_notes_v1';
+  StudyStore({
+    TusDatabase? database,
+    this._assetLoader,
+    this._manifestPath = 'assets/data/content_manifest.json',
+    this._assetDir = 'assets/data',
+  })  : _db = database,
+        _ownsDatabase = database == null;
+
+  // Ayarlar ve sayaçlar shared_preferences'ta kalır.
   static const _kDarkModeKey = 'tus_pro_dark_mode_v1';
   static const _kBestTfStreakKey = 'tus_pro_tf_best_streak_v1';
   static const _kDailyTargetKey = 'tus_pro_daily_target_v1';
 
+  TusDatabase? _db;
+  StudyRepository? _repo;
+  final bool _ownsDatabase;
+  final AssetStringLoader? _assetLoader;
+  final String _manifestPath;
+  final String _assetDir;
+
   bool _isLoaded = false;
+  bool _isDisposed = false;
   bool _isDarkMode = true;
   int _bestTfStreak = 0;
   int _dailyTarget = 20;
@@ -26,6 +41,7 @@ class StudyStore extends ChangeNotifier {
   List<FlashcardItem> _flashcards = const [];
   List<TrueFalseItem> _trueFalses = const [];
   List<StudyNote> _studyNotes = const [];
+  List<BranchPerformance> _branchPerformances = const [];
 
   final Map<String, McqAttempt> _mcqAttempts = {};
   final Map<String, CardReviewState> _cardReviews = {};
@@ -44,7 +60,8 @@ class StudyStore extends ChangeNotifier {
   List<StudyNote> get studyNotes => _studyNotes;
 
   Map<String, McqAttempt> get mcqAttempts => Map.unmodifiable(_mcqAttempts);
-  Map<String, CardReviewState> get cardReviews => Map.unmodifiable(_cardReviews);
+  Map<String, CardReviewState> get cardReviews =>
+      Map.unmodifiable(_cardReviews);
   Map<String, bool> get tfResults => Map.unmodifiable(_tfResults);
   Map<String, int> get tfTimes => Map.unmodifiable(_tfTimes);
   Set<String> get readNoteIds => Set.unmodifiable(_readNoteIds);
@@ -146,106 +163,12 @@ class StudyStore extends ChangeNotifier {
   int get masteredFlashcardsCount =>
       _cardReviews.values.where((r) => r.stabilityDays >= 3.0).length;
 
-  /// Branş ve alt konu bazlı performans (MCQ + D/Y toplamı), en zayıf alandan sıralı.
-  List<BranchPerformance> get branchPerformances {
-    final mcqById = {for (final q in _mcqs) q.id: q};
-    final tfById = {for (final t in _trueFalses) t.id: t};
-
-    final accum = <String, _BranchAccum>{};
-
-    _mcqAttempts.forEach((qId, attempt) {
-      final q = mcqById[qId];
-      if (q == null) return;
-      final b = accum.putIfAbsent(q.branch, () => _BranchAccum(q.session));
-      if (attempt.isCorrect) {
-        b.mcqCorrect++;
-      } else {
-        b.mcqWrong++;
-      }
-      if (attempt.secondsSpent > 0) {
-        b.timedSeconds.add(attempt.secondsSpent);
-      }
-
-      final sub = b.subtopics.putIfAbsent(q.subtopic, _SubtopicAccum.new);
-      if (attempt.isCorrect) {
-        sub.correct++;
-      } else {
-        sub.wrong++;
-      }
-      if (attempt.secondsSpent > 0) {
-        sub.timedSeconds.add(attempt.secondsSpent);
-      }
-    });
-
-    _tfResults.forEach((tfId, isCorrect) {
-      final item = tfById[tfId];
-      if (item == null) return;
-      final b = accum.putIfAbsent(item.branch, () => _BranchAccum(item.session));
-      if (isCorrect) {
-        b.tfCorrect++;
-      } else {
-        b.tfWrong++;
-      }
-      final secs = _tfTimes[tfId];
-      if (secs != null && secs > 0) {
-        b.timedSeconds.add(secs);
-      }
-    });
-
-    final result = <BranchPerformance>[];
-    accum.forEach((branch, data) {
-      final subtopics = data.subtopics.entries.map((entry) {
-        final s = entry.value;
-        final avg = s.timedSeconds.isEmpty
-            ? null
-            : s.timedSeconds.reduce((a, b) => a + b) / s.timedSeconds.length;
-        return SubtopicPerformance(
-          branch: branch,
-          subtopic: entry.key,
-          correctCount: s.correct,
-          wrongCount: s.wrong,
-          avgSeconds: avg,
-        );
-      }).toList()
-        ..sort((a, b) {
-          final accCmp = a.accuracy.compareTo(b.accuracy);
-          if (accCmp != 0) return accCmp;
-          return b.totalCount.compareTo(a.totalCount);
-        });
-
-      final avgSeconds = data.timedSeconds.isEmpty
-          ? null
-          : data.timedSeconds.reduce((a, b) => a + b) /
-              data.timedSeconds.length;
-
-      result.add(
-        BranchPerformance(
-          session: data.session,
-          branch: branch,
-          correctCount: data.mcqCorrect + data.tfCorrect,
-          wrongCount: data.mcqWrong + data.tfWrong,
-          mcqCorrectCount: data.mcqCorrect,
-          mcqWrongCount: data.mcqWrong,
-          tfCorrectCount: data.tfCorrect,
-          tfWrongCount: data.tfWrong,
-          avgSeconds: avgSeconds,
-          subtopics: subtopics,
-        ),
-      );
-    });
-
-    result.sort((a, b) {
-      final accCmp = a.accuracy.compareTo(b.accuracy);
-      if (accCmp != 0) return accCmp;
-      final totalCmp = b.totalCount.compareTo(a.totalCount);
-      if (totalCmp != 0) return totalCmp;
-      return a.branch.compareTo(b.branch);
-    });
-    return result;
-  }
+  /// Branş ve alt konu bazlı performans (SQL GROUP BY önbelleği), en zayıf alandan sıralı.
+  List<BranchPerformance> get branchPerformances =>
+      List.unmodifiable(_branchPerformances);
 
   List<SubtopicPerformance> get subtopicPerformances {
-    final list = branchPerformances.expand((b) => b.subtopics).toList();
+    final list = _branchPerformances.expand((b) => b.subtopics).toList();
     list.sort((a, b) {
       final accCmp = a.accuracy.compareTo(b.accuracy);
       if (accCmp != 0) return accCmp;
@@ -255,9 +178,8 @@ class StudyStore extends ChangeNotifier {
   }
 
   BranchPerformance? get strongestBranch {
-    final list = branchPerformances;
-    if (list.isEmpty) return null;
-    final sorted = List<BranchPerformance>.from(list)
+    if (_branchPerformances.isEmpty) return null;
+    final sorted = List<BranchPerformance>.from(_branchPerformances)
       ..sort((a, b) {
         final accCmp = b.accuracy.compareTo(a.accuracy);
         if (accCmp != 0) return accCmp;
@@ -267,9 +189,8 @@ class StudyStore extends ChangeNotifier {
   }
 
   BranchPerformance? get weakestBranch {
-    final list = branchPerformances;
-    if (list.isEmpty) return null;
-    return list.first;
+    if (_branchPerformances.isEmpty) return null;
+    return _branchPerformances.first;
   }
 
   SubtopicPerformance? get weakestSubtopic {
@@ -312,85 +233,58 @@ class StudyStore extends ChangeNotifier {
   Future<void> initialize() async {
     if (_isLoaded) return;
 
-    final results = await Future.wait([
-      rootBundle.loadString('assets/data/mcq_questions.json'),
-      rootBundle.loadString('assets/data/flashcards.json'),
-      rootBundle.loadString('assets/data/true_false.json'),
-      rootBundle.loadString('assets/data/study_notes.json'),
-      SharedPreferences.getInstance(),
-    ]);
+    final db = _db ??= TusDatabase();
+    final repo = _repo ??= StudyRepository(db);
+    final prefs = await SharedPreferences.getInstance();
 
-    final mcqJson = jsonDecode(results[0] as String) as List<dynamic>;
-    final fcJson = jsonDecode(results[1] as String) as List<dynamic>;
-    final tfJson = jsonDecode(results[2] as String) as List<dynamic>;
-    final notesJson = jsonDecode(results[3] as String) as List<dynamic>;
-    final prefs = results[4] as SharedPreferences;
+    // Sıra zorunlu: önce tohumlama, sonra eski prefs göçü.
+    await ContentSeeder(
+      db,
+      assetLoader: _assetLoader,
+      manifestPath: _manifestPath,
+      assetDir: _assetDir,
+    ).seedIfNeeded();
+    await LegacyPrefsMigrator(db).migrateIfNeeded(prefs);
 
-    _mcqs = mcqJson
-        .map((e) => McqQuestion.fromJson(e as Map<String, dynamic>))
-        .toList();
-    _flashcards = fcJson
-        .map((e) => FlashcardItem.fromJson(e as Map<String, dynamic>))
-        .toList();
-    _trueFalses = tfJson
-        .map((e) => TrueFalseItem.fromJson(e as Map<String, dynamic>))
-        .toList();
-    _studyNotes = notesJson
-        .map((e) => StudyNote.fromJson(e as Map<String, dynamic>))
-        .toList();
+    _mcqs = await repo.loadMcqs();
+    _flashcards = await repo.loadFlashcards();
+    _trueFalses = await repo.loadTrueFalses();
+    _studyNotes = await repo.loadStudyNotes();
+
+    final mcqAttempts = await repo.loadMcqAttempts();
+    final cardReviews = await repo.loadCardReviews();
+    final tfResults = await repo.loadTfResults();
+    final tfTimes = await repo.loadTfTimes();
+    final readNoteIds = await repo.loadReadNoteIds();
+
+    _mcqAttempts
+      ..clear()
+      ..addAll(mcqAttempts);
+    _cardReviews
+      ..clear()
+      ..addAll(cardReviews);
+    _tfResults
+      ..clear()
+      ..addAll(tfResults);
+    _tfTimes
+      ..clear()
+      ..addAll(tfTimes);
+    _readNoteIds
+      ..clear()
+      ..addAll(readNoteIds);
 
     _isDarkMode = prefs.getBool(_kDarkModeKey) ?? true;
     _bestTfStreak = prefs.getInt(_kBestTfStreakKey) ?? 0;
     _dailyTarget = prefs.getInt(_kDailyTargetKey) ?? 20;
 
-    final mcqRaw = prefs.getString(_kMcqAttemptsKey);
-    if (mcqRaw != null && mcqRaw.isNotEmpty) {
-      final decoded = jsonDecode(mcqRaw) as Map<String, dynamic>;
-      decoded.forEach((key, value) {
-        _mcqAttempts[key] =
-            McqAttempt.fromJson(value as Map<String, dynamic>);
-      });
-    }
-
-    final fcRaw = prefs.getString(_kCardReviewsKey);
-    if (fcRaw != null && fcRaw.isNotEmpty) {
-      final decoded = jsonDecode(fcRaw) as Map<String, dynamic>;
-      decoded.forEach((key, value) {
-        _cardReviews[key] =
-            CardReviewState.fromJson(value as Map<String, dynamic>);
-      });
-    }
-
-    final tfRaw = prefs.getString(_kTfResultsKey);
-    if (tfRaw != null && tfRaw.isNotEmpty) {
-      final decoded = jsonDecode(tfRaw) as Map<String, dynamic>;
-      decoded.forEach((key, value) {
-        _tfResults[key] = value as bool;
-      });
-    }
-
-    final tfTimesRaw = prefs.getString(_kTfTimesKey);
-    if (tfTimesRaw != null && tfTimesRaw.isNotEmpty) {
-      final decoded = jsonDecode(tfTimesRaw) as Map<String, dynamic>;
-      decoded.forEach((key, value) {
-        _tfTimes[key] = (value as num).toInt();
-      });
-    }
-
-    final readRaw = prefs.getStringList(_kReadNotesKey);
-    if (readRaw != null) {
-      _readNoteIds
-        ..clear()
-        ..addAll(readRaw);
-    }
-
+    _branchPerformances = await repo.computeBranchPerformances();
     _isLoaded = true;
-    notifyListeners();
+    _safeNotify();
   }
 
   Future<void> toggleDarkMode() async {
     _isDarkMode = !_isDarkMode;
-    notifyListeners();
+    _safeNotify();
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool(_kDarkModeKey, _isDarkMode);
   }
@@ -398,20 +292,21 @@ class StudyStore extends ChangeNotifier {
   Future<void> markNoteRead(String noteId) async {
     if (_readNoteIds.contains(noteId)) return;
     _readNoteIds.add(noteId);
-    notifyListeners();
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setStringList(_kReadNotesKey, _readNoteIds.toList());
+    _safeNotify();
+    await _repo?.setNoteRead(noteId, true);
+    await _refreshAnalyticsAndNotify();
   }
 
   Future<void> toggleNoteRead(String noteId) async {
-    if (_readNoteIds.contains(noteId)) {
-      _readNoteIds.remove(noteId);
-    } else {
+    final isNowRead = !_readNoteIds.contains(noteId);
+    if (isNowRead) {
       _readNoteIds.add(noteId);
+    } else {
+      _readNoteIds.remove(noteId);
     }
-    notifyListeners();
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setStringList(_kReadNotesKey, _readNoteIds.toList());
+    _safeNotify();
+    await _repo?.setNoteRead(noteId, isNowRead);
+    await _refreshAnalyticsAndNotify();
   }
 
   Future<void> recordMcqAttempt({
@@ -429,16 +324,18 @@ class StudyStore extends ChangeNotifier {
       timestampMs: DateTime.now().millisecondsSinceEpoch,
     );
     _mcqAttempts[question.id] = attempt;
-    notifyListeners();
-    await _persistMcqAttempts();
+    _safeNotify();
+    await _repo?.upsertMcqAttempt(attempt);
+    await _refreshAnalyticsAndNotify();
   }
 
   Future<void> setMcqAutopsy(String questionId, ErrorAutopsyType type) async {
     final existing = _mcqAttempts[questionId];
     if (existing == null) return;
     _mcqAttempts[questionId] = existing.copyWith(autopsyType: type);
-    notifyListeners();
-    await _persistMcqAttempts();
+    _safeNotify();
+    await _repo?.setMcqAutopsy(questionId, type);
+    await _refreshAnalyticsAndNotify();
   }
 
   /// FSRS-esinli stabilite ve aralıklı tekrar zamanlaması
@@ -482,13 +379,9 @@ class StudyStore extends ChangeNotifier {
     );
 
     _cardReviews[cardId] = updated;
-    notifyListeners();
-
-    final prefs = await SharedPreferences.getInstance();
-    final encoded = jsonEncode(
-      _cardReviews.map((k, v) => MapEntry(k, v.toJson())),
-    );
-    await prefs.setString(_kCardReviewsKey, encoded);
+    _safeNotify();
+    await _repo?.upsertCardReview(updated);
+    await _refreshAnalyticsAndNotify();
     return updated;
   }
 
@@ -502,15 +395,22 @@ class StudyStore extends ChangeNotifier {
     if (secondsSpent > 0) {
       _tfTimes[itemId] = secondsSpent;
     }
-    if (currentStreak > _bestTfStreak) {
+    final streakUpdated = currentStreak > _bestTfStreak;
+    if (streakUpdated) {
       _bestTfStreak = currentStreak;
     }
-    notifyListeners();
+    _safeNotify();
 
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setString(_kTfResultsKey, jsonEncode(_tfResults));
-    await prefs.setString(_kTfTimesKey, jsonEncode(_tfTimes));
-    await prefs.setInt(_kBestTfStreakKey, _bestTfStreak);
+    await _repo?.upsertTfResult(
+      itemId,
+      isCorrect,
+      secondsSpent > 0 ? secondsSpent : null,
+    );
+    if (streakUpdated) {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setInt(_kBestTfStreakKey, _bestTfStreak);
+    }
+    await _refreshAnalyticsAndNotify();
   }
 
   Future<void> resetAllProgress() async {
@@ -520,41 +420,35 @@ class StudyStore extends ChangeNotifier {
     _tfTimes.clear();
     _readNoteIds.clear();
     _bestTfStreak = 0;
-    notifyListeners();
+    _branchPerformances = const [];
+    _safeNotify();
 
+    await _repo?.clearAllProgress();
     final prefs = await SharedPreferences.getInstance();
-    await prefs.remove(_kMcqAttemptsKey);
-    await prefs.remove(_kCardReviewsKey);
-    await prefs.remove(_kTfResultsKey);
-    await prefs.remove(_kTfTimesKey);
-    await prefs.remove(_kReadNotesKey);
     await prefs.remove(_kBestTfStreakKey);
+    await _refreshAnalyticsAndNotify();
   }
 
-  Future<void> _persistMcqAttempts() async {
-    final prefs = await SharedPreferences.getInstance();
-    final encoded = jsonEncode(
-      _mcqAttempts.map((k, v) => MapEntry(k, v.toJson())),
-    );
-    await prefs.setString(_kMcqAttemptsKey, encoded);
+  Future<void> _refreshAnalyticsAndNotify() async {
+    final repo = _repo;
+    if (repo == null || _isDisposed) return;
+    _branchPerformances = await repo.computeBranchPerformances();
+    _safeNotify();
+  }
+
+  void _safeNotify() {
+    if (!_isDisposed) {
+      notifyListeners();
+    }
+  }
+
+  @override
+  void dispose() {
+    _isDisposed = true;
+    final db = _db;
+    if (_ownsDatabase && db != null) {
+      unawaited(db.close());
+    }
+    super.dispose();
   }
 }
-
-class _BranchAccum {
-  _BranchAccum(this.session);
-
-  final String session;
-  int mcqCorrect = 0;
-  int mcqWrong = 0;
-  int tfCorrect = 0;
-  int tfWrong = 0;
-  final List<int> timedSeconds = [];
-  final Map<String, _SubtopicAccum> subtopics = {};
-}
-
-class _SubtopicAccum {
-  int correct = 0;
-  int wrong = 0;
-  final List<int> timedSeconds = [];
-}
-

@@ -1,0 +1,9 @@
+{
+  "contentVersion": 2,
+  "files": {
+    "mcq": ["mcq_questions.json"],
+    "flashcards": ["flashcards.json"],
+    "trueFalse": ["true_false.json"],
+    "studyNotes": ["study_notes.json"]
+  }
+}
