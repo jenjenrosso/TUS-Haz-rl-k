@@ -323,7 +323,12 @@ def main() -> int:
                 errors.append(f"Dosya bulunamadı: {file_path}")
                 continue
             try:
-                data = json.loads(file_path.read_text(encoding="utf-8"))
+                raw_text = file_path.read_text(encoding="utf-8")
+                if "\u00ad" in raw_text:
+                    errors.append(f"{file_name}: Görünmez soft-hyphen (\\u00ad) karakteri içeriyor.")
+                if "**" in raw_text:
+                    errors.append(f"{file_name}: Düz Text() içinde ham '**' markdown işareti içeriyor.")
+                data = json.loads(raw_text)
             except Exception as exc:
                 errors.append(f"{file_name}: JSON okunamadı: {exc}")
                 continue
