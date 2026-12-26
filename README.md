@@ -10,20 +10,21 @@
 - `docs/TUS_ARASTIRMA_VE_STRATEJI.md` — 2018–2026 yılları TUS soru/konu dağılımı, aday hata analizi, ÖSYM istatistikleri ve Google Play Store ürün stratejisi (6 fazlı rapor).
 - `docs/UYGULAMA_PLANI.md` — Teknik mimari, pilot APK kapsamı ve v1.0 Google Play yayın yol haritası.
 - `app/` — Flutter 3.50 Android uygulama kaynak kodları.
-  - `app/assets/data/content_manifest.json` — Sürümlü içerik manifesti (Drift/SQLite tohumlama kaynağı).
-  - `app/assets/data/mcq_questions.json` — 20 özgün, 5 şık açıklamalı ÖSYM-2026 tarzı çoktan seçmeli soru.
-  - `app/assets/data/flashcards.json` — 20 FSRS akıllı hazırlık kartı (skorlamalar, yeni ilaçlar, klinik spotlar).
-  - `app/assets/data/true_false.json` — 20 hızlı Doğru/Yanlış "Nöbet Sprinti" tuzak ifadesi.
-  - `app/assets/data/study_notes.json` — 12 branşı kapsayan 21 kısa özet çalışma notu ("Hap Föyler").
+  - `app/assets/data/content_manifest.json` — Sürümlü içerik manifesti (`contentVersion: 4` → **90 MCQ, 90 FSRS kart, 80 D/Y, 51 Hap Föy = 311 özgün öğe**).
+  - `app/assets/data/mcq_questions.json` + `mcq_*.json` — Pilot + Katman 1 branş bazlı 5 şık açıklamalı çoktan seçmeli sorular.
+  - `app/assets/data/flashcards.json` + `fc_*.json` — FSRS akıllı hazırlık kartları (skorlamalar, yeni ilaçlar, klinik spotlar).
+  - `app/assets/data/true_false.json` + `tf_*.json` — Hızlı Doğru/Yanlış "Nöbet Sprinti" tuzak ifadeleri.
+  - `app/assets/data/study_notes.json` + `notes_*.json` — 12 branşı kapsayan kısa özet çalışma notları ("Hap Föyler").
   - `app/lib/data/` — Drift (SQLite) şeması, sürümlü `ContentSeeder`, tek seferlik `LegacyPrefsMigrator` ve SQL `GROUP BY` analitikli `StudyRepository`.
-- `tools/validate_content.py` — İçerik manifesti ve JSON dosyaları için şema, benzersizlik ve branş özeti doğrulama betiği.
+- `tools/validate_content.py` — İçerik manifesti ve JSON dosyaları için şema, benzersizlik, hijyen ve branş özeti doğrulama betiği.
 
 ## Hazır APK İndirme
 
-### v1.2.0 (Güncel — Drift/SQLite + Hap Föyler)
-- **[TUS-Pro-2027-v1.2.0-arm64-v8a.apk (19.7 MB — Modern Android telefonlar için önerilen)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.0-arm64-v8a.apk)**
+### v1.2.1 (Güncel — 311 Öğe, Katman 1 Batch 1–2)
+- **[TUS-Pro-2027-v1.2.1-arm64-v8a.apk (19.8 MB — Modern Android telefonlar için önerilen)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.1-arm64-v8a.apk)**
 
-### v1.0.0 Pilot (Arşiv)
+### Arşiv
+- **[TUS-Pro-2027-v1.2.0-arm64-v8a.apk (19.7 MB — Drift/SQLite + Hap Föyler, 81 öğe)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.0-arm64-v8a.apk)**
 - **[TUS-Pro-2027-v1.0.0-pilot-arm64-v8a.apk (17.1 MB)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.0.0-pilot-arm64-v8a.apk)**
 - **[TUS-Pro-2027-v1.0.0-pilot-universal.apk (47.9 MB — Tüm Android cihazlar ve emülatörler)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.0.0-pilot-universal.apk)**
 
