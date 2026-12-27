@@ -123,5 +123,160 @@
     "trapNote": "Dermatitis herpetiformis dermal papillada granüler IgA biriktirir ve Çölyak ile güçlü ilişkilidir.",
     "bridgeNote": "Herediter retinoblastom öykülü adolesanda diz çevresi gece ağrısı osteosarkom alarmıdır.",
     "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "note_pat_006",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hemodinami, Tromboz ve Emboli",
+    "title": "Tromboz (Virchow & Zahn), Yağ Embolisi & Konjesyon",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Hemodinami sorularında antemortem trombüs kanıtları, yağ embolisinin 24–72 saatlik klasik üçlüsü ve pasif konjesyonun sentrilobüler paterni doğrudan tanı koydurur.",
+    "keyPoints": [
+      "Virchow triadı: Endotel hasarı (en kritik bileşen), kan akımı bozukluğu (staz/türbülans) ve hiperkoagülabilite (en sık kalıtsal neden Faktör V Leiden / aktive protein C direnci).",
+      "Zahn çizgileri (açık trombosit/fibrin + koyu eritrosit şeritleri) antemortem trombüsü postmortem pıhtıdan ayırır; paradoksal emboli venöz trombüsün PFO veya septal defektle arteriyel dolaşıma geçmesidir.",
+      "Yağ embolisi sendromu: Uzun kemik kırığından 24–72 saat sonra hipoksemi + nörolojik bulgular + peteşiyal döküntü (üst gövde/aksilla/konjonktiva) + trombositopeni; mekanik tıkanma ve serbest yağ asidi endotel toksisitesi birlikte rol oynar (donmuş kesitte Oil Red O / Sudan IV+).",
+      "Kronik pasif karaciğer konjesyonu ('nutmeg karaciğer'): Sağ kalp yetmezliğinde zon 3 (sentrilobüler) konjesyon/hemorajik nekroz ve çevrede soluk yağlı hepatositler görülür; akciğerde 'kalp yetmezliği hücreleri' (hemosiderin yüklü makrofajlar) izlenir."
+    ],
+    "confusions": [
+      {
+        "title": "Arteriyel vs Venöz Trombüs",
+        "left": "Arteriyel (beyaz): Endotel hasarı/aterom, trombosit-fibrin zengin, retrograd büyür",
+        "right": "Venöz (kırmızı): Staz (derin bacak venleri), eritrosit zengin, neredeyse her zaman tıkayıcı"
+      },
+      {
+        "title": "Yağ Embolisi vs Amniyotik Sıvı Embolisi",
+        "left": "Yağ embolisi: Kemik kırığı sonrası 24–72 saat, peteşi + hipoksemi + nörolojik (Oil Red O+)",
+        "right": "Amniyotik sıvı embolisi: Doğumda ani şok + ağır DİK, akciğer damarlarında skuamöz epitel/lanugo"
+      }
+    ],
+    "trapNote": "Postmortem pıhtıda Zahn çizgisi yoktur, damar duvarına yapışmaz ve üstte sarı ('tavuk yağı'), altta koyu kırmızı ('kuş üzümü jölesi') katmanlanma görülür.",
+    "bridgeNote": "Patoloji ↔ Ortopedi/Dahiliye: Uzun kemik kırığında erken cerrahi fiksasyon yağ embolisi riskini azaltır; genç kriptojenik inmede PFO kaynaklı paradoksal emboli araştırılır.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "note_pat_007",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Solunum Sistemi Patolojisi",
+    "title": "Akciğer Karsinomları, Asbestozis/Mezotelyoma, ARDS & Sarkoidoz",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Solunum patolojisinde yerleşim ve immünohistokimya akciğer tümörlerini ayırır; asbestte en sık ile en spesifik tümör farkı ve sarkoidoz hiperkalsemisi klasik TUS tuzaklarıdır.",
+    "keyPoints": [
+      "Akciğer adenokarsinomu: En sık akciğer kanseri, periferik yerleşimli, sigara içmeyen kadınlarda baskın; TTF-1 (+), Napsin A (+) ve EGFR/ALK/KRAS sürücü değişiklikleri sık görülür.",
+      "Küçük hücreli karsinom: Ağır sigara ilişkili, santral, 'tuz-biber' kromatin ve nükleer molding; nöroendokrin belirteçler (sinaptofizin, kromogranin, CD56) pozitif; SIADH, Cushing ve Lambert-Eaton ile ilişkilidir.",
+      "Asbestozis ve mezotelyoma: Alt loblarda fibrozis, Prusya mavisi (+) ferrüginöz cisimcikler ve plevral plaklar; en sık malignite bronkojenik karsinom, en spesifik olan kalretinin (+)/WT-1 (+) malign mezotelyomadır.",
+      "ARDS (diffüz alveoler hasar) alveol duvarlarında pembe hyalen membranlar oluşturur; Sarkoidoz ise kazeifiye olmayan granülomlar, Schaumann/asteroid cisimcikler ve makrofaj 1α-hidroksilaz kaynaklı hiperkalsemi yapar."
+    ],
+    "confusions": [
+      {
+        "title": "Asbest Maruziyetinde Malignite Tuzağı",
+        "left": "En SIK gelişen: Bronkojenik karsinom (sigara ile ~55 kat sinerjik risk artışı)",
+        "right": "En SPESİFİK olan: Plevral malign mezotelyoma (kalretinin+, WT-1+, uzun ince mikrovillus)"
+      },
+      {
+        "title": "Adenokarsinom vs Küçük Hücreli Akciğer Karsinomu",
+        "left": "Adenokarsinom: Periferik, sigarasız kadın, TTF-1+/Napsin A+, EGFR/ALK",
+        "right": "Küçük hücreli: Santral, ağır sigara, sinaptofizin/kromogranin+, SIADH/Lambert-Eaton"
+      }
+    ],
+    "trapNote": "Plevral mezotelyoma CEA (−) ve TTF-1 (−) iken kalretinin (+), WT-1 (+) ve CK5/6 (+)'dır; elektron mikroskopide uzun ince mikrovilluslar adenokarsinomdan kesin ayrım sağlar.",
+    "bridgeNote": "Patoloji ↔ Göğüs Hastalıkları/Onkoloji: İleri evre akciğer adenokarsinomunda EGFR, ALK ve ROS1 mutasyon analizi hedefe yönelik tirozin kinaz inhibitörü seçimi için zorunludur.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "note_pat_008",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Kardiyovasküler Sistem Patolojisi",
+    "title": "MI Zaman Çizelgesi, Hipertrofik KMP & Endokardit Vejetasyonları",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Miyokard infarktüsü histolojisi günlere göre mekanik komplikasyonu öngörür; kardiyomiyopatiler morfoloji-genetikle, endokarditler ise vejetasyon yerleşimiyle ayrılır.",
+    "keyPoints": [
+      "MI zaman çizelgesi: 4–12 saat dalgalı lifler ve erken koagülasyon nekrozu; 1–3 gün yoğun nötrofil (fibrinöz perikardit); 4–7 gün makrofaj fagositozu ve maksimum yumuşama (serbest duvar/septum/papiller kas rüptürü zirvesi); 1–2 hafta granülasyon dokusu; >2 ay yoğun kollajen skar.",
+      "Reperfüzyon hasarı: Oksijen radikalleri ve kalsiyum yüklenmesiyle nekrotik miyositlerde kontraksiyon bant nekrozu ve interstisyel hemoraji gelişir.",
+      "Hipertrofik kardiyomiyopati (HCM): Otozomal dominant MYH7 (beta-miyozin ağır zincir) / MYBPC3 mutasyonu; asimetrik septal hipertrofi, miyofibriler dizorganizasyon (myofiber disarray) ve genç sporcularda ani kardiyak ölümün en sık nedenidir.",
+      "Endokardit vejetasyonları: İnfektif (büyük, frajil, destrüktif), Romatizmal (kapanma hattında küçük, steril), Marantik/NBTE (hiperkoagülabilite/kanser, küçük steril, embolik), Libman-Sacks (SLE, kapağın her iki yüzünde steril verüköz)."
+    ],
+    "confusions": [
+      {
+        "title": "MI 1–3. Gün vs 4–7. Gün Komplikasyonu",
+        "left": "1–3. gün (nötrofil baskın): Akut fibrinöz perikardit ve ventriküler aritmi",
+        "right": "4–7. gün (makrofaj fagositozu): Serbest duvar, VSD veya papiller kas rüptürü"
+      },
+      {
+        "title": "Libman-Sacks vs İnfektif Endokardit",
+        "left": "Libman-Sacks (SLE): Steril, orta-küçük, kapağın HER İKİ (üst ve alt) yüzünde",
+        "right": "İnfektif: Bakteri yüklü, büyük ve frajil, kapağı destrükte eder (S. aureus / viridans)"
+      }
+    ],
+    "trapNote": "MI sonrası 4–7. günlerde ani tamponad serbest duvar rüptürünü, yeni holosistolik üfürüm + sol-sağ şant septal rüptürü, akut pulmoner ödem + yeni mitral yetersizlik ise posteromediyal papiller kas rüptürünü gösterir.",
+    "bridgeNote": "Patoloji ↔ Kardiyoloji: Hipertrofik KMP'de Valsalva ve ayağa kalkma (preload azalması) üfürümü şiddetlendirirken çömelme azaltır.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "note_pat_009",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hepatobiliyer ve Pankreas Patolojisi",
+    "title": "Metabolik Karaciğer Hastalıkları, Fibrolameller HCC & Pankreas Ca",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Depo karaciğer hastalıkları özel histokimyasal boyalarla, fibrolameller HCC sirozsuz genç profiliyle, pankreas duktal Ca ise PanIN genetik sırasıyla ayrılır.",
+    "keyPoints": [
+      "Alfa-1 antitripsin eksikliği (PiZZ, SERPINA1): Yanlış katlanmış proteinin ER'de birikmesiyle periportal hepatositlerde PAS (+), diyastaza dirençli globüller oluşur; akciğerde elastaz dengesizliğiyle alt lob baskın panasiner amfizem gelişir.",
+      "Herediter hemokromatozis: Otozomal resesif HFE (C282Y/H63D) mutasyonu, hepsidin azalması ve bağırsaktan aşırı demir emilimi; karaciğerde Prusya mavisi (+) hemosiderin, mikronodüler siroz, 'bronz diyabet' ve yüksek HCC riski.",
+      "Fibrolameller HCC: Genç erişkin (20–40 yaş), sirozsuz ve viral hepatitsiz karaciğer, normal serum AFP ve paralel lameller fibröz bantlarla ayrılan onkositik hepatositler; klasik HCC'den daha iyi prognozludur.",
+      "Pankreas duktal adenokarsinomu: PanIN dizisinde KRAS (en erken, >%90) → CDKN2A/p16 → TP53 ve SMAD4/DPC4; belirgin desmoplastik stroma, perinöral invazyon, Courvoisier bulgusu ve Trousseau gezici tromboflebiti."
+    ],
+    "confusions": [
+      {
+        "title": "PAS (+) Diyastaz Testi Ayrımı",
+        "left": "Alfa-1 antitripsin eksikliği: PAS (+) ve diyastaza DİRENÇLİ globüller",
+        "right": "Glikojen birikimi: PAS (+) ama diyastaza DUYARLI (enzimle silinir)"
+      },
+      {
+        "title": "Klasik HCC vs Fibrolameller HCC",
+        "left": "Klasik HCC: İleri yaş, siroz/HBV/HCV/aflatoksin B1, yüksek serum AFP",
+        "right": "Fibrolameller HCC: Genç, sirozsuz, normal AFP, paralel lameller kollajen bantları"
+      }
+    ],
+    "trapNote": "Alfa-1 antitripsin eksikliğinde akciğer hasarı proteaz-antiproteaz dengesizliğinden (fonksiyon kaybı), karaciğer hasarı ise yanlış katlanmış proteinin ER'de toksik birikiminden (toksik fonksiyon kazancı) kaynaklanır.",
+    "bridgeNote": "Patoloji ↔ Genel Cerrahi/Gastroenteroloji: Pankreas başı tümörü erken ağrısız tıkanma sarılığı (Courvoisier bulgusu) oluşturduğu için gövde-kuyruk tümörlerine kıyasla biraz daha erken tanı alabilir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "note_pat_010",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Endokrin ve Sinir Sistemi Patolojisi",
+    "title": "Tiroid Karsinomları, Primer SSS Tümörleri & Alzheimer Patolojisi",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Tiroid tümörlerinde çekirdek özellikleri ve amiloid, beyin tümörlerinde ise nekroz, girdapsı dizilim ve moleküler imza kesin tanıya götürür.",
+    "keyPoints": [
+      "Papiller tiroid karsinomu: En sık tiroid malignitesi ve radyasyon ilişkili; 'Orphan Annie eye' buzlu cam çekirdek, nükleer yarık/psödoinklüzyon, psammoma cisimcikleri, BRAF V600E veya RET/PTC; erken lenfatik yayılım ve mükemmel prognoz.",
+      "Medüller tiroid karsinomu: Parafoliküler C hücrelerinden köken alır, kalsitonin salgılar; stromada Kongo kırmızısı (+) elma yeşili çift kırılımlı amiloid birikimi bulunur ve MEN 2A/2B'de RET proto-onkogen mutasyonu saptanır.",
+      "Erişkin SSS tümörleri: Glioblastom (psödopalizad nekroz, glomerüloid mikrovasküler proliferasyon, GFAP+); Menenjiyom (whorl dizilim, psammoma, NF2/22q kaybı, EMA+); Oligodendrogliom (frontal lob, kalsifikasyon, 'sahanda yumurta' görünümü, IDH+ ve 1p/19q kodelesyonu).",
+      "Alzheimer hastalığı: Serebral kortikal atrofi, ekstrasellüler A-beta nöritik plaklar (APP yıkımı) ve nöron içinde hiperfosforile tau proteininden oluşan nörofibriler yumaklar."
+    ],
+    "confusions": [
+      {
+        "title": "Papiller vs Medüller Tiroid Karsinomu",
+        "left": "Papiller: Foliküler hücre, Orphan Annie eye + psammoma, BRAF V600E, lenfatik",
+        "right": "Medüller: C hücresi, kalsitonin + Kongo(+) amiloid, MEN 2 RET"
+      },
+      {
+        "title": "Glioblastom vs Menenjiyom",
+        "left": "Glioblastom: İntraaksiyel, psödopalizad nekroz, GFAP (+), çok kötü prognoz",
+        "right": "Menenjiyom: Ekstraaksiyel dural tabanlı, whorl + psammoma, NF2/22q, EMA (+)"
+      }
+    ],
+    "trapNote": "Foliküler tiroid karsinomu ile foliküler adenom sitolojik olarak (İİAB ile) ayrılamaz; malignite tanısı için cerrahi materyalde kapsül ve/veya damar invazyonunun gösterilmesi şarttır.",
+    "bridgeNote": "Patoloji ↔ Endokrinoloji/Nöroşirürji: MEN 2A/2B'de tiroid cerrahisinden önce eşlik edebilecek feokromositoma mutlaka dışlanmalı ve varsa önce feokromositoma ameliyat edilmelidir.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
   }
 ]

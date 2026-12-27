@@ -288,5 +288,295 @@
     "trapNote": "Organofosfat tedavisinde ilk öncelik havayolu + yüksek doz Atropin (bronkore kuruyana dek!), eşzamanlı olarak Pralidoksim verilir. Karbamat zehirlenmesinde geri dönüşümlü inhibisyon olduğundan atropin genellikle yeterlidir.",
     "bridgeNote": "Atropinizasyonun en önemli klinik göstergesi midriyazis veya taşikardi değil, akciğer oskültasyonunda bronkorenin (sekresyonların) kurumasıdır.",
     "reference": "Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_011",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Genel Farmakoloji — Farmakokinetik ve Farmakodinamik",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Jeneralize tonik-klonik epilepsi nedeniyle fenitoin kullanan 48 yaşındaki erkek hastada nöbet kontrolü yetersiz bulunarak günlük fenitoin dozu 300 mg'dan 400 mg'a çıkarılıyor (%33 artış). İki hafta sonra hastada nistagmus, yürüyüş ataksisi ve dizartri gelişiyor; serum fenitoin düzeyi 12 µg/mL'den 32 µg/mL'ye (%167 artış) yükselmiş saptanıyor.\n\nBu hastada küçük bir doz artışının plazma düzeyinde orantısız yükselmesine ve toksisiteye yol açmasının temel farmakokinetik mekanizması aşağıdakilerden hangisidir?",
+    "options": [
+      "İlacın karaciğerde yüksek ilk geçiş (first-pass) eliminasyonuna uğraması",
+      "Dağılım hacminin (Vd) aşırı genişlemesi nedeniyle dokulardan geri salınım",
+      "Metabolize edici enzimlerin doygunluğa ulaşması sonucu sıfırıncı derece (zero-order) eliminasyon kinetiğine geçilmesi",
+      "Renal tübüler sekresyonun artmasıyla birinci derece klirensin hızlanması",
+      "Plazma albüminine bağlanma oranının çok düşük olması nedeniyle serbest fraksiyonun azalması"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: İlk geçiş etkisi oral biyoyararlanımı azaltır; terapötik doz aralığında küçük bir artışın plazma düzeyini katlayarak toksisite yapmasını tek başına açıklamaz.",
+      "Yanlış: Dağılım hacmi (Vd) temel olarak başlangıç yükleme dozunu belirler; kararlı durum konsantrasyonundaki orantısız artışın nedeni eliminasyon kapasitesinin aşılmasıdır.",
+      "Doğru: Fenitoin terapötik aralığın üst sınırında metabolize edici CYP enzimlerini (özellikle CYP2C9/2C19) doyurur ve birinci dereceden sıfırıncı derece (kapasite sınırlı) eliminasyona geçer; birim zamanda yalnızca sabit miktarda ilaç atılabildiğinden küçük doz artışları plazma düzeyinde dramatik yükselmeye yol açar.",
+      "Yanlış: Birinci derece eliminasyonda klirens sabit kalır ve doz artışı ile plazma düzeyi doğrusal (orantılı) artar.",
+      "Yanlış: Fenitoin plazma albüminine yaklaşık %90 oranında yüksek bağlanır; hipoalbüminemide serbest (aktif) fraksiyon azalmaz, aksine artar."
+    ],
+    "trapNote": "Sıfırıncı derece (zero-order) eliminasyon üçlüsü (PEA): Fenitoin, Etanol, yüksek doz Aspirin. Bu ilaçlarda yarı ömür sabit değildir; plazma konsantrasyonu arttıkça yarı ömür de uzar.",
+    "bridgeNote": "Doz hesabı ayrımı: Yükleme dozu (LD = Vd × hedef Cp / F) dağılım hacmine bağlıdır ve böbrek/karaciğer yetmezliğinde genellikle değişmez; idame dozu (MD = CL × hedef Cp / F) ise klirense bağlı olduğundan organ yetmezliğinde azaltılır.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_012",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Genel Farmakoloji — Farmakokinetik ve Farmakodinamik",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Reseptör farmakodinamiği ve log doz-cevap eğrileri (EC50 ve Emax parametreleri) ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Geri dönüşümlü (kompetitif) bir antagonist varlığında tam agonistin doz-cevap eğrisi paralel olarak sağa kayar; EC50 artarken Emax değişmez",
+      "Yedek reseptör bulunmayan bir dokuda geri dönüşümsüz (irreversibl/nonkompetitif) antagonist eklendiğinde agonistin Emax değeri düşer ve artan agonist dozlarıyla bu blokaj aşılamaz",
+      "Bir parsiyel agonist tek başına tam agonistten daha düşük Emax üretir; ancak yüksek doz bir tam agonistin varlığında onun yanıtını azaltarak kompetitif antagonist gibi davranabilir",
+      "Bir ilacın EC50 değerinin başka bir ilaca göre daha küçük olması, o ilacın mutlaka daha yüksek intrinsik aktiviteye (Emax) ve üstün klinik etkinliğe sahip olduğunu gösterir",
+      "Yedek reseptör (spare receptor) içeren bir dokuda düşük konsantrasyonda irreversibl antagonist eklendiğinde başlangıçta Emax korunup yalnızca EC50 sağa kayabilir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Kompetitif antagonist agonist ile aynı bağlanma bölgesi için yarışır; yüksek agonist derişimiyle yenilebildiğinden Emax korunur ancak görünür potens düşer (EC50 artar).",
+      "Doğru ifade: İrreversibl/nonkompetitif antagonist fonksiyonel reseptör sayısını azalttığı için yedek reseptör yoksa Emax düşer ve aşılamaz.",
+      "Doğru ifade: Parsiyel agonist (ör. buprenorfin, pindolol) düşük intrinsik aktiviteye sahiptir; tam agonist ortamında reseptörleri işgal ederek net yanıtı aşağı çeker.",
+      "YANLIŞ İFADE (Doğru cevap): Daha küçük EC50 yalnızca daha yüksek potensi (daha düşük dozda yarı-maksimal etki oluşturmayı) gösterir; efikasiteyi (Emax / intrinsik aktivite) veya klinik üstünlüğü belirlemez (ör. buprenorfin morfinden daha potenttir ama Emax değeri daha düşüktür).",
+      "Doğru ifade: Yedek reseptör bulunan dokularda tüm yedek reseptörler tükenene kadar düşük doz irreversibl antagonist Emax'ı düşürmeden eğriyi sağa kaydırabilir."
+    ],
+    "trapNote": "Potens (EC50) ≠ Efikasite (Emax)! Klinik ilaç seçiminde tek başına düşük EC50 değil, yeterli Emax ve geniş terapötik indeks (TD50/ED50) belirleyicidir.",
+    "bridgeNote": "Buprenorfin (parsiyel μ-opioid agonisti), tam agonist (morfin/eroin) bağımlısı hastaya yüksek dozda verildiğinde reseptörden tam agonisti uzaklaştırarak akut yoksunluk krizi tetikleyebilir.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_013",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kardiyovasküler Farmakoloji — Antiaritmik ve Antihipertansifler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Tekrarlayan ventriküler taşikardi nedeniyle 18 aydır oral antiaritmik tedavi kullanan 68 yaşındaki erkek hasta ilerleyici efor dispnesi, kuru öksürük ve kilo kaybı şikayetleriyle başvuruyor. Fizik muayenede bazallerde ince raller, göz muayenesinde asemptomatik korneal mikrodepositler ve laboratuvarda TSH < 0,05 mIU/L ile serbest T4 yüksekliği saptanıyor. Akciğer grafisinde bilateral interstisyel infiltratlar ve solunum fonksiyon testinde karbonmonoksit difüzyon kapasitesinde (DLCO) belirgin azalma görülüyor.\n\nBu hastanın kullandığı ve sınıf III antiaritmikler arasında QT uzamasına karşın torsades de pointes riskinin en düşük olmasıyla da bilinen ilaç aşağıdakilerden hangisidir?",
+    "options": [
+      "Amiodaron",
+      "Sotalol",
+      "Flekainid",
+      "Prokainamid",
+      "Adenozin"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Amiodaron ağır iyot içeriği nedeniyle hem hipo- hem hipertiroidi oluşturur; en ölümcül yan etkisi interstisyel pulmoner fibrozistir (DLCO düşüşü). Korneal mikrodeposit, mavi-gri cilt renk değişikliği ve hepatotoksisite yapabilir; QT'yi belirgin uzatmasına karşın torsades de pointes riski diğer sınıf III ajanlara göre çok düşüktür.",
+      "Yanlış: Sotalol sınıf III + non-selektif β-blokerdir; belirgin QT uzaması ve yüksek torsades de pointes riski taşır, ancak iyot ilişkili tiroid toksisitesi veya korneal mikrodeposit yapmaz.",
+      "Yanlış: Flekainid sınıf IC Na+ kanal blokörüdür; yapısal kalp hastalığı ve post-MI'da proaritmik mortalite artışı (CAST çalışması) nedeniyle kontrendikedir.",
+      "Yanlış: Prokainamid sınıf IA antiaritmiktir; klasik kronik yan etkisi anti-histon antikoru pozitif ilaç ilişkili lupustur.",
+      "Yanlış: Adenozin yarı ömrü <10 saniye olan IV SVT ajanıdır (AV düğüm iletisini bloke eder; teofilin/kafein etkisini antagonize eder)."
+    ],
+    "trapNote": "Amiodaron başlanmadan önce ve takipte mutlaka üç test bakılır: Akciğer (SFT/DLCO + grafi), Tiroid (TSH/sT4) ve Karaciğer (AST/ALT). Yarı ömrü ~40–60 gün olduğundan kesilse bile toksisite aylarca sürebilir.",
+    "bridgeNote": "Farmakoloji ↔ Kardiyoloji: Akut supraventriküler taşikardide (AVNRT/AVRT) ilk seçenek IV hızlı bolus adenozindir; dipiridamol adenozin geri alımını inhibe ederek etkisini güçlendirir, teofilin ise adenozin reseptörlerini bloke ederek etkisini azaltır.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_014",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kardiyovasküler Farmakoloji — Antiaritmik ve Antihipertansifler",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "2026 Fark Yaratan",
+    "stem": "Düşük ejeksiyon fraksiyonlu kalp yetmezliği (LVEF %30, NYHA Sınıf III) tanısıyla ramipril, bisoprolol, spironolakton ve empagliflozin kullanan 63 yaşındaki erkek hastada semptomlar sürdüğü için ACE inhibitörü kesilerek sakubitril/valsartan (ARNI) tedavisine geçilmesi planlanıyor.\n\nBu geçiş sırasında bradikinin birikimine bağlı yaşamı tehdit eden anjiyoödem riskini önlemek amacıyla alınması gereken zorunlu önlem aşağıdakilerden hangisidir?",
+    "options": [
+      "Ramipril ile sakubitril/valsartan ilk 48 saat birlikte verilerek kademeli çapraz geçiş yapılmalıdır",
+      "Sakubitril/valsartan başlanmadan önce serum BNP düzeyinin normale dönmesi beklenmelidir",
+      "Anjiyoödemi önlemek için geçiş gününde rutin oral antihistaminik ve prednizolon eklenmelidir",
+      "Geçiş sürecinde bisoprolol ve empagliflozin en az bir hafta süreyle kesilmelidir",
+      "Ramiprilin son dozundan sonra sakubitril/valsartan başlanmadan önce en az 36 saatlik arınma (washout) süresi beklenmelidir"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: ACE inhibitörü ile neprilisin inhibitörünün eşzamanlı uygulanması bradikinin yıkımını çift yönlü durdurduğundan ağır anjiyoödem riski nedeniyle kesinlikle kontrendikedir.",
+      "Yanlış: BNP düzeyi geçiş için bir bekleme kriteri değildir; üstelik sakubitril neprilisini inhibe ettiği için tedavi altında BNP yükselir.",
+      "Yanlış: ACEi/ARNI kaynaklı anjiyoödem histamin değil bradikinin aracılıdır; antihistaminik ve steroid profilaksisi bu riski ortadan kaldırmaz.",
+      "Yanlış: Kalp yetmezliği temel tedavisi olan beta-bloker ve SGLT2 inhibitörünün ARNI geçişinde rutin olarak kesilmesine gerek yoktur.",
+      "Doğru: Hem ACE hem de neprilisin bradikinini parçaladığından, ACE inhibitöründen sakubitril/valsartana (veya tersine) geçerken bradikinin birikimi ve anjiyoödemi önlemek için en az 36 saatlik arınma (washout) süresi zorunludur."
+    ],
+    "trapNote": "ARNI ikili sınav tuzağı: (1) ACEi ↔ Sakubitril/Valsartan geçişinde 36 saat washout ŞART (ARB'den geçişte washout gerekmez). (2) Sakubitril BNP yıkımını azalttığından tedavi yanıtı BNP ile değil NT-proBNP ile izlenir!",
+    "bridgeNote": "Antihipertansiflerde ilaç ilişkili lupus (anti-histon antikoru +) yapan klasik vazodilatör hidralazindir; yavaş asetilatörlerde risk belirgin artar.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_015",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom Sinir Sistemi — Kolinerjik ve Adrenerjik Ajanlar",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Paroksismal hipertansiyon, şiddetli baş ağrısı, çarpıntı ve yoğun terleme ataklarıyla başvuran 41 yaşındaki kadın hastada plazma serbest metanefrin düzeyleri belirgin yüksek ve sol adrenal bezde 4,5 cm kitle saptanarak feokromositoma tanısı konuyor. Cerrahi rezeksiyon öncesi preoperatif medikal hazırlık planlanmaktadır.\n\nBu hastada preoperatif hazırlıkta ilk başlanması gereken ilaç grubu ve tek başına β-bloker verilmesinden kaçınılma nedeni aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Önce β1-selektif bloker başlanmalıdır; çünkü α-blokerler ağır refleks bradikardiye yol açar",
+      "Önce non-selektif β-bloker başlanmalıdır; çünkü epinefrinin β1 aracılı taşikardisi ilk ölüm nedenidir",
+      "Önce α-adrenerjik bloker (fenoksibenzamin veya doksazosin) başlanmalıdır; tek başına β-bloker verilmesi β2 vazodilatasyonu ortadan kaldırarak karşılanmamış α1 vazokonstriksiyonu ve hipertansif krize yol açar",
+      "Önce atropin başlanmalıdır; çünkü vagal refleks intraoperatif asistoliye neden olur",
+      "Önce metildopa başlanmalıdır; çünkü tirozin hidroksilaz enzimini inhibe ederek katekolamin sentezini durdurur"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: α-blokerler refleks bradikardi değil refleks taşikardi yapar; yine de preoperatif hazırlık mutlaka α-blokajla başlamalıdır.",
+      "Yanlış: α-blokaj sağlanmadan non-selektif β-bloker verilmesi periferik damar direncini ani artırarak paradoksal hipertansif krize ve akut kalp yetmezliğine yol açabilir.",
+      "Doğru: Feokromositomada önce irreversibl α-bloker fenoksibenzamin (veya selektif α1-bloker doksazosin/prazosin) ve yeterli sıvı/tuz replasmanı ile α-blokaj sağlanır; ancak bundan sonra refleks taşikardiyi kontrol etmek için β-bloker eklenir.",
+      "Yanlış: Atropin muskarinik blokajla taşikardiyi ve aritmi riskini şiddetlendirir.",
+      "Yanlış: Tirozin hidroksilazı inhibe eden katekolamin sentez inhibitörü metildopa değil metirozindir (α-metiltirozin)."
+    ],
+    "trapNote": "Feokromositoma altın kuralı: Önce α-blokaj (fenoksibenzamin: irreversibl non-selektif α1/α2 bloker) + hidrasyon → SONRA β-blokaj. Malign veya cerrahiye uygun olmayan olgularda katekolamin sentezini azaltmak için metirozin (tirozin hidroksilaz inhibitörü) eklenebilir.",
+    "bridgeNote": "Fenoksibenzamin kovalent (irreversibl) bağlandığı için intraoperatif katekolamin fırtınasında dahi blokaj sürer; ancak postoperatif dönemde uzamış ortostatik hipotansiyon yapabilmesi nedeniyle selektif α1-blokerler (doksazosin) de sık tercih edilmektedir.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_016",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom Sinir Sistemi — Kolinerjik ve Adrenerjik Ajanlar",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Depolarizan nöromüsküler bloker olan süksinilkolinin farmakolojik özellikleri, etki mekanizması ve yan etkileriyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Faz I depolarizan blok döneminde neostigmin veya edrofonyum gibi kolinesteraz inhibitörlerinin uygulanması bloğu hızla geri döndürür",
+      "Plazma bütirilkolinesteraz (psödokolinesteraz) enziminin genetik eksikliği olan hastalarda süksinilkolin uygulaması sonrası uzamış apne gelişir",
+      "Geniş yanık, ezilme (crush) travması veya motor nöron hasarı bulunan hastalarda ekstrasinaptik nikotinik reseptör artışı nedeniyle yaşamı tehdit eden hiperkalemi gelişebilir",
+      "RYR1 (riyanodin reseptör-1) mutasyonu taşıyan duyarlı bireylerde malign hipertermiyi tetikleyebilir ve bu tablonun özgül tedavisi IV dantrolendir",
+      "Etki başlangıcında motor son plakta kalıcı depolarizasyona bağlı geçici kas fasikülasyonları ve postoperatif miyalji görülebilir"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "YANLIŞ İFADE (Doğru cevap): Süksinilkolinin Faz I bloğu sırasında neostigmin/edrofonyum gibi antikolinesterazlar hem plazma kolinesterazını inhibe ederek yıkımı geciktirir hem de kavşaktaki asetilkolin miktarını artırarak depolarizan bloğu derinleştirip uzatır (geri çevirmez!).",
+      "Doğru ifade: Süksinilkolin normalde plazma psödokolinesterazı ile 5–10 dakikada hidrolize olur; atipik enzim/eksiklik durumunda saatlerce süren paralizi ve apne gelişir.",
+      "Doğru ifade: Yanık (>24–48 saat), crush yaralanması ve denervasyonda kas zarında ekstrasinaptik NM reseptörleri artar; süksinilkolin yaygın depolarizasyonla ani masif K+ çıkışına ve kardiyak arreste yol açabilir.",
+      "Doğru ifade: Volatil anestezikler ve süksinilkolin RYR1 üzerinden sarkoplazmik retikulumdan kontrolsüz Ca2+ salınımına neden olarak malign hipertermi yapar; dantrolen RYR1'i bloke ederek hayat kurtarır.",
+      "Doğru ifade: Başlangıçtaki nikotinik reseptör uyarısı kısa süreli fasikülasyonlar ve sonrasında gevşek paralizi oluşturur; postoperatif kas ağrısı ve göz içi/mide içi basınç artışı eşlik edebilir."
+    ],
+    "trapNote": "Antidot karşılaştırması: Süksinilkolin Faz I bloğunun özgül antidotu YOKTUR (neostigmin kötüleştirir!). Non-depolarizan blokerler (roküronyum/veküronyum) ise neostigmin (+ glikopirolat/atropin) veya özgül şelatör sugammadeks ile geri çevrilir.",
+    "bridgeNote": "Malign hiperterminin anestezi altında en erken fizyolojik bulgusu ateş yükselmesi değil, açıklanamayan end-tidal CO2 artışı ve taşikardidir.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_017",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi — Antiepileptik ve Psikofarmakoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Bipolar I bozukluk nedeniyle 6 yıldır lityum karbonat kullanan 54 yaşındaki kadın hastaya yeni tanı esansiyel hipertansiyon için bir ilaç başlanıyor. İki hafta sonra hastada kaba tremor, ataksi, dizartri, bulantı-kusma ve konfüzyon gelişiyor; serum lityum düzeyi 2,4 mEq/L (terapötik aralık: 0,6–1,2 mEq/L) ölçülüyor. Öyküde hastanın son 2 yıldır günde yaklaşık 5 litre poliüri ve polidipsi yaşadığı öğreniliyor.\n\nBu hastada lityum toksisitesini tetiklemiş olması EN OLASI antihipertansif ajan ve lityuma bağlı nefrojenik diabetes insipidus tedavisinde toplayıcı kanaldaki ENaC kanallarını bloke ederek lityum girişini azaltan özgül ilaç aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Amlodipin — Desmopressin",
+      "Hidralazin — Tolvaptan",
+      "Propranolol — Spironolakton",
+      "Hidroklorotiyazid — Amilorid",
+      "Furosemid — Demeklosiklin"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Dihidropiridin kalsiyum kanal blokerleri lityum klirensini tipik olarak azaltmaz; desmopressin (ADH analoğu) santral Dİ'de etkilidir, nefrojenik Dİ'de yanıtsızdır.",
+      "Yanlış: Tolvaptan V2 reseptör antagonistidir; SIADH ve polikistik böbrek hastalığında kullanılır, diabetes insipidusu ağırlaştırır.",
+      "Yanlış: Propranolol lityuma bağlı ince tremoru tedavi etmede kullanılır; spironolakton mineralokortikoid reseptör antagonisti olup ENaC'yi doğrudan bloke eden ilk seçenek değildir.",
+      "Doğru: Tiyazid diüretikleri (hidroklorotiyazid) sodyum/volüm kaybıyla proksimal tübülde Na+ ile birlikte lityum geri emilimini artırarak ciddi lityum toksisitesi oluşturur (NSAİİ ve ACEi/ARB'ler de düzeyi yükseltir). Amilorid ise toplayıcı kanal esas hücrelerindeki ENaC kanallarını bloke ederek lityumun hücre içine girişini doğrudan engeller ve lityum kaynaklı nefrojenik Dİ'de ilk tercihtir.",
+      "Yanlış: Loop diüretikleri lityum düzeyini tiyazidler kadar belirgin artırmaz; demeklosiklin ise nefrojenik Dİ tedavisinde kullanılmaz, aksine kendisi nefrojenik Dİ oluşturur."
+    ],
+    "trapNote": "Lityum beşlisi: (1) Dar terapötik aralık (tiyazid/NSAİİ/ACEi ile toksisite), (2) Nefrojenik Dİ → Amilorid, (3) Hipotiroidi, (4) 1. trimesterde Ebstein anomalisi, (5) Ağır intoksikasyonda hemodiyaliz.",
+    "bridgeNote": "Tedaviye dirençli şizofreni ve intihar riski azaltımında en etkili antipsikotik klozapindir; ancak agranülositoz (düzenli mutlak nötrofil sayısı takibi şart), miyokardit ve doza bağlı nöbet riski nedeniyle dikkatle izlenir.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_018",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi — Antiepileptik ve Psikofarmakoloji",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "2026 Fark Yaratan",
+    "stem": "Bipolar depresyon ve epilepsi öyküsü bulunan 32 yaşındaki kadın hasta düzenli olarak lamotrijin kullanmaktadır. Akut manik atak gelişmesi üzerine tedaviye ikinci bir duygudurum düzenleyici / antiepileptik eklendikten 3 hafta sonra hastada ateş, ağrılı oral mukozal ülserler, konjonktivit ve gövdede Nikolsky bulgusu pozitif yaygın büllöz döküntü (Stevens-Johnson sendromu / toksik epidermal nekroliz) gelişiyor.\n\nLamotrijinin hepatik UGT (glukuronidasyon) enzimleriyle metabolizmasını güçlü biçimde inhibe ederek serum lamotrijin düzeyini yaklaşık iki katına çıkaran ve bu tabloyu tetikleyen ilaç aşağıdakilerden hangisidir?",
+    "options": [
+      "Karbamazepin",
+      "Fenitoin",
+      "Fenobarbital",
+      "Topiramat",
+      "Valproik asit"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Karbamazepin güçlü bir enzim indükleyicisidir (UGT ve CYP indüksiyonu ile lamotrijin düzeyini azaltır); ayrıca kendi başına özellikle HLA-B*1502 taşıyıcılarında SJS/TEN ve SIADH yapabilir.",
+      "Yanlış: Fenitoin hepatik glukuronidasyonu ve CYP enzimlerini indükleyerek lamotrijin klirensini artırır ve düzeyini düşürür.",
+      "Yanlış: Fenobarbital güçlü bir mikrozomal enzim indükleyicisidir; lamotrijin yarı ömrünü kısaltır.",
+      "Yanlış: Topiramat UGT1A4'ü güçlü biçimde inhibe edip lamotrijin düzeyini iki katına çıkarmaz; klasik yan etkileri karbonik anhidraz inhibisyonuna bağlı nefrolitiyazis, kilo kaybı ve akut dar açılı glokomdur.",
+      "Doğru: Lamotrijin ağırlıklı olarak hepatik UGT1A4 aracılı glukuronidasyonla inaktive edilir; valproik asit UGT inhibisyonu yaparak lamotrijin yarı ömrünü ve serum düzeyini yaklaşık iki katına çıkarır ve ölümcül SJS/TEN riskini belirgin artırır."
+    ],
+    "trapNote": "Valproat + Lamotrijin kombinasyonunda lamotrijin yarı dozda başlanmalı ve çok yavaş titre edilmelidir. Valproat ayrıca gebelikte en yüksek nöral tüp defekti (spina bifida) riskine sahip antiepileptiktir.",
+    "bridgeNote": "Karbamazepin üçlüsü: (1) Güçlü CYP otoindüksiyonu (tedavinin ilk haftalarında kendi klirensi artar), (2) ADH yanıtını artırarak SIADH / hiponatremi, (3) Güneydoğu Asya kökenlilerde HLA-B*1502 taraması gerektiren SJS/TEN.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_019",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Solunum, GİS ve Yeni Hedefli Biyolojikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Yeni Trend (2026)",
+    "stem": "Yüksek doz inhale kortikosteroid ve uzun etkili β2-agonist tedavisine rağmen yılda üç kez sistemik steroid gerektiren alevlenme yaşayan 38 yaşındaki ağır Tip 2 (eozinofilik) astım hastasında eşlik eden nazal polipli kronik rinosinüzit ve orta-ağır atopik dermatit bulunmaktadır. Periferik kan eozinofil sayısı 480 hücre/µL ve ekshale nitrik oksit (FeNO) düzeyi yüksek saptanıyor.\n\nİnterlökin-4 reseptör alfa (IL-4Rα) alt birimine bağlanarak hem IL-4 hem de IL-13 sinyal yolağını birlikte bloke eden ve bu hastanın üç eşlik eden Tip 2 inflamatuvar tablosunda da etkili olan monoklonal antikor aşağıdakilerden hangisidir?",
+    "options": [
+      "Omalizumab",
+      "Mepolizumab",
+      "Dupilumab",
+      "Tezepelumab",
+      "Benralizumab"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Omalizumab serbest dolaşan IgE'yi bağlayarak mast hücresi ve bazofil aktivasyonunu önler; alerjik astım ve kronik spontan ürtikerde kullanılır ancak IL-4Rα'yı hedeflemez.",
+      "Yanlış: Mepolizumab (ve reslizumab) doğrudan serbest IL-5 sitokinini nötralize eder; atopik dermatit için onaylı değildir.",
+      "Doğru: Dupilumab, IL-4 ve IL-13 reseptörlerinin ortak alt birimi olan IL-4Rα'yı bloke ederek ikili Tip 2 sitokin inhibisyonu sağlar; ağır eozinofilik astım, nazal polipli kronik rinosinüzit, atopik dermatit ve eozinofilik özofajitte onaylıdır.",
+      "Yanlış: Tezepelumab epitelyal bir alarmin olan TSLP'yi (timik stromal lenfopoietin) inhibe eder; bazal eozinofil düzeyinden bağımsız (T2-düşük dahil) ağır astımda etkilidir.",
+      "Yanlış: Benralizumab eozinofil yüzeyindeki IL-5Rα alt birimine bağlanarak antikora bağımlı hücresel sitotoksisite (ADCC) yoluyla hızlı eozinofil deplesyonu yapar."
+    ],
+    "trapNote": "Ağır astım biyolojikleri hedef haritası: IgE → Omalizumab | IL-5 → Mepolizumab / Reslizumab | IL-5Rα → Benralizumab | IL-4Rα (IL-4 + IL-13) → Dupilumab | TSLP → Tezepelumab.",
+    "bridgeNote": "Dupilumab tedavisinde en tipik izlenen yan etkilerden biri konjonktivit ve tedavinin ilk aylarında geçici periferik eozinofili artışıdır.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_020",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Solunum, GİS ve Yeni Hedefli Biyolojikler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Yeni Trend (2026)",
+    "stem": "Tip 2 diyabet ve obezite tedavisinde haftada bir subkütan uygulanan, glukoz bağımlı insülinotropik polipeptid (GIP) ile glukagon benzeri peptid-1 (GLP-1) reseptörlerinin ikili (dual) agonisti olan ve kişisel ya da ailevi medüller tiroid karsinomu veya MEN tip 2 öyküsünde kesin kontrendike olan ilaç aşağıdakilerden hangisidir?",
+    "options": [
+      "Semaglutid",
+      "Liraglutid",
+      "Sitagliptin",
+      "Tirzepatid",
+      "Pramlintid"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Semaglutid haftalık (veya oral) selektif GLP-1 reseptör agonistidir; GIP reseptörüne etki etmez.",
+      "Yanlış: Liraglutid günlük subkütan uygulanan selektif GLP-1 reseptör agonistidir; ikili GIP/GLP-1 agonisti değildir.",
+      "Yanlış: Sitagliptin endojen inkretinlerin yıkımını azaltan oral DPP-4 inhibitörüdür; ağırlık nötrdür ve medüller tiroid karsinomu kontrendikasyonu taşımaz.",
+      "Doğru: Tirzepatid ilk sınıf ikili GIP ve GLP-1 reseptör agonistidir; glukoz bağımlı insülin sekresyonunu artırır, glukagonu baskılar ve gastrik boşalmayı yavaşlatarak belirgin HbA1c ve kilo düşüşü sağlar. Kişisel veya ailevi medüller tiroid karsinomu ya da MEN tip 2 öyküsünde kesin kontrendikedir.",
+      "Yanlış: Pramlintid pankreatik beta hücrelerinden insülinle birlikte salınan amilinin sentetik analoğudur; GIP/GLP-1 agonisti değildir."
+    ],
+    "trapNote": "Tirzepatid gastrik boşalmayı belirgin geciktirdiğinden oral kontraseptiflerin emilimini azaltabilir (başlangıç ve doz artışında 4 hafta ek bariyer korunma) ve genel anestezi öncesi aspirasyon riski açısından değerlendirilmelidir.",
+    "bridgeNote": "GİS farmakolojisi ek tuzakları: Uzun dönem PPI kullanımı hipomagnezemi, Clostridioides difficile enfeksiyonu, B12 eksikliği ve osteoporotik kırık riskini artırır; 5-HT3 antagonisti ondansetron ise doza bağlı QT uzamasına yol açabilir.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
   }
 ]

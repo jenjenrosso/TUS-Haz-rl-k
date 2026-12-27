@@ -108,5 +108,115 @@
     "back": "• Plasentayı geçen tek Ig: IgG (FcRn reseptörü aracılı; IgG2 en az)\n• Klasik kompleman yolunu en güçlü aktive eden: IgM (pentamer; tek molekül yeter)\n• Mukozal sekresyonlarda dimerik (J zinciri + sekretuar parça): IgA",
     "comparisonTip": "IgE parazit/helmitlere karşı ADCC ve Tip I aşırı duyarlılıkta görev alır; mast hücresi/bazofil FcεRI reseptörüne bağlanır.",
     "reference": "Abbas Cellular and Molecular Immunology (10. baskı)"
+  },
+  {
+    "id": "fc_mikro_011",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Bakteriyoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "MRSA ve VRE (Vankomisin Dirençli Enterokok) direnç mekanizmaları ile S. aureus Protein A / TSST-1 farkı nedir?",
+    "back": "• MRSA: Kromozomal SCCmec kasetindeki mecA geni → düşük afiniteli PBP2a (seftarolin hariç β-laktamlara direnç; tarama sefoksitin)\n• VRE (vanA/vanB): Peptidoglikan ucunun D-Ala-D-Ala → D-Ala-D-Laktat değişimi (vankomisin bağlanamaz)\n• Protein A: IgG Fc ucuna bağlanarak opsonizasyonu engeller | TSST-1: MHC-II ile TCR'yi çapraz bağlayan süperantijen",
+    "comparisonTip": "VRE tedavisinde linezolid veya daptomisin kullanılır; daptomisin pulmoner sürfaktanla inaktive olduğundan pnömonide KULLANILMAZ.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_mikro_012",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Bakteriyoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "S. agalactiae (GBS), S. gallolyticus (S. bovis) ve Enterococcus türlerini laboratuvarda nasıl ayırırsınız?",
+    "back": "• S. agalactiae (GBS): β-hemolitik, basitrasine dirençli, CAMP (+) ve hippurat hidrolizi (+) → yenidoğan menenjiti/sepsisi\n• S. gallolyticus (S. bovis): Safra-eskülin (+), %6,5 NaCl'de ÜREMEZ, PYR (−) → endokardit + kolorektal kanser (kolonoskopi!)\n• Enterococcus (E. faecalis/faecium): Safra-eskülin (+), %6,5 NaCl'de ÜRER, PYR (+) → üriner/biliyer/nozokomiyal enfeksiyon",
+    "comparisonTip": "β-hemolitik streptokok ayrımı: S. pyogenes (GAS) basitrasin duyarlı + PYR (+); S. agalactiae (GBS) basitrasin dirençli + CAMP (+).",
+    "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "fc_mikro_013",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Bakteriyoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Campylobacter jejuni ile Yersinia enterocolitica enteritlerinin temel mikrobiyolojik ve klinik farkları nelerdir?",
+    "back": "• Campylobacter jejuni: 42 °C'de mikroaerofilik üreme, oksidaz (+), kıvrık/martı kanadı Gram (−) basil; tavuk eti kaynaklı kanlı ishal + Guillain-Barré sendromu (anti-GM1)\n• Yersinia enterocolitica: 4 °C soğukta üreme, bipolar (çengelli iğne) boyanma; mezenterik lenfadenit (psödoapandisit) + hemokromatozda demirle ağır sepsis",
+    "comparisonTip": "4 °C buzdolabında üreyebilen klasik ikili: Listeria monocytogenes (Gram+) ve Yersinia enterocolitica (Gram−; soğuk kan ürünü kontaminasyonu).",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_mikro_014",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Bakteriyoloji",
+    "frequencyTag": "Sık",
+    "front": "Brucella melitensis ile Vibrio cholerae'nin klasik bulaş, tanı testi ve tedavi yaklaşımlarını karşılaştırınız.",
+    "back": "• Brucella melitensis: Pastörize edilmemiş süt/peynir; ondülan ateş, sakroileit; tarama Rose-Bengal, doğrulama Wright (prozon için dilüsyon / blokan antikor için Coombs); erişkin tedavi doksisiklin + rifampisin/streptomisin\n• Vibrio cholerae: Alkali sever, TCBS agarda sarı koloni, oksidaz (+); Gsα/cAMP↑ ile pirinç suyu ishal; esas tedavi agresif oral/IV rehidratasyon",
+    "comparisonTip": "Brucella fakültatif hücre içi patojendir; monoterapide nüks çok yüksek olduğundan mutlaka en az 6 haftalık kombine antibiyotik verilir.",
+    "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "fc_mikro_015",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Mikoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Aspergillus fumigatus'un 3 klinik tablosu (ABPA, Aspergilloma, İnvaziv Aspergilloz) ve tedavi farkları nelerdir?",
+    "back": "• ABPA: Astım/kistik fibrozis, total IgE↑↑, eozinofili, santral bronşektazi → sistemik steroid + itrakonazol\n• Aspergilloma (Mantar topu): Eski tüberküloz kavitesinde yerçekimiyle hareket eden top (Monod bulgusu), hemoptizi → cerrahi\n• İnvaziv Aspergilloz: Derin nötropeni, 45° dikotom septalı hif, BT'de halo belirtisi, galaktomannan (+) → ilk seçenek vorikonazol",
+    "comparisonTip": "Aspergillus (45° septalı hif, vorikonazol) ile Mucorales'i (90° septasız geniş hif, lipozomal Amfoterisin B; vorikonazol etkisiz) mutlaka ayır.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_mikro_016",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Mikoloji",
+    "frequencyTag": "Sık",
+    "front": "Sporothrix schenckii ile Pneumocystis jirovecii'nin bulaş, laboratuvar tanısı ve ilk seçenek tedavisi nedir?",
+    "back": "• Sporothrix schenckii: Dimorfik mantar (dokuda puro şekilli maya), gül dikeni travmasıyla lenfatik yol boyunca dizilen nodüller → ilk seçenek itrakonazol\n• Pneumocystis jirovecii: CD4 < 200 HIV (+) hastada bilateral interstisyel pnömoni (LDH↑), Sabouraud'da ÜREMEZ; BAL'da GMS boyasıyla disk/fincan kistler → TMP-SMX (PaO2 < 70 mmHg ise steroid ekle)",
+    "comparisonTip": "P. jirovecii zarında ergosterol yerine kolesterol içerdiğinden azoller ve Amfoterisin B etkisizdir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_mikro_017",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Viroloji",
+    "frequencyTag": "Çok Sık",
+    "front": "HSV-1 ensefaliti, CMV enfeksiyonu ve Kuduz (Rabies) virüsünün patognomonik tanı ve tedavi ipuçları nelerdir?",
+    "back": "• HSV-1: Temporal lob hemorajik ensefalit, BOS PCR altın standart, deri vezikülünde Tzanck (çok çekirdekli dev hücre / Cowdry A) → IV asiklovir\n• CMV: İntranükleer 'baykuş gözü' (owl's eye) inklüzyonu, AIDS'te retinit, konjenital periventriküler kalsifikasyon → gansiklovir (UL97 direncinde foskarnet)\n• Kuduz (Rhabdoviridae): Mermi şekilli zarflı (−) RNA, nikotinik AChR üzerinden retrograd aksonal transport, Purkinje/hipokampusta sitoplazmik Negri cisimciği",
+    "comparisonTip": "Asiklovir viral timidin kinaz (HSV/VZV), gansiklovir viral UL97 protein kinaz (CMV) ile aktive olur; foskarnet aktivasyon gerektirmez.",
+    "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "fc_mikro_018",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Viroloji",
+    "frequencyTag": "Çok Sık",
+    "front": "HIV-1'in üç ana yapısal geni (env, gag, pol) hangi proteinleri kodlar ve hedef hücre girişi nasıl gerçekleşir?",
+    "back": "• env (gp160): gp120 (CD4 + CCR5/CXCR4 koreseptör bağlanması) ve gp41 (membran füzyonu — enfuvirtid hedefi)\n• gag: p24 (kapsid proteini — 4. kuşak Ag/Ab tarama belirteci) ve p17 (matriks)\n• pol: Revers transkriptaz (proofreading yok → yüksek mutasyon), integraz (dolutegravir hedefi) ve proteaz",
+    "comparisonTip": "Homozigot CCR5-Δ32 delesyonu makrofaj tropik (R5) HIV-1 suşlarına direnç sağlar; maravirok CCR5 koreseptör antagonistidir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_mikro_019",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "Parazitoloji",
+    "frequencyTag": "2026 Fark Yaratan",
+    "front": "Strongyloides stercoralis ile Echinococcus granulosus'un bulaş, kritik komplikasyon ve tedavilerini karşılaştırınız.",
+    "back": "• Strongyloides stercoralis: Deriden giren filariform larva, dışkıda rabditiform larva, OTOENFEKSİYON yapar → kortikosteroid/HTLV-1 ile ölümcül hiperenfeksiyon ve Gram (−) sepsis (tedavi: ivermektin)\n• Echinococcus granulosus: Köpek dışkısıyla bulaşan yumurta, karaciğerde kist hidatik (yumurta kabuğu kalsifikasyon); rüptürde anafilaksi ve eozinofili (tedavi: albendazol + PAIR/cerrahi)",
+    "comparisonTip": "Sıtma ayrımı: P. vivax/ovale hipnozoit yapar (primakin öncesi G6PD bak!); P. falciparum'da hipnozoit yoktur, muz şekilli gametosit ve beyin sıtması görülür.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "fc_mikro_020",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "category": "İmmünoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Üç klasik fagosit immün yetmezliğini (KGH, LAD-1, Chédiak-Higashi) moleküler defekt ve tanı ipuçlarıyla ayırınız.",
+    "back": "• Kronik Granülomatöz Hastalık (KGH): NADPH oksidaz defekti (en sık X'e bağlı gp91phox), DHR-123 testi bozuk → katalaz (+) etkenler (S. aureus, Aspergillus, B. cepacia, Serratia, Nocardia)\n• Lökosit Adezyon Defekti Tip 1 (LAD-1): CD18 (LFA-1) defekti → göbek kordonu geç düşmesi, püy oluşmadan yara enfeksiyonu, belirgin nötrofili\n• Chédiak-Higashi: LYST defekti (fagolizozom füzyonu bozuk) → nötrofillerde dev granüller, parsiyel okülokütanöz albinizm, periferik nöropati",
+    "comparisonTip": "KGH'de miyeloperoksidaz (MPO) sağlamdır; fagosit katalaz (−) bakterilerin H2O2'sini kullanabildiği için esasen katalaz (+) etkenler sorun yaratır.",
+    "reference": "Abbas, Lichtman & Pillai: Cellular and Molecular Immunology (10. baskı)"
   }
 ]

@@ -98,5 +98,105 @@
     "isTrue": false,
     "explanation": "YANLIŞ: Epifizde 'sabun köpüğü' dev hücreli kemik tümörüne aittir; Ewing sarkomu diyafizde 'soğan zarı' periost reaksiyonu yapar.",
     "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "tf_pat_011",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hemodinami, Tromboz ve Emboli",
+    "statement": "Antemortem trombüslerde görülen Zahn çizgileri, akan kan ortamında oluşan açık renkli trombosit-fibrin tabakaları ile koyu renkli eritrosit tabakalarının ardışıklığını yansıtır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Zahn çizgileri trombüsün yaşam sırasında (akan kanda) oluştuğunu kanıtlar; postmortem pıhtılarda bulunmaz.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "tf_pat_012",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hemodinami, Tromboz ve Emboli",
+    "statement": "Sağ kalp yetmezliğine bağlı kronik pasif karaciğer konjesyonunda (nutmeg karaciğer) hipoksik hemorajik nekroz ilk olarak portal alan çevresindeki zon 1 hepatositlerinde gelişir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Oksijenlenmenin en düşük olduğu santral ven çevresindeki sentrilobüler (zon 3) hepatositler hipoksiden ilk etkilenir ve kırmızı-kahverengi odakları oluşturur.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "tf_pat_013",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Solunum Sistemi Patolojisi",
+    "statement": "Asbest maruziyeti olan işçilerde gelişen maligniteler arasında sayıca en sık görülen tümör plevral malign mezotelyomadır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Malign mezotelyoma asbest maruziyetine en spesifik tümördür ancak asbeste maruz kalanlarda sayıca en sık gelişen malignite (özellikle sigara ile sinerjik olarak) bronkojenik karsinomdur.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "tf_pat_014",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Solunum Sistemi Patolojisi",
+    "statement": "Sarkoidozda görülen hiperkalsemi, kazeifiye olmayan granülomlardaki aktive makrofajların 1α-hidroksilaz enzimiyle aktif D vitamini (kalsitriol) sentezlemesine bağlıdır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Granülom makrofajlarının parathormondan bağımsız 1α-hidroksilaz aktivitesi kalsitriol düzeyini artırır, bağırsaktan kalsiyum emilimini yükseltir ve PTH'yi baskılar.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "tf_pat_015",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Kardiyovasküler Sistem Patolojisi",
+    "statement": "Transmural miyokard infarktüsünde serbest duvar, interventriküler septum veya papiller kas rüptürü riski makrofaj fagositozu ve doku yumuşamasının belirginleştiği 4–7. günlerde en yüksektir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: 4–7. günler arasında makrofajların ölü miyositleri temizlemesiyle duvarın mekanik direnci en düşük düzeye iner ve rüptür riski zirve yapar.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "tf_pat_016",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Kardiyovasküler Sistem Patolojisi",
+    "statement": "Sistemik lupus eritematozusta görülen Libman-Sacks endokarditi, kapakların yalnızca kapanma çizgisi boyunca yerleşen ve yoğun bakteri kolonileri içeren destrüktif vejetasyonlarla karakterizedir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Libman-Sacks endokarditi steril (immün kompleks ilişkili) verüköz vejetasyonlar oluşturur ve tipik olarak kapakçıkların hem üst hem alt (her iki) yüzünde yerleşebilir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "tf_pat_017",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hepatobiliyer ve Pankreas Patolojisi",
+    "statement": "Alfa-1 antitripsin eksikliğinde periportal hepatosit sitoplazmasında biriken yuvarlak eozinofilik globüller PAS pozitif ve diyastaza dirençlidir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Yanlış katlanmış alfa-1 antitripsin glikoproteinleri endoplazmik retikulumda birikir; glikojenden farklı olarak diyastaz enzimiyle sindirilmezler.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "tf_pat_018",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hepatobiliyer ve Pankreas Patolojisi",
+    "statement": "Fibrolameller hepatosellüler karsinom tipik olarak ileri yaşta, kronik HBV/HCV ilişkili siroz zemininde gelişir ve çok yüksek serum AFP düzeyleriyle seyreder.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Fibrolameller HCC genç erişkinlerde (20–40 yaş), siroz veya viral hepatit öyküsü olmayan karaciğerde ortaya çıkar, serum AFP düzeyi genellikle normaldir ve klasik HCC'den daha iyi prognozludur.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "tf_pat_019",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Endokrin ve Sinir Sistemi Patolojisi",
+    "statement": "Medüller tiroid karsinomu tiroid foliküler epitel hücrelerinden köken alır ve stromasındaki Kongo kırmızısı pozitif amiloid birikimi tiroglobulin kaynaklıdır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Medüller tiroid karsinomu nöroendokrin parafoliküler C hücrelerinden köken alır ve stromadaki amiloid birikimi kalsitonin/prokalsitonin kaynaklıdır.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "tf_pat_020",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Endokrin ve Sinir Sistemi Patolojisi",
+    "statement": "Glioblastomda tümör hücrelerinin nekroz alanları çevresinde dizilmesiyle oluşan psödopalizad nekroz ve glomerüloid mikrovasküler proliferasyon karakteristik histolojik bulgulardır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: DSÖ Derece 4 olan glioblastomun tanısal mikroskobik özellikleri psödopalizad nekroz, mikrovasküler proliferasyon ve astrositik kökeni gösteren GFAP pozitifliğidir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
   }
 ]

@@ -98,5 +98,105 @@
     "isTrue": false,
     "explanation": "YANLIŞ: Enzimler yalnızca aktivasyon enerjisini (ΔG‡) düşürerek hızı artırır; ΔG° ve Keq değerlerini değiştirmez.",
     "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_011",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "statement": "Safra asidi sentezinin hız kısıtlayıcı enzimi kolesterol 7α-hidroksilazdır ve sentezlenen safra asitleri bu enzimi negatif geri bildirimle inhibe eder.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Kolesterol 7α-hidroksilaz (CYP7A1) karaciğerde safra asidi sentezinin hız kısıtlayıcı enzimidir; kofaktör olarak C vitamini ve NADPH kullanır, safra asitleriyle inhibe edilir.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_012",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "statement": "Orta zincirli açil-KoA dehidrogenaz (MCAD) eksikliğinde karnitin mekiğini atlamak amacıyla diyete yüksek miktarda orta zincirli trigliserid (MCT) eklenmesi temel tedavidir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: MCT tedavisi uzun zincirli yağ asidi taşınım bozukluklarında (ör. CPT-I eksikliği) etkilidir; MCAD eksikliğinde orta zincirli yağ asitleri okside edilemediği için MCT verilmesi toksiktir ve kontrendikedir.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_013",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Vitaminler ve Eser Elementler",
+    "statement": "Wilson hastalığında ATP7B bakır taşıyıcı genindeki mutasyon nedeniyle bakırın safraya atılımı ve aposeruloplazmine bağlanması bozulduğundan serum seruloplazmin düzeyi tipik olarak düşüktür.",
+    "isTrue": true,
+    "explanation": "DOĞRU: ATP7B defektinde bakır hepatositlerden safraya atılamaz ve seruloplazmine yüklenemez; sonuçta serum seruloplazmini azalırken serbest bakır ve 24 saatlik idrar bakır atılımı artar.",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_014",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Vitaminler ve Eser Elementler",
+    "statement": "Tiamin (B1 vitamini) eksikliği şüphesi bulunan alkolik bir hastada hipoglisemi nedeniyle önce yoğun dekstroz infüzyonu verilmeli, ardından tiamin başlanmalıdır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Önce dekstroz verilmesi kalan tiamin pirofosfatı hızla tüketerek akut Wernicke ensefalopatisini tetikleyebilir; bu nedenle tiamin daima glukozdan önce veya eşzamanlı verilmelidir.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_015",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hem ve Porfirin Metabolizması",
+    "statement": "Akut intermitan porfiri (AIP) olgularında biriken öncüller porfirin halkası içermeyen δ-ALA ve porfobilinojen olduğundan güneşe bağlı fotosensitivite görülmez.",
+    "isTrue": true,
+    "explanation": "DOĞRU: AIP'de PBG deaminaz eksikliği nedeniyle halkasal porfirinlerden önceki öncüller (δ-ALA ve PBG) birikir; fotosensitivite yerine akut nöroviseral karın ağrısı, nöropati ve nöropsikiyatrik bulgular gelişir.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_016",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hem ve Porfirin Metabolizması",
+    "statement": "Kurşun zehirlenmesinde δ-ALA dehidrataz ve ferroşelataz inhibe edildiği için hem idrarda δ-ALA hem de idrarda porfobilinojen (PBG) düzeyleri belirgin olarak yükselir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: δ-ALA dehidrataz inhibisyonu δ-ALA'nın PBG'ye dönüşümünü bloke ettiğinden idrarda δ-ALA ve eritrositte protoporfirin yükselirken, idrar PBG düzeyi normal kalır.",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_017",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Biyoenerjetik ve Elektron Transport Zinciri",
+    "statement": "Elektron transport zincirinde yalnızca Kompleks I, III ve IV proton pompalar; süksinat dehidrogenaz (Kompleks II) matriksten zarlar arası boşluğa proton taşımaz.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Kompleks II üzerinden zincire giren FADH2 elektronları Kompleks I'i atladığı ve Kompleks II proton pompalamadığı için FADH2 başına ≈1,5 ATP (NADH başına ≈2,5 ATP) sentezlenir.",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_018",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Biyoenerjetik ve Elektron Transport Zinciri",
+    "statement": "Mitokondriyal DNA (mtDNA) hastalıkları (ör. MELAS, MERRF) hasta bir babadan tüm kız çocuklarına geçer ancak erkek çocuklarına aktarılmaz.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: mtDNA yalnızca annenin oosit sitoplazmasından aktarılır (maternal kalıtım); hasta anne hastalığı tüm çocuklarına aktarabilirken hasta baba hiçbir çocuğuna aktarmaz. Babadan yalnız kızlara geçiş X'e bağlı dominant kalıtımın özelliğidir.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_019",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Kollajen, Ekstraselüler Matriks ve Klinik Biyokimya",
+    "statement": "İn vitro hemoliz gelişmiş bir serum örneğinde eritrosit içi konsantrasyonları plazmaya göre çok yüksek olan potasyum, LDH, AST ve inorganik fosfat düzeyleri yalancı olarak yükselir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Eritrosit lizizi hücre içi K+, LDH, AST, fosfat ve magnezyumu seruma salarak yalancı yüksekliğe, serbest hemoglobinin haptoglobine bağlanması ise haptoglobin düşüşüne neden olur.",
+    "reference": "Tietz Clinical Chemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_020",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Kollajen, Ekstraselüler Matriks ve Klinik Biyokimya",
+    "statement": "Gut artritinde eklem sıvısında saptanan monosodyum ürat (MSU) kristalleri polarize ışık mikroskopisinde romboid şekilli ve zayıf pozitif çift kırılımlı olarak izlenir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Romboid ve zayıf pozitif çift kırılımlı kristaller psödoguttaki CPPD kristalleridir; gut artritindeki MSU kristalleri iğne şekilli ve kuvvetli negatif çift kırılımlıdır.",
+    "reference": "Tietz Clinical Chemistry (8. baskı)"
   }
 ]

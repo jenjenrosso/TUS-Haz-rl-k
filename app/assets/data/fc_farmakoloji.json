@@ -108,5 +108,115 @@
     "back": "• Parasetamol: N-asetilsistein\n• TCA kardiyotoksisitesi: Sodyum bikarbonat (NaHCO3)\n• Siyanür: Hidroksokobalamin (veya nitrit/tiyosülfat)\n• Metanol / Etilen glikol: Fomepizol (ADH inhibitörü)\n• Karbonmonoksit: %100 yüksek akımlı O2 / Hiperbarik O2",
     "comparisonTip": "Methemoglobinemide ilk seçenek metilen mavisidir (G6PD eksikliğinde hemoliz riski nedeniyle dikkat!).",
     "reference": "Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "fc_farm_011",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "Genel Farmakoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Sıfırıncı derece (zero-order) eliminasyon kinetiği gösteren 3 klasik ilaç nedir? Yükleme dozu (LD) ile idame dozu (MD) hangi parametrelere bağlıdır?",
+    "back": "• Sıfırıncı derece (PEA): Fenitoin, Etanol, yüksek doz Aspirin (birim zamanda sabit miktar atılır; plazma düzeyi arttıkça yarı ömür uzar)\n• Yükleme dozu: LD = (Vd × Hedef Cp) / F → Dağılım hacmine bağlıdır, böbrek/karaciğer yetmezliğinde genellikle DEĞİŞMEZ\n• İdame dozu: MD = (CL × Hedef Cp) / F → Klirense bağlıdır, organ yetmezliğinde azaltılır",
+    "comparisonTip": "Kararlı duruma (steady state) ulaşma süresi dozdan bağımsız olarak yalnızca yarı ömre bağlıdır (4–5 × t1/2 ≈ %94–97).",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "fc_farm_012",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "Genel Farmakoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Kompetitif antagonist, irreversibl (nonkompetitif) antagonist ve parsiyel agonistin log doz-cevap eğrisinde EC50 (potens) ve Emax (efikasite) etkileri nasıldır?",
+    "back": "• Kompetitif antagonist: Eğri paralel sağa kayar → EC50↑ (potens↓), Emax DEĞİŞMEZ\n• İrreversibl / nonkompetitif antagonist: Yedek reseptör yoksa Emax↓, EC50 genellikle değişmez\n• Parsiyel agonist: Emax tam agonistten düşüktür; tam agonist varken kompetitif antagonist gibi davranır (ör. buprenorfin, pindolol)",
+    "comparisonTip": "Potens (düşük EC50) ile efikasite (yüksek Emax) farklıdır; klinik üstünlüğü genellikle efikasite ve terapötik indeks (TD50/ED50) belirler.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "fc_farm_013",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "KVS Farmakolojisi",
+    "frequencyTag": "Çok Sık",
+    "front": "Amiodaronun 5 temel organ toksisitesi ve Sınıf III antiaritmikler içindeki ayırt edici elektrofizyolojik özelliği nedir?",
+    "back": "• En mortal: Pulmoner fibrozis (DLCO↓; bazal ve takip SFT şart)\n• Tiroid: Yüksek iyot içeriği nedeniyle hem hipotiroidi (Wolff-Chaikoff) hem hipertiroidi\n• Göz: Korneal mikrodepositler (>%90, genelde asemptomatik)\n• Cilt & Karaciğer: Mavi-gri fotodermatit, transaminaz artışı\n• Elektrofizyoloji: QT'yi belirgin uzatır ancak torsades de pointes riski DÜŞÜKTÜR",
+    "comparisonTip": "Adenozin (t1/2 <10 sn) akut SVT'de ilk seçenektir; metilksantinler (teofilin, kafein) adenozini antagonize eder, dipiridamol potansiyalize eder.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "fc_farm_014",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "KVS Farmakolojisi",
+    "frequencyTag": "2026 Fark Yaratan",
+    "front": "Sakubitril/Valsartan (ARNI) etki mekanizması, ACE inhibitöründen geçiş kuralı ve kalp yetmezliği biyobelirteç tuzağı nedir?",
+    "back": "• Mekanizma: Sakubitril neprilisini inhibe ederek natriüretik peptidlerin (ANP/BNP) yıkımını önler; valsartan AT1 reseptörünü bloke eder\n• Geçiş kuralı: ACE inhibitörü ile birlikte verilmez; bradikinin aracılı anjiyoödem riski nedeniyle en az 36 saat washout zorunludur\n• Biyobelirteç tuzağı: Neprilisin inhibisyonu BNP'yi yükselttiğinden klinik takip NT-proBNP ile yapılır",
+    "comparisonTip": "İlaç ilişkili lupus (anti-histon +) yapan klasik KVS ilaçları: Hidralazin (yavaş asetilatörlerde) ve Prokainamid (Sınıf IA).",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "fc_farm_015",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "Otonom Sinir Sistemi",
+    "frequencyTag": "Çok Sık",
+    "front": "Feokromositoma preoperatif hazırlığında ilaç sırası ne olmalıdır ve neden? Katekolamin sentez inhibitörü hangisidir?",
+    "back": "• Sıra: Önce α-bloker (fenoksibenzamin = irreversibl α1/α2 veya doksazosin = selektif α1) + sıvı replasmanı, SONRA refleks taşikardi için β-bloker\n• Neden: Önce β-bloker verilirse β2 vazodilatasyon kaybolur → karşılanmamış α1 vazokonstriksiyonu ile hipertansif kriz!\n• Sentez inhibitörü: Metirozin (tirozin hidroksilazı inhibe eder)",
+    "comparisonTip": "Kokain ilişkili hipertansif krizde de saf β-blokerlerden kaçınılır; ilk basamak IV benzodiazepin ve gerekirse fentolamin/nitrogliserindir.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "fc_farm_016",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "Otonom Sinir Sistemi",
+    "frequencyTag": "Sık",
+    "front": "Süksinilkolinin Faz I blok özelliği, en kritik 3 yan etkisi ve roküronyum/veküronyum özgül antidotu nedir?",
+    "back": "• Faz I depolarizan blok: Neostigmin/edrofonyum bloğu GERİ ÇEVİRMEZ, aksine derinleştirir ve uzatır\n• 3 kritik yan etki: (1) Psödokolinesteraz eksikliğinde uzamış apne, (2) Yanık/crush/denervasyonda ölümcül hiperkalemi, (3) RYR1 mutasyonunda malign hipertermi (antidot: IV dantrolen)\n• Roküronyum/veküronyum özgül antidotu: Sugammadeks (modifiye γ-siklodekstrin kapsülasyonu)",
+    "comparisonTip": "Pilokarpin (M3 agonist) Sjögren kserostomisi ve dar açılı glokomda; skopolamin (antimuskarinik) taşıt tutmasında transdermal kullanılır.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "fc_farm_017",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "SSS & Psikofarmakoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Lityum düzeyini yükselten 3 klasik ilaç sınıfı, teratojenitesi ve lityum ilişkili nefrojenik diabetes insipidus tedavisi nedir?",
+    "back": "• Düzeyi artıranlar: Tiyazid diüretikleri (en belirgin), NSAİİ'ler ve ACE inhibitörleri / ARB'ler\n• Teratojenite: 1. trimesterde Ebstein anomalisi (triküspit kapak malformasyonu)\n• Nefrojenik Dİ tedavisi: Amilorid (toplayıcı kanal ENaC kanallarını bloke ederek lityumun esas hücreye girişini engeller)",
+    "comparisonTip": "Klozapin tedaviye dirençli şizofrenide ve intihar riskinde en etkilidir; agranülositoz (ANC takibi), miyokardit ve nöbet riski taşır.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "fc_farm_018",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "SSS & Psikofarmakoloji",
+    "frequencyTag": "2026 Fark Yaratan",
+    "front": "Antiepileptik ilaçların 4 kritik TUS etkileşim ve yan etki eşleşmesi: Valproat + Lamotrijin, Karbamazepin, Etosüksimid, Vigabatrin.",
+    "back": "• Valproat + Lamotrijin: UGT inhibisyonu → lamotrijin düzeyi ~2 kat artar → SJS/TEN riski!\n• Karbamazepin: SIADH (hiponatremi), CYP otoindüksiyonu, aplastik anemi, HLA-B*1502 taşıyıcılarında SJS/TEN\n• Etosüksimid: Talamik T-tipi Ca2+ kanal blokajı (yalnızca absans nöbeti)\n• Vigabatrin: GABA transaminaz inhibitörü → irreversibl bilateral konsantrik görme alanı daralması",
+    "comparisonTip": "Valproik asit nöral tüp defekti (spina bifida) açısından en yüksek teratojenite riskine sahip antiepileptiktir.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "fc_farm_019",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "Solunum & GİS",
+    "frequencyTag": "Yeni Trend (2026)",
+    "front": "Ağır astımda kullanılan 5 biyolojik monoklonal antikoru hedeflerine göre eşleştir: Omalizumab, Mepolizumab, Benralizumab, Dupilumab, Tezepelumab.",
+    "back": "• Omalizumab: Serbest IgE (alerjik astım)\n• Mepolizumab / Reslizumab: Serbest IL-5 (eozinofilik astım)\n• Benralizumab: IL-5Rα (ADCC ile hızlı eozinofil deplesyonu)\n• Dupilumab: IL-4Rα (hem IL-4 hem IL-13 blokajı; astım + atopik dermatit + nazal polip)\n• Tezepelumab: TSLP (epitelyal alarmin; T2-düşük astımda da etkili)",
+    "comparisonTip": "Uzun dönem PPI yan etkileri: Hipomagnezemi (→ dirençli hipokalsemi/hipokalemi), C. difficile enfeksiyonu, B12/demir eksikliği, osteoporotik kırık ve akut interstisyel nefrit.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "fc_farm_020",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "category": "2026 Yeni İlaçlar",
+    "frequencyTag": "2026 Fark Yaratan",
+    "front": "Tirzepatid, Ondansetron, Mavakamten ve Ksanomelin/Trospiyum ajanlarının temel farmakolojik hedefi ve kritik sınav uyarısı nedir?",
+    "back": "• Tirzepatid: İkili GIP + GLP-1 reseptör agonisti (medüller tiroid Ca / MEN tip 2'de kesin kontrendike; gastrik boşalmayı yavaşlatır)\n• Ondansetron: 5-HT3 reseptör antagonisti (kemoterapi bulantısı; doza bağlı QT uzaması yapar)\n• Mavakamten: Kardiyak miyozin ATPaz inhibitörü (obstrüktif HKM'de onaylı; LVEF düşüşü için EKO takibi)\n• Ksanomelin/Trospiyum: D2 blokajı yapmayan M1/M4 muskarinik agonist + periferik antimuskarinik şizofreni ajanı",
+    "comparisonTip": "Trospiyum kuaterner amin yapısında olduğundan kan-beyin bariyerini geçmez; ksanomelinin periferik kolinerjik yan etkilerini bloke ederken santral M1/M4 etkinliğini korur.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
   }
 ]

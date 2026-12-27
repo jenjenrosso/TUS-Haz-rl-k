@@ -288,5 +288,295 @@
     "trapNote": "Kemik tümörü yerleşim kuralı: Epifiz → Dev hücreli tümör / Kondroblastom | Metafiz → Osteosarkom / Osteokondrom | Diyafiz → Ewing sarkomu / Osteoid osteoma.",
     "bridgeNote": "Bilateral retinoblastom öyküsü olan çocukta adolesan dönemde diz ağrısı gelişirse osteosarkom mutlaka dışlanmalıdır.",
     "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_011",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hemodinami, Tromboz ve Emboli",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "26 yaşında erkek hasta, motosiklet kazası sonrası gelişen bilateral femur diyafiz kırığı nedeniyle ortopedi servisinde izleniyor. Travmadan 48 saat sonra hastada ani gelişen takipne, dirençli hipoksemi, ajitasyon ile konfüzyon ve aksilla, üst göğüs ile konjonktivalarda peteşiyal döküntüler ortaya çıkıyor. Laboratuvar incelemesinde yeni gelişen trombositopeni ve anemi saptanıyor.\n\nBu klinik tablonun patogenezinde mekanik mikrovasküler tıkanmaya eşlik eden temel ikincil doku hasarı mekanizması ve histolojik tanıda donmuş kesitte kullanılan boya aşağıdakilerden hangisidir?",
+    "options": [
+      "Fibrin yıkım ürünlerinin komplemanı aktive etmesi — Kongo kırmızısı",
+      "Amniyotik müsinin doku faktörünü uyarması — Prusya mavisi",
+      "Serbest yağ asitlerinin toksik endotel ve pnömosit hasarı — Oil Red O / Sudan IV",
+      "Trombosit agregatlarının vasküler düz kas spazmı yapması — Masson trikrom",
+      "Hava kabarcıklarının nitrik oksidi tüketmesi — PAS boyası"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Kongo kırmızısı amiloid birikimini gösterir; yağ embolisi sendromunun patogenezi ve özel boyasıyla ilişkili değildir.",
+      "Yanlış: Prusya mavisi hemosiderin (demir) boyasıdır; amniyotik sıvı embolisi ise doğum sırasında ani şok ve ağır DİK ile seyreder.",
+      "Doğru: Yağ embolisi sendromu uzun kemik kırıklarından 24–72 saat sonra hipoksemi, nörolojik bulgular ve peteşi üçlüsüyle ortaya çıkar. Kemik iliği yağ globüllerinin mekanik tıkanmasına ek olarak açığa çıkan serbest yağ asitleri toksik endotel hasarı ve trombosit tüketimi yapar; rutin parafin takibinde yağ eridiği için donmuş kesitte Oil Red O veya Sudan IV boyası kullanılır.",
+      "Yanlış: Masson trikrom kollajen ve fibrozisi maviye boyar; lipid globüllerini göstermez.",
+      "Yanlış: Hava embolisinde azot/hava kabarcıkları mekanik tıkanma ve köpük oluşturur; PAS boyası glikojen ve glikoproteinleri gösterir."
+    ],
+    "trapNote": "Yağ embolisi üçlüsü (24–72 saat): Solunum yetmezliği (hipoksemi) + Nörolojik bulgular + Peteşiyal döküntü (üst gövde, aksilla, konjonktiva). Rutin parafin kesitte lipid eriyip boş vakuol bıraktığından özel boya için donmuş (frozen) kesit şarttır.",
+    "bridgeNote": "Patoloji ↔ Ortopedi/Yoğun Bakım: Uzun kemik kırıklarının erken cerrahi stabilizasyonu kemik iliği yağının venöz sinüzoidlere geçişini azaltarak yağ embolisi sendromu riskini düşürür.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_012",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hemodinami, Tromboz ve Emboli",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Hemodinamik bozukluklar, tromboz ve emboli patolojisi ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Kalıtsal venöz trombofilinin en sık nedeni olan Faktör V Leiden mutasyonunda Faktör V, aktive protein C tarafından parçalanmaya dirençli hale gelir",
+      "Akan kan ortamında gelişen antemortem trombüslerde açık renkli trombosit-fibrin tabakaları ile koyu renkli eritrosit tabakalarının ardışıklığı Zahn çizgilerini oluşturur",
+      "Sağ kalp yetmezliğine bağlı kronik pasif karaciğer konjesyonunda sentrilobüler (zon 3) konjesyon ve nekroz 'küçük hindistancevizi' (nutmeg) görünümü yaratır",
+      "Paradoksal emboli, venöz dolaşımdan kopan bir embolinin patent foramen ovale veya septal defekt yoluyla sistemik arteriyel dolaşıma geçmesidir",
+      "Alt ekstremite derin venlerinde staz zemininde gelişen venöz trombüsler eritrositten fakir, soluk 'beyaz trombüs' yapısındadır ve lümeni genellikle tıkamaz"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: Faktör V Leiden (R506Q) mutasyonu aktive protein C direncine yol açar ve kalıtsal hiperkoagülabilitenin en sık nedenidir.",
+      "Doğru ifade: Zahn çizgileri trombüsün yaşam sırasında (akan kanda) oluştuğunu kanıtlar ve postmortem pıhtıdan ayırır.",
+      "Doğru ifade: Kronik pasif karaciğer konjesyonunda hipoksiye en duyarlı sentrilobüler (zon 3) alanlar kırmızı-kahverengi, çevredeki yağlı periportal alanlar soluk görünür (nutmeg liver).",
+      "Doğru ifade: Derin ven trombüsü sağdan sola şant (en sık patent foramen ovale) aracılığıyla sistemik dolaşıma geçerse paradoksal emboli (ör. iskemik inme) gelişir.",
+      "YANLIŞ İFADE (Doğru cevap): Venöz trombüsler (flebotromboz) staz bölgelerinde oluştuğu için bol eritrosit içerir, 'kırmızı (staz) trombüsü' görünümündedir ve neredeyse her zaman lümeni tıkayıcıdır; soluk 'beyaz trombüs' yüksek akımlı arterlerde ve kalp kapaklarında trombosit-fibrin ağırlıklı olarak gelişir."
+    ],
+    "trapNote": "Arteriyel trombüs = endotel hasarı/türbülans, beyaz (trombosit-fibrin zengin) | Venöz trombüs = staz, kırmızı (eritrosit zengin) ve tıkayıcı. Postmortem pıhtıda Zahn çizgisi yoktur ve damar duvarına yapışmaz.",
+    "bridgeNote": "Patoloji ↔ Dahiliye (Hematoloji): Genç hastada açıklanamayan tekrarlayan DVT'de Faktör V Leiden (en sık) ve protrombin G20210A mutasyonu araştırılır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_013",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Solunum Sistemi Patolojisi",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "55 yaşında hiç sigara içmemiş kadın hasta, başka bir nedenle çekilen toraks BT'de sağ akciğer üst lob periferinde subplevral yerleşimli 2,4 cm çapında spiküle nodül saptanması üzerine opere ediliyor. Mikroskopik incelemede glandüler ve asiner yapılar oluşturan, intrasitoplazmik müsin içeren atipik epitel hücreleri izleniyor. İmmünohistokimyasal boyamada tümör hücreleri TTF-1 ve Napsin A pozitif bulunuyor.\n\nBu akciğer karsinomu alt tipi ve bu hasta profilinde hedefe yönelik tedavide en sık saptanan sürücü genetik değişiklik eşleştirmesi aşağıdakilerden hangisidir?",
+    "options": [
+      "Adenokarsinom — EGFR mutasyonu veya ALK translokasyonu",
+      "Küçük hücreli karsinom — Sinaptofizin pozitifliği ve RB1 kaybı",
+      "Skuamöz hücreli karsinom — p40 / p63 pozitifliği ve PTHrP salınımı",
+      "Tipik karsinoid tümör — Kromogranin pozitifliği ve MEN1 mutasyonu",
+      "Büyük hücreli nöroendokrin karsinom — CD56 pozitifliği ve MYC amplifikasyonu"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Akciğer adenokarsinomu genel popülasyonda ve özellikle sigara içmeyen kadınlarda en sık akciğer kanseridir; tipik olarak periferik yerleşir, glandüler/müsinöz yapı ve TTF-1 (+)/Napsin A (+) immünoprofili gösterir; EGFR aktivatör mutasyonları ve EML4-ALK translokasyonları bu grupta sıktır.",
+      "Yanlış: Küçük hücreli karsinom ağır sigara içicilerinde santral yerleşimli, 'tuz-biber' kromatinli, sinaptofizin/kromogranin pozitif nöroendokrin tümördür ve SIADH/Lambert-Eaton yapar.",
+      "Yanlış: Skuamöz hücreli karsinom sıklıkla santral, kaviter, keratin incileri ve intersellüler köprüler gösteren, p40/p63 pozitif ve PTHrP ile hiperkalsemi yapan tümördür.",
+      "Yanlış: Tipik karsinoid tümör genellikle ana bronşta polipoid santral kitle yapar, düşük mitotik aktivitelidir ve sigara ile güçlü ilişkili değildir.",
+      "Yanlış: Büyük hücreli nöroendokrin karsinom glandüler diferansiyasyon veya müsin üretimi göstermez; belirgin nöroendokrin belirteçler taşır."
+    ],
+    "trapNote": "Akciğer tümör İHK haritası: Adenokarsinom → TTF-1 (+), Napsin A (+) | Skuamöz → p40 (+), p63 (+), CK5/6 (+) | Küçük hücreli → Sinaptofizin (+), Kromogranin (+), CD56 (+).",
+    "bridgeNote": "Patoloji ↔ Tıbbi Onkoloji: Sigara içmeyen akciğer adenokarsinomunda EGFR tirozin kinaz inhibitörleri (osimertinib) ve ALK inhibitörleri (alektinib) tedavi seçimini doğrudan belirler.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_014",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Solunum Sistemi Patolojisi",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "68 yaşında, 30 yıl tersane ve boru yalıtım işçiliği öyküsü bulunan erkek hasta ilerleyici dispne, göğüs ağrısı ve tek taraflı hemorajik plevral efüzyonla başvuruyor. Toraks BT'de akciğeri zırh gibi saran yaygın plevral kalınlaşma ve diyafragmatik plevrada kalsifiye plaklar izleniyor. Plevra biyopsisinde bifazik (epiteloid ve sarkomatoid) tümör odakları, elektron mikroskopide çok uzun ve ince mikrovilluslar görülüyor; komşu akciğer parankiminde ise Prusya mavisi ile boyanan boncuklu çubuk şeklinde altın-kahverengi yapılar (ferrüginöz cisimcikler) saptanıyor.\n\nBu hastadaki plevral tümörü akciğer adenokarsinomu yayılımından ayırmada pozitif olması beklenen immünohistokimyasal belirteç ve asbest maruziyeti olan bireylerde sayıca en sık gelişen malignite aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "TTF-1 (+) ve CEA (+) — Plevral malign mezotelyoma",
+      "Napsin A (+) ve Ber-EP4 (+) — Bronkojenik karsinom",
+      "Kalretinin (+) ve WT-1 (+) — Plevral malign mezotelyoma",
+      "Kalretinin (+) ve WT-1 (+) — Bronkojenik karsinom",
+      "Sinaptofizin (+) ve CD56 (+) — Küçük hücreli akciğer karsinomu"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: TTF-1 ve CEA akciğer adenokarsinomu lehinedir; ayrıca asbest maruziyetinde en spesifik tümör mezotelyoma olsa da sayıca en sık gelişen tümör bronkojenik karsinomdur.",
+      "Yanlış: Napsin A ve Ber-EP4 plevral mezotelyomada değil akciğer adenokarsinomunda pozitiftir.",
+      "Yanlış: İmmünohistokimyasal belirteçler doğrudur ancak asbeste maruz kalanlarda sayıca en sık görülen malignite mezotelyoma değil bronkojenik karsinomdur.",
+      "Doğru: Plevral malign mezotelyoma kalretinin (+), WT-1 (+), CK5/6 (+) ve D2-40 (+) iken adenokarsinom belirteçleri (TTF-1, CEA, Napsin A) negatiftir. Asbest maruziyetinde en spesifik tümör mezotelyoma olmakla birlikte sayıca en sık gelişen malignite (özellikle sigara ile sinerjik etkiyle) bronkojenik karsinomdur.",
+      "Yanlış: Sinaptofizin ve CD56 nöroendokrin akciğer tümörlerinin belirteçleridir."
+    ],
+    "trapNote": "Klasik TUS asbest tuzağı: Maruziyetin en sık bulgusu = Plevral plaklar (premalign değildir!) | En SPESİFİK malignite = Mezotelyoma (sigara riski artırmaz) | En SIK malignite = Bronkojenik karsinom (sigara ile ~55 kat sinerji!).",
+    "bridgeNote": "Patoloji ↔ Göğüs Hastalıkları: Asbestozis alt loblarda fibrozis yaparken silikozis ve kömür işçisi pnömokonyozu üst loblarda baskındır; silikozis tüberküloz riskini belirgin artırır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_015",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Kardiyovasküler Sistem Patolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "63 yaşında erkek hasta, sol ön inen koroner arter (LAD) tıkanıklığına bağlı geniş transmural anterior miyokard infarktüsü nedeniyle yoğun bakımda izlenirken 5. günde ani göğüs ağrısı, boyun venöz dolgunluğu, kalp seslerinde derinden gelme ve nabızsız elektriksel aktivite gelişiyor. Otopside perikard boşluğunda yoğun kanama (hemoperikardiyum) ve infarkt merkezinde sol ventrikül serbest duvar rüptürü saptanıyor.\n\nMekanik rüptür riskinin zirve yaptığı bu zaman diliminde (4–7. günler) infarkt alanında baskın olması beklenen histolojik bulgu aşağıdakilerden hangisidir?",
+    "options": [
+      "Işık mikroskopisinde belirgin değişiklik olmaması; yalnızca elektron mikroskopisinde mitokondriyal amorf yoğunlaşmalar",
+      "İnfarkt kenarında dalgalı lifler (wavy fibers) ve erken interstisyel ödem",
+      "Yoğun nötrofil infiltrasyonu ve epikardda akut fibrinöz perikardit",
+      "Hücreden fakir, yoğun tip I kollajen liflerinden oluşan olgun fibröz skar",
+      "Ölü miyositlerin makrofajlar tarafından yoğun fagositozu ve kenarlarda granülasyon dokusunun başlaması"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Işık mikroskopisinde bulgu olmaması ve sadece ultrastrüktürel değişiklikler infarktın ilk 0–4 saatlik dönemine aittir.",
+      "Yanlış: Dalgalı lifler (wavy fibers) ve erken koagülasyon nekrozu 4–12 saat arasında görülür.",
+      "Yanlış: Baskın nötrofil infiltrasyonu ve akut fibrinöz perikardit 1–3. günlerin karakteristiğidir.",
+      "Yanlış: Olgun yoğun kollajen skar dokusu 2 aydan sonra tamamlanır ve bu dönemde rüptür değil gerçek ventriküler anevrizma riski öne çıkar.",
+      "Doğru: Miyokard infarktüsünün 4–7. günlerinde makrofajların nekrotik miyositleri yoğun biçimde fagosite etmesi infarkt duvarını maksimum düzeyde yumuşatır; bu nedenle serbest duvar, interventriküler septum ve papiller kas rüptürü riski bu pencerede en yüksektir."
+    ],
+    "trapNote": "MI zaman çizelgesi özeti: 4–12 sa = Dalgalı lifler | 1–3 gün = Nötrofil + Fibrinöz perikardit | 4–7 gün = Makrofaj fagositozu + RÜPTÜR ZİRVESİ | 1–2 hafta = Granülasyon dokusu | >2 ay = Yoğun skar (anevrizma).",
+    "bridgeNote": "Patoloji ↔ Kardiyoloji: MI'nın 4–7. gününde ani tamponad serbest duvar rüptürünü, yeni sert holosistolik üfürüm ve sağ ventrikülde O2 artışı VSD'yi, akut akciğer ödemi ve yeni mitral yetersizlik üfürümü ise posteromediyal papiller kas rüptürünü düşündürür.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_016",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Kardiyovasküler Sistem Patolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "19 yaşında profesyonel erkek basketbolcu antrenman sırasında ani senkop sonrası hayatını kaybediyor. Otopside kalp ağırlığında belirgin artış, sol ventrikül çıkış yolunu daraltan asimetrik interventriküler septal hipertrofi ('muz şeklinde' ventrikül kavitesi) ve anterior mitral kapakta sürtünme plağı izleniyor. Mikroskopik incelemede belirgin miyosit hipertrofisi, miyosit demetlerinin karmaşık açılarla düzensiz dizilimi (miyofibriler dizorganizasyon) ve interstisyel fibrozis saptanıyor.\n\nBu kardiyomiyopati tipinde en sık mutasyona uğrayan sarkomer proteini ve kalıtım paterni aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Distrofin (DMD) — X'e bağlı resesif",
+      "Beta-miyozin ağır zinciri (MYH7) / MYBPC3 — Otozomal dominant",
+      "Plakoglobin / Desmoplakin — Aritmojenik sağ ventrikül kardiyomiyopatisi",
+      "Transtiretin (TTR) — Restriktif kardiyomiyopati",
+      "Fibrillin-1 (FBN1) — Kistik mediyal dejenerasyon"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Distrofin mutasyonları (Duchenne/Becker musküler distrofi) X'e bağlı resesif kalıtılır ve hipertrofik değil dilate kardiyomiyopati yapar.",
+      "Doğru: Hipertrofik kardiyomiyopati (HCM) otozomal dominant kalıtılan sarkomerik protein hastalığıdır; en sık MYH7 (beta-miyozin ağır zinciri) ve MYBPC3 (miyozin bağlayıcı protein C) genleri etkilenir. Asimetrik septal hipertrofi ve miyofibriler dizorganizasyon (myofiber disarray) tipiktir.",
+      "Yanlış: Desmozom proteinlerinin (plakoglobin, desmoplakin) mutasyonu sağ ventrikül duvarında fibroadipöz doku yerleşimiyle giden aritmojenik sağ ventrikül kardiyomiyopatisine yol açar.",
+      "Yanlış: Transtiretin birikimi senil sistemik veya ailesel kardiyak amiloidoz oluşturarak restriktif kardiyomiyopati yapar.",
+      "Yanlış: Fibrillin-1 mutasyonu Marfan sendromunda aort kök dilatasyonu ve diseksiyona zemin hazırlar."
+    ],
+    "trapNote": "Genç sporcuda ani ölüm + asimetrik septal hipertrofi + miyofibriler dizorganizasyon = Hipertrofik KMP (MYH7 / MYBPC3, OD). Dilate KMP'de en sık genetik neden ise titin (TTN) mutasyonudur.",
+    "bridgeNote": "Patoloji ↔ Kardiyoloji: Hipertrofik KMP'de diyastolik doluş bozukluğu ön plandadır; ön yükü azaltan Valsalva ve ayağa kalkma dinamik çıkış yolu darlığını artırıp üfürümü şiddetlendirir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_017",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hepatobiliyer ve Pankreas Patolojisi",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "44 yaşında hayatı boyunca sigara içmemiş erkek hasta, ilerleyici efor dispnesi ve açıklanamayan transaminaz yüksekliği nedeniyle değerlendiriliyor. Toraks BT'de her iki akciğer alt loblarında belirgin panasiner amfizem izleniyor. Karaciğer biyopsisinde periportal hepatositlerin sitoplazmasında yuvarlak-oval, eozinofilik, PAS pozitif ve diyastaza dirençli globüller saptanıyor.\n\nBu hastada karaciğer hasarının temel patogenetik mekanizması ve en ağır klinik tabloyla ilişkili genotip aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Hepatositlerde serbest nötrofil elastaz aktivasyonu ile doğrudan parankim yıkımı — PiMM",
+      "Hepatositlerde aşırı hemosiderin birikimine bağlı oksidatif stres — HFE C282Y",
+      "Safra kanaliküllerine bakır atılımında ATP7B taşıyıcı defekti — PiMZ",
+      "Yanlış katlanan mutant proteinin hepatosit endoplazmik retikulumunda birikerek ER stresine yol açması — PiZZ",
+      "Hepatosit lizozomlarında diyastaza duyarlı glikojen birikimi — GAA eksikliği"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Serbest nötrofil elastaz aktivitesi karaciğer hasarının değil akciğerdeki panasiner amfizemin mekanizmasıdır; ayrıca PiMM normal (yabanıl tip) genotiptir.",
+      "Yanlış: HFE C282Y homozigotluğu herediter hemokromatozis nedenidir ve karaciğerde Prusya mavisi (+) hemosiderin birikimi yapar.",
+      "Yanlış: ATP7B mutasyonu Wilson hastalığıdır (rodanin/orsein pozitif bakır birikimi); PiMZ ise heterozigot taşıyıcı genotiptir.",
+      "Doğru: Alfa-1 antitripsin (SERPINA1) eksikliğinde en ağır tablo PiZZ homozigotluğunda gelişir. Akciğerde proteaz-antiproteaz dengesizliği panasiner amfizem yaparken, karaciğer hasarı yanlış katlanmış mutant proteinin hepatosit endoplazmik retikulumunda polimerize olup birikmesi (ER stresi/apoptoz) sonucu oluşur ve biyopside PAS (+), diyastaza dirençli globüller görülür.",
+      "Yanlış: Glikojen birikimi PAS (+) olmasına karşın diyastaz ile sindirilir (diyastaza duyarlı); alfa-1 antitripsin globülleri glikoprotein yapısında olduğundan diyastaza dirençlidir."
+    ],
+    "trapNote": "Mekanizma tuzağı: AAT eksikliğinde akciğer hasarı 'fonksiyon kaybı' (elastaz artışı), karaciğer hasarı ise 'toksik fonksiyon kazancı' (mutant proteinin ER'de birikmesi) sonucudur. PAS (+) diyastaza DİRENÇLİ globül = AAT eksikliği!",
+    "bridgeNote": "Patoloji ↔ Göğüs Hastalıkları/Gastroenteroloji: Sentriasiner amfizem sigara içicilerinde üst loblarda baskınken, AAT eksikliğindeki panasiner amfizem alt loblarda baskındır; hastalık ayrıca çocukluk çağında neonatal kolestaz ve erişkinde siroz/HCC yapabilir.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_018",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hepatobiliyer ve Pankreas Patolojisi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Pankreas duktal adenokarsinomunun prekürsör lezyonu olan pankreatik intraepitelyal neoplazi (PanIN) dizisinde en erken aşamada aktive olan ve tümörlerin %90'ından fazlasında saptanan onkogen ile geç evrede sık inaktive olan TGF-beta yolağı tümör baskılayıcı geni aşağıdakilerin hangisinde doğru sırayla verilmiştir?",
+    "options": [
+      "KRAS — SMAD4 (DPC4)",
+      "BRAF — RB1",
+      "APC — MLH1",
+      "MYC — VHL",
+      "RET — NF1"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Pankreas duktal adenokarsinomu karsinogenezinde KRAS aktivasyonu en erken basamakta (PanIN-1, >%90) görülür; bunu CDKN2A (p16) kaybı izler ve geç evrede TP53 ile SMAD4 (DPC4) inaktivasyonu eklenir.",
+      "Yanlış: BRAF V600E papiller tiroid Ca, melanom ve saçlı hücreli lösemide; RB1 ise retinoblastom ve osteosarkomda tipiktir.",
+      "Yanlış: APC kolorektal adenom-karsinom dizisinin en erken mutasyonudur; MLH1 Lynch sendromunda DNA yanlış eşleşme onarım genidir.",
+      "Yanlış: MYC Burkitt lenfomada; VHL berrak hücreli renal hücreli karsinomda temel sürücüdür.",
+      "Yanlış: RET MEN 2/medüller tiroid Ca ile; NF1 nörofibromatozis tip 1 (nörofibromin) ile ilişkilidir."
+    ],
+    "trapNote": "Pankreas duktal adenokarsinomunda dörtlü genetik imza: KRAS (en erken, >%90) → CDKN2A/p16 (%95) → TP53 → SMAD4/DPC4 (geç evre). Histolojide yoğun desmoplastik stroma ve perinöral invazyon, klinikte ise Trousseau gezici tromboflebiti karakteristiktir.",
+    "bridgeNote": "Patoloji ↔ Genel Cerrahi: Pankreas başı kanseri ağrısız tıkanma sarılığı ve ele gelen ağrısız safra kesesi (Courvoisier bulgusu) ile gövde-kuyruk tümörlerinden daha erken belirti verir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_019",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Endokrin ve Sinir Sistemi Patolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "41 yaşında kadın hasta, tiroidde sert nodül ve servikal lenfadenopati nedeniyle opere ediliyor. Aile öyküsünde bilateral feokromositoma ve primer hiperparatiroidi bulunduğu öğreniliyor. Histopatolojik incelemede poligonal ve iğsi nöroendokrin hücre yuvalarının arasında, Kongo kırmızısı ile boyanan ve polarize ışık altında elma yeşili çift kırılım gösteren ekstrasellüler amorf madde birikimi izleniyor.\n\nBu tümörün köken aldığı hücre, özgül tümör belirteci ve ilişkili proto-onkogen aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Tiroid foliküler epitel hücresi — Tiroglobulin — BRAF V600E",
+      "Tiroid foliküler epitel hücresi — Tiroglobulin — PAX8-PPARG",
+      "Parafoliküler C hücresi — Kalsitonin — RET proto-onkogeni",
+      "Hürthle (onkositer) hücresi — Parathormon — MEN1 (menin)",
+      "Tiroid foliküler epitel hücresi — Kalsitonin — TP53"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Foliküler hücre kökenli ve BRAF V600E ilişkili tümör Papiller tiroid karsinomudur; 'Orphan Annie eye' buzlu cam çekirdek, nükleer yarık ve psammoma cisimcikleri ile karakterizedir.",
+      "Yanlış: PAX8-PPARG translokasyonu veya RAS mutasyonu foliküler tiroid karsinomunda görülür; kapsül/damar invazyonu ve hematojen yayılım tipiktir.",
+      "Doğru: Medüller tiroid karsinomu parafoliküler C hücrelerinden köken alan nöroendokrin bir tümördür; kalsitonin salgılar, stromasında prokalsitonin/kalsitonin kaynaklı Kongo kırmızısı (+) amiloid birikimi bulunur ve MEN 2A/2B sendromlarında RET proto-onkogen mutasyonu ile ilişkilidir.",
+      "Yanlış: MEN1 (menin) hipofiz, paratiroid ve pankreas nöroendokrin tümörlerini (3P) içerir; medüller tiroid Ca MEN 2'nin bileşenidir.",
+      "Yanlış: TP53 kaybı anaplastik (indiferansiye) tiroid karsinomunda sıktır ve kalsitonin salgılamaz."
+    ],
+    "trapNote": "Tiroid kanseri hızlı ayrımı: Papiller = Orphan Annie eye + psammoma + BRAF V600E + lenfatik | Foliküler = kapsül/damar invazyonu + hematojen | Medüller = C hücresi + kalsitonin + Kongo(+) amiloid + MEN 2 RET.",
+    "bridgeNote": "Patoloji ↔ Endokrinoloji/Cerrahi: MEN 2 şüphesinde tiroidektomiden önce mutlaka feokromositoma taranmalı; varsa hipertansif krizi önlemek için önce feokromositoma opere edilmelidir.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_020",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Endokrin ve Sinir Sistemi Patolojisi",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Santral sinir sistemi tümörleri ve nörodejeneratif hastalıkların patolojisi ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Glioblastomda (DSÖ Derece 4) nekroz alanları çevresinde tümör hücrelerinin dizilmesiyle oluşan psödopalizad nekroz ve glomerüloid mikrovasküler proliferasyon tipiktir",
+      "Menenjiyomlar araknoid meningotelyal hücrelerden köken alır; girdapsı (whorl) dizilim, psammoma cisimcikleri ve 22q (NF2) delesyonu sıktır",
+      "Alzheimer hastalığında kortekste ekstrasellüler beta-amiloid (A-beta) nöritik plaklar ve nöron içinde hiperfosforile tau içeren nörofibriler yumaklar birikir",
+      "Pilostik astrositom çocuklarda en sık serebellumda kistik-mural nodüllü kitle oluşturur ve histolojide eozinofilik Rosenthal lifleri görülür",
+      "Oligodendrogliomlar en sık serebellumda yerleşir, GFAP kuvvetli pozitiftir ve tanı koydurucu moleküler belirteci BRAF V600E mutasyonudur"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: Psödopalizad nekroz, glomerüloid mikrovasküler proliferasyon ve GFAP pozitifliği glioblastomun temel histolojik ölçütleridir.",
+      "Doğru ifade: Menenjiyom ekstraaksiyel dural tabanlı tümördür; girdapsı (whorl) hücre dizilimi, psammoma cisimcikleri, EMA pozitifliği ve NF2 (22q) kaybı karakteristiktir.",
+      "Doğru ifade: Alzheimer hastalığının iki temel mikroskobik imzası ekstrasellüler A-beta plakları ve intrasellüler hiperfosforile tau nörofibriler yumaklarıdır.",
+      "Doğru ifade: Pilostik astrositom (DSÖ Derece 1) iyi prognozlu pediyatrik serebellar tümördür; Rosenthal lifleri ve eozinofilik granüler cisimcikler tipiktir.",
+      "YANLIŞ İFADE (Doğru cevap): Oligodendrogliomlar erişkinlerde en sık serebral hemisferlerin frontal loblarında yerleşir; kalsifikasyon, 'sahanda yumurta' (fried-egg) perinükleer halolar ve tavuk kümesi kapiller ağı gösterir. Tanı koydurucu moleküler imzası IDH1/2 mutasyonu ile birlikte 1p/19q kodelesyonudur."
+    ],
+    "trapNote": "SSS tümör eşleşmeleri: Glioblastom → Psödopalizad nekroz + GFAP+ | Menenjiyom → Whorl + Psammoma + NF2/22q | Oligodendrogliom → Frontal + Kalsifikasyon + 'Sahanda yumurta' + IDH/1p19q | Pilostik astrositom → Serebellum + Rosenthal lifleri.",
+    "bridgeNote": "Patoloji ↔ Nöroloji/Nöroşirürji: 1p/19q kodelesyonlu oligodendrogliomlar kemoterapi ve radyoterapiye astrositomlardan daha iyi yanıt verir ve prognozu daha iyidir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
   }
 ]

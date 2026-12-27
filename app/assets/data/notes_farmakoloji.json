@@ -123,5 +123,160 @@
     "trapNote": "Beta-bloker doz aşımının özgül antidotu IV glukagondur (Gs/cAMP artışı); propranololde QRS genişse NaHCO3 eklenir.",
     "bridgeNote": "Atropin dozunu belirleyen en doğru klinik hedef taşikardi değil, bronşiyal sekresyonların kurumasıdır.",
     "reference": "Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "note_farm_006",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Genel Farmakoloji — Farmakokinetik ve Farmakodinamik",
+    "title": "Eliminasyon Kinetiği, Doz Hesabı & Doz-Cevap Eğrileri",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Sıfırıncı derece eliminasyonun sürpriz toksisitesi, yükleme/idame dozu formülleri ve EC50–Emax eğrisi değişimleri her TUS döneminde temel belirleyicidir.",
+    "keyPoints": [
+      "Sıfırıncı derece (zero-order / doyurulabilir) eliminasyon gösteren üç klasik ilaç (PEA): Fenitoin, Etanol, yüksek doz Aspirin. Birim zamanda sabit miktarda ilaç atılır; konsantrasyon arttıkça yarı ömür uzar ve küçük doz artışları orantısız toksisite yapar.",
+      "Yükleme dozu LD = (Vd × hedef Cp) / F olup temel olarak dağılım hacmine bağlıdır ve böbrek/karaciğer yetmezliğinde genellikle değişmez; idame dozu MD = (CL × hedef Cp) / F ise klirense bağlı olduğundan organ yetmezliğinde azaltılır.",
+      "Kompetitif antagonist doz-cevap eğrisini paralel sağa kaydırır (EC50 artar, Emax değişmez); irreversibl/nonkompetitif antagonist ise yedek reseptör yoksa Emax değerini düşürür ve yüksek agonist dozuyla aşılamaz.",
+      "Parsiyel agonist tek başına tam agonistten düşük Emax üretir; ancak tam agonist ortamında reseptör için yarışarak net yanıtı düşürür (ör. buprenorfinin morfin bağımlısında yoksunluk tetiklemesi)."
+    ],
+    "confusions": [
+      {
+        "title": "Sıfırıncı Derece vs Birinci Derece Eliminasyon",
+        "left": "Sıfırıncı derece (PEA): Sabit miktar/saat, yarı ömür doza bağlı uzar",
+        "right": "Birinci derece (çoğu ilaç): Sabit oran (%/saat), yarı ömür sabit (4–5 × t1/2'de kararlı durum)"
+      },
+      {
+        "title": "Kompetitif vs Nonkompetitif Antagonist",
+        "left": "Kompetitif: EC50↑ (potens↓), Emax değişmez (aşılabilir)",
+        "right": "Nonkompetitif/İrreversibl: Emax↓ (aşılamaz), yedek reseptör varsa önce EC50↑"
+      }
+    ],
+    "trapNote": "Daha küçük EC50 (yüksek potens) mutlaka daha yüksek efikasite (Emax) veya daha üstün klinik etkinlik anlamına gelmez; kararlı duruma ulaşma süresi ise dozdan değil yalnızca yarı ömürden (4–5 × t1/2) etkilenir.",
+    "bridgeNote": "Farmakoloji ↔ Klinik Nöroloji: Fenitoin %90 albümine bağlıdır; hipoalbüminemi veya üremi varlığında total fenitoin düzeyi normal görünse bile serbest (aktif) fenitoin toksik düzeyde olabilir.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı); Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "note_farm_007",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kardiyovasküler Farmakoloji — Antiaritmik ve Antihipertansifler",
+    "title": "Amiodaron, Adenozin & Sakubitril/Valsartan (ARNI)",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık / 2026 Trend",
+    "summaryLead": "Amiodaronun çoklu organ toksisitesi, adenozinin reseptör etkileşimleri ve sakubitril/valsartanda 36 saatlik washout kuralı KVS farmakolojisinin en yüksek getirili çekirdeğidir.",
+    "keyPoints": [
+      "Amiodaron (Sınıf III): En mortal yan etkisi pulmoner fibrozis (DLCO düşüşü); ayrıca iyot içeriği nedeniyle hem hipo- hem hipertiroidi, korneal mikrodeposit, mavi-gri cilt pigmentasyonu ve hepatotoksisite yapar. QT'yi belirgin uzatır ama torsades de pointes riski düşüktür.",
+      "Adenozin: Yarı ömrü <10 sn olan IV hızlı bolus ajanı olup akut SVT'de (AVNRT/AVRT) ilk tercihtir; metilksantinler (teofilin, kafein) adenozini antagonize ederken dipiridamol geri alımı önleyerek etkisini potansiyalize eder.",
+      "Sakubitril/Valsartan (ARNI): Neprilisin inhibisyonu (ANP/BNP artışı) + AT1 blokajı birleşimidir. ACEi ile birlikte verilmesi bradikinin birikimi ve ağır anjiyoödem yaptığı için geçişte en az 36 saat washout zorunludur.",
+      "İlaç ilişkili lupus (anti-histon antikoru pozitif, böbrek ve MSS genellikle korunur) yapan klasik KVS ilaçları hidralazin (yavaş asetilatörlerde belirgin) ve prokainamiddir."
+    ],
+    "confusions": [
+      {
+        "title": "Amiodaron vs Sotalol (Sınıf III)",
+        "left": "Amiodaron: Pulmoner fibrozis, tiroid/kornea toksisitesi, TdP riski DÜŞÜK",
+        "right": "Sotalol: Ek β-blokaj, böbrekten atılır, TdP riski YÜKSEK"
+      },
+      {
+        "title": "ARNI Geçişi & Kalp Yetmezliği Biyobelirteci",
+        "left": "ACEi → ARNI: En az 36 saat washout ŞART · Takip: NT-proBNP",
+        "right": "ARB → ARNI: Washout gerekmez · BNP tedavi altında farmakolojik yükselir"
+      }
+    ],
+    "trapNote": "Amiodaron yarı ömrü 40–60 güne ulaşabildiği için ilaç kesilse bile yan etkiler aylarca sürebilir; başlangıçta mutlaka SFT/DLCO, TSH ve karaciğer fonksiyon testleri kaydedilmelidir.",
+    "bridgeNote": "Farmakoloji ↔ Kardiyoloji: Sınıf IC antiaritmikler (flekainid, propafenon) yapısal kalp hastalığı veya geçirilmiş miyokard enfarktüsü bulunan hastalarda proaritmik mortalite artışı nedeniyle kontrendikedir.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı); Katzung (16. baskı)"
+  },
+  {
+    "id": "note_farm_008",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom Sinir Sistemi — Kolinerjik ve Adrenerjik Ajanlar",
+    "title": "Feokromositoma Hazırlığı & Nöromüsküler Blokerler",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Feokromositomada α-önce kuralı ile süksinilkolinin Faz I blok, hiperkalemi ve malign hipertermi tuzakları otonom sinir sisteminin en sık test edilen kliniko-farmakolojik başlıklarıdır.",
+    "keyPoints": [
+      "Feokromositoma preoperatif hazırlığında önce α-bloker (fenoksibenzamin = irreversibl α1/α2 veya doksazosin = selektif α1) ve sıvı/tuz replasmanı başlanır; β-bloker ancak yeterli α-blokaj sonrası eklenir (aksi halde β2 vazodilatasyon kaybıyla karşılanmamış α1 hipertansif krizi gelişir).",
+      "Süksinilkolin (depolarizan bloker) Faz I bloğu neostigmin gibi antikolinesterazlarla geri çevrilmez, aksine derinleşir ve uzar; plazma psödokolinesteraz eksikliğinde uzamış apne gelişir.",
+      "Süksinilkolin geniş yanık (>24–48 saat), crush travması ve denervasyonda ekstrasinaptik NM reseptör artışı nedeniyle ölümcül hiperkalemi oluşturabilir; RYR1 mutasyonunda ise malign hipertermiyi tetikler (antidot: IV dantrolen).",
+      "Non-depolarizan blokerler (roküronyum, veküronyum) neostigmin (+ glikopirolat/atropin) veya kapsülasyon yapan sugammadeks ile geri çevrilir. Kolinerjiklerden pilokarpin (M3 agonist) kserostomi/glokomda, skopolamin ise taşıt tutmasında kullanılır."
+    ],
+    "confusions": [
+      {
+        "title": "Süksinilkolin Faz I vs Non-depolarizan Blok",
+        "left": "Süksinilkolin Faz I: Fasikülasyon (+), neostigmin bloğu UZATIR",
+        "right": "Roküronyum/Veküronyum: Fasikülasyon (−), neostigmin veya sugammadeks geri çevirir"
+      },
+      {
+        "title": "Feokromositomada İlaç Sırası",
+        "left": "Doğru sıra: Önce α-bloker (fenoksibenzamin) → Sonra β-bloker",
+        "right": "Tehlikeli hata: Önce β-bloker → β2 kaybı + karşılanmamış α1 krizi!"
+      }
+    ],
+    "trapNote": "Katekolamin sentezinde hız kısıtlayıcı enzim tirozin hidroksilazı inhibe eden ilaç metildopa değil metirozindir (α-metiltirozin); malign hiperterminin en erken intraoperatif işareti ise açıklanamayan end-tidal CO2 artışıdır.",
+    "bridgeNote": "Farmakoloji ↔ Anesteziyoloji: Kokain ilişkili akut hipertansif kriz ve göğüs ağrısında da saf β-blokerlerden kaçınılır; ilk basamakta IV benzodiazepinler ve vazodilatörler (nitrogliserin/fentolamin) tercih edilir.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı); Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "note_farm_009",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi — Antiepileptik ve Psikofarmakoloji",
+    "title": "Lityum, Klozapin & Kritik Antiepileptik Etkileşimleri",
+    "readingMinutes": 3,
+    "frequencyTag": "2026 Fark Yaratan",
+    "summaryLead": "Lityumun renal klirens etkileşimleri, valproat-lamotrijin glukuronidasyon tuzağı, karbamazepin toksisiteleri ve klozapin güvenlilik izlemi SSS sorularının ana odağıdır.",
+    "keyPoints": [
+      "Lityum dar terapötik aralıklıdır (0,6–1,2 mEq/L); tiyazid diüretikleri, NSAİİ'ler ve ACEi/ARB'ler proksimal geri emilimi artırarak toksisiteyi (kaba tremor, ataksi, dizartri) tetikler. Nefrojenik Dİ tedavisinde ENaC blokörü amilorid seçilir; 1. trimesterde Ebstein anomalisi riski taşır.",
+      "Valproik asit hepatik UGT (glukuronidasyon) enzimlerini güçlü inhibe ederek lamotrijin düzeyini ~2 katına çıkarır ve ölümcül SJS/TEN riskini belirgin artırır; ayrıca en yüksek nöral tüp defekti (spina bifida) riskine sahip antiepileptiktir.",
+      "Karbamazepin güçlü CYP otoindüksiyonu yapar, ADH yanıtını artırarak SIADH (hiponatremi) geliştirebilir, aplastik anemiye yol açabilir ve HLA-B*1502 taşıyıcılarında yüksek SJS/TEN riski nedeniyle genetik tarama gerektirir.",
+      "Klozapin tedaviye dirençli şizofreni ve intihar riskini azaltmada en güçlü antipsikotiktir; ancak agranülositoz (düzenli mutlak nötrofil sayısı izlemi), miyokardit, metabolik sendrom ve doza bağlı nöbet riski taşır."
+    ],
+    "confusions": [
+      {
+        "title": "Lamotrijin + Valproat vs Lamotrijin + Karbamazepin",
+        "left": "Valproat (UGT inhibitörü): Lamotrijin düzeyi ~2× ARTAR → SJS/TEN riski",
+        "right": "Karbamazepin/Fenitoin (UGT indükleyicisi): Lamotrijin düzeyi AZALIR"
+      },
+      {
+        "title": "Nefrojenik Dİ (Lityum) vs Santral Dİ",
+        "left": "Lityum ilişkili NDI: ENaC blokajı için Amilorid (ADH yanıtsız)",
+        "right": "Santral Dİ: ADH analoğu Desmopressin (dDAVP)"
+      }
+    ],
+    "trapNote": "Etosüksimid talamik T-tipi Ca2+ kanallarını bloke ederek yalnızca absans nöbetinde etkilidir; vigabatrin ise GABA transaminaz inhibisyonu yaparken irreversibl bilateral görme alanı daralmasına yol açabilir.",
+    "bridgeNote": "Farmakoloji ↔ Psikiyatri: Klozapinin en sık erken hematolojik takibinde kritik eşik mutlak nötrofil sayısıdır (ANC); ağır lityum zehirlenmesinde (>2,5–4 mEq/L veya ağır nörotoksisite) kesin uzaklaştırma yöntemi hemodiyalizdir.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı); Katzung (16. baskı)"
+  },
+  {
+    "id": "note_farm_010",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Solunum, GİS ve Yeni Hedefli Biyolojikler",
+    "title": "Tip 2 Astım Biyolojikleri, Tirzepatid & GİS İlaç Tuzakları",
+    "readingMinutes": 2,
+    "frequencyTag": "Yeni Trend (2026)",
+    "summaryLead": "Ağır astımda hedefe yönelik monoklonal antikorlar, ikili GIP/GLP-1 agonisti tirzepatid ve uzun dönem PPI/ondansetron yan etkileri 2026–2027 TUS'un yükselen sınav başlıklarıdır.",
+    "keyPoints": [
+      "Ağır astım biyolojikleri: Omalizumab (serbest IgE), Mepolizumab/Reslizumab (serbest IL-5), Benralizumab (IL-5Rα, ADCC ile eozinofil deplesyonu), Dupilumab (IL-4Rα → hem IL-4 hem IL-13 blokajı) ve Tezepelumab (epitelyal alarmin TSLP; T2-düşük astımda da etkili).",
+      "Tirzepatid haftalık SC uygulanan ilk ikili GIP + GLP-1 reseptör agonistidir; belirgin HbA1c ve ağırlık kaybı sağlar ancak kişisel/ailevi medüller tiroid karsinomu veya MEN tip 2 öyküsünde kesin kontrendikedir.",
+      "Uzun dönem proton pompa inhibitörü (PPI) kullanımı intestinal emilimi bozarak hipomagnezemi (dirençli hipokalsemi/hipokalemi), B12/demir eksikliği, osteoporotik kırık, C. difficile koliti ve akut interstisyel nefrit riskini artırır.",
+      "Ondansetron kemoterapi ve postoperatif bulantı-kusmada güçlü bir 5-HT3 reseptör antagonistidir; en önemli kardiyak uyarısı doza bağlı QT aralığı uzamasıdır (ayrıca baş ağrısı ve kabızlık sık görülür)."
+    ],
+    "confusions": [
+      {
+        "title": "Ağır Astım Biyolojikleri Hedef Ayrımı",
+        "left": "Dupilumab: IL-4Rα (IL-4 + IL-13) · Astım + Atopik Dermatit + Nazal Polip",
+        "right": "Tezepelumab: TSLP (epitelyal alarmin) · T2-yüksek ve T2-düşük ağır astım"
+      },
+      {
+        "title": "Tirzepatid vs Semaglutid",
+        "left": "Tirzepatid: İkili GIP + GLP-1 agonisti (oral kontraseptif emilimine dikkat)",
+        "right": "Semaglutid: Selektif GLP-1 agonisti (ikisi de MTC/MEN tip 2'de kontrendike)"
+      }
+    ],
+    "trapNote": "Uzun süreli PPI kullanan hastada replasmana dirençli hipokalsemi ve hipokalemi saptandığında ilk düşünülmesi gereken altta yatan elektrolit bozukluğu hipomagnezemidir!",
+    "bridgeNote": "Farmakoloji ↔ Göğüs Hastalıkları / Endokrinoloji: Tirzepatid ve GLP-1 agonistleri gastrik boşalmayı geciktirdiğinden elektif genel anestezi öncesi aspirasyon riski ve oral ilaç emilimi açısından değerlendirilmelidir.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı); Goodman & Gilman's (14. baskı)"
   }
 ]

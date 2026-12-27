@@ -125,5 +125,145 @@
     "trapNote": "Normal EKG'de ani K+ > 6 mEq/L + çok düşük Ca2+ ve ALP gördüğünde tedavi vermeden önce EDTA kontaminasyonunu dışla.",
     "bridgeNote": "Lesch-Nyhan'da allopurinol böbrek ve eklem hasarını önler ancak nörolojik bulguları düzeltmez.",
     "reference": "Tietz Clinical Chemistry (8. baskı)"
+  },
+  {
+    "id": "note_biyo_006",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "title": "Hiperlipidemiler, MCAD, Keton ve Safra Asitleri",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Lipoprotein bozukluklarında ksantom tipi genetik defekti, açlık hipoglisemisinde keton yokluğu yağ asidi oksidasyon defektini ele verir.",
+    "keyPoints": [
+      "Ailesel hiperkolesterolemi (Tip IIa, OD): LDLR (veya ApoB-100/PCSK9) defekti → izole LDL↑↑, Aşil tendon ksantomu, erken KAH; PCSK9 LDLR'yi lizozomal yıkıma yönlendirir.",
+      "Tip I Hiperşilomikronemi (LPL veya ApoC-II eksikliği): Şilomikron↑↑ (TG >1000 mg/dL), erüptif ksantom, pankreatit; Tip III (ApoE2/E2): Kalıntı lipoprotein↑, palmar çizgi ksantomu.",
+      "MCAD eksikliği: En sık yağ asidi β-oksidasyon defekti; açlıkta ağır non-ketotik hipoglisemi, dikarboksilik asitüri ve yüksek C8-oktanoilkarnitin (MCT verilmez!).",
+      "Keton ve safra asitleri: Ketogenez hız kısıtlayıcı enzimi mitokondriyal HMG-KoA sentaz; karaciğer tiyoforaz (SCOT) içermediği için keton kullanamaz. Safra asidi hız kısıtlayıcı enzimi kolesterol 7α-hidroksilazdır."
+    ],
+    "confusions": [
+      {
+        "title": "CPT-I Eksikliği vs MCAD Eksikliği",
+        "left": "CPT-I (uzun zincir taşınımı): MCT tedavisi yararlıdır",
+        "right": "MCAD (orta zincir β-oksidasyonu): MCT toksiktir ve kontrendikedir"
+      },
+      {
+        "title": "HMG-KoA Enzimleri",
+        "left": "HMG-KoA redüktaz (sitozol/düz ER): Kolesterol sentezi hız kısıtlayıcı",
+        "right": "HMG-KoA sentaz (mitokondri): Keton sentezi hız kısıtlayıcı"
+      }
+    ],
+    "trapNote": "Diyabetik ketoasidozda baskın keton β-hidroksibütirattır ancak idrar nitroprussid testi yalnız asetoasetatı ölçer; hepatositler ve eritrositler keton okside edemez.",
+    "bridgeNote": "Biyokimya ↔ Kardiyoloji/Pediatri: Statin + PCSK9 inhibitörü LDL reseptör yüzey yoğunluğunu katlarken, MCAD eksikliğinde temel koruyucu yaklaşım uzun açlıktan kaçınmaktır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "note_biyo_007",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Vitaminler ve Eser Elementler",
+    "title": "B1 (Tiamin), B3 (Pelagra), Çinko ve Bakır Bozuklukları",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Suda eriyen vitamin koenzimleri ve eser element taşıyıcıları, karakteristik dermatolojik ve nörolojik triadlarla klinik biyokimyanın en sık sorulan alanıdır.",
+    "keyPoints": [
+      "Tiamin (B1 — TPP): PDH, α-KGDH, BCKAD ve transketolaz kofaktörüdür; eksikliği kuru/yaş beriberi ve Wernicke-Korsakoff yapar (tanı: eritrosit transketolaz aktivasyonu).",
+      "Niasin (B3 — NAD+/NADP+): Eksikliğinde pelagra (3D: Dermatit [Casal kolyesi], Diyare, Demans); mısır ağırlıklı beslenme, Hartnup hastalığı (triptofan emilim defekti), karsinoid sendrom ve izoniazid (B6 tüketimi) ile gelişir.",
+      "Çinko (Akrodermatitis enteropatika, AR, SLC39A4/ZIP4): Sütten kesme döneminde periorifisyal/akral dermatit, alopesi, diyare, yara iyileşmesinde gecikme ve düşük serum ALP.",
+      "Bakır (Wilson, AR, ATP7B): Safraya bakır atılımı ve seruloplazmin yüklenmesi bozulur → düşük seruloplazmin, yüksek serbest/idrar bakırı, Kayser-Fleischer halkası, siroz ve distoni."
+    ],
+    "confusions": [
+      {
+        "title": "Bakır Taşıyıcı Defektleri",
+        "left": "Menkes (ATP7A, XR): Bakır emilimi bozuk, kıvırcık saç, lizil oksidaz↓",
+        "right": "Wilson (ATP7B, AR): Bakır atılımı bozuk, hepatik/bazal ganglion birikimi, Kayser-Fleischer"
+      }
+    ],
+    "trapNote": "Alkolik veya malnütrisyonlu hastada dekstrozdan ÖNCE tiamin verilmezse akut Wernicke ensefalopatisi tetiklenir; hem Wilson hem Menkes'te serum seruloplazmini düşüktür.",
+    "bridgeNote": "Biyokimya ↔ Dahiliye/Pediatri: Akrodermatitis enteropatikada düşük serum ALP çinko eksikliği için hızlandırıcı laboratuvar ipucudur; Wilson tedavisinde D-penisilamin, trientin ve intestinal bakır emilimini engelleyen çinko kullanılır.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "note_biyo_008",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hem ve Porfirin Metabolizması",
+    "title": "Hem Sentezi, Porfiriler (AIP vs PCT) ve Kurşun",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Porfirilerde fotosensitivite olup olmaması ve kurşun zehirlenmesinde PBG'nin normal kalması, yolak şemasını bilerek tek bakışta ayrılır.",
+    "keyPoints": [
+      "Hem sentezi 1. basamak (mitokondriyal ALA sentaz: glisin + süksinil-KoA, B6 bağımlı, hız kısıtlayıcı) ve son 3 basamak mitokondride, ara 4 basamak sitozolde gerçekleşir.",
+      "Akut İntermitan Porfiri (AIP, OD): PBG deaminaz (HMBS) eksikliği → CYP450 indükleyici ilaçlarla tetiklenen şiddetli karın ağrısı, nöropati, psikoz, hiponatremi, şarap rengi idrar (δ-ALA↑, PBG↑); fotosensitivite YOK.",
+      "Porfiria Kutanea Tarda (PCT): En sık porfiri; üroporfirinojen dekarboksilaz eksikliği → ağrısız büllöz fotosensitivite, hipertrikoz, üroporfirin↑; nöroviseral karın ağrısı YOK (tetikleyiciler: alkol, HCV, demir yükü).",
+      "Kurşun zehirlenmesi: δ-ALA dehidrataz (↑δ-ALA, normal PBG), ferroşelataz (↑çinko protoporfirin, ring sideroblast) ve pirimidin 5'-nükleotidaz (bazofilik noktalanma) inhibisyonu."
+    ],
+    "confusions": [
+      {
+        "title": "AIP vs Kurşun Zehirlenmesi",
+        "left": "AIP (PBG deaminaz↓): İdrar δ-ALA↑ ve PBG↑, tedavi IV hemin + glukoz",
+        "right": "Kurşun (δ-ALA dehidrataz & ferroşelataz↓): İdrar δ-ALA↑ ama PBG NORMAL, ZPP↑, bazofilik noktalanma"
+      }
+    ],
+    "trapNote": "IV hemin ve glukoz AIP'de eksik enzimi yerine koymaz; hepatik hız kısıtlayıcı ALAS1'i baskılayarak toksik δ-ALA ve PBG üretimini keser.",
+    "bridgeNote": "Biyokimya ↔ Hematoloji/Dermatoloji: PCT tanısı alan erişkin hastada mutlaka hepatit C, alkol kullanımı ve HFE ilişkili hemokromatozis taranmalı; tedavide flebotomi veya hidroksiklorokin uygulanmalıdır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "note_biyo_009",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Biyoenerjetik ve Elektron Transport Zinciri",
+    "title": "ETC İnhibitörleri, Uncoupler'lar ve mtDNA Kalıtımı",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Kompleks inhibitörleri ile uncoupler'ların oksijen tüketimi ve ısı üretimi üzerindeki zıt etkisi TUS biyoenerjetik sorularının merkezindedir.",
+    "keyPoints": [
+      "Proton pompalayan kompleksler I, III ve IV'tür (Kompleks II / süksinat dehidrogenaz proton pompalamaz); bu nedenle 1 NADH ≈ 2,5 ATP, 1 FADH2 ≈ 1,5 ATP üretir.",
+      "ETC inhibitörleri: Kompleks I (rotenon, amobarbital, MPP+), Kompleks III (antimisin A, BAL), Kompleks IV (siyanür [Fe3+], CO [Fe2+], H2S, azid), Kompleks V F0 kanalı (oligomisin).",
+      "Uncoupler'lar (2,4-DNP, yüksek doz aspirin, kahverengi yağda termogenin/UCP-1): Proton gradyanını bozarak ATP sentezini düşürürken O2 tüketimini, NADH oksidasyonunu ve ısı üretimini artırır.",
+      "mtDNA sirküler, histonsuz ve maternal kalıtımlıdır; heteroplazmi nedeniyle MELAS, MERRF ve LHON'da değişken ekspresyon ve kas biyopsisinde ragged-red fibers izlenir."
+    ],
+    "confusions": [
+      {
+        "title": "Oligomisin vs Uncoupler (2,4-DNP / Aspirin)",
+        "left": "Oligomisin (F0 blokajı): ATP↓, proton gradyanı↑, O2 tüketimi↓",
+        "right": "Uncoupler (H+ kaçağı): ATP↓, proton gradyanı↓, O2 tüketimi↑ ve ISI↑"
+      }
+    ],
+    "trapNote": "Siyanür Kompleks IV'te hem a3'ün ferrik demirine (Fe3+) bağlanır; dokular O2 kullanamadığından parlak kırmızı venöz kan (yüksek SvO2) ve şiddetli laktik asidoz görülür.",
+    "bridgeNote": "Biyokimya ↔ Acil Tıp/Nöroloji: Duman inhalasyonunda laktat >10 mmol/L ve yüksek SvO2 saptandığında ilk seçenek antidot hidroksokobalamindir; yüksek doz aspirin toksisitesinde uncoupling hipertermiye yol açar.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "note_biyo_010",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Kollajen, Ekstraselüler Matriks ve Klinik Biyokimya",
+    "title": "Kollajen Defektleri, Eklem Kristalleri ve Preanalitik Hatalar",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık / Yeni Trend (2026)",
+    "summaryLead": "Kollajen sentezinin hücre içi/dışı basamakları, polarize mikroskopide kristal ayrımı ve preanalitik hemoliz/glikoliz tuzakları sınavda doğrudan puan kazandırır.",
+    "keyPoints": [
+      "Kollajen sentezi hücre içinde (GER) prolin/lizin hidroksilasyonu (C vit — Skorbüt), glikozilasyon ve Gly-X-Y üçlü sarmal oluşumu (Osteogenezis İmperfekta — Tip I kollajen) ile başlar.",
+      "Kollajen olgunlaşması hücre dışında prokollajen peptidaz kesimi (Ehlers-Danlos) ve bakır bağımlı lizil oksidaz çapraz bağlanması (Menkes) ile tamamlanır.",
+      "Sinoviyal sıvı kristalleri: Gut (MSU) iğne şekilli, kuvvetli negatif çift kırılımlı (paralelde sarı); Psödogut (CPPD) romboid, zayıf pozitif çift kırılımlı (paralelde mavi) ve kondrokalsinozis ile birliktedir.",
+      "Preanalitik hatalar: İn vitro hemoliz K+, LDH, AST, fosfat ve Mg2+'yi yalancı yükseltir; santrifüj gecikince tam kan glukozu saatte %5–7 düşer (gri tüpteki NaF enolazı inhibe eder)."
+    ],
+    "confusions": [
+      {
+        "title": "MSU (Gut) vs CPPD (Psödogut)",
+        "left": "MSU: İğne şekilli, kuvvetli NEGATİF (paralel sarı), 1. MTF sık",
+        "right": "CPPD: Romboid, zayıf POZİTİF (paralel mavi), diz + kondrokalsinozis"
+      },
+      {
+        "title": "Skorbüt vs Osteogenezis İmperfekta",
+        "left": "Skorbüt (C vit↓): Prolil/lizil hidroksilaz bozuk, perifolliküler kanama, normal PT/aPTT",
+        "right": "OI (COL1A1/1A2): Tip I kollajen Gly-X-Y defekti, mavi sklera, çoklu kırık"
+      }
+    ],
+    "trapNote": "Skorbütte mukokutanöz kanamaya rağmen trombosit, PT ve aPTT normaldir; hemolizli örnekte K+/LDH/AST yüksekliği yanında serbest hemoglobin bağlanmasıyla haptoglobin düşer.",
+    "bridgeNote": "Biyokimya ↔ Romatoloji/Klinik Patoloji: Genç hastada kondrokalsinozis ve CPPD saptanırsa hemokromatozis ve hiperparatiroidizm taranmalı; glukoz örneği santrifüj edilemeyecekse sodyum florürlü (gri) tüp tercih edilmelidir.",
+    "reference": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics (8. baskı)"
   }
 ]

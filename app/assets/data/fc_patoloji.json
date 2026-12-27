@@ -108,5 +108,115 @@
     "back": "• Epifiz: Dev hücreli tümör ('sabun köpüğü'), kondroblastom\n• Metafiz: Osteosarkom (Codman üçgeni, sunburst, RB1/TP53/Paget)\n• Diyafiz: Ewing sarkomu ('soğan zarı', t(11;22) EWSR1-FLI1, CD99+)",
     "comparisonTip": "Ewing sarkomunda küçük yuvarlak mavi hücreler PAS (+) glikojen içerir.",
     "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "fc_pat_011",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Hemodinami ve Tromboz",
+    "frequencyTag": "Çok Sık",
+    "front": "Antemortem trombüs (Zahn çizgileri) ile postmortem pıhtı farkı ve arteriyel vs venöz trombüs ayrımı nedir?",
+    "back": "• Antemortem trombüs: Akan kanda oluşur, Zahn çizgileri (+) (açık trombosit/fibrin + koyu eritrosit şeritleri), damar duvarına yapışık\n• Postmortem pıhtı: Zahn çizgisi (−), üstte 'tavuk yağı' altta 'kuş üzümü jölesi' tabakalanması, duvara yapışmaz\n• Arteriyel (beyaz) trombüs: Endotel hasarı/türbülans, trombosit-fibrin zengin | Venöz (kırmızı) trombüs: Staz, eritrosit zengin, tıkayıcı",
+    "comparisonTip": "Virchow triadı: Endotel hasarı + Anormal kan akımı (staz/türbülans) + Hiperkoagülabilite (en sık kalıtsal neden: Faktör V Leiden).",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "fc_pat_012",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Hemodinami ve Tromboz",
+    "frequencyTag": "Sık",
+    "front": "Yağ embolisi sendromunun klasik üçlüsü ve kronik pasif karaciğer konjesyonu ('nutmeg karaciğer') morfolojisi nedir?",
+    "back": "• Yağ embolisi (24–72 saat): Uzun kemik kırığı sonrası hipoksemi/dispne + nörolojik bulgu (konfüzyon) + üst gövde/aksilla/konjonktiva peteşisi + trombositopeni/anemi\n• Mekanizma: Mekanik tıkanma + serbest yağ asitlerinin toksik endotel hasarı (donmuş kesitte Oil Red O / Sudan IV+)\n• Küçük hindistancevizi (nutmeg) karaciğer: Sağ kalp yetmezliğinde sentrilobüler (zon 3) konjesyon/hemoraji (kırmızı) + çevrede soluk yağlı hepatositler",
+    "comparisonTip": "Amniyotik sıvı embolisinde anne akciğer kapillerlerinde skuamöz epitel hücreleri, lanugo ve müsin görülür; ağır DİK tetikler.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "fc_pat_013",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Solunum Patolojisi",
+    "frequencyTag": "Çok Sık",
+    "front": "Asbestozis (ferrüginöz cisimcik) maruziyetinde en sık vs en spesifik malignite ve mezotelyoma ile adenokarsinomun İHK ayrımı nedir?",
+    "back": "• Ferrüginöz (asbest) cisimciği: Demir-protein kaplı altın-kahverengi boncuklu çubuklar (Prusya mavisi +); plevral plaklar maruziyetin en sık bulgusudur\n• Malignite kuralı: En SIK bronkojenik karsinom (sigarayla sinerjik); en SPESİFİK plevral malign mezotelyoma\n• Mezotelyoma: Kalretinin (+), WT-1 (+), CK5/6 (+), EM'de uzun ince mikrovilluslar | Adenokarsinom: TTF-1 (+), Napsin A (+), CEA (+)",
+    "comparisonTip": "Silikozis üst loblarda 'yumurta kabuğu' hiler lenf nodu kalsifikasyonu yapar ve tüberküloz riskini belirgin artırır.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "fc_pat_014",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Solunum Patolojisi",
+    "frequencyTag": "Çok Sık",
+    "front": "ARDS'nin histolojik karşılığı (diffüz alveoler hasar) ile Sarkoidozun mikroskobik inklüzyonları ve hiperkalsemi mekanizması nedir?",
+    "back": "• ARDS (Diffüz Alveoler Hasar): Eksüdatif fazda alveol duvarlarını döşeyen pembe hyalen membranlar (fibrin + nekrotik tip I pnömosit artıkları); iyileşmede tip II pnömosit hiperplazisi\n• Sarkoidoz: Kazeifiye olmayan epiteloid granülomlar, dev hücrelerde Schaumann (lameller kalsiyum) ve asteroid (yıldızsı) cisimcikler\n• Hiperkalsemi: Granülom makrofajlarında kontrolsüz 1α-hidroksilaz → aktif D vitamini (kalsitriol) artışı ve PTH baskılanması",
+    "comparisonTip": "Sarkoidozda BAL'da CD4/CD8 oranı yükselir ve serum ACE artar; tanı dışlama tanısı olduğundan tüberküloz ve mantar enfeksiyonları dışlanmalıdır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "fc_pat_015",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Kardiyovasküler Patoloji",
+    "frequencyTag": "Çok Sık",
+    "front": "Akut miyokard infarktüsünün (MI) histolojik zaman çizelgesi ve mekanik rüptür riskinin zirve yaptığı pencere hangisidir?",
+    "back": "• 0–4 saat: Işık mikroskopisi normal (EM'de sarkolemma hasarı, mitokondriyal amorf yoğunlaşma)\n• 4–12 saat: Erken koagülasyon nekrozu ve kenarda dalgalı lifler (wavy fibers)\n• 1–3 gün: Yoğun nötrofil infiltrasyonu (akut fibrinöz perikardit riski)\n• 4–7 gün: Makrofaj fagositozu ve maksimum yumuşama → serbest duvar, septum ve papiller kas rüptürü EN YÜKSEK RİSK\n• 1–2 hafta: Granülasyon dokusu | >2 ay: Yoğun tip I kollajen skar",
+    "comparisonTip": "Reperfüzyon hasarında nekrotik miyositlerde yoğun eozinofilik kontraksiyon bant nekrozu ve interstisyel hemoraji gelişir.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "fc_pat_016",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Kardiyovasküler Patoloji",
+    "frequencyTag": "Sık",
+    "front": "Hipertrofik kardiyomiyopati (HCM) patolojisi ile Libman-Sacks ve infektif endokardit vejetasyon farkları nelerdir?",
+    "back": "• HCM: Otozomal dominant MYH7 (beta-miyozin ağır zincir) / MYBPC3 mutasyonu; asimetrik septal hipertrofi + miyofibriler dizorganizasyon (myofiber disarray) + interstisyel fibrozis\n• Libman-Sacks (SLE): Küçük-orta, steril, verüköz vejetasyonlar — kapağın HER İKİ (üst ve alt) yüzünde\n• İnfektif endokardit: Büyük, frajil, bakteri içeren ve kapağı yıkan vejetasyonlar (akut: S. aureus; subakut: viridans streptokoklar)",
+    "comparisonTip": "Nonbakteriyel trombotik (marantik) endokardit kanser ve hiperkoagülabilite zemininde kapanma hattında küçük steril trombüsler oluşturur.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "fc_pat_017",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Hepatobiliyer ve Pankreas",
+    "frequencyTag": "Çok Sık",
+    "front": "Alfa-1 antitripsin eksikliği, Herediter Hemokromatozis ve Wilson hastalığında karaciğer biyopsisinin ayırt edici boyaları nelerdir?",
+    "back": "• Alfa-1 antitripsin eksikliği (PiZZ, SERPINA1): Periportal hepatositlerde PAS (+), diyastaza DİRENÇLİ eozinofilik globüller (+ alt lob panasiner amfizem)\n• Herediter hemokromatozis (HFE C282Y/H63D): Prusya mavisi (Perls) ile hepatositlerde yoğun mavi hemosiderin birikimi ('bronz diyabet' + siroz + HCC)\n• Wilson hastalığı (ATP7B): Rodanin (bakır) ve orsein (bakır-bağlı protein) pozitifliği + Kayser-Fleischer halkası",
+    "comparisonTip": "Diyastaza DUYARLI PAS (+) birikim glikojendir; diyastaza DİRENÇLİ PAS (+) globül ise alfa-1 antitripsin eksikliğinin imzasıdır.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "fc_pat_018",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Hepatobiliyer ve Pankreas",
+    "frequencyTag": "Sık",
+    "front": "Pankreas duktal adenokarsinomu moleküler progresyonu (PanIN) ile Fibrolameller HCC'nin klasik HCC'den 3 farkı nedir?",
+    "back": "• Pankreas duktal Ca: PanIN-1'de KRAS (>%90, en erken) → CDKN2A/p16 → geç evrede TP53 ve SMAD4 (DPC4); yoğun desmoplazi, perinöral invazyon, Trousseau gezici tromboflebiti\n• Fibrolameller HCC: Genç erişkin (20–40 yaş), siroz/HBV/HCV zemini YOK, serum AFP genellikle NORMAL\n• Fibrolameller histoloji: Büyük onkositik hepatositleri ayıran paralel lameller yoğun kollajen bantları (daha iyi prognoz)",
+    "comparisonTip": "Klasik HCC siroz, kronik HBV/HCV veya aflatoksin B1 (TP53 kodon 249 mutasyonu) zemininde gelişir ve serum AFP belirgin yükselir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "fc_pat_019",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Endokrin ve Sinir Sistemi",
+    "frequencyTag": "Çok Sık",
+    "front": "Papiller, Foliküler ve Medüller tiroid karsinomlarının ayırt edici histolojik, moleküler ve yayılım özellikleri nelerdir?",
+    "back": "• Papiller Ca (en sık): 'Orphan Annie eye' buzlu cam çekirdek, nükleer yarık/psödoinklüzyon, psammoma cisimciği; BRAF V600E veya RET/PTC; erken LENFATİK yayılım\n• Foliküler Ca: Kapsül ve/veya damar invazyonu şart (İİAB ile adenomdan ayrılamaz); RAS veya PAX8-PPARG; HEMATOJEN yayılım\n• Medüller Ca (C hücresi): Kalsitonin (+), Kongo kırmızısı (+) elma yeşili çift kırılımlı AMİLOİD stroma; MEN 2A/2B'de RET mutasyonu",
+    "comparisonTip": "Medüller tiroid karsinomundaki amiloid kalsitonin/prokalsitonin kaynaklıdır; ailevi RET mutasyonlarında profilaktik tiroidektomi uygulanır.",
+    "reference": "Robbins & Cotran Pathologic Basis of Disease (10. baskı)"
+  },
+  {
+    "id": "fc_pat_020",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "category": "Endokrin ve Sinir Sistemi",
+    "frequencyTag": "Çok Sık",
+    "front": "Glioblastom, Menenjiyom ve Oligodendrogliomun temel patolojik bulguları ile Alzheimer hastalığının iki ana protein birikimi nedir?",
+    "back": "• Glioblastom (DSÖ Derece 4): Kelebek glioma (korpus kallozum), psödopalizad nekroz, glomerüloid mikrovasküler proliferasyon, GFAP (+)\n• Menenjiyom: Dural tabanlı, girdapsı (whorl) dizilim, psammoma cisimcikleri, 22q/NF2 kaybı, EMA (+)\n• Oligodendrogliom: Frontal lob, kalsifikasyon, 'sahanda yumurta' (fried-egg) görünümü, tavuk kümesi damar ağı, IDH mutasyonu + 1p/19q kodelesyonu\n• Alzheimer: Ekstrasellüler A-beta nöritik plaklar + intrasellüler hiperfosforile tau nörofibriler yumakları",
+    "comparisonTip": "Çocukta serebellar kist ve mural nodül + Rosenthal lifleri = Pilostik astrositom; küçük yuvarlak mavi hücre + Homer-Wright rozetleri = Medülloblastom.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
   }
 ]

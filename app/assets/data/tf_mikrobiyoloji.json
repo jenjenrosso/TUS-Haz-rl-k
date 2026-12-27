@@ -98,5 +98,105 @@
     "isTrue": true,
     "explanation": "DOĞRU: Riketsiyozlarda mortaliteyi düşüren en etkili ajan yaştan bağımsız olarak doksisiklindir (kısa süreli tedavide diş boyanması riski çok düşüktür).",
     "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "tf_mikro_011",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Gram Pozitif Koklar ve Direnç",
+    "statement": "Metisiline dirençli Staphylococcus aureus (MRSA) izolatlarındaki β-laktam direnci plazmid kodlu β-laktamaz enzimi üzerinden geliştiğinden ampisilin-sulbaktam ile etkili şekilde tedavi edilebilir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: MRSA direnci β-laktamazdan değil, mecA geninin kodladığı düşük afiniteli PBP2a'dan kaynaklanır; bu nedenle β-laktamaz inhibitörlü kombinasyonlar MRSA'ya etkisizdir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "tf_mikro_012",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Gram Pozitif Koklar ve Direnç",
+    "statement": "Vankomisine dirençli enterokoklarda (VRE) direnç, peptidoglikan öncülündeki terminal D-Ala-D-Ala dizisinin D-Ala-D-Laktat ile yer değiştirmesi sonucu gelişir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: vanA ve vanB gen kümeleri terminal D-alanini D-laktata dönüştürerek vankomisinin peptidoglikan öncülüne hidrojen bağıyla bağlanmasını engeller.",
+    "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "tf_mikro_013",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Gram Negatif Enterik ve Zoonozlar",
+    "statement": "Yersinia enterocolitica 4 °C'de üreyebilme özelliğine sahip olup mezenterik lenfadenit yoluyla akut apandisiti taklit eden klinik tablo (psödoapandisit) oluşturabilir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Y. enterocolitica soğukta zenginleştirilebilir, terminal ileit ve mezenterik lenfadenit ile psödoapandisit yapar ve demir yükü fazla (hemokromatoz) hastalarda ağır sepsise yol açabilir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "tf_mikro_014",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Gram Negatif Enterik ve Zoonozlar",
+    "statement": "Brucella melitensis enfeksiyonunda standart tüp aglütinasyon (Wright) testinde düşük serum dilüsyonlarında aşırı antikor bulunmasına bağlı yalancı negatiflik (prozon fenomeni) görülmez.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Brusellozda yüksek antikor titresine bağlı prozon fenomeni düşük dilüsyonlarda yalancı negatif sonuca yol açabilir ve serumun ileri seri dilüsyonu ile aşılır.",
+    "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "tf_mikro_015",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Mikoloji — Sistemik ve Fırsatçı Mantarlar",
+    "statement": "Pneumocystis jirovecii, membranında ergosterol yerine kolesterol bulundurduğu için azol grubu antifungallere ve amfoterisin B'ye doğal olarak yanıt vermez.",
+    "isTrue": true,
+    "explanation": "DOĞRU: P. jirovecii membranında ergosterol içermediğinden azol ve poliyen antifungaller etkisizdir; profilaksi ve tedavide ilk seçenek TMP-SMX'tir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "tf_mikro_016",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Mikoloji — Sistemik ve Fırsatçı Mantarlar",
+    "statement": "Histoplasma capsulatum dokuda (37 °C) 45° dar açıyla dallanan septalı hifler oluşturan ve nötrofillerin içinde yerleşen zorunlu küf mantarıdır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: H. capsulatum termal dimorfiktir; 37 °C'de dokuda makrofajların içinde yerleşen küçük tomurcuklanan mayalar oluşturur (45° septalı hifler Aspergillus'a aittir).",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "tf_mikro_017",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Viroloji — Herpes, Retrovirüs ve Solunum Virüsleri",
+    "statement": "İnfluenza A virüsündeki antijenik şift, 8 segmentli RNA genomunun farklı konak suşları arasında yeniden düzenlenmesi (reassortment) sonucu oluşur ve pandemilere yol açar.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Antijenik şift segmentli yapıdaki İnfluenza A'da ani büyük hemaglütinin/nöraminidaz değişimiyle pandemi yapar; nokta mutasyonu olan antijenik drift ise mevsimsel epidemilere neden olur.",
+    "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "tf_mikro_018",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Viroloji — Herpes, Retrovirüs ve Solunum Virüsleri",
+    "statement": "Sitomegalovirüs (CMV) enfeksiyonlarının tedavisinde intravenöz asiklovir, viral timidin kinaz enzimi tarafından etkinleştirildiği için ilk seçenek antiviraldir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: CMV viral timidin kinaz kodlamaz; bunun yerine UL97 protein kinaz kodlar. Bu nedenle asiklovir etkisizdir ve CMV tedavisinde ilk seçenek gansiklovir veya valgansiklovirdir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "tf_mikro_019",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Parazitoloji — Sıtma, Helmintler ve İmmün Yetmezlikler",
+    "statement": "Plasmodium falciparum enfeksiyonunda karaciğerde oluşan hipnozoitleri temizlemek için her hastaya mutlaka 14 günlük primakin tedavisi eklenmelidir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Karaciğerde uyuyan hipnozoit fazı yalnızca P. vivax ve P. ovale'de görülür; P. falciparum'da hipnozoit oluşmadığından 14 günlük radikal kür primakin tedavisi gerekmez.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "tf_mikro_020",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Parazitoloji — Sıtma, Helmintler ve İmmün Yetmezlikler",
+    "statement": "Strongyloides stercoralis, konak içinde yaşam döngüsünü tamamlayarak otoenfeksiyon yapabilen bir nematoddur ve kortikosteroid başlanan taşıyıcılarda ölümcül hiperenfeksiyon sendromuna yol açabilir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: S. stercoralis larvaları konakta filariform forma geçerek mukozadan tekrar dolaşıma girer; immünsüpresyon öncesi taranmalı ve ilk seçenek ivermektin ile tedavi edilmelidir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
   }
 ]

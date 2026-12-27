@@ -98,5 +98,105 @@
     "isTrue": false,
     "explanation": "YANLIŞ: Atropin sadece muskarinik bulguları (bronkore, bradikardi) düzeltir; nikotinik etkiler için pralidoksim (2-PAM) gerekir.",
     "reference": "Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "tf_farm_011",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Genel Farmakoloji — Farmakokinetik ve Farmakodinamik",
+    "statement": "Böbrek yetmezliği olan bir hastada başlangıç yükleme dozu (loading dose) dağılım hacmine (Vd) bağlı olduğundan genellikle değiştirilmez; buna karşın idame dozu (maintenance dose) klirens azaldığı için düşürülür.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Yükleme dozu (LD = Vd × hedef Cp / F) klirensten bağımsızdır; idame dozu (MD = CL × hedef Cp / F) ise doğrudan klirense bağlı olduğundan böbrek veya karaciğer yetmezliğinde azaltılır.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "tf_farm_012",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Genel Farmakoloji — Farmakokinetik ve Farmakodinamik",
+    "statement": "Geri dönüşümlü (kompetitif) bir antagonist varlığında tam agonistin log doz-cevap eğrisinde hem EC50 artar hem de maksimum yanıt (Emax) belirgin olarak azalır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Kompetitif antagonist eğriyi paralel olarak sağa kaydırır (EC50 artar) ancak yüksek agonist dozlarıyla aşılabildiği için Emax değişmez; Emax düşüşü nonkompetitif/irreversibl antagonizmaya özgüdür.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "tf_farm_013",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kardiyovasküler Farmakoloji — Antiaritmik ve Antihipertansifler",
+    "statement": "ACE inhibitörü kullanan bir kalp yetmezliği hastasında sakubitril/valsartan (ARNI) tedavisine geçilirken arınma (washout) süresi gerekmez ve ertesi gün doğrudan başlanabilir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Neprilisin ve ACE'nin ikili inhibisyonu bradikinin birikimine ve yaşamı tehdit eden anjiyoödeme yol açtığından ACE inhibitöründen sakubitril/valsartana geçişte en az 36 saatlik arınma süresi zorunludur.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "tf_farm_014",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kardiyovasküler Farmakoloji — Antiaritmik ve Antihipertansifler",
+    "statement": "Sınıf III antiaritmik olan amiodaron QT aralığını belirgin uzatmasına karşın diğer sınıf III ajanlara göre torsades de pointes riski düşüktür; ancak pulmoner fibrozis ve tiroid disfonksiyonu açısından izlem gerektirir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Amiodaron iyot içeriği nedeniyle hem hipo- hem hipertiroidi oluşturabilir ve en ciddi yan etkisi pulmoner fibrozistir (DLCO azalması); buna karşın torsades de pointes insidansı sotalol ve ibutilidden belirgin biçimde düşüktür.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "tf_farm_015",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom Sinir Sistemi — Kolinerjik ve Adrenerjik Ajanlar",
+    "statement": "Feokromositoma preoperatif hazırlığında α-adrenerjik blokaj sağlanmadan tek başına β-bloker başlanması, β2 aracılı vazodilatasyonu ortadan kaldırarak karşılanmamış α1 vazokonstriksiyonu ve hipertansif krize yol açabilir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Önce fenoksibenzamin (veya selektif α1-bloker) ile yeterli α-blokaj ve volüm ekspansiyonu sağlanır, ancak sonrasında refleks taşikardiyi kontrol etmek için β-bloker eklenir.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "tf_farm_016",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom Sinir Sistemi — Kolinerjik ve Adrenerjik Ajanlar",
+    "statement": "Depolarizan nöromüsküler bloker süksinilkolinin oluşturduğu Faz I blok, neostigmin gibi antikolinesteraz ajanların verilmesiyle hızla geri çevrilir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Antikolinesterazlar hem plazma kolinesterazını inhibe eder hem de sinaptik asetilkolini artırır; bu nedenle süksinilkolinin Faz I bloğunu geri çevirmez, aksine derinleştirir ve uzatır.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "tf_farm_017",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi — Antiepileptik ve Psikofarmakoloji",
+    "statement": "Lityuma bağlı gelişen nefrojenik diabetes insipidus tedavisinde amilorid, renal toplayıcı kanallardaki ENaC kanallarını bloke ederek lityumun esas hücrelere girişini azalttığı için tercih edilir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Lityum toplayıcı kanal esas hücrelerine ENaC üzerinden girerek aquaporin-2 yanıtını bozar; amilorid ENaC'yi bloke ederek bu toksik girişi doğrudan engeller.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "tf_farm_018",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi — Antiepileptik ve Psikofarmakoloji",
+    "statement": "Valproik asit hepatik glukuronidasyon enzimlerini güçlü biçimde indükleyerek eşzamanlı kullanılan lamotrijinin plazma düzeyini yarıya düşürür.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Valproik asit UGT glukuronidasyonunu indüklemez, güçlü biçimde inhibe eder; bu nedenle lamotrijin düzeyini yaklaşık iki katına çıkararak Stevens-Johnson sendromu / TEN riskini belirgin artırır.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
+  },
+  {
+    "id": "tf_farm_019",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Solunum, GİS ve Yeni Hedefli Biyolojikler",
+    "statement": "Dupilumab, IL-4Rα alt birimini bloke ederek hem IL-4 hem de IL-13 sinyal yolağını inhibe eder; ağır Tip 2 astım, nazal polipli kronik rinosinüzit ve atopik dermatitte etkilidir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: IL-4Rα hem IL-4 hem de IL-13 reseptörlerinin ortak alt birimi olduğundan dupilumab iki sitokinin sinyalini birden durdurarak Tip 2 inflamatuvar hastalıklarda geniş etkinlik sağlar.",
+    "reference": "Katzung Basic & Clinical Pharmacology (16. baskı)"
+  },
+  {
+    "id": "tf_farm_020",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Solunum, GİS ve Yeni Hedefli Biyolojikler",
+    "statement": "İkili GIP ve GLP-1 reseptör agonisti olan tirzepatid yalnızca pankreatik beta hücrelerini hedeflediğinden kişisel veya ailevi medüller tiroid karsinomu (MEN tip 2) öyküsünde güvenle kullanılabilir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Tirzepatid (selektif GLP-1 reseptör agonistlerinde olduğu gibi) kişisel ya da ailevi medüller tiroid karsinomu veya MEN tip 2 öyküsünde kesinlikle kontrendikedir.",
+    "reference": "Goodman & Gilman's The Pharmacological Basis of Therapeutics (14. baskı)"
   }
 ]

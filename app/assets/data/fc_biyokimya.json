@@ -108,5 +108,115 @@
     "back": "• Sıra: Kan kültürü → Açık mavi (Sitrat) → Kırmızı/Sarı (Serum/Jelli) → Yeşil (Heparin) → Mor (EDTA) → Gri (Florür/Oksalat)\n• Neden: EDTA iğneden serum/heparin tüpüne taşınırsa psödohiperkalemi, yalancı ağır hipokalsemi/hipomagnezemi ve ALP aktivite düşüşü yapar",
     "comparisonTip": "Koagülasyon tüpü (mavi) %90–100 dolmalı ve doku tromboplastin kontaminasyonundan kaçınılmalıdır.",
     "reference": "Tietz Clinical Chemistry (8. baskı)"
+  },
+  {
+    "id": "fc_biyo_011",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Lipitler",
+    "frequencyTag": "Çok Sık",
+    "front": "Ailesel hiperlipidemilerden Tip I, Tip IIa ve Tip III'ün temel moleküler defektleri, artan lipoproteinleri ve klasik klinik bulguları nelerdir?",
+    "back": "• Tip I (Hiperşilomikronemi): LPL veya ApoC-II eksikliği → Şilomikron↑↑ (TG >1000 mg/dL) → Erüptif ksantom, lipemia retinalis, tekrarlayan akut pankreatit\n• Tip IIa (Ailesel hiperkolesterolemi): LDLR (veya ApoB-100 / PCSK9) defekti → LDL↑↑ → Aşil tendon ksantomu, ksantelazma, erken KAH\n• Tip III (Disbetalipoproteinemi): ApoE2/E2 defekti → Şilomikron/VLDL kalıntıları (IDL)↑ → Palmar çizgi ksantomu, tuberoerüptif ksantom",
+    "comparisonTip": "PCSK9 hepatositte LDL reseptörünü lizozomal yıkıma yönlendirir; evolokumab/alirokumab PCSK9'u bloke ederek yüzey LDLR sayısını artırır.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "fc_biyo_012",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Lipitler",
+    "frequencyTag": "Çok Sık",
+    "front": "MCAD eksikliği, ketogenez/ketoliz ve safra asidi sentezinin en sık sorulan 3 enzimatik kuralı nedir?",
+    "back": "• MCAD eksikliği: Orta zincirli yağ asidi β-oksidasyon defekti → Açlıkta non-ketotik hipoglisemi, dikarboksilik asitüri, yüksek C8-oktanoilkarnitin (MCT kontrendikedir!)\n• Keton metabolizması: Ketogenez hız kısıtlayıcı enzimi mitokondriyal HMG-KoA sentazdır; karaciğerde tiyoforaz (SCOT) olmadığından hepatositler keton kullanamaz\n• Safra asidi sentezi: Hız kısıtlayıcı enzim kolesterol 7α-hidroksilazdır (C vitamini ve NADPH gerektirir; safra asitleriyle inhibe olur)",
+    "comparisonTip": "CPT-I eksikliğinde MCT tedavi edicidir; MCAD eksikliğinde ise orta zincirli yağ asitleri okside edilemediği için MCT toksiktir!",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "fc_biyo_013",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Vitaminler & Kofaktörler",
+    "frequencyTag": "Çok Sık",
+    "front": "Tiamin pirofosfat (B1 vitamini) bağımlı 4 temel enzim ve eksikliğinde gelişen 3 klasik klinik sendrom nedir?",
+    "back": "• 4 enzim: 1) Piruvat dehidrogenaz (PDH), 2) α-Ketoglutarat dehidrogenaz, 3) Dallı zincirli α-ketoasit dehidrogenaz (BCKAD), 4) Transketolaz (HMP şantı)\n• Kuru beriberi: Simetrik periferik polinöropati ve kas güçsüzlüğü\n• Yaş beriberi: Vazodilatasyona bağlı yüksek debili kalp yetmezliği ve ödem\n• Wernicke-Korsakoff: Konfüzyon, oftalmopleji, ataksi (+ kalıcı amnezi ve konfabulasyon)",
+    "comparisonTip": "Tanısal biyokimyasal test: İn vitro TPP eklenmesiyle eritrosit transketolaz aktivitesinde belirgin artış; tedavi kuralı: Önce B1, sonra glukoz!",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "fc_biyo_014",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Vitaminler & Kofaktörler",
+    "frequencyTag": "Sık",
+    "front": "Bakır (Wilson) ve Çinko (Akrodermatitis enteropatika) metabolizması bozukluklarının genetik ve laboratuvar anahtarları nelerdir?",
+    "back": "• Wilson hastalığı (AR, ATP7B mutasyonu): Bakır safraya atılamaz ve seruloplazmine yüklenemez → Düşük serum seruloplazmin, yüksek idrar bakırı, Kayser-Fleischer halkası, bazal ganglion (lentiform) hasarı, siroz\n• Akrodermatitis enteropatika (AR, SLC39A4 / ZIP4 mutasyonu): İntestinal çinko emilim defekti → Periorifisyal/akral dermatit, alopesi, diyare, düşük serum çinko ve düşük serum ALP",
+    "comparisonTip": "ATP7A = Menkes (X'e bağlı, bakır eksikliği, kıvırcık saç); ATP7B = Wilson (AR, bakır birikimi, Kayser-Fleischer). Her ikisinde de serum seruloplazmini düşüktür!",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "fc_biyo_015",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Hem & Porfirinler",
+    "frequencyTag": "Çok Sık",
+    "front": "Akut İntermitan Porfiri (AIP) ile Porfiria Kutanea Tarda (PCT) arasındaki 4 temel fark nedir?",
+    "back": "• Enzim: AIP = PBG deaminaz (HMBS) | PCT = Üroporfirinojen dekarboksilaz (en sık porfiri)\n• Biriken madde: AIP = δ-ALA ve PBG (idrar bekleyince şarap rengi) | PCT = Üroporfirin (çay rengi idrar)\n• Klinik: AIP = Nöroviseral karın ağrısı, nöropati, psikoz, fotosensitivite YOK | PCT = Ağrısız büllöz fotosensitivite, hipertrikoz, karın ağrısı YOK\n• Tedavi: AIP = IV hemin + glukoz (ALAS1 baskıla) | PCT = Flebotomi, hidroksiklorokin, güneşten korunma",
+    "comparisonTip": "Hem sentezinin hız kısıtlayıcı enzimi mitokondriyal ALA sentazdır (B6 bağımlı); glisin + süksinil-KoA'yı birleştirir ve hem tarafından baskılanır.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "fc_biyo_016",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Hem & Porfirinler",
+    "frequencyTag": "Sık",
+    "front": "Kurşun zehirlenmesinde inhibe olan 3 anahtar enzim ve bunlara bağlı karakteristik laboratuvar bulguları nelerdir?",
+    "back": "• δ-ALA dehidrataz (sitozol): İdrarda δ-ALA artar, ancak porfobilinojen (PBG) NORMAL kalır\n• Ferroşelataz (mitokondri): Demir protoporfirin IX'a bağlanamaz → Eritrosit protoporfirin (çinko protoporfirin) artar, mikrositer anemi ve kemik iliğinde ring sideroblast görülür\n• Pirimidin 5'-nükleotidaz (eritrosit): Ribozomal RNA yıkımı bozulur → Periferik yaymada kaba bazofilik noktalanma",
+    "comparisonTip": "δ-ALA yüksek + PBG yüksek = AIP; δ-ALA yüksek + PBG normal + bazofilik noktalanma = Kurşun zehirlenmesi!",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "fc_biyo_017",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Biyoenerjetik & ETC",
+    "frequencyTag": "Çok Sık",
+    "front": "Elektron transport zinciri (ETC) komplekslerinin ve ATP sentazın klasik inhibitörleri nelerdir?",
+    "back": "• Kompleks I (NADH dehidrogenaz): Rotenon, amobarbital (barbitüratlar), pierisidin A, MPP+\n• Kompleks II (Süksinat dehidrogenaz): Malonat, karboksin (proton pompalamaz!)\n• Kompleks III (Sitokrom bc1): Antimisin A, dimerkaprol (BAL)\n• Kompleks IV (Sitokrom c oksidaz): Siyanür (Fe3+), CO (Fe2+), H2S, azid\n• Kompleks V (F0F1-ATP sentaz): Oligomisin (F0 kanalını bloke eder; O2 tüketimini durdurur)",
+    "comparisonTip": "Adenin nükleotid translokaz (ATP/ADP değişimi) atraktilozid ve bongkrekik asit ile inhibe edilir; siyanür zehirlenmesinde venöz kan parlak kırmızıdır (SvO2↑).",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "fc_biyo_018",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Biyoenerjetik & ETC",
+    "frequencyTag": "Çok Sık",
+    "front": "Eşleşmeyi bozan ajanların (uncoupler) biyoenerjetik etkileri ve mitokondriyal DNA (mtDNA) hastalıklarının temel özellikleri nelerdir?",
+    "back": "• Uncoupler örnekleri: 2,4-DNP, yüksek doz salisilat (aspirin), termogenin (UCP-1 — kahverengi yağ)\n• Uncoupler etkisi: İç zar H+ geçirgenliği↑ → Proton gradyanı↓ → ATP↓, ancak NADH oksidasyonu↑, O2 tüketimi↑ ve ISI↑ (hipertermi)\n• mtDNA özellikleri: Sirküler, histonsuz, maternal kalıtım, heteroplazmi, kas biyopsisinde ragged-red fibers (MELAS, MERRF, LHON)",
+    "comparisonTip": "Oligomisin ATP↓ + O2 tüketimi↓ yaparken; uncoupler'lar ATP↓ + O2 tüketimi↑ + ısı↑ yapar!",
+    "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "fc_biyo_019",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Kollajen & ECM",
+    "frequencyTag": "Çok Sık",
+    "front": "Başlıca 4 kollajen tipinin doku dağılımı ve ilişkili kalıtsal/edinsel hastalıkları nelerdir?",
+    "back": "• Tip I (kemik, deri, tendon, kornea, dentin): Osteogenezis imperfekta (COL1A1/1A2 Gly-X-Y mutasyonu — mavi sklera, çoklu kırık, işitme kaybı)\n• Tip II (hiyalin kıkırdak, vitreus, nukleus pulpozus): Stickler sendromu, akondrogenezis tip II\n• Tip III (retiküler lifler, kan damarları, uterus, granülasyon dokusu): Vasküler Ehlers-Danlos (Tip IV — arter/organ rüptürü)\n• Tip IV (bazal membran): Alport sendromu (COL4A5) ve Goodpasture sendromu",
+    "comparisonTip": "Skorbüt (C vitamini eksikliği) GER'de prolil/lizil hidroksilasyonu bozarak üçlü sarmalı zayıflatır; Menkes (bakır) ekstraselüler lizil oksidaz çapraz bağlanmasını bozar.",
+    "reference": "Lippincott Biochemistry (8. baskı)"
+  },
+  {
+    "id": "fc_biyo_020",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "category": "Preanalitik & Lab",
+    "frequencyTag": "Yeni Trend (2026)",
+    "front": "Sinoviyal sıvı kristallerinin (MSU vs CPPD) mikroskopik ayrımı ile preanalitik hemoliz ve glikoliz hatalarının laboratuvar etkileri nelerdir?",
+    "back": "• MSU (Gut): İğne şekilli, kuvvetli NEGATİF çift kırılımlı (kompansatöre paralelde sarı)\n• CPPD (Psödogut): Romboid şekilli, zayıf POZİTİF çift kırılımlı (paralelde mavi; grafide kondrokalsinozis)\n• İn vitro hemoliz: K+, LDH, AST, fosfat ve Mg2+ yalancı YÜKSELİR; haptoglobin düşer\n• Gecikmiş santrifüj / glikoliz: Oda sıcaklığında tam kan glukozu saatte %5–7 düşer → Sodyum florür (gri tüp) enolazı inhibe ederek glikolizi durdurur",
+    "comparisonTip": "Kristal hafıza ipucu: Gut = İğne / Negatif / Paralel Sarı; Psödogut = Romboid / Pozitif / Paralel Mavi.",
+    "reference": "Tietz Clinical Chemistry (8. baskı)"
   }
 ]

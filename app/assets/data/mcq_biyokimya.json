@@ -288,5 +288,295 @@
     "trapNote": "Klasik 2026 preanalitik üçlü: K+↑↑ + Ca2+↓↓ + Mg2+↓↓ + ALP↓↓ = EDTA kontaminasyonu (doğru tüp sırası: kan kültürü → mavi → sarı/kırmızı → yeşil → mor → gri).",
     "bridgeNote": "Normal EKG'de beklenmedik kritik hiperkalemi ve hipokalsemi görüldüğünde acil Ca-glukonat veya insülin vermeden önce tüp sırasını ve yeni örneği kontrol etmek hasta güvenliği için esastır.",
     "reference": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_011",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "27 yaşında erkek hasta, her iki Aşil tendonunda ağrısız sert nodüller (tendon ksantomları), göz kapaklarında ksantelazma ve erken korneal arkus saptanması üzerine değerlendiriliyor. Babasının 36 yaşında miyokard enfarktüsü geçirdiği öğreniliyor. Açlık lipit profilinde total kolesterol 390 mg/dL, LDL-kolesterol 315 mg/dL, HDL 48 mg/dL ve trigliserid 135 mg/dL bulunuyor.\n\nBu hastada en olası genetik defekt ve normalde hepatositte bu reseptörün lizozomal yıkımını hızlandırdığı için monoklonal antikorlarla hedeflenen protein aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Lipoprotein lipaz (LPL) eksikliği — ApoC-II",
+      "Apolipoprotein E (ApoE2/E2) defekti — CETP",
+      "ABCA1 taşıyıcı mutasyonu — LCAT",
+      "Mikrozomal trigliserid transfer proteini (MTTP) mutasyonu — ApoB-48",
+      "LDL reseptörü (LDLR) defekti — PCSK9"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: LPL veya aktivatörü ApoC-II eksikliği Tip I hiperşilomikronemi yapar; aşırı yüksek trigliserid (>1000 mg/dL), erüptif ksantom ve tekrarlayan akut pankreatit görülür, izole LDL yüksekliği beklenmez.",
+      "Yanlış: ApoE2/E2 homozigotluğu Tip III ailesel disbetalipoproteinemiye yol açar; şilomikron ve VLDL kalıntıları (IDL) birikir, hem kolesterol hem trigliserid birlikte yükselir ve palmar çizgi ksantomları görülür.",
+      "Yanlış: ABCA1 defekti Tangier hastalığına neden olur; kolesterolün HDL'ye aktarımı bozulur, HDL ileri derecede düşer ve turuncu-sarı tonsiller izlenir.",
+      "Yanlış: MTTP mutasyonu abetalipoproteinemi (Bassen-Kornzweig) yapar; şilomikron ve VLDL/LDL oluşturulamaz, total kolesterol ve trigliserid ölçülemeyecek kadar düşüktür.",
+      "Doğru: Ailesel hiperkolesterolemi (Tip IIa) otozomal dominant LDLR (veya ApoB-100) defektidir; izole LDL yüksekliği, Aşil tendon ksantomu ve erken koroner arter hastalığı yapar. PCSK9, LDLR'ye bağlanarak reseptörün yüzeye geri dönüşünü engeller ve lizozomal yıkımını artırır; PCSK9 inhibitörleri (evolokumab, alirokumab) yüzeydeki LDLR sayısını artırarak LDL'yi belirgin düşürür."
+    ],
+    "trapNote": "Ksantom ipucu: Tendon ksantomu + izole ↑↑LDL = Tip IIa (LDLR defekti); Erüptif ksantom + ↑↑TG + pankreatit = Tip I (LPL/ApoC-II); Palmar çizgi ksantomu + ↑Kolesterol/↑TG = Tip III (ApoE).",
+    "bridgeNote": "Biyokimya ↔ Farmakoloji/Kardiyoloji: Statinler hücre içi kolesterolü düşürüp SREBP-2 üzerinden hem LDLR hem de PCSK9 sentezini artırdığı için, statine PCSK9 inhibitörü (veya inklisiran siRNA) eklenmesi sinerjik LDL düşüşü sağlar.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_012",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Uzun süreli açlık ve kontrolsüz tip 1 diyabet durumlarında hepatosit mitokondrilerinde yağ asidi β-oksidasyonundan açığa çıkan asetil-KoA, ketogenez yoluyla asetoasetat ve β-hidroksibütirata dönüştürülerek kana verilir. Buna karşın karaciğer, sentezlediği keton cisimlerini kendi enerji gereksinimi için kullanamaz.\n\nHepatositlerin keton cisimlerini okside edememesinin temel enzimatik nedeni aşağıdakilerden hangisidir?",
+    "options": [
+      "Süksinil-KoA:asetoasetat KoA transferaz (tiyoforaz) enziminin hepatositlerde bulunmaması",
+      "Mitokondriyal HMG-KoA sentaz enziminin açlıkta hepatositlerde baskılanması",
+      "β-hidroksibütirat dehidrogenaz enziminin yalnızca beyin ve iskelet kasında bulunması",
+      "Kolesterol 7α-hidroksilaz enziminin açlıkta tüm asetil-KoA havuzunu tüketmesi",
+      "Eritrositlerde olduğu gibi hepatositlerde de mitokondriyal tiyolaz enziminin bulunmaması"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Ketolizde asetoasetatı asetoasetil-KoA'ya aktive eden süksinil-KoA:asetoasetat KoA transferaz (tiyoforaz / SCOT) enzimi karaciğerde bulunmaz; bu sayede karaciğer ürettiği ketonları kendi tüketmeden beyin, kalp ve iskelet kasına gönderir.",
+      "Yanlış: Mitokondriyal HMG-KoA sentaz ketogenezin hız kısıtlayıcı enzimidir ve açlıkta hepatositlerde baskılanmaz, aksine yüksek aktiviteyle çalışır.",
+      "Yanlış: β-hidroksibütirat dehidrogenaz hepatosit mitokondrilerinde de bulunur ve asetoasetat ile β-hidroksibütirat arasındaki tersinir dönüşümü katalizler.",
+      "Yanlış: Kolesterol 7α-hidroksilaz safra asidi sentezinin hız kısıtlayıcı enzimidir; keton yıkımının engellenmesiyle ilgisi yoktur.",
+      "Yanlış: Eritrositler mitokondrileri olmadığı için keton kullanamaz; hepatosit mitokondrilerinde ise tiyolaz (asetil-KoA asetiltransferaz) bulunur ve ketogenezin ilk basamağında görev yapar."
+    ],
+    "trapNote": "Keton kullanamayan iki temel doku: Karaciğer (tiyoforaz/SCOT yok) ve Eritrosit (mitokondri yok). Ayrıca diyabetik ketoasidozda yüksek NADH/NAD+ oranı nedeniyle baskın keton β-hidroksibütirattır, ancak idrar nitroprussid çubuğu β-hidroksibütiratı değil asetoasetatı saptar!",
+    "bridgeNote": "Biyokimya ↔ Dahiliye (Endokrinoloji): Diyabetik ketoasidoz tedavi edilirken β-hidroksibütirat asetoasetata dönüştüğü için idrar keton testi geçici olarak daha pozitif görünebilir; takipte serum β-hidroksibütirat ve anyon açığı esastır.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_013",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Vitaminler ve Eser Elementler",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Uzun süreli alkol kullanım öyküsü olan 52 yaşında erkek hasta acil servise genel durum bozukluğu ile getiriliyor. Damar yolu açılarak yüksek konsantrasyonlu dekstroz infüzyonu başlandıktan birkaç saat sonra hastada belirgin konfüzyon, horizontal nistagmus, bilateral abdusens sinir paralizisi ve gövde ataksisi gelişiyor.\n\nBu tabloyu tetikleyen vitamin eksikliğinin tanısında, kan örneğine ilgili koenzimin eklenmesiyle aktivite artışı ölçülerek değerlendirilen pentoz fosfat yolu enzimi aşağıdakilerden hangisidir?",
+    "options": [
+      "Eritrosit glutatyon redüktaz",
+      "Eritrosit glukoz-6-fosfat dehidrogenaz",
+      "Eritrosit transketolaz",
+      "δ-Aminolevülinik asit (ALA) sentaz",
+      "Metilmalonil-KoA mutaz"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Eritrosit glutatyon redüktaz aktivasyon testi riboflavin (B2 vitamini — FAD) eksikliğini değerlendirmek için kullanılır.",
+      "Yanlış: Glukoz-6-fosfat dehidrogenaz pentoz fosfat yolunun oksidatif faz hız kısıtlayıcı enzimidir; NADP+ kullanır, tiamin pirofosfata (TPP) bağımlı değildir.",
+      "Doğru: Dekstroz infüzyonu öncesi tiamin (B1) verilmemesi Wernicke ensefalopatisini (konfüzyon, oftalmopleji/nistagmus, ataksi) tetikler. Tiamin pirofosfat (TPP) bağımlı 4 klasik enzimden pentoz fosfat yolunun non-oksidatif fazında yer alanı transketolazdır; in vitro TPP eklenmesiyle eritrosit transketolaz aktivitesinde belirgin artış (>%25) eksiklik tanısını doğrular.",
+      "Yanlış: δ-ALA sentaz hem sentezinin hız kısıtlayıcı enzimidir ve piridoksal fosfat (B6 vitamini) bağımlıdır.",
+      "Yanlış: Metilmalonil-KoA mutaz kobalamin (B12 vitamini — adenozilkobalamin) bağımlı bir enzimdir."
+    ],
+    "trapNote": "Tiamin (TPP) bağımlı 4 büyük enzim: Piruvat dehidrogenaz (PDH), α-ketoglutarat dehidrogenaz (α-KGDH), dallı zincirli α-ketoasit dehidrogenaz (BCKAD) ve Transketolaz. Alkolik veya malnütrisyonlu hastada tiamin DAİMA glukozdan önce verilmelidir!",
+    "bridgeNote": "Biyokimya ↔ Nöroloji: Wernicke ensefalopatisinde mamiller cisimler ve dorsomedial talamusta hemoraji/nekroz görülür; tedavi edilmezse anterograd/retrograd amnezi ve konfabulasyonla giden kalıcı Korsakoff psikozuna ilerler.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_014",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Vitaminler ve Eser Elementler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "7 aylık bebek, anne sütünden kesilip standart mamaya geçildikten haftalar sonra ağız çevresi, burun kanatları, perianal bölge ve parmak uçlarında keskin sınırlı eritematöz-krustlu ve vezikülobüllöz dermatit, yaygın alopesi ve kronik sulu ishal şikâyetleriyle getiriliyor. Laboratuvarda serum alkalen fosfataz (ALP) aktivitesinin yaşına göre ileri derecede düşük olduğu saptanıyor.\n\nİntestinal SLC39A4 (ZIP4) taşıyıcısındaki otozomal resesif mutasyona bağlı gelişen bu tabloda (akrodermatitis enteropatika) eksik olan eser element aşağıdakilerden hangisidir?",
+    "options": [
+      "Bakır (Cu2+)",
+      "Selenyum",
+      "Krom (Cr3+)",
+      "Çinko (Zn2+)",
+      "Molibden"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Bakır emilim bozukluğu X'e bağlı ATP7A mutasyonu olan Menkes hastalığıdır (kıvırcık-kırılgan saç, hipotoni, lizil oksidaz düşüklüğü); bakır birikimi ise ATP7B mutasyonu olan Wilson hastalığıdır.",
+      "Yanlış: Selenyum, glutatyon peroksidaz ve iyodotironin deiyodinaz enzimlerinde selenosistein yapısında bulunur; eksikliğinde Keshan kardiyomiyopatisi ve kas güçsüzlüğü gelişir.",
+      "Yanlış: Krom insülin duyarlılığının sürdürülmesinde görev alır; ağır eksikliğinde (uzun süreli TPN) glukoz intoleransı ve periferik nöropati görülür.",
+      "Doğru: Akrodermatitis enteropatika, enterosit apikal membranındaki ZIP4 (SLC39A4) çinko taşıyıcısının otozomal resesif defektidir. Periorifisyal ve akral dermatit, alopesi, kronik diyare, yara iyileşmesinde gecikme ve hipogonadizm yapar; ALP çinko bağımlı bir metalloenzim olduğundan serum ALP düzeyi tanısal ipucu olarak belirgin düşer.",
+      "Yanlış: Molibden ksantin oksidaz, sülfit oksidaz ve aldehit oksidazın kofaktörüdür; eksikliği hipoürisemi ve ağır nörolojik bulgularla seyreder."
+    ],
+    "trapNote": "Çinko bağımlı yüksek getirili yapılar: Alkalen fosfataz (ALP), karbonik anhidraz, alkol dehidrogenaz, Cu/Zn-SOD, matriks metalloproteinazlar (kollajenaz) ve çinko parmak (zinc-finger) transkripsiyon faktörleri.",
+    "bridgeNote": "Biyokimya ↔ Pediatri/Dermatoloji: Anne sütündeki çinkonun biyoyararlanımı yüksek olduğundan belirtiler tipik olarak sütten kesme döneminde başlar ve yüksek doz oral elementel çinko tedavisiyle hızla düzelir.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_015",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hem ve Porfirin Metabolizması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "24 yaşında kadın hasta, fenitoin başlandıktan 4 gün sonra başlayan şiddetli kolik tarzı karın ağrısı, kusma, taşikardi, hiponatremi, proksimal kas güçsüzlüğü ve görsel halüsinasyonlarla acil servise başvuruyor. Karın muayenesinde defans ve rebound saptanmıyor; güneşe maruz kalan cilt bölgelerinde bül veya fotosensitivite öyküsü bulunmuyor. İdrar örneği ışık altında bekletildiğinde koyu kırmızı-mor renge dönüyor; idrarda δ-aminolevülinik asit (δ-ALA) ve porfobilinojen (PBG) ileri derecede yüksek ölçülüyor.\n\nBu hastada en olası eksik enzim ve akut atakta hepatik ALA sentaz-1 (ALAS1) enzimini negatif geri bildirimle baskılamak için verilen özgül tedavi aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Üroporfirinojen dekarboksilaz — Flebotomi ve hidroksiklorokin",
+      "Ferroşelataz — Oral β-karoten",
+      "Üroporfirinojen III kosentaz — Splenektomi",
+      "δ-Aminolevülinik asit sentaz-2 (ALAS2) — Yüksek doz piridoksin (B6)",
+      "Porfobilinojen deaminaz (hidroksimetilbilan sentaz) — İntravenöz hemin ve glukoz"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Üroporfirinojen dekarboksilaz eksikliği Porfiria Kutanea Tarda'dır (PCT); akut karın ağrısı ve nöropati yapmaz, güneşe maruz bölgelerde ağrısız büller ve hipertrikoz ile seyreder.",
+      "Yanlış: Ferroşelataz eksikliği eritropoietik protoporfiriye yol açar; çocukluk çağında başlayan ağrılı, non-büllöz fotosensitivite ve safra taşları/kolestatik karaciğer hasarı görülür.",
+      "Yanlış: Üroporfirinojen III kosentaz eksikliği konjenital eritropoietik porfiridir (Günther hastalığı); ağır mutilan fotosensitivite, kırmızı floresan dişler (eritrodonti) ve hemolitik anemi oluşturur.",
+      "Yanlış: X'e bağlı eritroid ALAS2 eksikliği sideroblastik anemiye yol açar; δ-ALA ve PBG artışı ile porfiri atağı yapmaz.",
+      "Doğru: Akut intermitan porfiri (AIP), otozomal dominant porfobilinojen deaminaz (hidroksimetilbilan sentaz) eksikliğidir. CYP450 indükleyici ilaçlar (fenitoin, barbitürat, sülfonamid) hepatik hem havuzunu tüketerek ALAS1'i indükler; δ-ALA ve PBG birikimi fotosensitivite olmaksızın akut karın ağrısı, nöropati, psikoz ve SIADH/hiponatremi yapar. İntravenöz hemin ve glukoz ALAS1'i baskılayarak atağı sonlandırır."
+    ],
+    "trapNote": "AIP'de biriken δ-ALA ve PBG henüz tetrapirol porfirin halkası oluşturmadığı için FOTOSENSİTİVİTE YOKTUR; oysa PCT'de üroporfirin biriktiği için fotosensitivite ön plandadır ve nöroviseral atak görülmez.",
+    "bridgeNote": "Biyokimya ↔ Dahiliye/Farmakoloji: Tekrarlayan ağır AIP ataklarının önlenmesinde hepatik ALAS1 mRNA'sını hedefleyen siRNA ilacı givosiran kullanılır; barbitürat, fenitoin, karbamazepin ve alkol kesinlikle kaçınılması gereken tetikleyicilerdir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_016",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hem ve Porfirin Metabolizması",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Hem biyosentezi, porfiriler ve kurşun zehirlenmesi ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Hem sentezinin ilk ve hız kısıtlayıcı basamağı mitokondride glisin ve süksinil-KoA'dan δ-aminolevülinik asit oluşturan, piridoksal fosfat (B6) bağımlı ALA sentaz enzimidir",
+      "Kurşun zehirlenmesinde yalnızca üroporfirinojen dekarboksilaz enzimi inhibe olduğundan hem idrar porfobilinojeni (PBG) hem de serum üroporfirin düzeyleri belirgin yükselir",
+      "Porfiria Kutanea Tarda (PCT), en sık görülen porfiridir; hepatik üroporfirinojen dekarboksilaz eksikliğine bağlı gelişir ve nöroviseral karın ağrısı yapmadan büllöz fotosensitivite oluşturur",
+      "Hem sentezinin ilk basamağı (ALA sentaz) ile son üç basamağı mitokondride, aradaki dört basamağı ise sitozolde gerçekleşir",
+      "Kurşun zehirlenmesinde eritrosit içi pirimidin 5'-nükleotidaz inhibisyonu ribozomal RNA yıkımını bozarak periferik yaymada bazofilik noktalanmaya katkıda bulunur"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Doğru ifade: ALA sentaz mitokondriyal bir enzimdir; glisin + süksinil-KoA'yı piridoksal fosfat (B6) varlığında δ-ALA'ya çevirir ve hem tarafından geri bildirimle inhibe edilir.",
+      "YANLIŞ İFADE (Doğru cevap): Kurşun, sitozolik δ-ALA dehidratazı ve mitokondriyal ferroşelatazı inhibe eder. Bu nedenle idrar δ-ALA ve eritrosit protoporfirin (çinko protoporfirin) artarken, δ-ALA PBG'ye dönüşemediği için idrarda PBG normal kalır.",
+      "Doğru ifade: PCT en sık görülen porfiridir; üroporfirinojen dekarboksilaz eksikliğine bağlıdır, alkol/hepatit C/demir yükü ile tetiklenir ve ağrısız büllöz fotosensitivite ile seyreder.",
+      "Doğru ifade: Hem sentezi iki kompartmanlıdır: 1. basamak (ALA sentaz) ve son 3 basamak (koproporfirinojen oksidaz, protoporfirinojen oksidaz, ferroşelataz) mitokondride; 2–5. basamaklar sitozoldedir.",
+      "Doğru ifade: Kurşunun pirimidin 5'-nükleotidazı inhibe etmesi eritrositte ribozomal RNA agregatlarına ve tipik kaba bazofilik noktalanmaya yol açar."
+    ],
+    "trapNote": "İdrar δ-ALA vs PBG ayrımı: AIP'de hem δ-ALA hem PBG yüksek; kurşun zehirlenmesinde δ-ALA yüksek ama PBG NORMAL (çünkü δ-ALA dehidrataz bloklu) + eritrosit çinko protoporfirini yüksektir.",
+    "bridgeNote": "Biyokimya ↔ Hematoloji/Pediatri: Kurşun zehirlenmesinde ferroşelataz blokajı nedeniyle demir protoporfirin IX'a bağlanamaz ve eritroblast mitokondrilerinde birikerek yüzük (ring) sideroblastlar oluşturur.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_017",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Biyoenerjetik ve Elektron Transport Zinciri",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Kapalı alan yangınından duman inhalasyonu sonrası bilinci kapalı olarak acil servise getirilen 38 yaşında erkek hastada takipne, hipotansiyon, şiddetli yüksek anyon açıklı metabolik asidoz (serum laktat 14 mmol/L) ve arteriyel-venöz oksijen farkında belirgin daralma (parlak kırmızı venöz kan, santral venöz oksijen satürasyonu %91) saptanıyor.\n\nBu hastada dokuların oksijeni kullanamaması (histotoksik hipoksi) ile seyreden klinik tablo, elektron transport zincirindeki hangi kompleksin ve bileşeninin doğrudan inhibisyonuna bağlıdır?",
+    "options": [
+      "Kompleks I (NADH dehidrogenaz) — Demir-kükürt (Fe-S) merkezleri",
+      "Kompleks II (Süksinat dehidrogenaz) — FAD kofaktörü",
+      "Kompleks III (Sitokrom bc1 kompleksi) — Sitokrom b",
+      "Kompleks IV (Sitokrom c oksidaz) — Hem a3 yapısındaki ferrik demir (Fe3+)",
+      "Kompleks V (F0F1-ATP sentaz) — F0 proton kanalı"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Kompleks I rotenon, barbitüratlar (amobarbital), pierisidin A ve MPP+ tarafından inhibe edilir; siyanürün hedefi değildir.",
+      "Yanlış: Kompleks II malonat ve karboksin ile inhibe edilir; ayrıca elektron aktarırken proton pompalamaz.",
+      "Yanlış: Kompleks III antimisin A ve dimerkaprol (BAL) ile inhibe edilir.",
+      "Doğru: Yangın dumanında (ve sodyum nitroprussid toksisitesinde) açığa çıkan siyanür (CN−), Kompleks IV (sitokrom c oksidaz) içindeki hem a3'ün ferrik demirine (Fe3+) yüksek afiniteyle bağlanarak oksijenin suya indirgenmesini durdurur. Dokular oksijeni kullanamadığından venöz oksijen satürasyonu yükselir ve hızla ağır laktik asidoz gelişir.",
+      "Yanlış: F0F1-ATP sentazın F0 proton kanalı oligomisin ile inhibe edilir; siyanür terminal oksidazı bloke eder."
+    ],
+    "trapNote": "Kompleks IV (sitokrom c oksidaz — hem a/a3 ve Cu içerir) inhibitörleri: Siyanür (Fe3+'e bağlanır), Karbonmonoksit (Fe2+'ye bağlanır), Hidrojen sülfür (H2S) ve Azid.",
+    "bridgeNote": "Biyokimya ↔ Acil Tıp/Farmakoloji: Siyanür zehirlenmesinde ilk basamak antidot hidroksokobalamindir (CN− bağlayıp böbrekten atılan siyanokobalamine çevirir); alternatif olarak nitritlerle methemoglobin (Fe3+) oluşturulup sodyum tiyosülfat ile tiyosiyanata dönüştürülür.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_018",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Biyoenerjetik ve Elektron Transport Zinciri",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Mitokondriyal elektron transport zinciri (ETC), eşleşmeyi bozan ajanlar (uncoupler'lar) ve mitokondriyal DNA (mtDNA) özellikleri ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Kompleks II (süksinat dehidrogenaz), hem sitrik asit döngüsünde hem de ETC'de yer alır ve matriksten zarlar arası boşluğa proton (H+) pompalamaz",
+      "Oligomisin, F0F1-ATP sentazın F0 proton kanalını bloke ederek hem ATP sentezini hem de proton geri basıncı nedeniyle elektron akışı ve oksijen tüketimini durdurur",
+      "Kahverengi yağ dokusundaki termogenin (UCP-1), iç mitokondri zarında protonların matrikse geri dönmesini sağlayarak ATP yerine ısı üretimini artırır",
+      "Mitokondriyal DNA (mtDNA) sirküler, histonsuz ve maternal kalıtımlıdır; heteroplazmi nedeniyle MELAS ve MERRF sendromlarında aynı aile içinde klinik şiddet değişkenlik gösterir",
+      "2,4-Dinitrofenol (2,4-DNP) ve yüksek doz salisilat gibi eşleşmeyi bozan ajanlar (uncoupler), ATP sentezini durdururken mitokondriyal oksijen tüketimini ve ısı üretimini belirgin şekilde azaltır"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: Kompleks II iç mitokondri zarında yer alan tek sitrik asit döngüsü enzimidir; proton pompalamadığı için FADH2 başına ≈1,5 ATP (NADH başına ≈2,5 ATP) üretilir.",
+      "Doğru ifade: Oligomisin F0 kanalını tıkayınca zarlar arası proton gradyanı aşırı yükselir ve elektron akışı ile O2 tüketimi ikincil olarak durur; ortama bir uncoupler eklenirse O2 tüketimi yeniden başlar.",
+      "Doğru ifade: Termogenin (UCP-1), yenidoğan ve hibernasyon yapan memelilerin kahverengi yağ dokusunda serbest yağ asitleriyle aktive olan fizyolojik bir uncoupler'dır ve titremesiz termogenez sağlar.",
+      "Doğru ifade: mtDNA yalnız anneden geçer; bir hücrede normal ve mutant mtDNA oranlarının farklı olması (heteroplazmi) MELAS (laktik asidoz, inme benzeri ataklar) ve MERRF'te (miyoklonik epilepsi, ragged-red fibers) fenotipik değişkenliğe yol açar.",
+      "YANLIŞ İFADE (Doğru cevap): 2,4-DNP ve yüksek doz aspirin gibi uncoupler'lar iç zarın H+ geçirgenliğini artırarak proton gradyanını dağıtır; ATP sentezi düşerken elektron zinciri üzerindeki fren kalktığından NADH oksidasyonu, oksijen tüketimi ve ısı üretimi (hipertermi) belirgin şekilde ARTAR."
+    ],
+    "trapNote": "Oligomisin vs Uncoupler (2,4-DNP) farkı: Her ikisi de ATP sentezini azaltır; ancak oligomisin O2 tüketimini AZALTIR, 2,4-DNP/aspirin/UCP-1 ise O2 tüketimini ve ısı üretimini ARTIRIR!",
+    "bridgeNote": "Biyokimya ↔ Patoloji/Nöroloji: Mitokondriyal miyopatilerde (MELAS, MERRF, Kearns-Sayre) kas biyopsisinde modifiye Gomori trikrom boyasıyla subsarkolemmal anormal mitokondri birikimine bağlı kırmızı yırtık lifler (ragged-red fibers) görülür.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_019",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Kollajen, Ekstraselüler Matriks ve Klinik Biyokimya",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "64 yaşında yalnız yaşayan ve uzun süredir taze sebze-meyve tüketmeyen erkek hasta; diş etlerinde şişlik ve spontan kanama, alt ekstremitelerde perifolliküler hemoraji, tirbuşon (corkscrew) şeklinde kıvrılmış kıllar ve yara iyileşmesinde gecikme şikâyetleriyle başvuruyor. Hemogramda trombosit sayısı, PT, aPTT ve von Willebrand faktör düzeyleri normal bulunuyor.\n\nBu hastadaki klinik bulgular, kollajen biyosentezinin primer olarak hangi basamağındaki ve hücresel kompartmanındaki bozukluğa bağlıdır?",
+    "options": [
+      "Granüllü endoplazmik retikulumda prolin ve lizin kalıntılarının hidroksilasyonu",
+      "Ekstraselüler alanda lizil oksidaz ile kovalent çapraz bağların oluşturulması",
+      "Ekstraselüler alanda prokollajen N- ve C-peptidazlar ile terminal propeptidlerin kesilmesi",
+      "Nükleusta Tip I kollajen α-zincirlerini kodlayan COL1A1 geninde glisin substitusyonu",
+      "Ekstraselüler matrikste fibrillin-1 mikrofibrillerinin elastin etrafında düzenlenmesi"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Skorbüt (C vitamini / askorbik asit eksikliği) granüllü endoplazmik retikulum (GER) lümeninde gerçekleşen prolil hidroksilaz ve lizil hidroksilaz reaksiyonlarını bozar (C vitamini enzimdeki Fe2+'yi indirgenmiş hâlde tutar). Hidroksiprolin eksikliği zincirler arası hidrojen bağlarını ve kollajen üçlü sarmalının kararlılığını bozarak kapiller frajiliteye yol açar.",
+      "Yanlış: Ekstraselüler kovalent çapraz bağlanma bakır (Cu2+) bağımlı lizil oksidaz ile gerçekleşir ve eksikliği Menkes hastalığına neden olur.",
+      "Yanlış: Ekstraselüler prokollajen peptidaz defekti Ehlers-Danlos sendromu dermatosparaksis tipinde görülür; skorbüt mekanizması değildir.",
+      "Yanlış: COL1A1/COL1A2 genlerinde her üçüncü pozisyondaki glisin (Gly-X-Y) mutasyonu osteogenezis imperfektaya (mavi sklera, tekrarlayan kırıklar, dentinogenezis imperfekta) yol açar.",
+      "Yanlış: Fibrillin-1 (FBN1) mutasyonu elastik lif bütünlüğünü bozarak Marfan sendromuna neden olur."
+    ],
+    "trapNote": "Kollajen sentezinde kompartman tuzağı: Hidroksilasyon (C vit — Skorbüt) ve Glikozilasyon ile Üçlü Sarmal (OI) HÜCRE İÇİNDE (GER); Propeptid kesimi (EDS) ve Lizil oksidaz çapraz bağlanması (Bakır — Menkes) HÜCRE DIŞINDA gerçekleşir!",
+    "bridgeNote": "Biyokimya ↔ Hematoloji/Dahiliye: Skorbütte mukokutanöz kanama olmasına karşın trombosit sayısı, PT ve aPTT tamamen normaldir; damar duvarındaki kollajen zayıflığına bağlı vasküler purpura gelişir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_020",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Kollajen, Ekstraselüler Matriks ve Klinik Biyokimya",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "71 yaşında erkek hasta, sağ diz ekleminde 24 saat içinde gelişen şiddetli ağrı, şişlik, kızarıklık ve ısı artışı ile başvuruyor. Diz grafisinde menisküs ve eklem kıkırdağında lineer kalsifikasyonlar (kondrokalsinozis) izleniyor. Artrosentezde eklem sıvısı lökosit sayısı 28.000/mm³, Gram boyama negatif bulunuyor.\n\nBu hastanın sinoviyal sıvısının kompanse polarize ışık mikroskopisinde görülmesi beklenen kristal tipi, morfolojisi ve çift kırılım özelliği aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Monosodyum ürat (MSU) — İğne şekilli, kuvvetli negatif çift kırılımlı",
+      "Monosodyum ürat (MSU) — Romboid şekilli, zayıf pozitif çift kırılımlı",
+      "Kalsiyum pirofosfat dihidrat (CPPD) — Romboid şekilli, zayıf pozitif çift kırılımlı",
+      "Bazik kalsiyum fosfat (hidroksiapatit) — İğne şekilli, kuvvetli pozitif çift kırılımlı",
+      "Kolesterol kristalleri — Zarf şekilli, kuvvetli negatif çift kırılımlı"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: İğne şekilli ve kuvvetli negatif çift kırılımlı (paralelde sarı) kristaller gut artritindeki MSU kristalleridir; klasik olarak 1. metatarsofalangeal eklemi tutar ve kondrokalsinozis yapmaz.",
+      "Yanlış: MSU kristalleri romboid ve pozitif çift kırılımlı değildir; iğne şekilli ve negatif çift kırılımlıdır.",
+      "Doğru: Yaşlı hastada diz ekleminde akut monoartrit ve grafide menisküslerde kondrokalsinozis psödogut (CPPD kristal depo hastalığı) için tipiktir. CPPD kristalleri kompanse polarize ışıkta romboid şekilli ve zayıf pozitif çift kırılımlıdır (kompansatör eksenine paralelde mavi, dikte sarı).",
+      "Yanlış: Hidroksiapatit (bazik kalsiyum fosfat) kristalleri ışık mikroskopisinde çift kırılım göstermez; Alizarin kırmızısı boyası veya elektron mikroskopisiyle tanımlanır.",
+      "Yanlış: Kolesterol kristalleri köşesi çentikli yassı dikdörtgen plak şeklindedir (kronik romatoid efüzyon); zarf şekilli kristaller idrardaki kalsiyum okzalat dihidrat kristalleridir."
+    ],
+    "trapNote": "Kristal renk kodu (kompansatör eksenine paralel): MSU (Gut) = İğne, Negatif, Sarı; CPPD (Psödogut) = Romboid, Pozitif, Mavi (Pozitif = Paralelde Mavi / 'Positive = Parallel Blue').",
+    "bridgeNote": "Biyokimya ↔ Romatoloji/Dahiliye: Genç yaşta (<50 yaş) CPPD ve kondrokalsinozis saptandığında altta yatan hemokromatozis, primer hiperparatiroidizm, hipomagnezemi veya hipofosfatazya mutlaka araştırılmalıdır.",
+    "reference": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics (8. baskı)"
   }
 ]

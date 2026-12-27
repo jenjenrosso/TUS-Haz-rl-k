@@ -124,5 +124,160 @@
     "trapNote": "Cystoisospora belli periferik eozinofiliye neden olabilen nadir bir protozoandır.",
     "bridgeNote": "AIDS'li ishal olgusunda dışkıda modifiye EZN boyaması mutlaka istenmeli ve mikrometre boyutu kontrol edilmelidir.",
     "reference": "Abbas Cellular and Molecular Immunology (10. baskı)"
+  },
+  {
+    "id": "note_mikro_006",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Gram Pozitif Koklar ve Direnç",
+    "title": "Gram (+) Koklar: MRSA, VRE & Streptokok Ayrımı",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Stafilokok ve enterokok direnç mekanizmaları ile Grup B ve Grup D streptokok laboratuvar testleri TUS Bakteriyolojinin omurgasıdır.",
+    "keyPoints": [
+      "MRSA direnci SCCmec kasetindeki mecA geninin kodladığı düşük afiniteli PBP2a'ya bağlıdır; taramada sefoksitin diski kullanılır ve seftarolin dışındaki β-laktamlar etkisizdir.",
+      "S. aureus'ta Protein A IgG'nin Fc kısmına bağlanarak opsonizasyonu engeller; TSST-1 ise MHC-II ile TCR'yi çapraz bağlayan süperantijendir.",
+      "VRE (vanA/vanB) peptidoglikan ucunu D-Ala-D-Ala'dan D-Ala-D-Laktat'a çevirir; tedavide linezolid veya daptomisin (pnömonide sürfaktanla inaktive olduğundan kullanılmaz) seçilir.",
+      "Grup D ayrımı: Hem Enterococcus hem S. gallolyticus (eski S. bovis) safra-eskülin (+)'dir; %6,5 NaCl'de üreyen ve PYR (+) olan Enterococcus, üremeyen ve kolon kanseriyle ilişkili olan S. gallolyticus'tur. S. agalactiae (GBS) ise β-hemolitik, basitrasin dirençli, CAMP (+) ve hippurat (+)'dir."
+    ],
+    "confusions": [
+      {
+        "title": "MRSA vs VRE Direnç Hedefi",
+        "left": "MRSA (mecA): Değişmiş PBP2a → β-laktamaz inhibitörleri etkisiz",
+        "right": "VRE (vanA/vanB): D-Ala-D-Laktat → vankomisin bağlanamaz"
+      },
+      {
+        "title": "Safra-Eskülin (+) İki Grup D Üyesi",
+        "left": "S. gallolyticus (S. bovis): %6,5 NaCl (−), PYR (−) → endokarditte kolonoskopi",
+        "right": "Enterococcus: %6,5 NaCl (+), PYR (+) → üriner/biliyer enfeksiyon"
+      }
+    ],
+    "trapNote": "Penisilinaz (blaZ) pozitif MSSA oksasilin/sefazolinden etkilenirken mecA (+) MRSA'da ampisilin-sulbaktam ve piperasilin-tazobaktam kesinlikle kullanılmaz.",
+    "bridgeNote": "Gebelikte 36–37. haftada GBS rektovajinal taşıyıcılığı saptanırsa doğumda intrapartum penisilin G verilerek yenidoğan menenjiti önlenir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "note_mikro_007",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyoloji — Gram Negatif Enterik ve Zoonozlar",
+    "title": "Enterik Patojenler & Bruselloz: Hızlı Ayırıcı Tablo",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Kıvrık oksidaz (+) enterik basiller, soğukta üreyen psödoapandisit etkeni ve ülkemizde endemik bruselloz serolojisi her dönem soru getirir.",
+    "keyPoints": [
+      "Campylobacter jejuni: 42 °C'de mikroaerofilik üreme, oksidaz (+), üreaz (−), martı kanadı Gram (−) basil; kanlı ishal sonrası lipooligosakkarit-GM1 moleküler taklidiyle Guillain-Barré sendromu yapar (ağır olguda azitromisin).",
+      "Vibrio cholerae: Alkali sever (pH > 8), oksidaz (+), TCBS agarda sarı koloni; toksini Gsα'yı ADP-ribozilleyerek cAMP↑ ve pirinç suyu ishaline yol açar (esas tedavi agresif rehidratasyon).",
+      "Yersinia enterocolitica: 4 °C soğukta üreyebilir, bipolar (çengelli iğne) boyanır; terminal ileit/mezenterik lenfadenitle psödoapandisit ve hemokromatozda demirle ağır sepsis yapar.",
+      "Brucella melitensis: Pastörize edilmemiş keçi/koyun peyniri; ondülan ateş, hepatosplenomegali ve sakroileit; tarama Rose-Bengal, doğrulama Wright tüp aglütinasyonu (erişkin tedavi 6 hafta doksisiklin + rifampisin/streptomisin)."
+    ],
+    "confusions": [
+      {
+        "title": "Kıvrık Oksidaz (+) Basiller",
+        "left": "C. jejuni: 42 °C, üreaz (−), kanlı ishal + GBS",
+        "right": "V. cholerae: Alkali/TCBS, kansız pirinç suyu ishal (Gsα/cAMP↑)"
+      },
+      {
+        "title": "Bruselloz Seroloji Tuzakları",
+        "left": "Prozon fenomeni (aşırı antikor): Serumun ileri seri dilüsyonuyla çözülür",
+        "right": "Blokan IgG/IgA antikorları (kronik): Coombs-Wright testiyle saptanır"
+      }
+    ],
+    "trapNote": "Soğukta (4 °C) üreyebilen klasik bakteriyel ikili Listeria monocytogenes (Gram+) ve Yersinia enterocolitica'dır (Gram−); Yersinia soğukta saklanan eritrosit süspansiyonlarını kontamine edebilir.",
+    "bridgeNote": "Bruselloz fakültatif hücre içi bir zoonoz olduğundan monoterapi yüksek nüksle gider; gebelerde ve 8 yaş altında doksisiklin yerine rifampisin + TMP-SMX seçilir.",
+    "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "note_mikro_008",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Mikoloji — Sistemik ve Fırsatçı Mantarlar",
+    "title": "Aspergillus, Dimorfikler & Pneumocystis Özeti",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Hif morfolojisi, doku formu (maya vs sferül) ve ergosterol istisnası mikoloji sorularında kesin ayırıcı anahtardır.",
+    "keyPoints": [
+      "Aspergillus fumigatus: 45° dar açıyla dikotom dallanan ince septalı hifler. Astım/KF'de ABPA (IgE↑, steroid + itrakonazol), eski TB kavitesinde aspergilloma, derin nötropenide anjiyoinvaziv aspergilloz (BT'de halo belirtisi, galaktomannan +, ilk seçenek vorikonazol).",
+      "Histoplasma capsulatum: Kuş/yarasa gübresiyle kontamine toprak/mağara inhalasyonu; termal dimorfik (25 °C küf / 37 °C makrofaj içi küçük tomurcuklanan maya), yaygın hastalıkta idrar antijeni çok duyarlıdır.",
+      "Sporothrix schenckii: Gül dikeni veya toprak travmasıyla subkütan inokülasyon sonrası lenfatik yol boyunca dizilen ağrısız nodüller (lenfokütanöz sporotrikoz); ilk seçenek itrakonazoldür.",
+      "Pneumocystis jirovecii: CD4 < 200 HIV (+) hastada bilateral interstisyel pnömoni ve LDH↑; Sabouraud'da ÜREMEZ (tanı BAL'da GMS boyası/PCR), zarında ergosterol yerine kolesterol bulundurduğundan azoller etkisizdir → TMP-SMX (PaO2 < 70 mmHg ise steroid)."
+    ],
+    "confusions": [
+      {
+        "title": "Aspergillus vs Mucorales",
+        "left": "Aspergillus: 45° septalı ince hif, galaktomannan (+) → Vorikonazol",
+        "right": "Mucorales: 90° septasız geniş hif, DKA/eskar → Lipozomal Amfoterisin B"
+      },
+      {
+        "title": "P. jirovecii vs Klasik Mantarlar",
+        "left": "P. jirovecii: Kültürde üremez, kolesterol zarı → TMP-SMX",
+        "right": "Klasik mantarlar: Sabouraud'da ürer, ergosterol zarı → Azol/Amfoterisin B"
+      }
+    ],
+    "trapNote": "Termal dimorfik mantarlarda kural 25 °C'de küf, 37 °C'de mayadır; tek doku istisnası 37 °C'de endospor içeren büyük sferül oluşturan Coccidioides immitis'tir.",
+    "bridgeNote": "CD4 < 200/µL HIV (+) hastada primer P. jirovecii profilaksisi TMP-SMX ile başlanır; sülfonamid alerjisinde dapson veya atovakuon kullanılır.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "note_mikro_009",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Viroloji — Herpes, Retrovirüs ve Solunum Virüsleri",
+    "title": "HSV/CMV, HIV Yaşam Döngüsü, Kuduz & İnfluenza",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Herpesvirüs antiviral kinaz farkı, HIV gen-protein eşleşmesi, kuduzun retrograd ilerleyişi ve influenza segment reassortment'ı yüksek getirili viroloji başlıklarıdır.",
+    "keyPoints": [
+      "HSV-1 erişkinde sporadik fatal ensefalitin en sık nedenidir (temporal lob hemorajik nekroz, BOS PCR altın standart, derhal IV asiklovir); deri vezikülünde Tzanck yaymasında çok çekirdekli dev hücre ve Cowdry A inklüzyonu görülür.",
+      "CMV intranükleer 'baykuş gözü' inklüzyonu ve konjenital periventriküler kalsifikasyon yapar; timidin kinaz kodlamadığından asiklovir etkisizdir → UL97 protein kinazla aktive olan gansiklovir (dirençte foskarnet) kullanılır.",
+      "HIV-1: env geni gp120 (CD4 + CCR5/CXCR4 bağlanması) ve gp41'i (füzyon — enfuvirtid); gag geni kapsid p24'ü (4. kuşak test); pol geni revers transkriptaz (proofreading yok), integraz ve proteazı kodlar. Homozigot CCR5-Δ32 delesyonu R5 suşlara direnç verir.",
+      "Kuduz (Rhabdoviridae) mermi şekilli (−) RNA virüsü olup nikotinik AChR üzerinden retrograd aksonal transportla SSS'ye ulaşır (Negri cisimciği). İnfluenza A 8 segmentli RNA'sı sayesinde antijenik şift (reassortment → pandemi) yapabilir."
+    ],
+    "confusions": [
+      {
+        "title": "Asiklovir vs Gansiklovir Aktivasyonu",
+        "left": "Asiklovir (HSV/VZV): Viral timidin kinaz ile fosforilasyon",
+        "right": "Gansiklovir (CMV): Viral UL97 protein kinaz ile fosforilasyon"
+      },
+      {
+        "title": "Antijenik Şift vs Antijenik Drift",
+        "left": "Şift (İnfluenza A): Segment değişimi (reassortment) → Ani pandemi",
+        "right": "Drift (İnfluenza A/B): Nokta mutasyonu → Mevsimsel epidemi"
+      }
+    ],
+    "trapNote": "BOS kültürü HSV-1 ensefalitinde neredeyse her zaman negatiftir; tanı BOS PCR ile konur ancak asiklovir sonucu beklemeden başlanır.",
+    "bridgeNote": "Kuduz şüpheli temasta önceden aşısız kişiye yara çevresine insan kuduz immünglobülini (HRIG) + farklı ekstremiteden kuduz aşısı serisi uygulanır.",
+    "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "note_mikro_010",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Parazitoloji — Sıtma, Helmintler ve İmmün Yetmezlikler",
+    "title": "Sıtma, Kritik Helmintler & Kronik Granülomatöz Hastalık",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Plasmodium hipnozoit ayrımı, kortikosteroidle alevlenen Strongyloides hiperenfeksiyonu ve KGH'deki katalaz (+) mekanizması klinik-temel köprüsü kurar.",
+    "keyPoints": [
+      "Plasmodium vivax ve P. ovale 48 saatlik tersiyan ateş, büyümüş eritrositte Schüffner granülleri ve karaciğerde uyuyan HİPNOZOİT yapar; klorokin sonrası radikal kür için primakin eklenir ve öncesinde mutlaka G6PD taranır.",
+      "Plasmodium falciparum düzensiz/ağır ateş, normal boy eritrositte çoklu yüzük formu, muz/hilal gametosit ve serebral sıtma yapar; hipnozoit oluşturmaz ve ağır olguda ilk seçenek IV artesunattır.",
+      "Strongyloides stercoralis deriden girip konak içinde OTOENFEKSİYON yapar; kortikosteroid/HTLV-1 immünsüpresyonunda ölümcül hiperenfeksiyon ve Gram (−) sepsise yol açar (ilk seçenek ivermektin). Echinococcus granulosus ise karaciğerde kist hidatik oluşturur; rüptürde anafilaksi gelişir (albendazol + PAIR/cerrahi).",
+      "Kronik Granülomatöz Hastalıkta (KGH) NADPH oksidaz defekti (en sık X'e bağlı gp91phox) nedeniyle solunum patlaması ve DHR-123 testi bozuktur; fagosit MPO'su sağlam olduğundan katalaz (+) etkenler (S. aureus, Aspergillus, B. cepacia, Serratia, Nocardia) kendi H2O2'lerini yıkarak öldürülmekten kaçar."
+    ],
+    "confusions": [
+      {
+        "title": "P. vivax/ovale vs P. falciparum",
+        "left": "P. vivax/ovale: Hipnozoit (+), Schüffner granülü → Klorokin + Primakin (G6PD!)",
+        "right": "P. falciparum: Hipnozoit (−), muz gametosit, beyin sıtması → IV Artesunat"
+      },
+      {
+        "title": "KGH'de Katalaz (+) vs Katalaz (−) Patojenler",
+        "left": "Katalaz (+): Kendi H2O2'sini parçalar → HOCl oluşamaz, ağır enfeksiyon",
+        "right": "Katalaz (−): Kendi H2O2'sini fagosit MPO'suna bırakır → Öldürülebilir"
+      }
+    ],
+    "trapNote": "KGH tanısında güncel standart DHR-123 akım sitometrisidir; profilakside TMP-SMX + itrakonazol + IFN-γ kullanılır. Primakin ise G6PD eksikliğinde ve gebelikte kontrendikedir.",
+    "bridgeNote": "Endemik bölgelerden gelen ve sistemik kortikosteroid veya transplant immünsüpresyonu planlanan hastalarda Strongyloides serolojisi/dışkı incelemesi hiperenfeksiyonu önlemek için kritiktir.",
+    "reference": "Abbas, Lichtman & Pillai: Cellular and Molecular Immunology (10. baskı)"
   }
 ]
