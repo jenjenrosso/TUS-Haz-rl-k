@@ -578,5 +578,382 @@
     "trapNote": "TLS'de 3 HİPER + 1 HİPO: Hiperürisemi, Hiperkalemi, Hiperfosfatemi + HİPOkalsemi! Asemptomatik hipokalsemiye kalsiyum VERME; Rasburikaz öncesi G6PD'yi UNUTMA!",
     "bridgeNote": "Hematoloji ↔ Yoğun Bakım (Transfüzyon): Transfüzyondan sonraki ilk 6 saatte ateş + hipoksemi + bilateral infiltrat + normal BNP/CVP = TRALI (donör anti-HLA/HNA antikorları); yüksek BNP + hipertansiyon + juguler venöz dolgunluk = TACO (sıvı yüklenmesi → diüretik).",
     "reference": "Harrison's Internal Medicine (21. baskı); Cairo-Bishop TLS Criteria"
+  },
+  {
+    "id": "mcq_hem_021",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Akut Lösemiler — AML, APL & ALL",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "34 yaşında kadın hasta burun kanaması ve morluklar ile başvuruyor. Kan sayımında pansitopeni, fibrinojen düşük, D-dimer yüksek, PT/aPTT uzamış. Periferik yaymada Auer çubuklu hiper-granüler promiyelositler görülüyor; t(15;17) saptanıyor.\n\nAşağıdakilerden hangisi bu hastada ilk yapılması gereken işlemdir?",
+    "options": [
+      "Kemik iliği nakli için donör araştırması",
+      "Yüksek doz sitarabin + daunorubisin (7+3) başlanması",
+      "Tüm-trans retinoik asit (ATRA) başlanması ve koagülopatinin desteklenmesi",
+      "Heparin infüzyonu başlanması",
+      "Sitogenetik sonuç gelene kadar tedavinin ertelenmesi"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Allojenik nakil APL'de ilk basamak değildir; ATRA + arsenik trioksit ile çoğu hasta kür olur.",
+      "Yanlış: 7+3 klasik AML tedavisidir; APL'de ATRA ile birlikte kullanılır ama beklenmeden ilk adım ATRA'dır.",
+      "Doğru: APL şüphesinde DIC ve erken ölüm riski nedeniyle genetik doğrulama beklenmeden ATRA başlanır; trombosit, fibrinojen ve taze donmuş plazma/kriyopresipitat desteği verilir.",
+      "Yanlış: Heparin APL-DIC'de rutin önerilmez; kanama riski artar.",
+      "Yanlış: Tedaviyi ertelemek hemorajik ölüm riskini artırır; APL hematolojik acildir."
+    ],
+    "trapNote": "APL'de ATRA genetik sonucu beklemeden başlanır. Diferansiasyon sendromu (ateş, dispne, plevral efüzyon) için deksametazon verilir.",
+    "bridgeNote": "Hematoloji ↔ Farmakoloji: ATRA, PML-RARα füzyonunun neden olduğu promiyelosit blokajını kaldırarak olgunlaşmayı sağlar.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "mcq_hem_022",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Akut Lösemiler — AML, APL & ALL",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık (2019–2026)",
+    "stem": "6 yaşında erkek çocuk, ateş ve kemik ağrısıyla getiriliyor. Lökosit 85.000/µL, kemik iliğinde %80 lenfoblast; blastlar TdT (+), CD19 (+), CD10 (+). Tanı konulduktan sonra en iyi prognozla ilişkili sitogenetik bulgu hangisidir?",
+    "options": [
+      "t(9;22) BCR-ABL1",
+      "t(4;11) KMT2A-AFF1",
+      "t(12;21) ETV6-RUNX1",
+      "Hipodiploidi",
+      "Kompleks karyotip"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Philadelphia kromozomu çocuk ALL'de kötü prognozludur (TKİ ile iyileşmiştir).",
+      "Yanlış: t(4;11) infant ALL'de görülen kötü prognozlu KMT2A yeniden düzenlenmesidir.",
+      "Doğru: ETV6-RUNX1 ve hiperdiploidi (>50 kromozom) çocuk B-ALL'de en iyi prognozlu bulgulardır.",
+      "Yanlış: Hipodiploidi (<44) kötü prognozlu gruptadır.",
+      "Yanlış: Kompleks karyotip kötü prognoz göstergesidir."
+    ],
+    "trapNote": "Çocuk ALL'de iyi prognoz: 1–10 yaş, düşük lökosit, ETV6-RUNX1, hiperdiploidi. Kötü: infant, >10 yaş, BCR-ABL, KMT2A.",
+    "bridgeNote": "Hematoloji ↔ Pediatri: Çocukluk çağının en sık kanseri ALL'dir; SSS profilaksisi (intratekal MTX) standarttır.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "mcq_hem_023",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Hemoglobinopatiler — Orak Hücre & Talasemi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "4 yaşında Afrika kökenli çocuk, el-ayak şişliği (daktilit) ve ateşle başvuruyor. Periferik yaymada orak hücreler görülüyor. Bu çocukta pnömokok sepsisi riskini azaltmak için en etkili önlem hangisidir?",
+    "options": [
+      "Aylık demir takviyesi",
+      "Erken yaşta başlanan penisilin profilaksisi ve pnömokok aşısı",
+      "Rutin splenektomi",
+      "Hidroksiüre kullanımı",
+      "Düzenli folat dışı vitamin B12 takviyesi"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Orak hücre hastalarında demir yüklenmesi riski vardır; rutin demir verilmez.",
+      "Doğru: Fonksiyonel aspleni nedeniyle kapsüllü bakteri (S. pneumoniae) riski yüksektir; 2 aydan itibaren penisilin ve pnömokok aşısı enfeksiyon mortalitesini belirgin azaltır.",
+      "Yanlış: Çocukta dalak zaten otoinfarkt ile fonksiyonsuzdur; splenektomi seçilmiş sekestrasyon olgularında yapılır.",
+      "Yanlış: Hidroksiüre (HbF artırır) kriz sıklığını azaltır ancak enfeksiyon profilaksisinin yerini tutmaz.",
+      "Yanlış: B12 eksikliği orak hücre hastalığının temel sorunu değildir."
+    ],
+    "trapNote": "Orak hücre hastalığında erken dalak otoinfarktı → kapsüllü bakteri sepsisi: penisilin + aşılama şarttır.",
+    "bridgeNote": "Hematoloji ↔ Mikrobiyoloji: Kapsüllü bakteriler (S. pneumoniae, H. influenzae, N. meningitidis) dalak yokluğunda opsonizasyon eksikliğiyle yayılır.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "mcq_hem_024",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Hemoglobinopatiler — Orak Hücre & Talasemi",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık (2019–2026)",
+    "stem": "22 yaşında Akdeniz kökenli kadın, ağır anemi nedeniyle 6 aylıktan beri düzenli transfüzyon alıyor. Hb elektroforezinde HbA yok, HbF %95. Kronik transfüzyonun en önemli uzun dönem komplikasyonu ve tedavisi hangisidir?",
+    "options": [
+      "Hemosideroz; demir şelasyonu (deferasiroks)",
+      "Hiperkalemi; kayeksalat",
+      "Hipokalsemi; kalsiyum infüzyonu",
+      "B12 eksikliği; parenteral B12",
+      "Hiperürisemi; allopürinol"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Tekrarlayan transfüzyonla demir yüklenmesi kalp, karaciğer ve endokrin organlarda hasar yapar; deferasiroks, deferoksamin veya deferipron ile şelasyon yapılır.",
+      "Yanlış: Hiperkalemi transfüzyonun akut ve nadir komplikasyonudur; ana uzun dönem sorun değildir.",
+      "Yanlış: Masif transfüzyonda sitrat hipokalsemi yapabilir ama kronik sorun değildir.",
+      "Yanlış: B12 eksikliği talasemi major'de beklenen sorun değildir.",
+      "Yanlış: Allopürinol demir yüklenmesine çare değildir."
+    ],
+    "trapNote": "Talasemi major'da transfüzyon + şelasyon birlikte düşünülmelidir; ferritin >1000 ng/mL şelasyon eşiğidir.",
+    "bridgeNote": "Hematoloji ↔ Biyokimya: İnsanda demir atılımı için fizyolojik yol yoktur; hepsidin düşüklüğü emilimi daha da artırır.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "mcq_hem_025",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Hemolitik Anemiler — İntravasküler & İmmün",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık (2019–2026)",
+    "stem": "28 yaşında erkek hasta, sülfonamid kullanımından 2 gün sonra koyu idrar, sarılık ve halsizlik ile başvuruyor. Yaymada eritrositlerde ısırık (bite) hücreleri ve Heinz cisimcikleri saptanıyor. Aşağıdaki hangi enzim eksikliği en olasıdır?",
+    "options": [
+      "Piruvat kinaz",
+      "Glukoz-6-fosfat dehidrojenaz",
+      "Hekzokinaz",
+      "Gliseraldehit-3-fosfat dehidrojenaz",
+      "Karbonik anhidraz"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Piruvat kinaz eksikliği kronik ekstravasküler hemoliz yapar; oksidan ilaçla akut hemoliz tipik değildir.",
+      "Doğru: G6PD eksikliğinde pentoz fosfat yolunda NADPH azalır; oksidatif stres (sülfonamid, fava, primakin) Hb'yi denatüre eder → Heinz cismi, bite hücreler, intravasküler hemoliz.",
+      "Yanlış: Hekzokinaz eksikliği nadir kronik hemoliz yapar.",
+      "Yanlış: Glikolitik yolun bu enzimi nadirdir ve oksidan stres özelliği yoktur.",
+      "Yanlış: Karbonik anhidraz hemoliz nedeni değildir."
+    ],
+    "trapNote": "Heinz cisimcikleri özel boyama (krezil viyole) ile görülür; bite hücreler dalaktaki \"pitting\" sonucu oluşur.",
+    "bridgeNote": "Hematoloji ↔ Biyokimya: Pentoz fosfat yolunun oksidatif kolu NADPH sağlar; NADPH glutatyonu indirgeyerek eritrositi korur.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "mcq_hem_026",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Lenfomalar & KLL",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık (2019–2026)",
+    "stem": "24 yaşında erkek hasta, boyunda ağrısız lenfadenopati, gece terlemesi ve kilo kaybı ile başvuruyor. Lenf nodu biyopsisinde büyük, iki loblu çekirdekli, belirgin nükleollü hücreler (Reed-Sternberg) saptanıyor. Bu hücrelerin immünfenotipi nedir?",
+    "options": [
+      "CD15 (+), CD30 (+), CD20 (−)",
+      "CD20 (+), CD10 (+), CD15 (−)",
+      "CD5 (+), CD23 (+), CD20 zayıf (+)",
+      "CD138 (+), CD38 (+)",
+      "TdT (+), CD34 (+)"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Klasik Hodgkin lenfomada Reed-Sternberg hücreleri CD15 (+), CD30 (+); CD20 genelde negatif, CD45 negatiftir.",
+      "Yanlış: CD20 (+), CD10 (+) folliküler lenfoma/Burkitt gibi B hücreli NHL'yi düşündürür.",
+      "Yanlış: CD5 (+), CD23 (+) KLL/SLL profilidir.",
+      "Yanlış: CD138/CD38 plazma hücre profilidir.",
+      "Yanlış: TdT ve CD34 lenfoblast/prekürsör hücre işaretleridir."
+    ],
+    "trapNote": "Nodüler lenfosit baskın Hodgkin'de hücre CD20 (+), CD15/CD30 (−) olur; klasikle karıştırma.",
+    "bridgeNote": "Hematoloji ↔ Patoloji: EBV, klasik Hodgkin'de sık bulunur; karışık hücreli ve nodüler sklerozan tipler en sıktır.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "mcq_hem_027",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Miyeloproliferatif Neoplaziler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık (2019–2026)",
+    "stem": "58 yaşında erkek hasta, sıcak banyo sonrası şiddetli kaşıntı, baş ağrısı ve yüzde kızarıklık tarif ediyor. Hb 19 g/dL, Htc %58, lökosit ve trombosit artmış, eritropoietin düşük. Hangi mutasyon en sık beklenir ve ilk tedavi nedir?",
+    "options": [
+      "BCR-ABL1; imatinib",
+      "JAK2 V617F; flebotomi + düşük doz aspirin",
+      "CALR; anagrelid",
+      "MPL W515L; ruksolitinib tek başına ilk basamak",
+      "KIT D816V; midostaurin"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: BCR-ABL1 KML'dir; eritrositoz yapmaz.",
+      "Doğru: Polisitemia vera olguların >%95'inde JAK2 V617F (veya ekzon 12) vardır; flebotomi ile Htc <%45 hedeflenir, aspirin tromboz riskini azaltır.",
+      "Yanlış: CALR esansiyel trombositemi/PMF'de görülür; PV'de nadirdir.",
+      "Yanlış: MPL mutasyonu ET/PMF'de olur; ruksolitinib ikinci basamaktır.",
+      "Yanlış: KIT D816V sistemik mastositozda görülür."
+    ],
+    "trapNote": "PV'de EPO düşüktür; sekonder polisitemide (KOAH, EPO salgılayan tümör) EPO yüksektir.",
+    "bridgeNote": "Hematoloji ↔ Biyokimya: JAK2 sitokin reseptör sinyalinde (EPO-R, TPO-R) STAT yolunu sürekli aktive eder.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "mcq_hem_028",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Plazma Hücre Diskrazileri",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "67 yaşında erkek hasta, bel ağrısı, hiperkalsemi ve kreatinin yükselmesi ile başvuruyor. Serum protein elektroforezinde M-piki, kemik iliğinde %35 klonal plazma hücresi ve litik kemik lezyonları var. Bu hastada son organ hasarını gösteren CRAB kriterlerinin \"R\" bileşeni neyi ifade eder?",
+    "options": [
+      "Retinal hemoraji",
+      "Renal yetmezlik",
+      "Reaktif lenfadenopati",
+      "Radyolojik skleroz",
+      "Retikülositoz"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Retinopati MM tanı kriteri değildir.",
+      "Doğru: CRAB: Calcium (hiperkalsemi), Renal yetmezlik, Anemi, Bone (litik kemik lezyonu).",
+      "Yanlış: Lenfadenopati CRAB bileşeni değildir.",
+      "Yanlış: MM litik lezyon yapar, skleroz değil (osteoblastik aktivite baskılanır).",
+      "Yanlış: Retikülosit artışı CRAB'da yoktur."
+    ],
+    "trapNote": "MM'de kemik sintigrafisi tipik olarak soğuktur (osteoblastik aktivite az); ALP genelde normaldir.",
+    "bridgeNote": "Hematoloji ↔ Nefroloji: Hafif zincir (Bence-Jones) cast nefropatisi miyelom böbreğinin temel mekanizmasıdır.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "mcq_hem_029",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Trombosit & Koagülasyon Bozuklukları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "32 yaşında kadın, ateş, nörolojik bulgular, mikroanjiyopatik hemolitik anemi, trombositopeni ve böbrek yetmezliği ile başvuruyor. Periferik yaymada şistositler var; PT ve aPTT normal. Bu tabloda ilk tedavi nedir?",
+    "options": [
+      "Trombosit transfüzyonu",
+      "Acil plazma değişimi (plazmaferez)",
+      "Heparin infüzyonu",
+      "Splenektomi",
+      "IVIG tek başına"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: TTP'de trombosit transfüzyonu mikrotrombüsleri artırabilir; yalnız yaşamı tehdit eden kanamada düşünülür.",
+      "Doğru: TTP'de ADAMTS13 eksikliği vardır; plazma değişimi ADAMTS13 sağlar ve inhibitörü uzaklaştırır; steroid ve rituksimab eklenir.",
+      "Yanlış: Heparin mikrotrombüs hastalığında yararsızdır; DIC'de bile rutin değildir.",
+      "Yanlış: Splenektomi TTP'de ilk tedavi değildir.",
+      "Yanlış: IVIG tek başına TTP'yi düzeltmez."
+    ],
+    "trapNote": "TTP'de PT/aPTT normaldir (DIC'den ayrım). ADAMTS13 aktivitesi <%10 tanı koydurur; tedaviyi beklemeden başla.",
+    "bridgeNote": "Hematoloji ↔ Patoloji: ADAMTS13 eksikliğinde ultra-büyük vWF multimerleri trombosit agregasyonuna yol açar.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "mcq_hem_030",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Trombosit & Koagülasyon Bozuklukları",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık (2019–2026)",
+    "stem": "Kalça protezi sonrası 7. günde enoksaparin kullanan 60 yaşında kadında trombosit sayısı 220.000'den 70.000/µL'ye düşüyor ve derin ven trombozu gelişiyor. Bu hastada ilk adım hangisidir?",
+    "options": [
+      "Enoksaparin dozunu artırmak",
+      "Heparini kesip argatroban gibi alternatif antikoagülan başlamak",
+      "Trombosit transfüzyonu yapmak",
+      "Varfarin başlayıp heparini sürdürmek",
+      "Plazma değişimi yapmak"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Doz artırmak HİT'te tromboz riskini körükler.",
+      "Doğru: Şüpheli HİT'te (4T skoru yüksek) heparin tamamen kesilir ve argatroban/fondaparinuks gibi non-heparin antikoagülan başlanır.",
+      "Yanlış: HİT'te trombosit transfüzyonu tromboz riskini artırır.",
+      "Yanlış: Akut HİT'te varfarin tek başına protein C düşüşüyle venöz gangren yapabilir; trombosit düzelmeden başlanmaz.",
+      "Yanlış: Plazma değişimi HİT'te rutin değildir."
+    ],
+    "trapNote": "HİT trombosit düşüşü genelde 5–10. günde; kanama değil tromboz yapar. Trombosit düşüşü >%30–50.",
+    "bridgeNote": "Hematoloji ↔ İmmünoloji: Heparin-PF4 kompleksine karşı IgG antikorları trombositi FcγRIIa üzerinden aktive eder.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "mcq_hem_031",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Tromboz & Antikoagülan Tedavi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık (2019–2026)",
+    "stem": "45 yaşında erkek hasta, mekanik aort kapak replasmanı sonrası varfarin kullanıyor. Yeni başlanan antibiyotik sonrası INR 8,5 ve aktif kanama yok. Varfarinin etkisini hangi vitamin K'ya bağımlı faktörler yansıtır ve bu hastada yaklaşım nedir?",
+    "options": [
+      "Faktör I, V, VIII; sadece takip",
+      "Faktör II, VII, IX, X ve protein C-S; varfarin kesilir, oral K vitamini verilir",
+      "Faktör XI, XII; protamin sülfat",
+      "Faktör VIII ve vWF; desmopressin",
+      "Faktör XIII; kriyopresipitat"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Faktör I, V, VIII vitamin K'ya bağımlı değildir.",
+      "Doğru: Varfarin vitamin K epoksit redüktazı (VKORC1) inhibe eder; II, VII, IX, X ve protein C/S azalır. Kanamasız yüksek INR'de varfarin kesilir, düşük doz oral vitamin K verilir; kanamada 4F-PCC + IV vitamin K.",
+      "Yanlış: XI ve XII vitamin K'ya bağımlı değildir; protamin heparin antidotudur.",
+      "Yanlış: VIII ve vWF için desmopressin hemofili A/vWH tedavisidir.",
+      "Yanlış: XIII vitamin K'ya bağımlı değildir."
+    ],
+    "trapNote": "Varfarin başlangıcında önce protein C (kısa yarı ömür) düşer → geçici hiperkoagülabilite, cilt nekrozu; heparinle köprü yapılır.",
+    "bridgeNote": "Hematoloji ↔ Farmakoloji: INR ekstrinsik/ortak yolu (PT) yansıtır; CYP2C9 inhibitörleri (flukonazol, metronidazol) varfarin etkisini artırır.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "mcq_hem_032",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Tromboz & Antikoagülan Tedavi",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Faktör V Leiden mutasyonu saptanan 30 yaşındaki kadında ilk derin ven trombozu sonrası 'aktive protein C direnci' testinde ratio düşük bulunuyor. Bu mutasyonun mekanizması nedir?",
+    "options": [
+      "Antitrombin eksikliği",
+      "Faktör V'in aktive protein C ile yıkıma dirençli olması",
+      "Protrombin geninin G20210A mutasyonu",
+      "Hiperhomosisteinemi",
+      "Faktör VIII düşüklüğü"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Antitrombin eksikliği heparin direnciyle seyreder, ayrı bir trombofilidir.",
+      "Doğru: Faktör V Leiden (R506Q) aPC'nin Faktör Va'yı yıkmasını engeller; en sık kalıtsal trombofilidir (beyaz ırkta %5).",
+      "Yanlış: Protrombin G20210A ayrı bir mutasyondur.",
+      "Yanlış: Hiperhomosistein mekanizması farklıdır.",
+      "Yanlış: Faktör VIII düşüklüğü hemofili A'dır, kanama yapar."
+    ],
+    "trapNote": "Heterozigot FVL'de bile oral kontraseptif/gebelik tromboz riskini katlar; tek DVT sonrası ömür boyu antikoagülan şart değildir.",
+    "bridgeNote": "Hematoloji ↔ Biyokimya: Protein C/S, Va ve VIIIa'yı yıkarak pıhtı büyümesini sınırlar.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "mcq_hem_033",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Onkolojik Aciller & Transfüzyon",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık (2018–2026)",
+    "stem": "Yeni tanı akut lenfoblastik lösemili hastada kemoterapi sonrası 24. saatte potasyum 6,8 mEq/L, fosfor 8,2 mg/dL, ürik asit 14 mg/dL ve kreatinin yükselmesi saptanıyor. En uygun önleyici/tedavi edici ajan hangisidir?",
+    "options": [
+      "Allopürinol tek başına",
+      "Rasburikaz ve agresif hidrasyon",
+      "Furosemid",
+      "Sodyum bikarbonat tek başına",
+      "Plazmaferez"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Allopürinol yeni ürik asit oluşumunu azaltır ama mevcut ürik asidi düşürmez.",
+      "Doğru: Tümör lizis sendromunda rasburikaz (ürat oksidaz) mevcut ürik asidi alantoine çevirir; hidrasyon temel tedavidir.",
+      "Yanlış: Furosemid yüksek riskte hidrasyon sonrası seçilmiş durumlarda kullanılır, birincil değildir.",
+      "Yanlış: Alkalinizasyon artık rutin önerilmez (fosfat çökmesi riski).",
+      "Yanlış: Plazmaferez TLS tedavisinde standart değildir."
+    ],
+    "trapNote": "G6PD eksikliğinde rasburikaz kontrendikedir (H2O2 oluşur) — hemoliz ve methemoglobinemi.",
+    "bridgeNote": "Hematoloji ↔ Biyokimya: Pürin metabolizmasında ksantin → ürik asit; ürat oksidaz insanda yoktur.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
   }
 ]

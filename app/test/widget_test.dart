@@ -53,19 +53,19 @@ void main() {
   });
 
   test(
-      'StudyStore loads 110 MCQs, 100 FSRS cards, 90 True/False items, and 61 study notes (incl. Hematoloji) with valid schema',
+      'StudyStore loads 123 MCQs, 110 FSRS cards, 100 True/False items, and 62 study notes (incl. Hematoloji) with valid schema',
       () async {
     final store = createTestStore();
     await store.initialize();
 
-    expect(store.mcqs.length, 110);
-    expect(store.flashcards.length, 100);
-    expect(store.trueFalses.length, 90);
-    expect(store.studyNotes.length, 61);
-    expect(store.mcqs.where((q) => q.branch == 'Hematoloji').length, 20);
-    expect(store.flashcards.where((c) => c.branch == 'Hematoloji').length, 10);
-    expect(store.trueFalses.where((t) => t.branch == 'Hematoloji').length, 10);
-    expect(store.studyNotes.where((n) => n.branch == 'Hematoloji').length, 10);
+    expect(store.mcqs.length, 123);
+    expect(store.flashcards.length, 110);
+    expect(store.trueFalses.length, 100);
+    expect(store.studyNotes.length, 62);
+    expect(store.mcqs.where((q) => q.branch == 'Hematoloji').length, 33);
+    expect(store.flashcards.where((c) => c.branch == 'Hematoloji').length, 20);
+    expect(store.trueFalses.where((t) => t.branch == 'Hematoloji').length, 20);
+    expect(store.studyNotes.where((n) => n.branch == 'Hematoloji').length, 11);
 
     for (final q in store.mcqs) {
       expect(q.options.length, 5, reason: '${q.id} must have 5 options');
@@ -211,7 +211,7 @@ void main() {
     await tester.tap(find.text('Sorular'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.text('Soru 1 / 110'), findsOneWidget);
+    expect(find.text('Soru 1 / 123'), findsOneWidget);
 
     // Navigate to Kartlar tab
     await tester.tap(find.text('Kartlar'));

@@ -324,5 +324,42 @@
     "trapNote": "TA-GVHD'yi önlemenin tek kesin yolu kan ürününü GAMA IŞINLAMAKTIR — sadece lökosit filtresi (lökoredüksiyon) T lenfositleri tamamen yok edemez!",
     "bridgeNote": "Hematoloji ↔ Yoğun Bakım: TA-GVHD'yi önlemenin tek kesin yolu kan ürünlerinin gama ışınlamasıdır; lökosit filtresi tek başına yeterli değildir.",
     "reference": "Harrison's Internal Medicine (21. baskı); IDSA Febrile Neutropenia Guidelines"
+  },
+  {
+    "id": "note_hem_011",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "subtopic": "Tromboz & Antikoagülan Tedavi",
+    "title": "Tromboz, Trombofili ve Antikoagülanlar",
+    "readingMinutes": 2,
+    "frequencyTag": "Sık (2019–2026)",
+    "summaryLead": "Faktör V Leiden en sık kalıtsal trombofilidir; varfarin K vitaminine bağımlı faktörleri, heparin antitrombini hedefler; HİT'te heparin kesilir.",
+    "keyPoints": [
+      "Faktör V Leiden: aktive protein C direnci; en sık kalıtsal trombofili.",
+      "Antitrombin eksikliği heparin direnciyle seyreder.",
+      "Varfarin: II, VII, IX, X, protein C ve S ↓; INR ile izlenir, antidot K vitamini ± 4F-PCC.",
+      "Heparin: aPTT ile izlenir (UFH), antidot protamin; DMAH'da anti-Xa.",
+      "HİT: 5–10. gün trombosit düşüşü + tromboz; heparini kes, argatroban/fondaparinuks başla."
+    ],
+    "confusions": [
+      {
+        "title": "UFH vs DMAH",
+        "left": "UFH: aPTT izlem, protamin tam etkili, böbrek bağımsız",
+        "right": "DMAH: anti-Xa, protamin kısmi, böbrek yetmezliğinde birikir"
+      },
+      {
+        "title": "HİT vs İTP",
+        "left": "HİT: tromboz, heparin kesilir",
+        "right": "İTP: kanama, immünsüpresyon"
+      },
+      {
+        "title": "Varfarin vs DOAK",
+        "left": "Varfarin: INR, mekanik kapak ve APS",
+        "right": "DOAK: sabit doz, mekanik kapakta kontrendike"
+      }
+    ],
+    "trapNote": "Antifosfolipid sendromunda DOAK'lar varfarinden daha kötüdür; özellikle üçlü pozitifte varfarin tercih edilir.",
+    "bridgeNote": "Hematoloji ↔ Farmakoloji: Varfarin VKORC1'i inhibe eder ve CYP2C9 ile metabolize olur; birçok ilaç INR'yi değiştirir.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
   }
 ]

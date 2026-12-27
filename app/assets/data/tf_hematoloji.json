@@ -98,5 +98,105 @@
     "explanation": "Doğru: En yaşlı ve enzim fakiri eritrositler hemolizle yıkılırken genç retikülositlerin G6PD düzeyi yüksektir; kesin tanı için ölçüm ataktan 2–3 ay sonra tekrarlanmalıdır.",
     "reference": "Harrison's Internal Medicine (21. baskı)",
     "subtopic": "Hemolitik Anemiler — İntravasküler & İmmün"
+  },
+  {
+    "id": "tf_hem_011",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "Hemofili A'da kanama zamanı uzar.",
+    "isTrue": false,
+    "explanation": "Yanlış: Kanama zamanı (trombosit işlevi) normaldir; aPTT uzar.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)",
+    "subtopic": "Trombosit & Koagülasyon Bozuklukları"
+  },
+  {
+    "id": "tf_hem_012",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "APL'de ATRA tedavisi diferansiasyon sendromuna yol açabilir.",
+    "isTrue": true,
+    "explanation": "Doğru: Ateş, dispne, plevral/perikardiyal efüzyon ve kilo artışı gelişirse deksametazon verilir.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)",
+    "subtopic": "Akut Lösemiler — AML, APL & ALL"
+  },
+  {
+    "id": "tf_hem_013",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "G6PD eksikliğinde Heinz cisimcikleri rutin Wright boyası ile kolayca görülür.",
+    "isTrue": false,
+    "explanation": "Yanlış: Heinz cisimcikleri supravital (krezil viyole) boyamayla görülür.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)",
+    "subtopic": "Hemolitik Anemiler — İntravasküler & İmmün"
+  },
+  {
+    "id": "tf_hem_014",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "Esansiyel trombositemide en sık mutasyon JAK2 V617F'dir.",
+    "isTrue": true,
+    "explanation": "Doğru: Olguların yaklaşık %50–60'ında JAK2, %20–25'inde CALR, %5'inde MPL mutasyonu görülür.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)",
+    "subtopic": "Miyeloproliferatif Neoplaziler"
+  },
+  {
+    "id": "tf_hem_015",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "Multipl miyelomda kemik lezyonları ALP yüksekliği ve pozitif kemik sintigrafisi ile seyreder.",
+    "isTrue": false,
+    "explanation": "Yanlış: Litik lezyonlarda osteoblastik cevap az olduğundan ALP genelde normaldir, sintigrafi soğuktur.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)",
+    "subtopic": "Plazma Hücre Diskrazileri"
+  },
+  {
+    "id": "tf_hem_016",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "B12 eksikliğinde hem MMA hem homosistein artar.",
+    "isTrue": true,
+    "explanation": "Doğru: Folat eksikliğinde yalnız homosistein artar; MMA normaldir.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)",
+    "subtopic": "Anemiler — Mikrositer & Megaloblastik"
+  },
+  {
+    "id": "tf_hem_017",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "Rasburikaz G6PD eksikliğinde güvenle kullanılabilir.",
+    "isTrue": false,
+    "explanation": "Yanlış: Hidrojen peroksit oluşumu hemoliz ve methemoglobinemi yapabilir; kontrendikedir.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)",
+    "subtopic": "Onkolojik Aciller & Transfüzyon"
+  },
+  {
+    "id": "tf_hem_018",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "MDS'de kemik iliği genellikle hiperselüler olup displazi ve etkisiz eritropoez vardır.",
+    "isTrue": true,
+    "explanation": "Doğru: Periferde sitopeni, iliğinde hiperselülarite ve etkisiz hematopoez tipiktir; AML'ye dönüşüm riski vardır.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)",
+    "subtopic": "Kemik İliği Yetmezliği & MDS"
+  },
+  {
+    "id": "tf_hem_019",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "KLL'de periferik yaymada 'smudge' (lekeli) hücreler görülebilir.",
+    "isTrue": true,
+    "explanation": "Doğru: KLL'de olgun küçük lenfositler ve kırılgan smudge hücreler tipiktir; CD5+, CD19+, CD23+.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)",
+    "subtopic": "Lenfomalar & KLL"
+  },
+  {
+    "id": "tf_hem_020",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "statement": "Alfa talasemide HbH hastalığı üç gen delesyonu ile ilişkilidir.",
+    "isTrue": true,
+    "explanation": "Doğru: Dört gen delesyonu hidrops fetalis (Hb Barts), tek/iki gen delesyonu taşıyıcıdır.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)",
+    "subtopic": "Hemoglobinopatiler — Orak Hücre & Talasemi"
   }
 ]

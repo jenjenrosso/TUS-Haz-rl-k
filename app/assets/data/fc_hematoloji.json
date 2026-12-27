@@ -108,5 +108,115 @@
     "back": "• Hasta plazması + normal plazma (1:1) karıştırılır:\n  - aPTT DÜZELİRSE → Faktör eksikliği (Hemofili A/B, vWH, FXI eksikliği)\n  - aPTT DÜZELMEZSE → İnhibitör varlığı (Lupus antikoagülanı → tromboz yapar; Kazanılmış FVIII inhibitörü → ağır kanama yapar!)",
     "comparisonTip": "Faktör VIII inhibitörü zamana ve sıcaklığa bağımlıdır: hemen ölçüldüğünde kısmen düzelip 1–2 saat 37 °C inkübasyon sonrası tekrar uzar!",
     "reference": "Williams Hematology (10. baskı)"
+  },
+  {
+    "id": "fc_hem_011",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Hemolitik anemide laboratuvar üçlüsü nedir?",
+    "back": "• İndirekt bilirubin ↑\n• LDH ↑, haptoglobin ↓\n• Retikülosit ↑ (periferik yaymada polikromazi)",
+    "comparisonTip": "İntravasküler hemolizde hemoglobinüri ve hemosiderinüri, ekstravasküler hemolizde splenomegali öne çıkar.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "fc_hem_012",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Aplastik anemi ile MDS ayrımı nasıl yapılır?",
+    "back": "• Aplastik anemi: pansitopeni + hiposelüler kemik iliği, displazi yok\n• MDS: sitopeni + hiper/normoselüler iliği, displazi, blast artışı, klonal anomali",
+    "comparisonTip": "Her ikisinde de sitopeni vardır; hücresellik ve displazi ayırıcıdır. Fanconi/telomer hastalıkları genç yaşta düşün.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "fc_hem_013",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "PNH tanısı için altın standart test ve eksik protein hangisidir?",
+    "back": "• Akım sitometri: CD55 ve CD59 eksikliği\n• GPI çapası eksikliği (PIGA geni mutasyonu)\n• Ham testi/sükroz testi eski yöntemlerdir",
+    "comparisonTip": "Tedavi: C5 inhibitörü eculizumab/ravulizumab. Tromboz (hepatik ven – Budd-Chiari) en sık ölüm nedenidir.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "fc_hem_014",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Kronik myeloid lösemi (KML) tanı ve tedavisi?",
+    "back": "• t(9;22) BCR-ABL1 (Philadelphia)\n• LAP skoru ↓ (lökemoid reaksiyondan ayrım)\n• Tedavi: imatinib (TKİ); T315I direnci: ponatinib",
+    "comparisonTip": "Blastik kriz: blast >%20. Bazofili ve splenomegali KML'yi düşündürür.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "fc_hem_015",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Burkitt lenfoma temel özellikleri?",
+    "back": "• t(8;14) c-MYC\n• 'Yıldızlı gök' görünümü, Ki-67 ~%100\n• Endemik: çene; sporadik: karın (ileoçekal)\n• TLS riski yüksek, rasburikaz",
+    "comparisonTip": "Folliküler lenfoma ise t(14;18) BCL2'dir; MYC ile karıştırma.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "fc_hem_016",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Hemofili A ve B ayrımı ve tedavisi?",
+    "back": "• A: F VIII eksikliği, X'e bağlı çekinik; aPTT ↑, PT N, kanama zamanı N\n• B: F IX eksikliği\n• Tedavi: rekombinant faktör; hafif A'da desmopressin",
+    "comparisonTip": "vWH'de kanama zamanı ve ristosetin kofaktör anormaldir; hemofilide kanama zamanı normaldir.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "fc_hem_017",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "İTP ile TTP ayrımında kilit bulgular?",
+    "back": "• İTP: izole trombositopeni, yayma normal, steroid/IVIG/TPO agonisti\n• TTP: MAHA + şistosit + ADAMTS13 ↓; plazma değişimi",
+    "comparisonTip": "TTP'de PT/aPTT normaldir; DIC'de uzamıştır.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "fc_hem_018",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "DIC laboratuvar profili nedir?",
+    "back": "• Trombosit ↓, fibrinojen ↓\n• PT/aPTT ↑\n• D-dimer ↑↑, şistosit (+)",
+    "comparisonTip": "TTP/HUS'ta koagülasyon testleri normaldir; DIC'de uzar.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "fc_hem_019",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Transfüzyon reaksiyonlarını ayırt et.",
+    "back": "• Akut hemolitik: ABO uyuşmazlığı, ateş, hemoglobinüri, DIC\n• Febril non-hemolitik: ateş, lökosit antikoru (lökosit azaltılmış ürün)\n• TRALI: dispne, bilateral akciğer ödemi, kardiyak olmayan\n• Alerjik/anafilaksi: ürtiker; IgA eksikliği",
+    "comparisonTip": "TRALI'de BNP düşük, TACO'da yüksektir.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
+  },
+  {
+    "id": "fc_hem_020",
+    "session": "KTBT",
+    "branch": "Hematoloji",
+    "category": "Hematoloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Orak hücre krizinde acil yaklaşım?",
+    "back": "• Hidrasyon, oksijen, güçlü analjezi (opioid)\n• Akut göğüs sendromunda antibiyotik + transfüzyon\n• İnme için exchange transfüzyon",
+    "comparisonTip": "Hidroksiüre HbF'yi artırır; L-glutamin ve crizanlizumab kriz sıklığını azaltır.",
+    "reference": "Harrison's Internal Medicine (21. baskı); Hoffman Hematology (8. baskı)"
   }
 ]
