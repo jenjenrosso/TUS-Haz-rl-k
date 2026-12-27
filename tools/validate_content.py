@@ -92,7 +92,7 @@ def validate_common(
     branch = item.get("branch")
     if branch not in BRANCH_SET:
         errors.append(
-            f"{ctx}: 'branch' 12 kanonik branştan biri olmalıdır (bulunan: {branch!r})."
+            f"{ctx}: 'branch' {len(CANONICAL_BRANCHES)} kanonik branştan biri olmalıdır (bulunan: {branch!r})."
         )
         branch = None
 
@@ -295,11 +295,23 @@ def main() -> int:
     errors: list[str] = []
     warnings: list[str] = []
     seen_ids: dict[str, str] = {}
+    seen_texts: dict[str, dict[str, str]] = {k: {} for k in TYPE_PREFIXES}
+    primary_text_field = {
+        "mcq": "stem",
+        "flashcards": "front",
+        "trueFalse": "statement",
+        "studyNotes": "title",
+    }
     counts: dict[str, dict[str, int]] = {
         k: defaultdict(int) for k in TYPE_PREFIXES
     }
     mcq_subtopics: set[tuple[str, str]] = set()
     note_subtopics: set[tuple[str, str]] = set()
+    mcq_correct_dist = [0, 0, 0, 0, 0]
+    mcq_vignette_count = 0
+    mcq_negative_count = 0
+    tf_true_count = 0
+    tf_false_count = 0
 
     if not is_int(manifest.get("contentVersion")):
         errors.append("Manifest: 'contentVersion' tam sayı olmalıdır.")
@@ -346,12 +358,36 @@ def main() -> int:
                 )
                 if branch is not None:
                     counts[kind][branch] += 1
+
+                # Aynı tür içinde birebir tekrarlayan ana metin kontrolü
+                text_val = item.get(primary_text_field[kind])
+                if is_non_empty_str(text_val):
+                    norm = " ".join(text_val.strip().lower().split())
+                    if norm in seen_texts[kind]:
+                        errors.append(
+                            f"{ctx}: Tekrarlayan '{primary_text_field[kind]}' metni "
+                            f"(ilk görüldüğü yer: {seen_texts[kind][norm]})."
+                        )
+                    else:
+                        seen_texts[kind][norm] = ctx
+
                 if kind == "mcq":
                     validate_mcq(item, ctx, errors, mcq_subtopics)
+                    cidx = item.get("correctIndex")
+                    if is_int(cidx) and 0 <= cidx <= 4:
+                        mcq_correct_dist[cidx] += 1
+                    if item.get("isVignette") is True:
+                        mcq_vignette_count += 1
+                    if item.get("hasNegativeStem") is True:
+                        mcq_negative_count += 1
                 elif kind == "flashcards":
                     validate_flashcard(item, ctx, errors)
                 elif kind == "trueFalse":
                     validate_true_false(item, ctx, errors)
+                    if item.get("isTrue") is True:
+                        tf_true_count += 1
+                    elif item.get("isTrue") is False:
+                        tf_false_count += 1
                 elif kind == "studyNotes":
                     validate_study_note(item, ctx, errors, note_subtopics)
 
@@ -360,6 +396,23 @@ def main() -> int:
         warnings.append(f"Föyü olmayan MCQ alt konusu: {branch} / {subtopic}")
 
     print_summary(counts)
+
+    total_mcq = sum(counts["mcq"].values())
+    total_tf = tf_true_count + tf_false_count
+    if total_mcq:
+        dist_str = " ".join(
+            f"{chr(65 + i)}={mcq_correct_dist[i]}" for i in range(5)
+        )
+        print(
+            f"\nDenge Raporu: MCQ şık dağılımı [{dist_str}] · "
+            f"Vaka %{round(100 * mcq_vignette_count / total_mcq)} ({mcq_vignette_count}/{total_mcq}) · "
+            f"Olumsuz kök %{round(100 * mcq_negative_count / total_mcq)} ({mcq_negative_count}/{total_mcq})"
+        )
+    if total_tf:
+        print(
+            f"              D/Y dağılımı [Doğru={tf_true_count} (%{round(100 * tf_true_count / total_tf)}), "
+            f"Yanlış={tf_false_count} (%{round(100 * tf_false_count / total_tf)})]"
+        )
 
     if warnings:
         print(f"\nUYARILAR ({len(warnings)}):")
