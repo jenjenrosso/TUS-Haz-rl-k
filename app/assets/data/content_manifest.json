@@ -1,5 +1,5 @@
 {
-  "contentVersion": 5,
+  "contentVersion": 6,
   "files": {
     "mcq": [
       "mcq_questions.json",
@@ -8,7 +8,9 @@
       "mcq_patoloji.json",
       "mcq_farmakoloji.json",
       "mcq_dahiliye.json",
-      "mcq_hematoloji.json"
+      "mcq_hematoloji.json",
+      "mcq_pediatri.json",
+      "mcq_genel_cerrahi.json"
     ],
     "flashcards": [
       "flashcards.json",
@@ -17,7 +19,9 @@
       "fc_patoloji.json",
       "fc_farmakoloji.json",
       "fc_dahiliye.json",
-      "fc_hematoloji.json"
+      "fc_hematoloji.json",
+      "fc_pediatri.json",
+      "fc_genel_cerrahi.json"
     ],
     "trueFalse": [
       "true_false.json",
@@ -26,7 +30,9 @@
       "tf_patoloji.json",
       "tf_farmakoloji.json",
       "tf_dahiliye.json",
-      "tf_hematoloji.json"
+      "tf_hematoloji.json",
+      "tf_pediatri.json",
+      "tf_genel_cerrahi.json"
     ],
     "studyNotes": [
       "study_notes.json",
@@ -35,7 +41,9 @@
       "notes_patoloji.json",
       "notes_farmakoloji.json",
       "notes_dahiliye.json",
-      "notes_hematoloji.json"
+      "notes_hematoloji.json",
+      "notes_pediatri.json",
+      "notes_genel_cerrahi.json"
     ]
   }
 }

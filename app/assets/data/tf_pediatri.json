@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tf_ped_001",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Yenidoğan ve Neonatoloji",
+    "statement": "Ekstrahepatik biliyer atrezide Kasai hepatoportoenterostomi operasyonunun yaşamın ilk 60 günü içinde yapılması safra drenaj başarısını ve doğal karaciğerle sağkalımı belirgin biçimde artırır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: İlk 60 gün içinde yapılan Kasai operasyonu ilerleyici biliyer siroz gelişimini geciktirir ve en yüksek safra akımı oranlarını sağlar; 90 günden sonra başarı belirgin düşer.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "tf_ped_002",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Yenidoğan ve Neonatoloji",
+    "statement": "Term sezaryen doğum sonrası gelişen yenidoğanın geçici takipnesi (TTN), temel olarak sürfaktan eksikliğine bağlıdır ve rutin intratrakeal sürfaktan replasmanı gerektirir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: TTN sürfaktan eksikliğinden (RDS) değil, fetal akciğer sıvısının lenfatiklerce emilimindeki gecikmeden kaynaklanır; grafide fissür sıvısı ve hiperinflasyon görülür, destek oksijenle 24–72 saatte kendiliğinden düzelir.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "tf_ped_003",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Pediatrik Kardiyoloji ve Solunum",
+    "statement": "Kistik fibrozisli süt çocuklarında özellikle sıcak havalarda terle aşırı sodyum klorür kaybına bağlı hiponatremik, hipokloremik, hipokalemik metabolik alkaloz (Psödo-Bartter sendromu) gelişebilir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Ter bezlerinde CFTR bozukluğu nedeniyle NaCl geri emilemez; tuz kaybı ve ikincil hiperaldosteronizm hipokloremik hipokalemik metabolik alkaloza yol açar.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "tf_ped_004",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Pediatrik Kardiyoloji ve Solunum",
+    "statement": "Klasik jukstaduktal aort koarktasyonunda üst ekstremitelerde kan basıncı düşük ve brakiyal nabızlar zayıf, alt ekstremitelerde ise hipertansiyon ve güçlü femoral nabızlar saptanır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Darlık tipik olarak sol subklavyen arter çıkışı düzeyinde veya distalinde olduğundan üst ekstremitelerde hipertansiyon ve güçlü nabız, alt ekstremitelerde ise düşük basınç ve zayıf/gecikmiş femoral nabız saptanır.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı); Nelson Essentials of Pediatrics"
+  },
+  {
+    "id": "tf_ped_005",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Pediatrik Nefroloji, İmmünoloji ve Romatoloji",
+    "statement": "Shiga toksin üreten Escherichia coli O157:H7'ye bağlı tipik hemolitik üremik sendrom (HÜS) olgularında bakteriyi hızla temizlemek için geniş spektrumlu antibiyotik ve antimotilite ilaçları başlanmalıdır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: STEC-HÜS'te antibiyotikler bakteri lizisiyle Shiga toksin salınımını artırır, antimotilite ajanları ise toksinin bağırsakta kalış süresini uzatarak tabloyu ağırlaştırır; her ikisi de kontrendikedir.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "tf_ped_006",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Pediatrik Nefroloji, İmmünoloji ve Romatoloji",
+    "statement": "Wiskott-Aldrich sendromu X'e bağlı resesif kalıtılan, mikrotrombositopeni (küçük çaplı trombositler), egzema ve tekrarlayan enfeksiyon triadı ile seyreden bir primer immün yetmezliktir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: WAS gen mutasyonu sonucu trombosit hacmi (MPV) belirgin düşüktür; immünolojik profilde tipik olarak IgM düşük, IgA ve IgE yüksek bulunur.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "tf_ped_007",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Pediatrik Nöroloji ve Çocuk Onkolojisi",
+    "statement": "Çocukluk çağının en sık primer santral sinir sistemi tümörü olan pilositik astrositom tipik olarak serebellumda kistik-mural nodüllü kitle yapar ve histopatolojisinde Rosenthal lifleri görülür.",
+    "isTrue": true,
+    "explanation": "DOĞRU: WHO Derece 1 olan pilositik astrositom GFAP (+), Rosenthal lifleri ve eozinofilik granüler cisimcikler içerir; cerrahi rezeksiyon sonrası prognozu çok iyidir.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "tf_ped_008",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Pediatrik Nöroloji ve Çocuk Onkolojisi",
+    "statement": "6 ay–5 yaş arasında görülen, 15 dakikadan kısa süren, jeneralize ve 24 saat içinde tekrarlamayan basit febril konvülziyon geçiren nörolojik muayenesi normal tüm çocuklara rutin EEG ve beyin MRG çekilmelidir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Basit febril konvülziyonda nörolojik muayene normalse rutin EEG, nörogörüntüleme veya sürekli antiepileptik profilaksi endike değildir; yalnızca altta yatan ateş odağı değerlendirilir.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı); AAP Febrile Seizure Guidelines"
+  },
+  {
+    "id": "tf_ped_009",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Pediatrik GİS, Endokrin ve Büyüme-Aşılama",
+    "statement": "D vitamini eksikliği raşitizminde sekonder hiperparatiroidizm nedeniyle serum alkalen fosfataz (ALP) ve PTH düzeyleri belirgin yüksek, serum fosforu ise düşüktür.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Kalsiyum emiliminin azalması PTH'yi uyarır; yüksek PTH böbrekten fosfat atılımını artırarak hipofosfatemiye, kemik döngüsü artışı ise belirgin ALP yüksekliğine neden olur (kalsiyum düşük veya normal olabilir).",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı); Nelson Essentials of Pediatrics"
+  },
+  {
+    "id": "tf_ped_010",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "subtopic": "Pediatrik GİS, Endokrin ve Büyüme-Aşılama",
+    "statement": "İleokolik invajinasyon (intususepsiyon) tanısı konulan, peritonit veya bağırsak perforasyonu bulgusu olmayan stabil bir süt çocuğunda ilk tercih tedavi acil açık laparotomi ile bağırsak rezeksiyonudur.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Hemodinamisi stabil, peritonit ve perforasyonu olmayan olgularda ilk tercih tedavi ultrason veya floroskopi eşliğinde pnömatik (hava) ya da hidrostatik (salin) lavman redüksiyonudur.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  }
+]

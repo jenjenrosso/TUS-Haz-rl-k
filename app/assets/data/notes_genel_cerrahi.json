@@ -1,0 +1,192 @@
+[
+  {
+    "id": "note_cer_001",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Temel Cerrahi — Şok, Travma, Yanık ve Nütrisyon",
+    "title": "Hemorajik Şok, Hasar Kontrol, Yanık ve Refeeding",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "ATLS hemorajik şok evrelemesi, hasar kontrol cerrahisi ölümcül triadı, Parkland yanık resüsitasyonu ve refeeding sendromu temel cerrahinin en garantili puan alanlarıdır.",
+    "keyPoints": [
+      "ATLS Hemorajik Şok: Sınıf I (<%15) normal vital; Sınıf II (%15–30) taşikardi + daralmış nabız basıncı (sistolik KB NORMAL); Sınıf III (%30–40) sistolik KB İLK KEZ DÜŞER, konfüzyon, idrar 5–15 mL/saat; Sınıf IV (>%40) ağır hipotansiyon ve letarji.",
+      "Hasar Kontrol Cerrahisi (Damage Control): Ölümcül triad — Hipotermi (<35 °C) + Metabolik asidoz (pH <7,2) + Koagülopati geliştiğinde kesin onarım ertelenir; kanama/kontaminasyon hızla durdurulup geçici batın kapama ile YBÜ'de fizyoloji düzeltilir.",
+      "Masif Transfüzyon: 1:1:1 dengeli eritrosit : TDP : trombosit oranı, ilk 3 saatte IV traneksamik asit ve sitrata bağlı hipokalsemi düzeltmesi temel ilkedir.",
+      "Yanık Parkland Formülü: 4 mL × kg × %TBSA Ringer laktat (YALNIZCA 2. ve 3. derece yanıklar!). İlk yarısı YANIK ANINDAN itibaren ilk 8 saatte, ikinci yarısı sonraki 16 saatte; erişkin idrar hedefi 0,5 mL/kg/saat (çocuk 1 mL/kg/saat).",
+      "İnhalasyon Hasarı ve Eskarotomi: Kapalı alan yangını, karbonlu balgam, ses kısıklığı/stridorda erken entübasyon + CO/siyanür kontrolü. Göğüs veya ekstremitede çepeçevre 3. derece yanıkta solunum/dolaşım bozulursa acil yatak başı eskarotomi yapılır.",
+      "Refeeding (Yeniden Beslenme) Sendromu: Uzun açlık sonrası hızlı karbonhidrat yüklemesi → insülin artışı → ağır HİPOFOSFATEMİ (en karakteristik!), hipokalemi, hipomagnezemi ve tiamin tüketimi (Wernicke/laktik asidoz). Önce tiamin + elektrolit düzelt, düşük kaloriyle başla."
+    ],
+    "confusions": [
+      {
+        "title": "ATLS Sınıf II vs Sınıf III Şok",
+        "left": "Sınıf II (%15–30): Nabız 100–120, sistolik KB NORMAL, nabız basıncı dar",
+        "right": "Sınıf III (%30–40): Nabız 120–140, sistolik KB DÜŞER, konfüzyon başlar"
+      },
+      {
+        "title": "Parkland İlk 8 Saat Hesabı",
+        "left": "Doğru: Yanık SAATİNDEN kalan süreye böl + yalnızca 2.–3. derece yanık",
+        "right": "Tuzak: Hastaneye geliş saatinden 8 saate bölmek veya 1. derece eritemi eklemek"
+      },
+      {
+        "title": "Refeeding vs Tümör Lizis Elektrolitleri",
+        "left": "Refeeding: Fosfor ↓, Potasyum ↓, Magnezyum ↓ (hücre içine şift)",
+        "right": "Tümör Lizis: Fosfor ↑, Potasyum ↑, Ürik asit ↑, Kalsiyum ↓ (hücre yıkımı)"
+      }
+    ],
+    "trapNote": "Yanık hastasında ilk 24 saatte rutin kolloid (albümin) ve aşırı hacimli %0,9 NaCl (hiperkloremik asidoz) verilmez; elektrik yanıklarında ise cilt lezyonu küçük kalsa bile derin kas nekrozu/rabdomiyoliz nedeniyle daha yüksek sıvı ve fasyotomi gerekebilir.",
+    "bridgeNote": "Genel Cerrahi ↔ Yoğun Bakım / Biyokimya: Tiamin (B1), pirüvat dehidrogenaz kofaktörüdür; malnütrisyonlu hastada dekstroz/TPN öncesi tiamin verilmezse akut Wernicke ensefalopatisi ve laktik asidoz gelişir.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı); ATLS (10. baskı)"
+  },
+  {
+    "id": "note_cer_002",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Hepatobiliyer, Pankreas ve Dalak Cerrahisi",
+    "title": "Kolanjit, Nekrotizan Pankreatit, Karaciğer Kitleleri & Dalak",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Acil biliyer dekompresyon endikasyonları, nekrotizan pankreatitte step-up stratejisi, benign karaciğer kitle ayrımı ve dalak koruyucu travma yönetimi sık tekrarlanan klinik sorulardır.",
+    "keyPoints": [
+      "Akut Kolanjit: En sık etken E. coli. Charcot triadı (ağrı + ateş + sarılık) → Reynolds pentadı (+ hipotansiyon + konfüzyon, Grade III). Sıvı + geniş spektrumlu IV antibiyotik sonrası acil ERCP ile biliyer dekompresyon hayat kurtarıcıdır.",
+      "Akut Kolesistit: Sistik kanal obstrüksiyonu, Murphy (+), USG'de duvar >4 mm ve perikolesistik sıvı. Standart tedavi ilk 72 saat içinde erken laparoskopik kolesistektomi; ameliyata uygun olmayan yüksek riskli hastada perkütan kolesistostomi.",
+      "Akut Pankreatit Şiddet & Yönetim: Ranson 0. saat (non-biliyer): Yaş >55, WBC >16K, Glukoz >200, LDH >350, AST >250; BISAP ilk 24 saatte erken risk verir. Dengeli kristalloid (Ringer laktat) ile orta hızda hidrasyon; hafif biliyer pankreatitte aynı yatışta kolesistektomi.",
+      "Nekrotizan Pankreatit: Steril nekrozda profilaktik antibiyotik ve erken cerrahi YOKTUR! Enfekte nekrozda (BT'de gaz, sepsis veya kültür) IV karbapenem + mümkünse 4 hafta duvarlaşma beklenerek step-up yaklaşımı (perkütan/EUS drenaj → gerekirse minimal invaziv VARD).",
+      "Benign Karaciğer Kitleleri: Hemanjiyom (en sık; periferik nodüler/sentripetal dolum, BİYOPSİ YASAK); FNH (santral skar + hepatobiliyer faz MRG'de kontrast tutar, izlem); Hepatoselüler Adenom (OKS/anabolik steroid, hepatobiliyer fazda hipointens; kadında ≥5 cm veya erkekte her boyutta rüptür/HCC riski nedeniyle REZEKSİYON).",
+      "Künt Dalak Travması: Hemodinamisi stabil ve peritoniti olmayan hastalarda (Grade IV–V dahil) non-operatif takip (NOM) ilk tercihtir; BT'de aktif ekstravazasyon veya psödoanevrizma varsa splenik arter anjiyoembolizasyonu yapılır."
+    ],
+    "confusions": [
+      {
+        "title": "Akut Kolesistit vs Akut Kolanjit",
+        "left": "Kolesistit: Sistik kanal tıkalı, bilirubin genellikle <3 → Erken lap. kolesistektomi",
+        "right": "Kolanjit: Koledok tıkalı + sepsis (Reynolds) → Önce ACİL ERCP dekompresyon"
+      },
+      {
+        "title": "Steril vs Enfekte Pankreatik Nekroz",
+        "left": "Steril Nekroz: Profilaktik antibiyotik YOK, erken açık cerrahi YOK, destek tedavisi",
+        "right": "Enfekte Nekroz: Geniş spektrumlu IV antibiyotik + ~4. haftada step-up drenaj/VARD"
+      },
+      {
+        "title": "FNH vs Hepatoselüler Adenom (MRG)",
+        "left": "FNH: Santral skar (+), hepatobiliyer fazda KONTRAST TUTAR → İzlem",
+        "right": "Adenom: Santral skar (−), hepatobiliyer fazda HİPOİNTENS → ≥5 cm veya erkekte rezeksiyon"
+      }
+    ],
+    "trapNote": "Serum amilaz veya lipaz düzeyi akut pankreatit tanısı koydurur ancak hastalık ŞİDDETİNİ veya prognozunu GÖSTERMEZ! Ayrıca hepatoselüler adenomda erkek cinsiyette boyut <5 cm olsa bile yüksek beta-katenin/HCC riski nedeniyle cerrahi rezeksiyon önerilir.",
+    "bridgeNote": "Genel Cerrahi ↔ Radyoloji: Hemanjiyom ve anjiyomiyolipom gibi hipervasküler benign karaciğer lezyonlarında tanı kontrastlı dinamik MRG ile konur; masif hemoraji riski nedeniyle perkütan biyopsiden kaçınılır.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı); Tokyo Guidelines (TG18)"
+  },
+  {
+    "id": "note_cer_003",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Gastrointestinal — Özofagus, Mide ve Kolorektal Cerrahi",
+    "title": "Akalazya, Peptik Ülser Perforasyonu, Mide Ca & Herediter KRK",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Özofagus motilite ve perforasyon acilleri, peptik ülserin ön-arka duvar komplikasyon ayrımı, mide kanseri ve herediter kolorektal kanser sendromları GİS cerrahisinin bel kemiğidir.",
+    "keyPoints": [
+      "Akalazya: Auerbach pleksusunda NO/VIP inhibitör nöron kaybı → AÖS gevşeyemez + aperistaltizm. Katı+sıvı disfaji, baryumda 'kuş gagası'; altın standart tanı ÖZOFAGUS MANOMETRİSİ (önce endoskopiyle psödoakalazyayı dışla!). Tedavi: Laparoskopik Heller miyotomi (+ Dor/Toupet) veya POEM.",
+      "Boerhaave Sendromu: Şiddetli kusma sonrası distal özofagus sol posterolateral duvarda transmural rüptür (Mackler triadı, sol plevral efüzyonda yüksek amilaz). İlk tetkik suda çözünür kontrast (Gastrografin) / BT → acil antibiyotik + primer onarım/drenaj.",
+      "Peptik Ülser Komplikasyonları: Duodenum 1. parça ÖN duvar → serbest perforasyon (diafragma altı hava, tahta karın → Graham omental yaması + H. pylori eradikasyonu); ARKA duvar → gastroduodenal arter erozyonu (masif üst GİS kanaması). Mide ülseri perforasyonunda yama öncesi mutlaka BİYOPSİ al!",
+      "Mide Kanseri (Lauren): İntestinal tip (H. pylori, distal, bez yapısı, yaşlı erkek) vs Diffüz tip (CDH1/E-kaderin kaybı, taşlı yüzük hücresi, linitis plastika). Küratif cerrahide D2 lenfadenektomi standarttır. Eponimler: Virchow, Sister Mary Joseph, Krukenberg, Blumer rafı.",
+      "FAP ve Attenüe FAP: APC (5q21) mutasyonu. Klasik FAP'ta >100 adenom ve ~%100 KRK riski → profilaktik total proktokolektomi + IPAA (geç ölüm nedenleri: desmoid tümör ve periampuller/duodenal kanser). Attenüe FAP'ta 10–99 polip, sağ kolon baskınlığı.",
+      "Lynch Sendromu (HNPCC): En sık herediter KRK sendromu; MMR genleri (MLH1, MSH2, MSH6, PMS2), MSI-H, polipozis yok, sağ kolon baskınlığı, en sık ekstrakolonik kanser ENDOMETRİYUM. Amsterdam II (3-2-1 kuralı); 20–25 yaştan itibaren 1–2 yılda bir kolonoskopi."
+    ],
+    "confusions": [
+      {
+        "title": "Akalazya vs Skleroderma Özofagusu",
+        "left": "Akalazya: İnhibitör nöron kaybı, AÖS basıncı YÜKSEK/gevşemez, kuş gagası",
+        "right": "Skleroderma: Düz kas fibrozisi, AÖS basıncı DÜŞÜK, şiddetli reflü/striktür"
+      },
+      {
+        "title": "Duodenum 1. Parça Ön vs Arka Duvar Ülseri",
+        "left": "Ön duvar: Serbest perforasyon + pnömoperitonyum → Graham omental yaması",
+        "right": "Arka duvar: Gastroduodenal arter erozyonu → Masif üst GİS kanaması"
+      },
+      {
+        "title": "FAP vs Lynch (HNPCC)",
+        "left": "FAP: APC (5q21), >100 polip, %100 KRK, desmoid & duodenal kanser",
+        "right": "Lynch: MMR genleri, MSI-H, polipozis yok, sağ kolon + endometriyum Ca"
+      }
+    ],
+    "trapNote": "MSI-H kolon kanserinde MLH1 kaybı saptandığında tümörde BRAF V600E mutasyonu pozitifse olgu Lynch sendromu değil, SPORADİK MLH1 promotör hipermetilasyonudur!",
+    "bridgeNote": "Genel Cerrahi ↔ Patoloji / Onkoloji: MSI-H / dMMR ileri evre kolorektal kanserler konvansiyonel 5-FU monoterapisine görece dirençliyken, anti-PD-1 immün kontrol noktası inhibitörlerine (pembrolizumab) dramatik yanıt verir.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "note_cer_004",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Meme ve Endokrin Cerrahisi",
+    "title": "Meme Koruyucu Cerrahi, Tiroid Sinirleri, Hiperparatiroidi & MEN",
+    "readingMinutes": 3,
+    "frequencyTag": "Her Sınav 2+ Soru (Meme/Endokrin)",
+    "summaryLead": "Meme koruyucu cerrahi kontrendikasyonları ve Z0011 kuralı, tiroidektomi sinir hasarları, Bethesda sınıflaması, asemptomatik hiperparatiroidi cerrahi eşikleri ve MEN sendromları sınavın sabit çekirdeğidir.",
+    "keyPoints": [
+      "Meme Koruyucu Cerrahi (MKC + RT) Kesin Kontrendikasyonları: Önceki meme/göğüs duvarı RT, gebelik sırasında RT gereksinimi (1.–2. trimester), multisentrik hastalık (>1 kadran), diffüz malign mikrokalsifikasyon, re-eksizyona rağmen persistan pozitif sınır, inflamatuvar meme Ca (T4d).",
+      "Cerrahi Sınır & Aksilla (Z0011): İnvaziv meme kanserinde yeterli sınır 'no ink on tumor', saf DCIS'te ≥2 mm'dir. T1–T2, cN0, MKC + tüm meme RT + sistemik tedavi alacak hastada 1–2 pozitif sentinel lenf nodu varsa rutin tamamlayıcı ALND YAPILMAZ.",
+      "Tiroid Cerrahisi Sinirleri: Eksternal dal SLN (A. thyroidea superior yakınında) → krikotiroid kas felci → tiz ses kaybı/ses yorgunluğu. Tek taraflı RLN → ses kısıklığı; BİLATERAL RLN → kordlar paramediyanda kalır → akut stridor ve acil hava yolu obstrüksiyonu!",
+      "Bethesda İİAB Sınıflaması: I (non-diyagnostik → tekrar), II (benign → izlem), III (AUS) & IV (foliküler neoplazi — kapsül/damar invazyonu İİAB'de görülemez! → moleküler test veya tanısal lobektomi), V (şüpheli) & VI (malign → cerrahi).",
+      "Asemptomatik Primer Hiperparatiroidi Cerrahi Endikasyonları: Serum Ca > üst sınır +1 mg/dL, Yaş <50, eGFR <60 mL/dk/1,73 m², sessiz nefrolitiyazis/nefrokalsinozis veya belirgin hiperkalsiüri, DXA T-skoru ≤ −2,5 (özellikle distal 1/3 radius) veya vertebral kırık. Tek başına yüksek iPTH endikasyon DEĞİLDİR!",
+      "MEN Sendromları & Feokromositoma: MEN 1 (MEN1: Paratiroid 4-bez, Pankreas NÖT, Pitüiter); MEN 2A (RET: MTC, Feo, Paratiroid); MEN 2B (RET 918: agresif MTC, Feo, mukozal nörom/marfanoid; paratiroid YOK). Feokromositomada HER ZAMAN önce alfa-bloker, sonra beta-bloker — ve MEN 2'de önce feokromositoma opere edilir!"
+    ],
+    "confusions": [
+      {
+        "title": "Eksternal SLN vs Bilateral RLN Yaralanması",
+        "left": "Eksternal SLN: M. cricothyroideus, tiz ses kaybı, hava yolu açık",
+        "right": "Bilateral RLN: Kordlar paramediyan adduksiyonda, akut stridor/dispne (acil trakeostomi/entübasyon)"
+      },
+      {
+        "title": "Asemptomatik PHPT Cerrahi Kriter Tuzağı",
+        "left": "Endikasyon VAR: Ca >+1 mg/dL, Yaş <50, eGFR <60, T ≤ −2,5, taş",
+        "right": "Endikasyon YOK: Tek başına yüksek iPTH düzeyi veya FHH (Ca/Kr klirens <0,01!)"
+      },
+      {
+        "title": "MEN 1 vs MEN 2A vs MEN 2B",
+        "left": "MEN 1: 3P (Paratiroid, Pankreas, Pitüiter)",
+        "right": "MEN 2A/2B: RET + MTC + Feo (2A'da paratiroid var; 2B'de marfanoid/nörom var, paratiroid yok)"
+      }
+    ],
+    "trapNote": "Ailesel Hipokalsiürik Hiperkalsemi (FHH — CaSR mutasyonu) yüksek Ca ve normal/hafif yüksek PTH ile primer hiperparatiroidiyi taklit eder ancak 24 saatlik idrar Ca/Kr klirens oranı <0,01'dir ve paratiroidektomi KESİNLİKLE YAPILMAZ!",
+    "bridgeNote": "Genel Cerrahi ↔ Patoloji: İntraoperatif PTH izleminde (Miami kriteri) adenom eksizyonundan 10 dakika sonra PTH'nin ≥%50 düşmesi cerrahi kürün anlık kanıtıdır; ayrıca tiroidde foliküler karsinom tanısı İİAB ile değil, doku kesitinde kapsül/damar invazyonuyla konur.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "note_cer_005",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Akut Karın, Fıtıklar ve Perianal Cerrahi",
+    "title": "Meckel Divertikülü, Kasık Fıtıkları, Anal Fissür & Fistül",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Meckel divertikülünün 2 kuralı, Hesselbach üçgeni ve femoral fıtık strangülasyon riski ile anal fissür/perianal fistül yönetimi cerrahinin en hızlı net kazandıran konularıdır.",
+    "keyPoints": [
+      "Meckel Divertikülü (2 Kuralı): Omfalomezenterik kanal artığı, ileum antimezenterik kenarında GERÇEK divertikül (%2 sıklık, ileoçekal valften 60 cm proksimal, 5 cm uzunluk, gastrik > pankreatik ektopik doku). Çocukta en sık bulgu AĞRISIZ alt GİS kanaması (tanı: Tc-99m perteknetat sintigrafisi); erişkinde obstrüksiyon/divertikülit.",
+      "Hesselbach Üçgeni Sınırları: Medialde m. rectus abdominis lateral kenarı, süperolateralde a./v. epigastrica inferior, inferiorda inguinal (Poupart) ligaman. Direkt inguinal fıtık bu üçgenden (epigastrik damarların MEDİALİNDEN), indirekt fıtık internal halkadan (LATERALİNDEN) çıkar.",
+      "Femoral Fıtık ve Fıtık Onarımı: İnguinal ligamanın altından dar femoral halkadan çıkar; EN YÜKSEK strangülasyon riskini taşır (asemptomatik bile olsa onarılır). Kadınlarda dahi en sık kasık fıtığı yine İNDİREKT inguinal fıtıktır. Açık standart: Lichtenstein gerilimsiz meş.",
+      "Özel Fıtıklar: Richter (antimezenterik duvar sıkışır → obstrüksiyonsuz nekroz!), Littre (kesede Meckel), Amyand (inguinal kesede apendiks), Garengeot (femoral kesede apendiks).",
+      "Anal Fissür: En sık POSTERİOR ORTA HAT (%90, iskemi). Kronik triad: nöbetçi pil + hipertrofik papilla + internal sfinkter lifleri. Medikal (lif, oturma banyosu, topikal diltiazem/GTN) başarısızsa altın standart cerrahi: Lateral İnternal Sfinkterotomi (LİS). Lateral/multipl fissürde CROHN, TB, sifiliz, HIV veya kanser araştır!",
+      "Perianal Fistül ve Goodsall Kuralı: Transvers anal çizginin önündeki dış ağızlar (<3 cm) düz/radyal yol izler; arkasındakiler kavis yaparak posterior orta hatta (saat 6) açılır. Basit alçak fistülde fistülotomi, yüksek/kompleks veya Crohn fistülünde gevşek seton/LIFT/flep ile sfinkter korunur."
+    ],
+    "confusions": [
+      {
+        "title": "Direkt vs İndirekt vs Femoral Fıtık",
+        "left": "Direkt: Epigastrik damar MEDİALİ, edinsel, en düşük strangülasyon",
+        "right": "İndirekt: LATERALİ, en sık tip (erkek+kadın) | Femoral: İnguinal ligaman ALTI, en yüksek strangülasyon"
+      },
+      {
+        "title": "Tipik vs Atipik Anal Fissür",
+        "left": "Posterior (veya anterior) orta hat: Primer/iskemik → Medikal → Dirençlide LİS",
+        "right": "Lateral / multipl / ağrısız: Sekonder (Crohn, TB, sifiliz, HIV, SCC) → Biyopsi + altta yatan tedavi (sfinkterotomiden kaçın!)"
+      },
+      {
+        "title": "Dentat Çizgi Üstü vs Altı",
+        "left": "Üstü (visseral): Ağrısız (internal hemoroid), portal drenaj, adenokarsinom",
+        "right": "Altı (somatik — n. pudendus): Çok ağrılı (fissür, tromboze eksternal hemoroid), sistemik/inguinal drenaj, SCC"
+      }
+    ],
+    "trapNote": "Akut apandisitte tipik olarak periumblikal visseral ağrı saatler içinde sağ alt kadrana (McBurney) lokalize olur; gebelikte büyüyen uterus çekumu yukarı ittiği için ağrı sağ üst kadrana kayabilir ve ilk tercih görüntüleme USG (gerekirse kontrastsız MRG)dir!",
+    "bridgeNote": "Genel Cerrahi ↔ Anatomi: Femoral halka sınırları — önde inguinal ligaman, arkada Cooper (pektineal) ligaman, medialde laküner (Gimbernat) ligaman, lateralde femoral ven; bu rijid çerçeve femoral fıtıkta yüksek strangülasyon riskinin anatomik nedenidir.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı)"
+  }
+]
