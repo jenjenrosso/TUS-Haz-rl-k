@@ -33,21 +33,21 @@ void main() {
     openDbs.clear();
   });
 
-  test('1. Tohumlama: boş DB -> initialize() -> 110/100/90/61 ve content_version = 5',
+  test('1. Tohumlama: boş DB -> initialize() -> 180/160/150/91 ve content_version = 6',
       () async {
     final db = createMemoryDb();
     final store = StudyStore(database: db);
     await store.initialize();
 
-    expect(await db.select(db.mcqQuestions).get(), hasLength(110));
-    expect(await db.select(db.flashcards).get(), hasLength(100));
-    expect(await db.select(db.trueFalseItems).get(), hasLength(90));
-    expect(await db.select(db.studyNotes).get(), hasLength(61));
+    expect(await db.select(db.mcqQuestions).get(), hasLength(180));
+    expect(await db.select(db.flashcards).get(), hasLength(160));
+    expect(await db.select(db.trueFalseItems).get(), hasLength(150));
+    expect(await db.select(db.studyNotes).get(), hasLength(91));
 
     final versionRow = await (db.select(db.contentMeta)
           ..where((t) => t.key.equals(ContentSeeder.metaContentVersionKey)))
         .getSingle();
-    expect(versionRow.value, '5');
+    expect(versionRow.value, '6');
 
     final seededAtRow = await (db.select(db.contentMeta)
           ..where((t) => t.key.equals(ContentSeeder.metaSeededAtKey)))
@@ -69,10 +69,10 @@ void main() {
     final store2 = StudyStore(database: db);
     await store2.initialize();
 
-    expect(store2.mcqs, hasLength(110));
-    expect(store2.flashcards, hasLength(100));
-    expect(store2.trueFalses, hasLength(90));
-    expect(store2.studyNotes, hasLength(61));
+    expect(store2.mcqs, hasLength(180));
+    expect(store2.flashcards, hasLength(160));
+    expect(store2.trueFalses, hasLength(150));
+    expect(store2.studyNotes, hasLength(91));
 
     store1.dispose();
     store2.dispose();
@@ -138,13 +138,13 @@ void main() {
     expect(reseeded, isTrue);
 
     final mcqsAfter = await db.select(db.mcqQuestions).get();
-    expect(mcqsAfter, hasLength(110));
+    expect(mcqsAfter, hasLength(180));
     expect(mcqsAfter.any((r) => r.id == 'mcq_obsolete_999'), isFalse);
 
     final versionRow = await (db.select(db.contentMeta)
           ..where((t) => t.key.equals(ContentSeeder.metaContentVersionKey)))
         .getSingle();
-    expect(versionRow.value, '5');
+    expect(versionRow.value, '6');
 
     // İlerleme tabloları eksiksiz korunmalı
     expect(await db.select(db.mcqAttempts).get(), hasLength(1));
@@ -379,10 +379,10 @@ void main() {
     expect(await db.select(db.tfResults).get(), isEmpty);
     expect(await db.select(db.readNotes).get(), isEmpty);
 
-    expect(await db.select(db.mcqQuestions).get(), hasLength(110));
-    expect(await db.select(db.flashcards).get(), hasLength(100));
-    expect(await db.select(db.trueFalseItems).get(), hasLength(90));
-    expect(await db.select(db.studyNotes).get(), hasLength(61));
+    expect(await db.select(db.mcqQuestions).get(), hasLength(180));
+    expect(await db.select(db.flashcards).get(), hasLength(160));
+    expect(await db.select(db.trueFalseItems).get(), hasLength(150));
+    expect(await db.select(db.studyNotes).get(), hasLength(91));
     expect(store.branchPerformances, isEmpty);
 
     store.dispose();
@@ -441,7 +441,7 @@ void main() {
     final db = createMemoryDb();
     final store = StudyStore(database: db);
     await store.initialize();
-    expect(await db.select(db.mcqQuestions).get(), hasLength(110));
+    expect(await db.select(db.mcqQuestions).get(), hasLength(180));
 
     // Sürümü düşür ve bozuk JSON döndüren loader ile tekrar dene
     await db.into(db.contentMeta).insertOnConflictUpdate(
@@ -456,7 +456,7 @@ void main() {
       assetLoader: (path) async {
         if (path.endsWith('content_manifest.json')) {
           return jsonEncode({
-            'contentVersion': 5,
+            'contentVersion': 6,
             'files': {
               'mcq': ['broken.json'],
               'flashcards': [],
@@ -470,7 +470,7 @@ void main() {
     ).seedIfNeeded();
 
     expect(seeded, isFalse);
-    expect(await db.select(db.mcqQuestions).get(), hasLength(110));
+    expect(await db.select(db.mcqQuestions).get(), hasLength(180));
     final versionRow = await (db.select(db.contentMeta)
           ..where((t) => t.key.equals(ContentSeeder.metaContentVersionKey)))
         .getSingle();

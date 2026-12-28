@@ -10,13 +10,14 @@
 - `docs/TUS_ARASTIRMA_VE_STRATEJI.md` — 2018–2026 yılları TUS soru/konu dağılımı, aday hata analizi, ÖSYM istatistikleri ve Google Play Store ürün stratejisi (6 fazlı rapor).
 - `docs/UYGULAMA_PLANI.md` — Teknik mimari, pilot APK kapsamı ve v1.0 Google Play yayın yol haritası.
 - `app/` — Flutter 3.50 Android uygulama kaynak kodları.
-  - `app/assets/data/content_manifest.json` — Sürümlü içerik manifesti (`contentVersion: 5` → **110 MCQ, 100 FSRS kart, 90 D/Y, 61 Hap Föy = 361 özgün öğe**).
-  - `app/assets/data/mcq_questions.json` + `mcq_*.json` — Pilot + Katman 1 + **Hematoloji Özel** branş bazlı 5 şık açıklamalı çoktan seçmeli sorular.
-  - `app/assets/data/flashcards.json` + `fc_*.json` — FSRS akıllı hazırlık kartları (skorlamalar, yeni ilaçlar, hematoloji & klinik spotlar).
+  - `app/assets/data/content_manifest.json` — Sürümlü içerik manifesti (`contentVersion: 6` → **180 MCQ, 160 FSRS kart, 150 D/Y, 91 Hap Föy = 581 özgün öğe**).
+  - `app/assets/data/mcq_questions.json` + `mcq_*.json` — Pilot + Katman 1 Batch 1–3 + **Hematoloji, Pediatri ve Genel Cerrahi** branş bazlı 5 şık açıklamalı çoktan seçmeli sorular.
+  - `app/assets/data/flashcards.json` + `fc_*.json` — FSRS akıllı hazırlık kartları (skorlamalar, yeni ilaçlar, TTBT 4 Büyük, Dahiliye, Hematoloji, Pediatri & Genel Cerrahi spotları).
   - `app/assets/data/true_false.json` + `tf_*.json` — Hızlı Doğru/Yanlış "Nöbet Sprinti" tuzak ifadeleri.
-  - `app/assets/data/study_notes.json` + `notes_*.json` — 13 branşı (Hematoloji dahil) kapsayan kısa özet çalışma notları ("Hap Föyler").
+  - `app/assets/data/study_notes.json` + `notes_*.json` — 13 branşı kapsayan kısa özet çalışma notları ("Hap Föyler").
   - `app/lib/data/` — Drift (SQLite) şeması, sürümlü `ContentSeeder`, tek seferlik `LegacyPrefsMigrator` ve SQL `GROUP BY` analitikli `StudyRepository`.
-- `tools/validate_content.py` — İçerik manifesti ve JSON dosyaları için şema, benzersizlik, hijyen ve branş özeti doğrulama betiği.
+- `tools/validate_content.py` — İçerik manifesti ve JSON dosyaları için şema, benzersizlik, hijyen, denge (A–E, D/Y, vaka/olumsuz kök) ve branş özeti doğrulama betiği.
+- `.github/workflows/ci.yml` — Her push ve PR'da otomatik içerik doğrulama, `flutter analyze` ve `flutter test` çalıştıran CI iş akışı.
 
 ## Hazır APK İndirme
 

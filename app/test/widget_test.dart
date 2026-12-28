@@ -53,19 +53,29 @@ void main() {
   });
 
   test(
-      'StudyStore loads 110 MCQs, 100 FSRS cards, 90 True/False items, and 61 study notes (incl. Hematoloji) with valid schema',
+      'StudyStore loads 180 MCQs, 160 FSRS cards, 150 True/False items, and 91 study notes (manifest v6) with valid schema',
       () async {
     final store = createTestStore();
     await store.initialize();
 
-    expect(store.mcqs.length, 110);
-    expect(store.flashcards.length, 100);
-    expect(store.trueFalses.length, 90);
-    expect(store.studyNotes.length, 61);
+    expect(store.mcqs.length, 180);
+    expect(store.flashcards.length, 160);
+    expect(store.trueFalses.length, 150);
+    expect(store.studyNotes.length, 91);
+    expect(store.totalStudyItems, 490);
+    expect(store.mcqs.where((q) => q.branch == 'Biyokimya').length, 22);
+    expect(store.mcqs.where((q) => q.branch == 'Mikrobiyoloji').length, 22);
+    expect(store.mcqs.where((q) => q.branch == 'Patoloji').length, 22);
+    expect(store.mcqs.where((q) => q.branch == 'Farmakoloji').length, 22);
     expect(store.mcqs.where((q) => q.branch == 'Hematoloji').length, 20);
+    expect(store.mcqs.where((q) => q.branch == 'Pediatri').length, 17);
+    expect(store.mcqs.where((q) => q.branch == 'Genel Cerrahi').length, 17);
     expect(store.flashcards.where((c) => c.branch == 'Hematoloji').length, 10);
     expect(store.trueFalses.where((t) => t.branch == 'Hematoloji').length, 10);
     expect(store.studyNotes.where((n) => n.branch == 'Hematoloji').length, 10);
+    expect(store.studyNotes.where((n) => n.branch == 'Pediatri').length, 7);
+    expect(
+        store.studyNotes.where((n) => n.branch == 'Genel Cerrahi').length, 7);
 
     for (final q in store.mcqs) {
       expect(q.options.length, 5, reason: '${q.id} must have 5 options');
@@ -205,13 +215,14 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('2027-TUS 1. Dönem'), findsOneWidget);
+    expect(find.text('Genel Çalışma İlerlemesi (0 / 490 öğe)'), findsOneWidget);
     expect(find.text('Hap Föyler (Kısa Özet Notlar)'), findsOneWidget);
 
     // Navigate to Sorular tab (uses live 1s tempo timer, so use bounded pump)
     await tester.tap(find.text('Sorular'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.text('Soru 1 / 110'), findsOneWidget);
+    expect(find.text('Soru 1 / 180'), findsOneWidget);
 
     // Navigate to Kartlar tab
     await tester.tap(find.text('Kartlar'));

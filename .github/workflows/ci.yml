@@ -1,0 +1,43 @@
+name: TUS Pro CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-and-test:
+    name: İçerik Doğrulama, Analiz ve Testler
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Depoyu çek
+        uses: actions/checkout@v4
+
+      - name: Python kur ve içerik doğrulayıcıyı çalıştır
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: İçerik manifesti ve şema doğrulaması
+        run: python3 tools/validate_content.py
+
+      - name: Flutter kur
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.0'
+          channel: 'stable'
+          cache: true
+
+      - name: Bağımlılıkları yükle
+        working-directory: app
+        run: flutter pub get
+
+      - name: Statik analiz (flutter analyze)
+        working-directory: app
+        run: flutter analyze
+
+      - name: Birim, veri katmanı ve widget testleri
+        working-directory: app
+        run: flutter test
