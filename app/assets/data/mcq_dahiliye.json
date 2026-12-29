@@ -868,5 +868,730 @@
     "trapNote": "Ürtikersiz + kaşıntısız anjiyoödem + aile öyküsü + düşük C4 = Bradikinin / C1-INH eksikliği! ACEi ve östrojenli OKS yasaktır!",
     "bridgeNote": "İleri yaşta aile öyküsü olmadan başlayan kazanılmış C1-INH eksikliğinde altta yatan B-hücreli lenfoproliferatif hastalık/malignite mutlaka araştırılmalıdır.",
     "reference": "Harrison's Principles of Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_031",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji — Akut Koroner Sendrom ve Aritmiler",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "58 yaşında erkek hasta, 2 saattir süren baskı tarzı retrosternal göğüs ağrısı, soğuk terleme ve bulantı ile acil servise getiriliyor. TA 128/78 mmHg, nabız 92/dk. EKG'de V1–V4 derivasyonlarında 2–3 mm ST segment elevasyonu ve inferior derivasyonlarda resiprokal ST depresyonu izleniyor. Hastanın aktif kanama veya inme öyküsü yok; primer perkütan koroner girişim (PCI) yapabilen merkeze transfer süresi 40 dakika.\n\nBu hastada tanı ve ilk tıbbi temastan itibaren hedeflenmesi gereken reperfüzyon stratejisi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "ST elevasyonlu miyokard infarktüsü (anteriyor) — Tercihen ilk tıbbi temastan itibaren 120 dakika içinde primer PCI",
+      "ST elevasyonlu olmayan miyokard infarktüsü — Yalnızca 24–48. saatte koroner anjiyografi",
+      "Akut perikardit — Yüksek doz NSAİİ ve kolşisin ile ayaktan izlem",
+      "Kararsız anjina — Acil servisten taburcu edilip 1 hafta sonra poliklinik",
+      "Aort diseksiyonu — Tanısal görüntüleme yapılmadan sistemik tromboliz"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: V1–V4 ST elevasyonu anteriyor STEMI'yi gösterir. Primer PCI tercih edilen reperfüzyon stratejisidir; tanıdan (ilk tıbbi temastan) balon açılmasına kadar geçen süre ≤120 dakika hedeflenir. Beklenen süre >120 dakika ise ve kontrendikasyon yoksa ilk 12 saat içinde fibrinolitik tedavi düşünülür.",
+      "Yanlış: Bu EKG paterni ST elevasyonlu miyokard infarktüsüdür; NSTEMI'de ST elevasyonu olmadan troponin yüksekliği bulunur ve risk skoruna göre invazif strateji planlanır.",
+      "Yanlış: Perikardit tipik olarak yaygın konkav ST elevasyonu ve PR depresyonu yapar; fokal anteriyor ST elevasyonu ve resiprokal değişiklikler koroner oklüzyonu gösterir.",
+      "Yanlış: Kararsız anjinada iskemik bulgular vardır ancak ST elevasyonu genellikle yoktur; STEMI'de acil reperfüzyon endikedir.",
+      "Yanlış: Aort diseksiyonu düşünülen hastada tromboliz ölümcül olabilir; tanı önce toraks BT anjiyografi ile konur."
+    ],
+    "trapNote": "STEMI'de hedef kapı-balon değil, tanı (ilk tıbbi temas)-balon süresidir: ≤120 dk primer PCI; PCI uygun değilse ilk 12 saat içinde ≤30 dk içinde fibrinolitik. Resiprokal ST depresyonu STEMI'yi destekler.",
+    "bridgeNote": "İlk tıbbi temasta mutlaka 12 derivasyon EKG çekilir; inferior ST elevasyonunda sağ ventrikül MI'yi dışlamak için V4R, posterior MI için V7–V9 derivasyonları eklenir.",
+    "reference": "ESC ACS Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_032",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji — Akut Koroner Sendrom ve Aritmiler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Aşağıdakilerden hangisi ST elevasyonlu miyokard infarktüsünde fibrinolitik tedavinin kontrendikasyonları arasında YER ALMAZ?",
+    "options": [
+      "Geçirilmiş hemorajik inme veya bilinmeyen kaynaklı inme öyküsü",
+      "Semptom başlangıcından sonraki ilk 2 saat içinde başvuru",
+      "İntrakraniyal neoplazm veya aktif iç kanama",
+      "Son 3 hafta içinde majör travma, kafa travması veya cerrahi girişim",
+      "Aort diseksiyonu şüphesi veya geçirilmiş perikardit"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Doğru ifade: Hemorajik inme öyküsü fibrinolitik tedavinin kesin kontrendikasyonları arasındadır.",
+      "YANLIŞ İFADE (Doğru cevap): İlk 2 saat içinde başvuru kontrendikasyon değildir; aksine semptom süresi kısa olan hastalarda fibrinolitik tedavinin en fazla yarar sağladığı dönemdir. Bu nedenle ifade yanlıştır; erken başvuru fibrinolitik tercihini destekler.",
+      "Doğru ifade: İntrakraniyal neoplazm ve aktif iç kanama kanama riskini ağır biçimde artıran kesin kontrendikasyonlardır.",
+      "Doğru ifade: Yakın zamanda geçirilmiş majör travma veya cerrahi girişim ciddi kanama riski nedeniyle fibrinolitik kontrendikasyonudur.",
+      "Doğru ifade: Aort diseksiyonu şüphesi ve geçirilmiş perikardit fibrinolitik tedavi için kontrendikasyon oluşturur."
+    ],
+    "trapNote": "Fibrinolitik kontrendikasyonlarında yaş değil komplikasyon zamanı önemlidir: >75 yaş göreli kontrendikasyondur; geçirilmiş iskemik inme >3 ay ise göreli, hemorajik inme her zaman kesindir.",
+    "bridgeNote": "Fibrinolitik uygulanan STEMI hastasında reperfüzyon başarısızlığı (ST elevasyonunun 60–90. dakikada <%50 gerilemesi, ağrının sürmesi) varsa kurtarıcı PCI endikedir; başarılı fibrinolitik sonrası erken anjiyografi (2–24 saat) planlanır.",
+    "reference": "ESC ACS Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_033",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji — Akut Koroner Sendrom ve Aritmiler",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "32 yaşında erkek hasta çarpıntı, baş dönmesi ve göğüste rahatsızlıkla acil servise başvuruyor. TA 124/76 mmHg, nabız düzensiz ve hızlı; EKG'de düzensiz aralıklı geniş QRS kompleksleri ve arada dar QRS vurular izleniyor. Sinüs ritmindeyken çekilen EKG'de kısa PR intervali ve delta dalgası mevcut. Hasta hemodinamik olarak stabil.\n\nBu hastada en olası tanı ve uygun akut farmakolojik tedavi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Atriyal fibrilasyon zemininde dal bloğu — IV adenozin ile hız kontrolü",
+      "Monomorfik ventriküler taşikardi — IV lidokain monoterapisi",
+      "Wolff-Parkinson-White sendromu ve atriyal fibrilasyon — IV prokainamid (veya ibutilid) ile kardiyoversiyon",
+      "AVNRT — IV verapamil ile hız kontrolü",
+      "Sinüs taşikardisi — Yalnızca oral beta-bloker başlanması"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Adenozin AV nodu geçici olarak bloke eder; aksesuar yol varlığında fibrilatuvar uyarılar ventriküle daha hızlı iletilerek ventriküler fibrilasyonu tetikleyebilir.",
+      "Yanlış: Düzensiz aralıklı geniş QRS ve arada dar vurular pre-eksitasyonlu atriyal fibrilasyonu düşündürür; monomorfik VT'de ritim genellikle düzenlidir.",
+      "Doğru: Düzensiz dar-geniş kompleks taşikardi ile birlikte kısa PR ve delta dalgası WPW zemininde atriyal fibrilasyonu gösterir. Stabil hastada aksesuar yol üzerinden iletiyi yavaşlatan prokainamid veya ibutilid tercih edilir; hemodinamik bozulmada acil elektriksel kardiyoversiyon yapılır.",
+      "Yanlış: AVNRT düzenli ve dar QRS'li bir taşikardidir; verapamil AV nod blokajı yaparak pre-eksitasyonlu atriyal fibrilasyonda ventrikül hızını artırabilir.",
+      "Yanlış: Sinüs taşikardisinde P dalgaları düzenli ve normaldir; buradaki düzensiz geniş kompleks taşikardi patolojik bir aritmidir."
+    ],
+    "trapNote": "WPW + atriyal fibrilasyonda kontrendike olanlar: adenozin, verapamil, diltiazem, digoksin, beta-bloker ve IV amiodaron (tartışmalı). Bu ilaçlar AV nodu bloke edip aksesuar yolu serbest bırakarak ventrikül hızını artırır.",
+    "bridgeNote": "WPW tanısı sinüs ritmindeki EKG'de kısa PR (<120 ms), delta dalgası ve QRS genişlemesiyle konur; semptomatik veya yüksek riskli hastalarda definitif tedavi kateter ablasyonudur.",
+    "reference": "ACC/AHA Arrhythmia Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_034",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji — Akut Koroner Sendrom ve Aritmiler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Hemodinamik olarak stabil, düzenli ve dar QRS kompleksli taşikardisi olan 28 yaşındaki kadın hastada (retrograd P dalgaları, kısa RP intervali) taşikardi vagal manevralara (Valsalva, karotis masajı) yanıt vermiyor. Hastanın bilinci açık, TA 112/70 mmHg; bilinen kalp hastalığı, astım veya ilaç kullanımı yok.\n\nBu AVNRT atağında farmakolojik tedavi için ilk seçenek aşağıdakilerden hangisidir?",
+    "options": [
+      "IV amiodaron yükleme",
+      "IV digoksin",
+      "Oral varfarin",
+      "IV adenozin (hızlı bolus)",
+      "IV lidokain"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Amiodaron AVNRT'de yalnızca diğer ajanlar başarısız olduğunda veya yapısal kalp hastalığında düşünülen bir alternatiftir; ilk basamak değildir.",
+      "Yanlış: Digoksin AV nod iletimini yavaşlatır ancak etki başlangıcı yavaştır ve akut düzenli dar QRS taşikardide ilk seçenek değildir.",
+      "Yanlış: Varfarin antikoagülandır; akut taşikardinin sonlandırılmasında yeri yoktur.",
+      "Doğru: AVNRT'de vagal manevralar başarısızsa ilk farmakolojik seçenek IV adenozindir. Hızlı IV bolus (6 mg, yanıtsızsa 12 mg) AV nodda geçici blok oluşturarak reentryi sonlandırır; yarı ömrü çok kısadır ve bronkospazm/hipotansiyon açısından dikkat edilir.",
+      "Yanlış: Lidokain ventriküler aritmilerde kullanılır; AV düğümü bağımlı supraventriküler taşikardide etkili değildir."
+    ],
+    "trapNote": "Dar QRS düzenli taşikardi algoritması: hemodinamik stabil ise vagal manevra → adenozin → IV nondihidropiridin kalsiyum kanal blokörü/beta-bloker; hemodinamik instabilitede senkronize kardiyoversiyon.",
+    "bridgeNote": "Adenozin kontrendike veya yanıtsızsa (ör. ciddi bronkospazm, ağır kalp yetmezliği) IV verapamil/diltiazem veya beta-bloker düşünülür; dirençli veya sık tekrarlayan AVNRT'de kateter ablasyonu definitif tedavidir.",
+    "reference": "ACC/AHA Arrhythmia Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_035",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji — Akut Koroner Sendrom ve Aritmiler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "İnferior miyokard infarktüsü sonrası göğüs ağrısı geçen 68 yaşındaki erkek hastada ani bradikardi (34/dk), hipotansiyon (TA 76/44 mmHg) ve konfüzyon gelişiyor. EKG'de P dalgaları ile QRS kompleksleri arasında ilişki yok; geniş QRS'li yavaş bir kaçış ritmi izleniyor. Hasta IV sıvı desteğine yanıt vermiyor.\n\nBu akut infra-Hisiyal tam AV blok tablosunda uygun acil yönetim aşağıdakilerden hangisidir?",
+    "options": [
+      "Tek başına izoproterenol infüzyonu ile kalıcı tedavi",
+      "Yüksek doz IV beta-bloker ile hız kontrolü",
+      "IV adenozin ile AV nod iletimini düzenleme",
+      "Oral digoksin yüklemesi",
+      "Atropin; yanıtsızsa transkutanöz pacing ve acil kalıcı pacemaker değerlendirmesi"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: İzoproterenol geçici hız artışı sağlayabilir ancak iskemiyi ve miyokard oksijen tüketimini artırabilir; kalıcı çözüm değildir ve bu hastada tercih edilmez.",
+      "Yanlış: Beta-blokerler AV nod iletimini daha da yavaşlatır; tam AV blok ve hipotansiyonda kontrendikedir.",
+      "Yanlış: Adenozin AV nodu geçici olarak bloke eder; tam AV bloklu hastada ciddi asistol riski taşır.",
+      "Yanlış: Digoksin veya diğer AV nod blokerleri bradikardiyi derinleştirir ve akut durumda kullanılmaz.",
+      "Doğru: Semptomatik bradikardide ilk ilaç atropindir (0,5 mg IV, 3–5 dakikada bir, toplam 3 mg'a kadar). Ancak infra-Hisiyal blok atropine sıklıkla yanıtsızdır; transkutanöz pacing ile köprü kurulur, etiyoloji geri dönüşlü değilse kalıcı pacemaker planlanır."
+    ],
+    "trapNote": "İnferior MI'da bradikardi sıklıkla vagal/AV nod iskemisine bağlıdır ve genellikle geri dönüşlüdür; geniş QRS kaçış ritmi ve yüksek dereceli AV blok AV nod dışı (infra-Hisiyal) bloku düşündürür ve pacemaker ihtiyacı daha yüksektir.",
+    "bridgeNote": "Mobitz tip II veya alternan dal bloklu tam AV blokda atropine yanıt zayıftır; transkutanöz pacing ve kalp pili en kısa sürede devreye alınmalıdır.",
+    "reference": "ESC ACS Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_036",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs Hastalıkları — Astım, KOAH ve Pnömoni",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "24 yaşında kadın hasta, son 4 saattir artan nefes darlığı, göğüste sıkışma ve öksürükle acil servise getiriliyor. Öyküsünde 6 aydır inhaler salbutamol kullandığı, son 3 gündür üst solunum yolu enfeksiyonu geçirdiği öğreniliyor. Muayenede yardımcı solunum kasları kullanılıyor, yaygın ekspiratuvar hışıltı mevcut; nabız 122/dk, solunum sayısı 32/dk, SpO2 %90 (oda havası). Hasta konuşurken cümlelerini tamamlayamıyor.\n\nBu ağır astım atağında acil serviste ilk uygulanması gereken tedavi paketi aşağıdakilerden hangisidir?",
+    "options": [
+      "Kontrollü oksijen + tekrarlayan nebülize salbutamol ve ipratropium + sistemik kortikosteroid; yanıtsızsa IV magnezyum sülfat",
+      "Rutin IV geniş spektrumlu antibiyotik ve sedasyon",
+      "Uzun etkili beta-bloker ve oral düşük doz teofilin ile ayaktan izlem",
+      "Yalnızca oral antihistaminik ve nefes egzersizi",
+      "Yüksek doz morfin ve yatak istirahati"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Ağır astım atağının temeli oksijen, hızlı etkili beta2-agonistin (salbutamol) tekrarlayan nebülizasyonu, ipratropium eklenmesi ve sistemik kortikosteroiddir (oral prednizon veya IV metilprednizolon). Yanıt yetersizse IV magnezyum sülfat eklenir; solunum yorgunluğu gelişirse entübasyon düşünülür.",
+      "Yanlış: Astım atağında viral tetikleyici sıktır; rutin antibiyotik endikasyonu yoktur. Sedatifler solunum depresyonu riski nedeniyle kontrendikedir.",
+      "Yanlış: Uzun etkili beta-blokerler astımda bronkokonstriksiyona yol açabilir; teofilin rutin akut tedavide ilk basamak değildir.",
+      "Yanlış: Antihistaminikler ve nefes egzersizleri akut bronkospazmı ve hava yolu inflamasyonunu geri döndürmez.",
+      "Yanlış: Morfin solunumu baskılayabilir ve histamin salınımını artırabilir; akut astım atağında kullanılmaz."
+    ],
+    "trapNote": "Ağır astımda hayatı tehdit eden bulgular: konuşamama, paradoksal torakoabdominal hareket, sessiz göğüs, SpO2 <%92 ve PaCO2'nin normalleşmesi veya artması (yorgunluk). PaCO2 yüksekliği entübasyon açısından acil uyarıdır.",
+    "bridgeNote": "Taburculukta beta2-agonist semptom gidericiye ek olarak mutlaka inhale düşük doz kortikosteroid başlanır; tek başına kısa etkili beta2-agonist monoterapisi astımda önerilmez.",
+    "reference": "GINA 2024 / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_037",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs Hastalıkları — Astım, KOAH ve Pnömoni",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "71 yaşında, 50 paket-yıl sigara öyküsü olan erkek hasta son 3 gündür artan nefes darlığı, balgam miktarında ve pürülansında artış, hırıltı ve uykuya eğilimle getiriliyor. Bilinci uykuya eğilimli, solunum sayısı 28/dk; kan gazında pH 7,32, PaCO2 64 mmHg, HCO3− 32 mEq/L, PaO2 56 mmHg saptanıyor. Önceki spirometrisinde post-bronkodilatör FEV1/FVC 0,58 bulunmuş.\n\nBu KOAH akut alevlenmesinde uygun solunum desteği ve tedavi yaklaşımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Yüksek akışlı %100 oksijenle SpO2'yi %98–100 aralığında tutmak",
+      "Titre edilmiş oksijen (SpO2 hedefi %88–92), kısa etkili bronkodilatörler, sistemik kortikosteroid, gerekiyorsa antibiyotik ve noninvaziv ventilasyon",
+      "Yalnızca yüksek doz oral morfin ile dispne kontrolü",
+      "Uzun etkili beta-bloker başlanması ve ayaktan takip",
+      "Tedaviye yanıtı beklemeden zorunlu invaziv entübasyon"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Kronik CO2 retansiyonu olan KOAH hastalarında aşırı oksijen ventilasyon-perfüzyon uyumsuzluğunu artırabilir, PaCO2 yükselmesine ve narkoze yol açabilir; hedef SpO2 %88–92'dir.",
+      "Doğru: KOAH akut alevlenmesinde oksijen titrasyonu, kısa etkili beta2-agonist (± antikolinerjik), kısa süreli sistemik kortikosteroid ve balgam pürülansi/ateş gibi enfeksiyon bulgusu varsa antibiyotik verilir. PaCO2 yüksekliği ve asidoz varlığında noninvaziv ventilasyon (NIV) mortaliteyi ve entübasyon ihtiyacını azaltır.",
+      "Yanlış: Morfin solunum depresyonunu derinleştirebilir; dispne yönetiminde ilk seçenek değildir.",
+      "Yanlış: Beta-blokerlar KOAH'ta mutlak kontrendike olmasa da akut alevlenmenin tedavisi değildir ve bronkospazmı kötüleştirebilir.",
+      "Yanlış: İnvaziv mekanik ventilasyon öncelikle NIV başarısız olduğunda, bilinç kaybı, hemodinamik instabilite veya solunum arresti gibi durumlarda düşünülür."
+    ],
+    "trapNote": "KOAH alevlenmesinde antibiyotik endikasyonu tüm alevlenmelerde değil; balgam pürülansi, balgam miktarı artışı veya ateş/invaziv mekanik ventilasyon ihtiyacı gibi bakteriyel enfeksiyon bulguları varlığında düşünülür.",
+    "bridgeNote": "NIV endikasyonları: akut solunumsal asidoz (pH ≤7,35), hiperkapni (PaCO2 >45 mmHg) ve solunum işi artışı. Kontrendikasyonlar arasında bilinç bulanıklığı, hemodinamik instabilite, yüz travması ve yutma güçlüğü sayılabilir.",
+    "reference": "GOLD 2024 / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_038",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs Hastalıkları — Astım, KOAH ve Pnömoni",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Toplum kökenli pnömonide hastaneye yatış ve yoğun bakım gereksinimini değerlendirmede kullanılan CURB-65 skorunun bileşenleri arasında aşağıdakilerden hangisi YER ALMAZ?",
+    "options": [
+      "Yeni gelişen konfüzyon",
+      "Üre düzeyinin >19 mg/dL (7 mmol/L) olması",
+      "Serum prokalsitonin düzeyi",
+      "Solunum sayısının ≥30/dk olması",
+      "Sistolik kan basıncının <90 mmHg veya diyastolik kan basıncının ≤60 mmHg olması"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Doğru ifade: Konfüzyon CURB-65'in C bileşenidir.",
+      "Doğru ifade: Üre >19 mg/dL (BUN >7 mmol/L) U bileşenidir.",
+      "YANLIŞ İFADE (Doğru cevap): Prokalsitonin klinik kararda yardımcı bir biyobelirteç olarak kullanılabilir ancak CURB-65 skorunun bileşenleri arasında yer almaz. Skor; Konfüzyon, Üre, Solunum sayısı, Kan basıncı ve yaş ≥65 olmak üzere 5 parametreden oluşur.",
+      "Doğru ifade: Solunum sayısı ≥30/dk R bileşenidir.",
+      "Doğru ifade: Hipotansiyon (SKB <90 mmHg veya DKB ≤60 mmHg) B bileşenidir."
+    ],
+    "trapNote": "CURB-65: 0–1 puan ayaktan tedavi; 2 puan kısa süreli hastane yatışı veya yakın izlem; ≥3 puan hastane yatışı (yoğun bakım değerlendirmesi). Yaş ≥65 tek başına 1 puandır ve yaşlı hastalarda sık atlanır.",
+    "bridgeNote": "CURB-65 dışında PSI (Pneumonia Severity Index) daha ayrıntılıdır ve komorbiditeleri de içerir; yoğun bakım endikasyonu için IDSA/ATS majör kriterleri (vazopresör ihtiyacı, invaziv mekanik ventilasyon) kullanılır.",
+    "reference": "IDSA CAP Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_039",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs Hastalıkları — Astım, KOAH ve Pnömoni",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "35 yaşında erkek hasta 3 aydır süren öksürük, gece terlemesi, kilo kaybı ve kanlı balgam şikâyetleriyle başvuruyor. Akciğer grafisinde üst loblarda kaviter infiltrasyon; balgam aside dirençli basil (ARB) pozitif saptanıyor. HIV testi negatif, karaciğer ve böbrek fonksiyonları normal. Daha önce tüberküloz tedavisi almamış.\n\nBu yeni tanı akciğer tüberkülozu hastasında standart başlangıç tedavi rejimi aşağıdakilerden hangisidir?",
+    "options": [
+      "3 ay izoniazid monoterapisi",
+      "6 ay rifampisin + azitromisin ikili rejimi",
+      "9 ay streptomisin + etambutol",
+      "2 ay izoniazid + rifampisin + pirazinamid + etambutol (HRZE), ardından 4 ay izoniazid + rifampisin (HR)",
+      "1 ay dörtlü rejim sonrasında yalnızca izoniazid ile takip"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: İzoniazid monoterapisi aktif tüberküloz tedavisinde direnç geliştirir ve yetersizdir; yalnızca latent tüberküloz profilaksisinde kullanılır.",
+      "Yanlış: Azitromisin standart tüberküloz rejiminde yer almaz; rifampisin ile birlikte 6 aylık iki ilaçlı rejim aktif hastalığı tedavi etmez.",
+      "Yanlış: Streptomisin ve etambutol ikili rejimi etkisizdir; direnç gelişimini önlemek için en az 4 etkili ilaçla başlanır.",
+      "Doğru: Duyarlı aktif akciğer tüberkülozunda standart rejim 2 ay izoniazid (H), rifampisin (R), pirazinamid (Z) ve etambutol (E), ardından 4 ay izoniazid ve rifampisin (2HRZE/4HR) şeklindedir. Nöropati profilaksisi için piridoksin (B6) eklenir; balgam yayma ve kültür takibiyle yanıt değerlendirilir.",
+      "Yanlış: 1 aylık tedavi aktif tüberküloz için yeterli değildir; eksik tedavi relaps ve dirençli tüberküloza yol açar."
+    ],
+    "trapNote": "Tüberkülozda ilaç toksisiteleri: izoniazid (periferik nöropati, hepatit), rifampisin (turuncu vücut sıvıları, CYP3A4 indüksiyonu, oral kontraseptif etkisizliği), pirazinamid (hiperürisemi, hepatit), etambutol (optik nevrit, renk görme bozukluğu).",
+    "bridgeNote": "Latent tüberküloz enfeksiyonu tedavisinde 4R (4 ay rifampisin), 3HP (haftada bir kez 3 ay izoniazid + rifapentin), 3HR veya 6–9H rejimleri kullanılır; aktif hastalık dışlanmadan profilaksi başlanmaz.",
+    "reference": "WHO / CDC TB Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_040",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs Hastalıkları — Astım, KOAH ve Pnömoni",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Astım tanısında hava yolu obstrüksiyonunun geri dönüşümlü olduğunu gösteren standart bronkodilatör sonrası spirometrik yanıt ölçütü aşağıdakilerden hangisidir?",
+    "options": [
+      "FEV1'de başlangıca göre ≥%5 ve ≥100 mL artış",
+      "Post-bronkodilatör FEV1/FVC oranının <0,70 olması",
+      "DLCO düzeyinin %120'nin üzerinde olması",
+      "Total akciğer kapasitesinde %50 artış",
+      "FEV1'de başlangıca göre ≥%12 ve ≥200 mL artış"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: ≥%5 ve 100 mL değeri anlamlı bronkodilatör yanıt eşiğinin altındadır; tanıda bu eşik kullanılmaz.",
+      "Yanlış: Post-bronkodilatör FEV1/FVC <0,70 sabit hava yolu obstrüksiyonunu (KOAH) gösterir; astımda reversibilite aranır.",
+      "Yanlış: DLCO gaz diffüzyon kapasitesini ölçer; astımda genellikle normaldir, tanı kriteri değildir.",
+      "Yanlış: Total akciğer kapasitesi hava hapsini değerlendirir; bronkodilatör yanıt ölçütü değildir.",
+      "Doğru: Astımda bronkodilatör sonrası FEV1'de başlangıca göre ≥%12 ve ≥200 mL artış anlamlı geri dönüşümlü hava yolu obstrüksiyonunu gösterir. Spirometri GINA kriterlerine göre tanıda temel testtir; değişken ekspiratuvar akım limitasyonu gösterilmelidir."
+    ],
+    "trapNote": "Astım ve KOAH ayrımında en pratik ipucu: astımda genç başlangıç, atopi, gece/egzersiz semptomları ve reversibilite belirgindir; KOAH'ta sigara öyküsü, ilerleyici semptomlar ve post-bronkodilatör FEV1/FVC <0,70 kalıcıdır.",
+    "bridgeNote": "Spirometri yapılamayan veya borderline hastalarda bronş provokasyon testi (metakolin), PEF değişkenliği veya fraksiyone ekshale nitrik oksit (FeNO) tanıya yardımcı olabilir.",
+    "reference": "GINA 2024 / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_041",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Gastroenteroloji — Pankreatit, Peptik Ülser ve İBH",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "45 yaşında kadın hasta 8 saattir süren şiddetli epigastrik ağrı, sırta yayılan ağrı ve bulantı-kusma ile acil servise getiriliyor. TA 118/72 mmHg, nabız 104/dk; epigastrik hassasiyet mevcut. Lipaz aktivitesi üst sınırın 12 katı, bilirubin ve kreatinin normal. Sağ üst kadran ultrasonografisinde safra kesesinde taş ve normal safra yolu çapı saptanıyor; organ yetmezliği veya lokal komplikasyon yok.\n\nBu akut biliyer (safra taşına bağlı) pankreatitte erken dönemde en uygun yönetim aşağıdakilerden hangisidir?",
+    "options": [
+      "Agresif IV kristaloid, yeterli analjezi, erken oral/enteral beslenme ve aynı yatışta kolesistektomi planı",
+      "Acil rutin antibiyotik ve total parenteral beslenme",
+      "İlk 24 saatte rutin ERCP",
+      "Acil pankreatikoduodenektomi (Whipple)",
+      "Oral NSAİİ ile taburcu edip 1 ay sonra poliklinik kontrolü"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Hafif akut biliyer pankreatitte erken dönem tedavi hedefli IV kristaloid sıvı, yeterli analjezi ve tolere edildiğinde erken oral/enteral beslenmedir. Aynı yatışta kolesistektomi nüks riskini azaltır; rutin antibiyotik veya ERCP endikasyonu yoktur.",
+      "Yanlış: Antibiyotik profilaksisi mortaliteyi azaltmaz ve enfekte nekroz olmadan önerilmez; total parenteral beslenme barsak bariyerini koruyan erken enteral beslenmeye tercih edilmez.",
+      "Yanlış: Rutin erken ERCP yalnızca eşlik eden kolanjit veya persistan biliyer obstrüksiyonda endikedir; hafif olguda gereksiz girişim komplikasyon riski taşır.",
+      "Yanlış: Whipple operasyonu pankreas başı tümörü gibi cerrahi endikasyonlarda yapılır; akut pankreatitte yeri yoktur.",
+      "Yanlış: Aynı yatışta kolesistektomi endikasyonu varken taburcu etmek biliyer pankreatit nüksüne ve komplikasyonlara yol açabilir."
+    ],
+    "trapNote": "Akut pankreatitte rutin antibiyotik profilaksisi mortaliteyi azaltmaz; enfekte nekroz veya ekstra-pankreatik enfeksiyon kanıtı olmadan antibiyotik başlanmaz. TPN yerine erken enteral beslenme tercih edilir.",
+    "bridgeNote": "Atlanta sınıflaması: hafif (organ yetmezliği ve lokal komplikasyon yok), orta (geçici organ yetmezliği <48 saat veya lokal komplikasyon), ağır (persistan organ yetmezliği >48 saat). Enfekte nekrozda antibiyotik ve girişim (step-up yaklaşım) düşünülür.",
+    "reference": "ACG Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_042",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Gastroenteroloji — Pankreatit, Peptik Ülser ve İBH",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "62 yaşında erkek hasta 2 gündür süren siyah renkli dışkılama (melena) ve baş dönmesiyle acil servise getiriliyor. TA 102/64 mmHg, nabız 110/dk, Hb 8,2 g/dL. Nazogastrik aspiratta taze kan görülüyor. Hasta son 1 haftadır diz ağrısı için düzenli NSAİİ kullanıyor; bilinen karaciğer hastalığı yok.\n\nBu üst gastrointestinal kanama (peptik ülser kanaması düşünülen) hastasında endoskopi öncesi ve erken dönemde en uygun yönetim aşağıdakilerden hangisidir?",
+    "options": [
+      "Yüksek doz oral PPI başlanıp endoskopi 7 gün sonraya planlanır",
+      "Damar yolu ve hemodinamik stabilizasyon, IV yüksek doz PPI ve ilk 24 saat içinde endoskopik değerlendirme ve hemostaz",
+      "Rutin traneksamik asit infüzyonu yeterlidir",
+      "Endoskopi yapılmadan acil cerrahi gastrektomi",
+      "Yalnızca H2 reseptör blokörü başlanıp taburcu"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Yüksek riskli üst GİS kanamasında endoskopi ilk 24 saat içinde (tercihen erken) yapılmalıdır; 7 günlük gecikme mortaliteyi artırır.",
+      "Doğru: Öncelik damar yolu, monitörizasyon ve gerekiyorsa sınırlı sıvı/eritrosit replasmanıdır. Endoskopi öncesi IV yüksek doz proton pompa inhibitörü (bolus + infüzyon) başlanır; ilk 24 saat içinde endoskopi ile Forrest sınıflamasına göre kombine endoskopik hemostaz (klip, termal yöntem, adrenalin enjeksiyonu) uygulanır. H. pylori testi yapılır ve NSAİİ kesilir.",
+      "Yanlış: Traneksamik asit üst GİS kanamasında rutin olarak mortaliteyi azaltmaz; gastrointestinal kanamada kullanımı önerilmez.",
+      "Yanlış: Cerrahi veya anjiyografik embolizasyon, endoskopik hemostaza rağmen süren/persistan kanamalarda düşünülür; ilk basamak değildir.",
+      "Yanlış: H2 blokörleri PPI kadar etkili değildir; yüksek riskli kanamada taburcu uygun değildir."
+    ],
+    "trapNote": "Forrest sınıflaması: Ia aktif püskürme, Ib aktif sızma, IIa görünür damar, IIb adezyon pıhtısı, IIc düz pigmente leke, III temiz taban. Ia–IIb yüksek yeniden kanama riski nedeniyle endoskopik hemostaz gerektirir.",
+    "bridgeNote": "H. pylori eradikasyonu peptik ülser kanamasının tekrarlamasını belirgin azaltır; kanama sonrası eradikasyon testi ve gerekiyorsa tedavi tekrarı planlanmalıdır. Aspirin kesilmişse kardiyovasküler endikasyon varlığında uygun sürede yeniden başlanır.",
+    "reference": "ACG Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_043",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Gastroenteroloji — Pankreatit, Peptik Ülser ve İBH",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "28 yaşında kadın hasta 6 haftadır süren kanlı ishal (günde 6–8 kez), tenesmus ve alt karın kramplarıyla başvuruyor. Fekal kalprotektin yüksek; dışkı kültürü ve parazit incelemesi negatif. Kolonoskopide rektumdan itibaren kesintisiz, simetrik, yüzeysel mukozal inflamasyon ve mikrovasküler patern kaybı izleniyor. Biyopside kript apsesi ve yaygın mononükleer infiltrasyon mevcut, granülom yok.\n\nBu hastada en olası tanı ve hafif-orta aktif hastalık için ilk basamak tedavi aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Crohn hastalığı — Anti-TNF monoterapisi",
+      "Enfeksiyöz kolit — Yalnızca metronidazol",
+      "Ülseratif kolit — Topikal (ve gerekiyorsa oral) 5-aminosalisilat (mesalazin)",
+      "İskemik kolit — Acil revaskülarizasyon",
+      "Mikroskobik kolit — Bismut ve loperamid"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Crohn hastalığında tutulum genellikle aralıklı (skip lezyonlar), transmural ve non-kazeöz granülomludur; kesintisiz rektal tutulum tipik değildir. Hafif-orta hastalıkta ilk basamak da cerrahi veya anti-TNF değildir.",
+      "Yanlış: Dışkı kültürü ve parazit incelemesi negatiftir; 6 haftadan uzun süreli kanlı ishal enfeksiyöz koltiten çok inflamatuvar barsak hastalığını düşündürür.",
+      "Doğru: Rektumdan itibaren kesintisiz ve yüzeysel tutulum ülseratif kolitin tipik dağılımıdır. Hafif-orta aktif distal ülseratif kolitin ilk basamak tedavisi topikal 5-aminosalisilat (mesalazin) olup proktit veya sol taraflı kolitte gerekiyorsa oral mesalazin eklenir; remisyonda idame sağlanır.",
+      "Yanlış: İskemik kolit tipik olarak ileri yaş, kardiyovasküler hastalık ve ani başlayan karın ağrısı sonrası kanlı dışkılama ile başlar; bu hastada genç yaş ve tipik tutulum yoktur.",
+      "Yanlış: Mikroskobik kolit genellikle ileri yaşta kronik sulu ishal ve normal endoskopik görünümle seyreder; kanlı ishal ve kript apseleri uyumlu değildir."
+    ],
+    "trapNote": "İBH ayrımı: Ülseratif kolit rektumdan başlayıp kesintisiz yukarı ilerler, mukozal ve yüzeyseldir; Crohn aralıklı/skip lezyonlar, transmural tutulum, fistül/apse, kazeöz olmayan granülom ve perianal hastalıkla seyreder.",
+    "bridgeNote": "5-ASA Crohn hastalığında etkili değildir; Crohn'da hafif-orta ileal/ileokolonik hastalıkta budesonid veya sistemik steroid, orta-ağır hastalıkta immünsüpresif/biyolojik tedavi düşünülür. Ülseratif kolitte şiddetli alevlenmede sistemik steroid, refrakter veya fulminan hastada anti-TNF/siklospirin ve kolektomi değerlendirilir.",
+    "reference": "ACG Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_044",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Gastroenteroloji — Pankreatit, Peptik Ülser ve İBH",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Peptik ülser hastalığında Helicobacter pylori eradikasyonu ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Klaritromisin direnci yüksek bölgelerde 14 günlük bizmut içeren dörtlü tedavi tercih edilir",
+      "Eradikasyon tedavisinden en az 4 hafta sonra üre nefes testi veya fekal antijen testiyle eradikasyon doğrulanır",
+      "Kontrol testinden önce proton pompa inhibitörü genellikle 2 hafta kesilir",
+      "H. pylori eradikasyonu yalnızca mide kanseri riskini azaltır; ülser iyileşmesi ve nüksü üzerine etkisi yoktur",
+      "İlk tedavi başarısız olduysa kültür/duyarlılık testi veya farklı antibiyotik kombinasyonuyla kurtarma tedavisi verilir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Klaritromisin direnci %15'in üzerinde olan bölgelerde bizmut dörtlü tedavi (PPI + bizmut + metronidazol + tetrasiklin) 14 gün süreyle tercih edilir.",
+      "Doğru ifade: Eradikasyonun doğrulanması tedavi bitiminden en az 4 hafta sonra yapılmalıdır; erken test yalancı negatif verebilir.",
+      "Doğru ifade: Üre nefes testi ve fekal antijen testi için PPI tedavisi testten 2 hafta önce kesilmelidir; aksi halde yalancı negatiflik görülebilir.",
+      "YANLIŞ İFADE (Doğru cevap): H. pylori eradikasyonu peptik ülser iyileşmesini hızlandırır ve ülser nüksünü belirgin biçimde azaltır; ayrıca gastrik adenokarsinom ve MALT lenfoma riskini de düşürür. Bu nedenle yalnızca kanser riskini azalttığı ve ülser üzerine etkisi olmadığı ifadesi yanlıştır.",
+      "Doğru ifade: İlk basamak tedavi başarısız olursa antibiyotik duyarlılığına göre farklı bir kurtarma rejimi (ör. bizmut dörtlü tedavi, levofloksasinli veya rifabutinli rejim) seçilir."
+    ],
+    "trapNote": "H. pylori eradikasyonunda tedavi süresi klaritromisinli üçlü tedavide 14 gündür; 7–10 günlük kısa rejimlerden kaçınılır. Penisilin alerjisi olanlarda metronidazol veya tetrasiklin içeren bizmut dörtlü rejim seçilir.",
+    "bridgeNote": "NSAİİ/aspirin gibi ülserojen ilaç kullanımı devam edecekse eradikasyona ek olarak idame PPI tedavisi gerekir; eradikasyon tek başına ülser nüksünü azaltır ancak ülserojen ilacın yaptığı hasarı ortadan kaldırmaz.",
+    "reference": "ACG Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_045",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Gastroenteroloji — Pankreatit, Peptik Ülser ve İBH",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Akut biliyer pankreatitte erken dönemde (ilk 24–72 saat) endoskopik retrograd kolanjiyopankreatografi (ERCP) endikasyonu aşağıdakilerden hangisidir?",
+    "options": [
+      "Lipaz düzeyinin üst sınırın 3 katından yüksek olması",
+      "Tüm akut biliyer pankreatit olguları",
+      "Karın ağrısının 12 saatten uzun sürmesi",
+      "Rutin profilaktik antibiyotik ihtiyacı",
+      "Eşlik eden akut kolanjit veya persistan biliyer obstrüksiyon"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Lipaz >3 kat üst sınırı pankreatit tanısını destekler ancak ERCP endikasyonu değildir.",
+      "Yanlış: Hafif akut biliyer pankreatitte rutin ERCP komplikasyonları artırır ve mortaliteyi azaltmaz; ERCP seçili hastalara yapılır.",
+      "Yanlış: Ağrı süresi tek başına ERCP kararını belirlemez.",
+      "Yanlış: Rutin profilaktik antibiyotik akut pankreatitte önerilmez; ERCP endikasyonu da değildir.",
+      "Doğru: Akut biliyer pankreatitte erken ERCP yalnızca eşlik eden akut kolanjit (ateş, sarılık, bilirübin yüksekliği, biliyer sepsis) veya persistan biliyer obstrüksiyon (koledok taşı ile dilate safra yolu) varsa ilk 24–72 saat içinde endikedir. Hafif olgularda kolesistektomi aynı yatışta planlanır."
+    ],
+    "trapNote": "Akut biliyer pankreatitte taş kökenli olduğunu gösteren ilk test sağ üst kadran ultrasonografisidir; MRCP veya EUS koledok taşından şüphelenilen ama ERCP endikasyonu olmayan hastalarda tercih edilir.",
+    "bridgeNote": "Kolanjit kliniği Charcot triadı (ateş, sarılık, sağ üst kadran ağrısı) ile başlar; sepsis ve bilinç değişikliği eklenirse Reynolds pentadı denir. Bu tablo antibiyotik ve acil biliyer drenaj (ERCP) gerektirir.",
+    "reference": "ACG Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_046",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Romatoloji — Gut, RA ve SLE",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "50 yaşında erkek hasta gece aniden başlayan sol birinci metatarsofalangeal eklemde şiddetli ağrı, şişlik, kızarıklık ve ısı artışıyla acil servise başvuruyor. Son 2 gündür alkol aldığı ve yüksek proteinli beslendiği öğreniliyor. Eklem aspirasyonunda polarize ışık mikroskobunda iğne şeklinde, negatif çift kırılmalı ürat kristalleri görülüyor; ateş yok, lökosit sayısı ve böbrek fonksiyonları normal.\n\nBu akut gut artriti atağında uygun ilk tedavi yaklaşımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Yüksek doz NSAİİ, oral kolşisin veya intraartiküler/sistemik glukokortikoid; varsa mevcut ürat düşürücü tedavi kesilmeden sürdürülür",
+      "Atağın hemen başında ilk kez yüksek doz allopurinol başlanması",
+      "Yalnızca oral loperamid ve sıvı kısıtlaması",
+      "Acil cerrahi eklem debridmanı ve geniş spektrumlu antibiyotik",
+      "Tek başına oral C vitamini ve alkol alımının sürdürülmesi"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Akut gut atağında ilk seçenekler yüksek doz NSAİİ (kontrendikasyon yoksa), oral kolşisin (ciddi böbrek/karaciğer hastalığı, nötropeni veya makrolid/siklosporin ile etkileşim yoksa) veya intraartiküler/sistemik glukokortikoiddir. Hasta atağa girmeden önce ürat düşürücü tedavi alıyorsa ilaç kesilmez.",
+      "Yanlış: Alevlenme sırasında ilk kez ürat düşürücü başlanması atağı uzatabilir; yeni başlangıç atak geriledikten sonra düşük dozla ve kolşisin profilaksisi eşliğinde planlanır.",
+      "Yanlış: Loperamid gut artritinde analjezi veya inflamasyonu kontrol etmez; sıvı kısıtlaması ayrıca ürik asit atılımını azaltarak zararlı olabilir.",
+      "Yanlış: Septik artrit kliniği, ateş veya aspiratte pürülan sıvı ve Gram boyamada bakteri yoktur; gereksiz cerrahi debridman zararlıdır.",
+      "Yanlış: C vitamini ve alkole devam etmek atak kontrolünü sağlamaz; alkol gut atağını tetikler ve ürik asit düzeyini yükseltir."
+    ],
+    "trapNote": "Septik artrit eklem aspirasyonuyla dışlanır (hücre sayımı, Gram boyama, kültür); gut kristalleri iğne şeklinde ve negatif çift kırılmalı ürat, psödogut kristalleri ise kısa çubuk/romboi şekilli ve pozitif çift kırılmalı kalsiyum pirofosfattır.",
+    "bridgeNote": "Ürat düşürücü tedavi başlanacaksa atak tamamen geriledikten 2–4 hafta sonra düşük dozla ve 3–6 ay kolşisin profilaksisi eşliğinde başlanır; hedef serum ürik asit <6 mg/dL'dir.",
+    "reference": "ACR/EULAR Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_047",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Romatoloji — Gut, RA ve SLE",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "45 yaşında kadın hasta 4 aydır el bilekleri, metakarpofalangeal ve proksimal interfalangeal eklemlerde simetrik ağrı ve şişlik, 1 saatten uzun süren sabah tutukluğu ve halsizlik şikâyetleriyle başvuruyor. Romatoid faktör ve anti-siklik sitrüline protein (anti-CCP) antikorları pozitif; eritrosit sedimantasyon hızı ve C-reaktif protein yüksek. El grafisinde yumuşak doku şişliği ve erken marjinal erozyonlar izleniyor.\n\nBu romatoid artrit hastasında ilk seçenek hastalık modifiye edici tedavi ve uygun izlem yaklaşımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Yalnızca gerektiğinde NSAİİ; DMARD tedavisi eklem hasarı gelişene kadar ertelenir",
+      "Haftalık metotreksat (folik asit desteğiyle) — erken, hedefe yönelik (treat-to-target) yaklaşımla 3 ayda yanıt değerlendirilir",
+      "Aylık yüksek doz sistemik kortikosteroid monoterapisi",
+      "Kolşisin ile ömür boyu monoterapi",
+      "Yalnızca fizyoterapi ve C vitamini desteği"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: NSAİİ'ler semptom kontrolü sağlar ancak erozyon ve eklem hasarını önlemez; DMARD tedavisi tanı konulduğu anda başlanmalıdır.",
+      "Doğru: Romatoid artritte erken dönemde konvansiyonel DMARD (tercihen haftalık metotreksat) başlanır ve folik asit eklenir. Amaç remisyon veya düşük hastalık aktivitesidir; 3 ayda yanıt yetersizse doz artırılır veya ikinci DMARD/biyolojik eklenir. Haftalık metotreksat dozu günlük alınmamalıdır.",
+      "Yanlış: Sistemik kortikosteroidler uzun süreli monoterapide osteoporoz, enfeksiyon, hiperglisemi ve kardiyovasküler yan etkiler nedeniyle tercih edilmez; yalnızca köprü tedavisi olarak düşük doz kısa süreli kullanılabilir.",
+      "Yanlış: Kolşisin gut ve ailevi Akdeniz ateşi tedavisinde kullanılır; romatoid artriti modifiye etmez.",
+      "Yanlış: Fizyoterapi eklem fonksiyonunu destekler ancak sinovit ve erozyonu önleyen hastalık modifiye edici etkisi yoktur."
+    ],
+    "trapNote": "RA'da metotreksat kontrendikasyonları/kaçınılacak durumlar: ciddi karaciğer hastalığı, ağır böbrek yetmezliği, gebelik/emzirme, alkolizm, ciddi aktif enfeksiyon ve belirgin sitopeni. Tedavi sırasında karaciğer enzimleri ve kan sayımı izlenir.",
+    "bridgeNote": "Metotreksat yanıtı yetersizse anti-TNF veya diğer biyolojik DMARD planlanır; başlamadan önce latent tüberküloz (IGRA/PPD ve akciğer grafisi) ve hepatit B serolojisi taranır.",
+    "reference": "ACR/EULAR Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_048",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Romatoloji — Gut, RA ve SLE",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Sistemik lupus eritematozus (SLE) ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Yanaklarda malar raş görülebilir ve tipik olarak nazolabial kıvrımları korur",
+      "Anti-dsDNA antikorları ve düşük C3/C4 düzeyleri lupus nefriti aktivitesiyle ilişkilidir",
+      "Anti-Sm antikoru SLE için özgül değildir; sağlıklı kişilerde yaygın olarak pozitif bulunur",
+      "Lupus nefriti sıklıkla immün kompleks birikimine bağlı glomerülonefritle seyreder",
+      "SLE gebelikte alevlenebilir; anti-Ro/SSA ve anti-La/SSB antikorları neonatal lupus ve konjenital kalp bloğu riskiyle ilişkilidir"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Doğru ifade: Malar (kelebek) raş yanaklarda ve burun köprüsünde yerleşir, nazolabial kıvrımları korur ve diskoid lezyonlardan ayrılır.",
+      "Doğru ifade: Anti-dsDNA antikorları SLE'ye oldukça özgüldür; titresi ve düşük kompleman düzeyleri lupus nefriti gibi aktif hastalıkla ilişkilidir.",
+      "YANLIŞ İFADE (Doğru cevap): Anti-Sm antikoru SLE için yüksek özgüllüğe sahip bir otoantikordur ancak duyarlılığı düşüktür; sağlıklı kişilerde pozitifliği beklenmez. Bu nedenle ifade yanlıştır.",
+      "Doğru ifade: Lupus nefritinin patogenezinde immün kompleks birikimi ve kompleman aktivasyonu rol oynar; biyopsi lezyonun sınıfını ve tedaviyi belirler.",
+      "Doğru ifade: Anti-Ro/SSA ve anti-La/SSB antikorları plasentadan geçerek neonatal lupus (kutanöz lupus, hepatik/hematolojik tutulum) ve konjenital kalp bloğu riskini artırır; gebelik tıbbi ekiple izlenmelidir."
+    ],
+    "trapNote": "SLE tanısında giriş kriteri ANA ≥1:80 pozitifliğidir; anti-dsDNA ve anti-Sm özgül antikorlar arasındadır. Anti-histone antikorları ilaç kaynaklı lupus için tipiktir. Kompleman düzeylerinin düşmesi hastalık alevlenmesini destekler.",
+    "bridgeNote": "Lupus nefritinde böbrek biyopsisi ISN/RPS sınıflaması için gereklidir; sınıf III/IV nefritte indüksiyon tedavisi mikofenolat mofetil veya siklofosfamid ile yüksek doz glukokortikoiddir.",
+    "reference": "ACR/EULAR Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_049",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Romatoloji — Gut, RA ve SLE",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "72 yaşında erkek hasta son 1 yılda 3 gut atağı geçiriyor. Serum ürik asit 9,8 mg/dL, eGFR 38 mL/dk/1,73 m² saptanıyor; böbrek taşı öyküsü yok. Hasta Han Çinli kökenli olup ailesinde allopurinol kullanımına bağlı ağır deri döküntüsü öyküsü mevcut. Ürat düşürücü tedavi olarak allopurinol planlanıyor.\n\nBu hastada allopurinol başlanmadan önce ciddi kutanöz aşırı duyarlılık riski açısından taranması önerilen alel ve tedaviyle hedeflenen serum ürik asit düzeyi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "HLA-B*5701 — serum ürik asit <4 mg/dL",
+      "HLA-DQ2/DQ8 — serum ürik asit <5 mg/dL",
+      "HLA-B*5801 — serum ürik asit <9 mg/dL",
+      "HLA-B*5801 — serum ürik asit <6 mg/dL",
+      "HLA-B*1502 — serum ürik asit <7 mg/dL"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: HLA-B*5701 abakavire bağlı aşırı duyarlılık reaksiyonuyla ilişkilidir; allopurinol öncesi taranmaz ve hedef ürik asit düzeyi de hatalıdır.",
+      "Yanlış: HLA-DQ2/DQ8 çölyak hastalığıyla ilişkilidir; allopurinol aşırı duyarlılığı taramasında kullanılmaz ve hedef düzey hatalıdır.",
+      "Yanlış: HLA-B*5801 doğru aleldir ancak hedef serum ürik asit <6 mg/dL olmalıdır; 9 mg/dL tedavi hedefi değildir.",
+      "Doğru: Allopurinol ile ilişkili şiddetli kutanöz aşırı duyarlılık reaksiyonu (Stevens-Johnson sendromu/toksik epidermal nekroliz) HLA-B*5801 ile güçlü ilişkilidir; Han Çinli, Tay, Koreli ve bazı beyaz popülasyonlarda başlamadan önce tarama önerilir. Tüm gut hastalarında hedef serum ürik asit <6 mg/dL'dir (tolfüslü veya şiddetli gut hastalığında <5 mg/dL).",
+      "Yanlış: HLA-B*1502 karbamazepinle ilişkili Stevens-Johnson sendromu için taranır; hedef düzey de hatalıdır."
+    ],
+    "trapNote": "Allopurinol düşük dozla başlanır, yavaş titre edilir (start low, go slow) ve ilk 3–6 ay kolşisin profilaksisi atak sıklığını azaltır. Böbrek yetmezliğinde başlangıç dozu daha düşüktür; idrarda ürik asit yüksekliği veya taş öyküsü varsa idrar yeterli miktarı ve alkalinizasyonu düşünülür.",
+    "bridgeNote": "Febuksostat düşük dozda kardiyovasküler mortalite açısından tartışmalı olduğundan ilk sıra seçenek allopurinol; allopurinol intoleransı veya yan etkisinde febuksostat veya peglotikaz düşünülür.",
+    "reference": "ACR/EULAR Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_050",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Romatoloji — Gut, RA ve SLE",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "55 yaşında kadın hasta, 2 yıldır romatoid artrit tanısıyla haftalık metotreksat (25 mg) ve düşük doz prednizon kullanıyor. Son değerlendirmede 8 hassas ve 6 şiş eklem, yüksek C-reaktif protein ve grafide ilerleyen erozyonlar saptanıyor; tedaviye yanıt yetersiz kabul edilerek tümör nekroz faktörü (TNF) inhibitörü planlanıyor.\n\nBu hastada biyolojik DMARD başlanmadan önce mutlaka yapılması gereken tarama aşağıdakilerden hangisidir?",
+    "options": [
+      "Yalnızca tam kan sayımı ve böbrek fonksiyonları; enfeksiyon taraması gerekmez",
+      "Yalnızca anti-dsDNA ve kompleman düzeyleri",
+      "Tüm hastalara izoniazid profilaksisi başlanması; tarama gerekmez",
+      "HLA-B27 ve sakroiliak grafi",
+      "Latent tüberküloz için IGRA veya tüberkülin deri testi (± akciğer grafisi) ve hepatit B serolojisi (HBsAg, anti-HBc, anti-HBs)"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: TNF inhibitörleri latent tüberküloz ve hepatit B reaktivasyonu riski taşır; yalnızca tam kan sayımı ve böbrek testleri biyolojik öncesi güvenlik taraması için yeterli değildir.",
+      "Yanlış: Anti-dsDNA ve kompleman düzeyleri SLE tanı ve takibinde kullanılır; biyolojik öncesi zorunlu enfeksiyon taramasının yerini tutmaz.",
+      "Yanlış: Profilaksi tüm hastalara değil, tarama pozitif bulunanlara başlanır; izoniazid veya rifampisin tedavisi TNF inhibitöründen önce başlatılır.",
+      "Yanlış: HLA-B27 ve sakroiliak grafi aksiyal spondiloartrit değerlendirmesindedir; bu hastada öncelik biyolojik öncesi enfeksiyon taramasıdır.",
+      "Doğru: TNF inhibitörleri hücresel immüniteyi baskıladığı için latent tüberküloz reaktivasyonu ve hepatit B reaktivasyonu riskini artırır. Başlamadan önce IGRA veya tüberkülin deri testi (± akciğer grafisi) ve hepatit B serolojisi istenir; latent tüberküloz saptanırsa önce profilaksi verilir."
+    ],
+    "trapNote": "TNF inhibitörlerinden kaçınılması gereken durumlar: aktif veya tedavi edilmemiş latent tüberküloz, ciddi aktif enfeksiyon, demiyelinizan hastalık öyküsü, New York Kalp Birliği sınıf III–IV kalp yetmezliği ve lenfoma riski. Canlı aşılar biyolojik tedavi sırasında kontrendikedir.",
+    "bridgeNote": "Metotreksat yanıtı yetersizse doz optimizasyonu ve uyum kontrol edilir; hepatit B taşıyıcılarında biyolojik sırasında antiviral profilaksi ve HBV DNA takibi gerekir.",
+    "reference": "ACR/EULAR Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_051",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji — Tiroid ve Kalsiyum Metabolizması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "32 yaşında kadın hasta çarpıntı, kilo kaybı, terleme, irritabilite ve son 3 ayda adet düzensizliği ile başvuruyor. Muayenede diffüz, lastik kıvamda büyümüş tiroid, bilateral hafif proptozis (ekzoftalmi) ve ellerde ince tremor saptanıyor. TSH <0,01 mIU/L, serbest T4 yüksek, TSH reseptör antikorları (TRAb) pozitif; radyoaktif iyot tutulumu artmış. Gebelik ve laktasyon yok.\n\nBu Graves hastalığı olgusunda tercih edilecek ilk basamak tıbbi tedavi aşağıdakilerden hangisidir?",
+    "options": [
+      "Metimazol (veya karbimazol) ile antitiroid tedavi başlanması; semptomatik kontrol için beta-bloker eklenmesi",
+      "İlk 8 haftada rutin yüksek doz radyoaktif iyot (I-131) uygulaması",
+      "Gebelik olmadığı için öncelikle propiltiyourasil (PTU) monoterapisiyle 12–18 ay tedavi",
+      "Acil tiroidektomi",
+      "Yalnızca beta-bloker ile semptomatik tedavi"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Graves hastalığında ilk basamak tıbbi tedavi metimazol (veya karbimazol) ile antitiroid tedavidir; semptomatik kontrol için beta-bloker eklenir. Beta-bloker taşikardi, tremor ve anksiyeteyi hızla rahatlatır; tiyonamidler tiroid peroksidazı inhibe ederek hormon sentezini azaltır ve klinik yanıt 2–6 haftada başlar.",
+      "Yanlış: Radyoaktif iyot definitif bir seçenek olmakla birlikte ilk tıbbi tedavi değildir; hafif-orta oftalmopatide güvenli olabilir ancak aktif orta-ağır oftalmopatide kötüleşme riski nedeniyle dikkat gerekir.",
+      "Yanlış: PTU tiroid fırtınası ve gebeliğin ilk trimesterinde tercih edilir; hepatotoksisite riski daha yüksek olduğu için non-gebe hastada ilk sıra metimazoldür.",
+      "Yanlış: Tiroidektomi antitiroid tedaviye direnç, büyük guatr veya bası semptomları gibi seçili durumlarda düşünülür; ilk basamak değildir.",
+      "Yanlış: Beta-bloker semptomları kontrol eder ancak tirotoksikozun kendisini tedavi etmez; antitiroid tedavi gereklidir."
+    ],
+    "trapNote": "Tiyonamid yan etkileri: agranülositoz (ateş ve boğaz ağrısında acil kan sayımı), hepatotoksisite, cilt döküntüsü, ANCA pozitif vaskülit. Antitiroid tedavi sırasında gebelik planıyla ilgili danışmanlık verilir; ilk trimesterde PTU tercih edilir.",
+    "bridgeNote": "Graves oftalmopatisi aktif ve orta-ağır ise tütün kullanımı bırakılmalı; yüksek doz glukokortikoid veya teprotumumab gibi anti-IGF-1R tedavi düşünülür. Tirotoksikoz tedavisinde beta-blokerler propranolol gibi non-selektif ajanlardır.",
+    "reference": "ATA Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_052",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji — Tiroid ve Kalsiyum Metabolizması",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "62 yaşında kadın hasta 6 aydır halsizlik, soğuk intoleransı, kilo alımı, kabızlık ve ses kalınlaşmasından yakınıyor. Kararlı angina nedeniyle takip edildiği ve 2 ay önce koroner arter baypas cerrahisi geçirdiği öğreniliyor. Diffüz hafif tiroid büyümesi mevcut; TSH 22 mIU/L, serbest T4 0,6 ng/dL, anti-TPO pozitif saptanıyor.\n\nBu primer hipotiroidi hastasında levotiroksin tedavisi nasıl başlanmalıdır?",
+    "options": [
+      "Tam replasman dozu (1,6 µg/kg/gün) tek seferde başlanıp 6 hafta sonra TSH bakılır",
+      "Düşük doz (12,5–25 µg/gün) ile başlanıp kardiyak semptomlar ve angina izlenerek 4–6 haftalık aralıklarla yavaş titre edilmesi",
+      "Adrenal yetmezlik dışlanmadan önce yüksek doz T3 başlanması",
+      "TSH suprese olana kadar yüksek doz levotiroksin verilmesi",
+      "Levotiroksin yerine rutin liyotironin monoterapisi"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Genç ve kardiyak hastalığı olmayanlarda tam replasman dozu kullanılabilir; koroner arter hastalığı öyküsü olan yaşlı hastada ani tam doz angina, aritmi veya miyokard infarktüsünü tetikleyebilir.",
+      "Doğru: Koroner arter hastalığı bulunan yaşlı hastalarda levotiroksin düşük doz (12,5–25 µg/gün) ile başlanır; angina, çarpıntı ve EKG değişiklikleri izlenerek 4–6 haftalık aralıklarla titre edilir. TSH tedavi başlangıcından 6–8 hafta sonra kontrol edilir ve hedef normal TSH aralığıdır.",
+      "Yanlış: Adrenal yetmezlik önce dışlanmalıdır; eşlik eden adrenal yetmezlikte tiroid hormonu adrenal krizi tetikleyebilir, bu nedenle önce glukokortikoid replasmanı yapılır. Rutin liyotironin monoterapisi önerilmez.",
+      "Yanlış: Primer hipotiroidide tedavi hedefi TSH'yi normal aralığa getirmektir; supresyon yalnızca tiroid kanseri takibi gibi özel durumlarda amaçlanır ve gereksiz supresyon aritmi, osteoporoz riskini artırır.",
+      "Yanlış: Liyotironin monoterapisi gün içi dalgalanma ve kardiyak aritmi riski nedeniyle standart replasman değildir; levotiroksin ilk seçenektir."
+    ],
+    "trapNote": "Levotiroksin aç karnına alınmalıdır; kalsiyum, demir, alüminyum/magnezyum içeren antiasitler, proton pompa inhibitörleri ve soya emilimini azaltır, en az 4 saat ara verilir. Subklinik hipotiroidide tedavi kararı yaş, TSH düzeyi, semptom ve kardiyovasküler riske göre bireyselleştirilir.",
+    "bridgeNote": "Gebelikte levotiroksin ihtiyacı %25–50 artar; TSH her trimesterde izlenir. Adrenal yetmezlik eşlik ediyorsa (Addison veya hipofiz hastalığı) önce glukokortikoid başlanır.",
+    "reference": "ATA Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_053",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji — Tiroid ve Kalsiyum Metabolizması",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Orta-Sık",
+    "stem": "Primer hiperparatiroidi ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "En sık neden tek paratiroid adenomudur; dört bezin hiperplazisi ikinci sıklıktadır",
+      "Asemptomatik hastalarda serum kalsiyumu üst sınırın >1 mg/dL üzerindeyse, eGFR <60 mL/dk/1,73 m², osteoporoz/kırık, nefrolitiazis veya 24 saatlik idrar kalsiyumu >400 mg varsa paratiroidektomi endikedir",
+      "Bifosfonatlar hiperparatiroidizmi kalıcı olarak iyileştirir; bu nedenle tüm hastalarda cerrahiye eşdeğer ilk seçenek tedavidir",
+      "99mTc-sestamibi SPECT/BT ve ultrasonografi cerrahi öncesi adenom lokalizasyonunu belirlemede kullanılır",
+      "Hipokalsiürik hiperkalsemide idrar kalsiyum atılımı düşüktür ve cerrahi genellikle gerekmez"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Doğru ifade: Primer hiperparatiroidinin en sık nedeni tek paratiroid adenomu (%80–85) olup dört bez hiperplazisi ikinci sıklıktadır.",
+      "Doğru ifade: Asemptomatik primer hiperparatiroidide cerrahi endikasyon ölçütleri arasında hiperkalseminin belirgin olması, böbrek fonksiyon bozukluğu, osteoporoz/kırık, nefrolitiazis ve belirgin hiperkalsiüri yer alır.",
+      "YANLIŞ İFADE (Doğru cevap): Bifosfonatlar kemik kaybını yavaşlatan antirezorptif ajanlardır ancak paratiroid adenomunu iyileştirmez ve hiperparatiroidiyi kalıcı olarak düzeltmez. Cerrahi endikasyonu olmayanlarda izlem ve destekleyici tedavi uygulanır; bu nedenle cerrahiye eşdeğer ilk seçenek olduğu ifadesi yanlıştır.",
+      "Doğru ifade: Sestamibi SPECT/BT ve boyun ultrasonografisi minimal invaziv paratiroidektomi öncesi adenomun yerini belirlemek için kullanılır.",
+      "Doğru ifade: Hipokalsiürik hiperkalsemide idrar kalsiyum atılımı düşüktür ve genellikle benign seyreder; aile öyküsü tipiktir ve cerrahi çoğu zaman gerekmez."
+    ],
+    "trapNote": "Primer hiperparatiroidide semptomlar 'stones, bones, groans, psychiatric moans' (taş, kemik, karın, psikiyatrik) olarak hatırlanır. Laboratuvarda kalsiyum yüksek, fosfor düşük, 1,25-dihidroksivitamin D yüksek ve idrar kalsiyumu normal veya yüksektir.",
+    "bridgeNote": "Cerrahi sonrası kısa süreli hipokalsemi (aç kemik sendromu) gelişebilir; oral kalsiyum ve kalsitriol verilir. Sekonder hiperparatiroidinin en sık nedeni kronik böbrek hastalığıdır ve fosfor yüksekliğiyle birliktedir.",
+    "reference": "Endocrine Society Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_054",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji — Tiroid ve Kalsiyum Metabolizması",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Graves hastalığındaki tirotoksikozun tedavisinde radyoaktif iyot (I-131) ablasyonu planlanmaktadır.\n\nAşağıdaki durumlardan hangisi I-131 tedavisi için kesin kontrendikasyon oluşturur?",
+    "options": [
+      "Hafif ve stabil Graves oftalmopatisi",
+      "Kontrolsüz hipertansiyon",
+      "Tedaviyle ötiroidi sağlanmış kalp yetmezliği",
+      "Gebelik ve emzirme",
+      "Anti-TPO antikor pozitifliği"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Hafif ve stabil oftalmopati tek başına kesin kontrendikasyon değildir; orta-ağır aktif oftalmopatide kötüleşme riski açısından dikkatli değerlendirme ve gerekiyorsa glukokortikoid profilaksisi gerekir.",
+      "Yanlış: Kontrolsüz hipertansiyon tedavi öncesi düzeltilmesi gereken bir durumdur ancak I-131 için kesin kontrendikasyon oluşturmaz.",
+      "Yanlış: Kalp yetmezliği ötiroid hale getirildikten sonra I-131 uygulanabilir; kontrendikasyon değildir.",
+      "Doğru: I-131 plasentadan geçer ve fetal tiroid dokusunu tahrip ederek konjenital hipotiroidiye yol açar; idrarla atıldığı için emziren annede süte geçer. Bu nedenle gebelik ve emzirme kesin kontrendikasyondur; tedavi sonrası gebelik en az 6 ay (kılavuzlara göre 6–12 ay) ertelenmelidir.",
+      "Yanlış: Anti-TPO pozitifliği otoimmün tiroid hastalığının belirtecidir; I-131 için kontrendikasyon değildir."
+    ],
+    "trapNote": "I-131 tedavisinin en sık geç yan etkisi kalıcı hipotiroididir; hastaya yaşam boyu levotiroksin ihtiyacı önceden anlatılır. Aktif orta-ağır oftalmopatide I-131 oftalmopatiyi kötüleştirebilir. Tirotoksikozda I-131 öncesi beta-bloker ve antitiroid ile klinik stabilizasyon önemlidir.",
+    "bridgeNote": "Tiroid fırtınası veya ağır kardiyak hastalığı olanlarda önce antitiroid ve beta-bloker ile ötiroidi sağlanır; I-131 sonrası tiroid foliküllerinin yıkımına bağlı 2–4 haftada geçici tirotoksikoz alevlenmesi olabilir.",
+    "reference": "ATA Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_055",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji — Tiroid ve Kalsiyum Metabolizması",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Postoperatif kalıcı hipoparatiroidi tanısıyla izlenen stabil bir hastada uzun süreli idame replasman tedavisi planlanmaktadır.\n\nHipoparatiroidiye bağlı kronik hipokalsemide en uygun idame tedavi kombinasyonu aşağıdakilerden hangisidir?",
+    "options": [
+      "Tek başına kalsitonin",
+      "Yalnızca yüksek doz D2 (ergokalsiferol)",
+      "Bifosfonat + oral kalsiyum",
+      "Sinakalset (CaSR aktivatörü) monoterapisi",
+      "Aktif D vitamini analoğu (kalsitriol veya alfasidol) + oral kalsiyum"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Kalsitonin osteoklastik rezorpsiyonu geçici olarak azaltır ve hiperkalsemi tedavisinde kullanılır; hipokalsemide yeri yoktur.",
+      "Yanlış: D2/D3 barsak kalsiyum emilimini artırır ancak paratiroid hormonu yokluğunda böbrekte aktif D'ye dönüşüm yetersiz kaldığı için hipoparatiroidide aktif analoglar tercih edilir.",
+      "Yanlış: Bifosfonatlar kalsiyumu düşürür ve hipokalsemiyi kötüleştirir; hipoparatiroidi tedavisinde kullanılmaz.",
+      "Yanlış: Sinakalset kalsiyum duyarlı reseptörü aktive ederek paratiroid hormonu salınımını azaltır; hiperparatiroidide kullanılır ve hipokalsemiyi derinleştirir.",
+      "Doğru: Hipoparatiroidide PTH yokluğunda kalsiyumun böbrekten geri emilimi azalır ve D vitamini aktivasyonu yetersiz kalır; bu nedenle aktif D analoğu (kalsitriol 0,25–0,5 µg veya alfasidol) ile oral kalsiyum karbonat/sitrat birlikte kullanılır. Serum kalsiyum, fosfor ve idrar kalsiyumu izlenerek hiperkalsiüri ve nefrokalsinozis önlenir; dirençli vakada rekombinant PTH düşünülür."
+    ],
+    "trapNote": "Hipokalsemide EKG'de QT uzaması görülebilir; akut semptomatik (tetani, nöbet, laringospazm) durumda intravenöz kalsiyum glukonat yavaş infüzyonla verilir. Magnezyum eksikliği hipokalsemiyi dirençli kılar, mutlaka düzeltilmelidir.",
+    "bridgeNote": "Hipoparatiroidi nedenleri: postoperatif (en sık), otoimmün (APS tip 1), infiltratif hastalıklar, ağır hipomagnezemi ve DiGeorge sendromu. Replasman sırasında hedef normal alt sınıra yakın serum kalsiyumu ve uygun kalsiyum-fosfor çarpımıdır.",
+    "reference": "Endocrine Society Guidelines / Harrison's (21. baskı)"
   }
 ]

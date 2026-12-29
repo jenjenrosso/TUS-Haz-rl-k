@@ -198,5 +198,85 @@
     "isTrue": false,
     "explanation": "YANLIŞ: Asit ve ensefalopati Child-Pugh skorundadır; MELD-Na objektif olarak bilirubin, INR, kreatinin ve sodyum içerir.",
     "reference": "AASLD Liver Transplant Guidelines"
+  },
+  {
+    "id": "tf_dah_021",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "statement": "ST elevasyonlu miyokard infarktüsünde primer perkütan koroner girişim tercih edilir; tanıdan balon açılmasına kadar hedef süre 120 dakikadır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Primer PCI, kontrendikasyon yoksa ve zamanında yapılabilecekse STEMI'de tercih edilen reperfüzyon stratejisidir. Kılavuzlar tanı (ilk tıbbi temas)-balon süresini ≤120 dakika (infarkt alanına göre bazı durumlarda ≤90 dakika) olarak önerir; bu süre aşılamıyorsa ilk 12 saat içinde fibrinolitik tedavi düşünülür.",
+    "reference": "ESC ACS Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_022",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "statement": "Torsades de pointes tipi polimorfik ventriküler taşikardi tedavisinde ilk seçenek intravenöz adenozindir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Torsades de pointes tedavisinde ilk seçenek intravenöz magnezyum sülfattır; QT uzatan ilaçlar kesilir, potasyum 4,5 mEq/L civarına yükseltilir ve bradikardiye bağlıysa geçici pacing düşünülür. Hemodinamik bozulma varsa acil defibrilasyon yapılır. Adenozin AV nodu bloke ederek dar QRS'li supraventriküler taşikardilerde kullanılır; torsades tedavisinde yeri yoktur.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_023",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs ve Romatoloji",
+    "statement": "Astımda tek başına kısa etkili beta2-agonist monoterapisi önerilmez; tüm astım hastalarında inhale kortikosteroid içeren tedavi esastır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: GINA, tüm astım hastalarının inhale kortikosteroid (İKS) içeren tedavi almasını önerir. Tek başına kısa etkili beta2-agonist (SABA) kullanımı hava yolu inflamasyonunu kontrol etmez, alevlenme ve ölüm riskini artırır; hafif astımda gerektiğinde düşük doz İKS-formoterol veya İKS + gerektiğinde SABA tercih edilir.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_024",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs ve Romatoloji",
+    "statement": "KOAH akut alevlenmesinde PaCO2 yüksekliği ve asidoz gelişen hastalarda noninvaziv ventilasyon mortaliteyi artırdığı için kontrendikedir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Noninvaziv ventilasyon (NIV), KOAH akut alevlenmesinde hiperkapni ve solunumsal asidoz geliştiren hastalarda mortaliteyi, entübasyon ihtiyacını ve hastane yatış süresini azaltır. Tedavinin temelini titre edilmiş oksijen, bronkodilatörler, sistemik steroid ve gerektiğinde antibiyotik oluşturur; NIV yanıt vermezse veya bilinç bozukluğu gelişirse invaziv ventilasyon düşünülür.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "tf_dah_025",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "GİS, Hepatoloji ve Geriatri",
+    "statement": "Akut biliyer pankreatitte erken rutin ERCP yalnızca eşlik eden kolanjit veya persistan biliyer obstrüksiyonda endikedir; hafif olgularda aynı yatışta kolesistektomi planlanır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Akut biliyer pankreatitte erken ERCP endikasyonu, eşlik eden akut kolanjit veya persistan biliyer obstrüksiyon ile sınırlıdır. Hafif olgularda rutin ERCP mortaliteyi azaltmaz; tedavi hedefli sıvı, analjezi ve erken beslenmeden ibarettir ve nüksü önlemek için aynı yatışta kolesistektomi planlanır.",
+    "reference": "ACG Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_026",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "GİS, Hepatoloji ve Geriatri",
+    "statement": "Ülseratif kolit ile Crohn hastalığının ayrımında granülom varlığı ülseratif kolit lehinedir; Crohn hastalığında rektal tutulum tipik özellik olarak öne çıkar.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Kazeöz olmayan granülom ve transmural inflamasyon Crohn hastalığı lehinedir; ülseratif kolitte granülom görülmez. Rektal tutulum ise ülseratif kolitin tipik başlangıç yeridir; Crohn hastalığında rektum tutulumu görülebilse de tipik özellik değildir ve hastaların bir kısmında korunur.",
+    "reference": "ACG Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_027",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs ve Romatoloji",
+    "statement": "Akut gut atağında kolşisin düşük dozla kullanılır; ciddi böbrek yetmezliği veya klaritromisin kullanımında toksisite riski artar.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Akut gut atağında kolşisin düşük doz rejimle (ilk gün 0,5 mg 2 kez, ardından 0,5 mg/gün) kullanılır; yüksek doz rejimler ishal ve kusma gibi yan etkiler nedeniyle terk edilmiştir. Kolşisin CYP3A4 ve P-glikoprotein ile metabolize olduğundan klaritromisin, eritromisin, siklosporin ve ciddi böbrek yetmezliği toksisite riskini artırır.",
+    "reference": "ACR/EULAR Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_028",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji",
+    "statement": "Primer hiperparatiroidide cerrahi endikasyonu olmayan asemptomatik hastalarda bifosfonat tedavisi adenomu iyileştirir ve kesin ilk seçenek tedavidir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Bifosfonatlar osteoklastik rezorpsiyonu azaltarak kemik kaybını yavaşlatır ancak paratiroid adenomunu iyileştirmez ve hastalığı kalıcı olarak düzeltmez. Cerrahi endikasyonu olmayan asemptomatik hastalarda izlem, yeterli hidrasyon ve D vitamini dengesinin korunması esastır; kesin tedavi endikasyon varsa paratiroidektomidir.",
+    "reference": "Endocrine Society Guidelines / Harrison's (21. baskı)"
   }
 ]

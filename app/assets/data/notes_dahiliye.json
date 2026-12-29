@@ -248,5 +248,195 @@
     "trapNote": "ACE inhibitörleri (kininaz II blokajı) ve östrojen içeren OKS'ler herediter anjiyoödemde kesinlikle kontrendikedir.",
     "bridgeNote": "Beta-bloker kullanan dirençli anafilaksi olgularında IV glukagon kurtarıcı olarak eklenir.",
     "reference": "WAO Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_011",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji — Akut Koroner Sendrom ve Aritmiler",
+    "title": "Akut Koroner Sendrom ve Aritmiler: STEMI Zaman Hedefleri, NSTE-AKS Risk ve Hız Kontrolü",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Akut koroner sendromda doğru tanı ve zaman hedefleri miyokard kaybını sınırlar; atriyal fibrilasyon ve ventriküler aritmilerde ise ilaç seçimi hemodinamik duruma göre değişir. Bu föy sıklıkla karıştırılan reperfüzyon sürelerini, antitrombotik tedaviyi ve aritmi yönetimini bir arada toplar.",
+    "keyPoints": [
+      "STEMI: V1–V4 anteriyor (LAD), DII-DIII-aVF inferior (RCA/LCx), DI-aVL-V5–V6 lateral; inferior MI'da V4R ile sağ ventrikül tutulumu araştırılır",
+      "Reperfüzyon: tanı-balon ≤120 dk ise primer PCI; PCI uygun değilse ilk 12 saat içinde tanı-iğne ≤30 dk fibrinolitik → başarısızsa kurtarıcı PCI, başarılıysa 2–24 saatte anjiyografi",
+      "Fibrinolitik kesin kontrendikasyonları: hemorajik inme veya bilinmeyen inme, intrakraniyal neoplazm, aktif iç kanama, aort diseksiyonu şüphesi, yakın majör travma/cerrahi; ilk 2 saatte başvuru kontrendikasyon değildir",
+      "NSTE-AKS: çok yüksek risk <2 saat, yüksek risk <24 saat, orta risk <72 saat invazif strateji; fibrinoliz endike değildir. Tedavi aspirin + P2Y12 inhibitörü (tikagrelor/prasugrel) + antikoagülan ve 12 ay DAPT",
+      "AF: CHA2DS2-VASc ile antikoagülasyon (mekanik kapak ve orta-ağır romatizmal mitral darlıkta yalnız varfarin); hız kontrolü beta-bloker/nondihidropiridin CCB, ritim kontrolü amiodaron/propafenon veya ablasyon",
+      "VT: monomorfik stabilde prokainamid/amiodaron; torsades de pointes'te IV magnezyum, QT uzatan ilaçların kesilmesi, K+ 4,5 mEq/L; LVEF ≤%35 (optimal tedavi sonrası ≥40 gün) ICD endikasyonudur"
+    ],
+    "confusions": [
+      {
+        "title": "Primer PCI mı fibrinolitik mi?",
+        "left": "Primer PCI: tanı-balon ≤120 dk yapılabiliyorsa ilk seçenek; kontrendikasyon yok, inme riski daha düşük, TIMI 3 akım daha yüksek",
+        "right": "Fibrinolitik: PCI uygun değilse veya zamanında yapılamıyorsa ilk 12 saat içinde ve tanı-iğne ≤30 dk; sonrası rutin erken anjiyografi"
+      },
+      {
+        "title": "NSTEMI mi STEMI mi?",
+        "left": "STEMI: ST elevasyonu (veya yeni sol dal bloğu) → acil reperfüzyon",
+        "right": "NSTEMI: ST elevasyonu yok + troponin yüksekliği → risk skoruna göre invazif strateji; fibrinoliz kontrendike"
+      },
+      {
+        "title": "Hız kontrolü mü antikoagülasyon mu?",
+        "left": "Hız kontrolü (beta-bloker, diltiazem/verapamil, digoksin) semptomları ve ventrikül yanıtını azaltır",
+        "right": "Antikoagülasyon inme riskini azaltır; karar CHA2DS2-VASc ile verilir ve ikisi birbirinin yerini tutmaz"
+      }
+    ],
+    "trapNote": "STEMI'de hedef 'kapı-balon' değil 'tanı-balon' süresidir ve ≤120 dakikadır; ilk 2 saat içinde başvuru fibrinolitik için kontrendikasyon değil, yararı artıran durumdur. Sağ ventrikül MI'da nitrat ve diüretik ön yükü düşürerek şoku derinleştirir.",
+    "bridgeNote": "Göğüs ağrısı nedeniyle acile gelen her hastada ilk 10 dakikada 12 derivasyon EKG çekilir; inferior ST elevasyonunda V4R, posterior MI şüphesinde V7–V9 eklenir. Yüksek duyarlıklı troponin ve klinik risk skorları NSTE-AKS yönetiminin temelidir.",
+    "reference": "ESC ACS Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_012",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Göğüs Hastalıkları — Astım, KOAH ve Pnömoni",
+    "title": "Astım, KOAH ve Toplum Kökenli Pnömoni: Alevlenme ve Ampirik Tedavi",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Göğüs hastalıklarında sınavın bel kemiği üçlüsü; astımda değişken ve geri dönüşümlü obstrüksiyon, KOAH'ta kalıcı obstrüksiyon ve alevlenme yönetimi, pnömonide ise doğru ortam ve ampirik antibiyotik seçimidir. Tanı ve tedavi eşiklerini birlikte öğrenmek gerekir.",
+    "keyPoints": [
+      "Astım tanısı: değişken semptomlar + bronkodilatör sonrası FEV1'de ≥%12 ve ≥200 mL artış; tedavide tüm hastalara İKS, tek başına SABA asla; ağır atakta oksijen + tekrarlayan salbutamol/ipratropium + sistemik steroid, yanıtsızsa IV magnezyum",
+      "Ağır astım atağında PaCO2'nin normalleşmesi/artması yorgunluk ve yaklaşan solunum yetmezliği işaretidir; sessiz göğüs, paradoksal hareket ve konuşamama entübasyon uyarısıdır",
+      "KOAH: post-bronkodilatör FEV1/FVC <0,70; GOLD ABE grup sınıflaması; alevlenmede hedef SpO2 %88–92, kısa etkili bronkodilatör ± kısa steroid, balgam pürülansi/ateş varsa antibiyotik, asidozlu hiperkapnide NIV",
+      "Stabil KOAH: B grubunda LAMA veya LABA (± diğeri), E grubunda LAMA+LABA ± İKS (eozinofil ≥300 veya astım öyküsü); İKS tek başına kontrendike, pnömoni ve azitromisin QT riski izlenir",
+      "CAP: CURB-65 (Konfüzyon, Üre >19 mg/dL, Solunum sayısı ≥30, Kan basıncı <90/60, yaş ≥65) yatış kararı verir; ayaktan sağlıklıda amoksisilin/doksisiklin, komorbiditede beta-laktam+makrolid veya florokinolon, yatışta beta-laktam+makrolid",
+      "Tüberküloz: 2HRZE/4HR + piridoksin; izoniazid nöropati/hepatit, rifampisin turuncu sıvılar ve CYP3A4 indüksiyonu, pirazinamid hiperürisemi, etambutol optik nevrit; latent TB'de 4R veya 3HP"
+    ],
+    "confusions": [
+      {
+        "title": "Astım mı KOAH mı?",
+        "left": "Astım: genç başlangıç, atopi, gece/egzersiz semptomları, belirgin reversibilite (FEV1 ≥%12 ve ≥200 mL)",
+        "right": "KOAH: sigara öyküsü, ilerleyici dispne, post-bronkodilatör FEV1/FVC <0,70 kalıcı obstrüksiyon"
+      },
+      {
+        "title": "Hiperkapni: oksijen hedefi kaç olmalı?",
+        "left": "KOAH, kronik CO2 retansiyonu: SpO2 hedefi %88–92, titre edilmiş oksijen, NIV başlangıcı düşünülür",
+        "right": "Astım atağı: SpO2 %93–95 hedefi, yüksek oksijen güvenlidir; PaCO2 yükselirse entübasyon düşün"
+      },
+      {
+        "title": "CURB-65 ile prokalsitonin farkı",
+        "left": "CURB-65 skoru 5 klinik parametreyle yatış kararı verir (yaş ≥65 tek başına 1 puan)",
+        "right": "Prokalsitonin antibiyotik süresi/kararına yardımcı biyobelirteçtir; CURB-65 bileşeni değildir"
+      }
+    ],
+    "trapNote": "Astımda tek başına SABA monoterapisi önerilmez; her hastada inhale kortikosteroid esastır. CAP'te ampirik tedavi ortam ve komorbiditeye göre seçilir: komorbiditesi olmayan ayaktan hastada amoksisilin gibi dar spektrum yeterlidir, prokalsitonin ise CURB-65'in bileşeni değildir.",
+    "bridgeNote": "Pulmoner emboli ve plevral efüzyon ayırıcı tanısında Göğüs-Romatoloji bölümündeki Light kriterleri ve Wells skoru bilgileriyle birlikte düşünülmelidir; dispne + ateş + odak bulguları pnömoniyi, ani başlangıçlı plöretik ağrı PE'yi düşündürür.",
+    "reference": "Harrison's Internal Medicine (21. baskı)"
+  },
+  {
+    "id": "note_dah_013",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Gastroenteroloji — Pankreatit, Peptik Ülser ve İBH",
+    "title": "Akut Pankreatit, Peptik Ülser ve İBH: Tanı, Kanama ve Tedavi Basamakları",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Gastroenterolojide acil ve kronik hastalık yönetimi bir arada sorulur: pankreatitte etiyoloji ve sıvı-oruç kararı, üst GİS kanamada endoskopik zamanlama ve Forrest sınıfı, İBH'de ise ÜK-Crohn ayrımı ve basamaklı tedavi belirleyicidir.",
+    "keyPoints": [
+      "Akut pankreatit tanısı: (1) tipik ağrı, (2) lipaz >3 kat üst sınır, (3) görüntülemede pankreatit; ikisi yeterli. En sık nedenler safra taşı ve alkol; tedavi hedefli sıvı, analjezi ve erken beslenme, rutin antibiyotik yok",
+      "Biliyer pankreatitte aynı yatışta kolesistektomi; erken ERCP yalnızca kolanjit veya persistan biliyer obstrüksiyonda (ilk 24–72 saat). Enfeksiyon bulgusu yoksa antibiyotik verilmez",
+      "Üst GİS kanama: önce stabilizasyon ve kısıtlayıcı transfüzyon (Hb <7 g/dL), IV yüksek doz PPI, ilk 24 saatte endoskopi + kombine hemostaz; Forrest Ia–IIb yüksek risk, IIc–III düşük risk; varis kanamasında oktreotid + seftriakson + bant ligasyonu",
+      "H. pylori eradikasyonu: 14 günlük bizmut dörtlü (PPI+bizmut+metronidazol+tetrasiklin) veya klaritromisinli üçlü; doğrulama tedaviden ≥4 hafta sonra üre nefes testi/fekal antijen, PPI 2 hafta önce kesilir",
+      "İBH ayrımı: ÜK rektumdan kesintisiz yüzeysel tutulum (kript apsesi, psödo-polip), Crohn aralıklı transmural tutulum (granülom, fistül/apse, perianal hastalık, B12 eksikliği)",
+      "Tedavi: hafif-orta ÜK'de topikal±oral 5-ASA; orta-ağırda sistemik steroid + immünsüpresif/biyolojik; fulminan ÜK'de IV steroid, siklospirin ve kolektomi değerlendirmesi; Crohn'da 5-ASA etkisiz, budesonid/steroid + azatiyoprin veya anti-TNF"
+    ],
+    "confusions": [
+      {
+        "title": "Ülseratif kolit mi Crohn mu?",
+        "left": "ÜK: rektumdan başlar, kesintisiz ve yüzeysel; kanlı ishal + tenesmus; granülom yok; p-ANCA daha sık; 5-ASA etkili",
+        "right": "Crohn: skip lezyonlar, transmural, granülom, fistül/apse/perianal hastalık, terminal ileum; ASCA daha sık; 5-ASA etkisiz"
+      },
+      {
+        "title": "Akut pankreatitte antibiyotik/ERCP ne zaman?",
+        "left": "Antibiyotik: yalnızca enfekte nekroz kanıtı varsa; rutin profilaksi verilmez",
+        "right": "ERCP: eşlik eden kolanjit veya persistan biliyer obstrüksiyonda erken (24–72 saat); hafif biliyer pankreatitte rutin endikasyon yok"
+      },
+      {
+        "title": "Üst GİS kanamada transfüzyon hedefi",
+        "left": "Kısıtlayıcı: Hb <7 g/dL'de eritrosit; aşırı transfüzyon portal basıncı artırır, yeniden kanama riskini yükseltir",
+        "right": "Liberal transfüzyon (Hb >9–10): varis kanamasında ve akut GİS kanamada mortaliteyi artırabilir; önerilmez"
+      }
+    ],
+    "trapNote": "Akut biliyer pankreatitte ilk basamak rutin ERCP değildir; hafif olguda ERCP komplikasyon riskini artırır. İBH'de 5-ASA Crohn hastalığında etkisizdir ve steroidler idame tedavide kullanılmaz. H. pylori eradikasyonu doğrulamasında seroloji kullanılmaz.",
+    "bridgeNote": "Pankreatit tanısında amilaz yerine lipaz tercih edilir (daha uzun yüksek kalır, daha özgül). Karın ağrısı ayırıcı tanısında perforasyon (subdiyafragmatik serbest hava), iskemik kolit (yaşlı, ani başlangıç) ve mezenter iskemisi akılda tutulmalıdır.",
+    "reference": "ACG Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_014",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Romatoloji — Gut, RA ve SLE",
+    "title": "Gut, Romatoid Artrit ve SLE: Kristal Artriti, DMARD ve Otoantikor Mantığı",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Romatolojide üç büyük hastalık farklı mekanizmalarla ayrılır: gut kristal aracılı, RA sinovyal otoimmün, SLE ise multisistem immün kompleks hastalığıdır. Tedavi kararlarını ilaç endikasyonları, kontrendikasyonlar ve öncesi tarama belirler.",
+    "keyPoints": [
+      "Gut: ani monoartrit (podagra), negatif çift kırılmalı iğne şeklinde ürat kristalleri; akut atakta NSAİİ/kolşisin/glukokortikoid, mevcut ürat düşürücü kesilmez; atak sırasında ilk kez ürat düşürücü başlanmaz",
+      "Ürat düşürücü: tekrarlayan atak, tofüs, taş veya ürat >9 mg/dL + komorbidite varsa; hedef ürik asit <6 mg/dL (tolfüslü <5); allopurinol düşük dozla başlanır, HLA-B*5801 taraması Han Çinli/Tay/Koreli hastalarda önerilir; kolşisin profilaksisi 3–6 ay",
+      "RA: simetrik MCP/PIP/bilek tutulumu, sabah tutukluğu >1 saat, RF ve anti-CCP; ACR/EULAR 2010 skorlaması; ilk seçenek DMARD haftalık metotreksat + folik asit, hedefe yönelik 3 ayda yanıt değerlendirmesi",
+      "Biyolojik DMARD öncesi latent TB (IGRA/PPD + akciğer grafisi) ve hepatit B serolojisi taranır; TNF inhibitörleri ciddi aktif enfeksiyon, demiyelinizan hastalık ve NYHA III–IV kalp yetmezliğinde kontrendikedir",
+      "SLE: ANA giriş kriteri, anti-dsDNA (nefrit/aktivite), anti-Sm (özgül), anti-Ro/SSA-La/SSB (neonatal lupus, konjenital kalp bloğu), antifosfolipid antikorlar; hidroksiklorokin tüm hastalarda temel tedavidir",
+      "Lupus nefriti tanısında biyopsi zorunlu; sınıf III/IV'te indüksiyon mikofenolat mofetil veya siklofosfamid + glukokortikoid. Gebelikte mikofenolat, siklofosfamid ve metotreksat teratojendir"
+    ],
+    "confusions": [
+      {
+        "title": "Akut gut mı, başlangıç ürat düşürücü mü?",
+        "left": "Akut atak: kısa süreli NSAİİ/kolşisin/glukokortikoid; hastanın kullandığı ürat düşürücü sürdürülür",
+        "right": "Uzun dönem: atak geriledikten 2–4 hafta sonra düşük doz allopurinol + 3–6 ay kolşisin profilaksisi; hedef ürik asit <6 mg/dL"
+      },
+      {
+        "title": "RA mı SLE mi?",
+        "left": "RA: eroziv simetrik küçük eklem artriti, RF/anti-CCP, ekstraartiküler nodül/İAH; tedavi MTX + biyolojik",
+        "right": "SLE: multisistem (raş, serozit, nefrit, sitopeni), ANA + anti-dsDNA/anti-Sm, kompleman düşüklüğü; tedavi hidroksiklorokin + organ bazlı immünsüpresyon"
+      },
+      {
+        "title": "Anti-Sm ve anti-dsDNA farkı",
+        "left": "Anti-dsDNA: SLE'ye özgü, titresi hastalık aktivitesi ve lupus nefritiyle ilişkilidir",
+        "right": "Anti-Sm: SLE'ye yüksek özgül ancak düşük duyarlı; tanıda yardımcı, aktivite takibinde kullanılmaz"
+      }
+    ],
+    "trapNote": "Gut'ta ürik asit yüksekliği tek başına tedavi endikasyonu değildir; asemptomatik hastada önce yaşam tarzı ve komorbidite değerlendirilir. SLE'de anti-Sm özgül olduğu için 'sağlıklıda pozitif' ifadesi yanlıştır. Biyolojik başlanmadan önce tarama yapılmadan tedavi başlatılmaz.",
+    "bridgeNote": "Kristal artritinde polarize ışık mikroskobisi altın standarttır; septik artrit aynı yaş grubunda dışlanmalıdır. Lupus nefriti ile ANCA vasküliti ayrımında anti-dsDNA/kompleman düşüklüğü ve biyopsi belirleyicidir.",
+    "reference": "ACR/EULAR Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_015",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Endokrinoloji — Tiroid ve Kalsiyum Metabolizması",
+    "title": "Tiroid ve Kalsiyum Metabolizması: Antitiroid Tedavi, Levotiroksin ve Hiperkalsemi",
+    "readingMinutes": 3,
+    "frequencyTag": "Sık",
+    "summaryLead": "Tiroid ve kalsiyum bozuklukları birbirine komşu anatomik ve endokrin mantıkla sorulur: TSH-sürmeli sentez, gebelik/trimester, kardiyak komorbidite ve böbrek fonksiyonu ilaç seçimini belirler. Bu föy Graves, hipotiroidi, nodül-kanser ve hiperkalsemi yönetimini özetler.",
+    "keyPoints": [
+      "Graves: TSH düşük, serbest T4/T3 yüksek, TRAb pozitif, diffüz tutulum; ilk tedavi metimazol (± propranolol); PTU tiroid fırtınası ve 1. trimesterde; RAI gebelik/emzirmede kesin kontrendike, aktif oftalmopatide dikkat",
+      "Tiroid fırtınası tedavi sırası: PTU/metimazol → 1 saat sonra iyot → propranolol → hidrokortizon + destek/soğutma; aspirin kullanılmaz. Tiyonamid yan etkileri agranülositoz, hepatotoksisite, ANCA vasküliti",
+      "Hipotiroidi: levotiroksin 1,6 µg/kg/gün; yaşlı/koroner hastada 12,5–25 µg ile başlanıp 4–6 haftada bir titre edilir; TSH 6–8 haftada; aç karnına, kalsiyum/demir/PPI ile 4 saat ara; gebelikte ihtiyaç %25–50 artar",
+      "Miksödem koması: IV levotiroksin (± liyotironin) + hidrokortizon (önce adrenal yetmezlik dışlanır) + pasif ısıtma + yoğun destek. Tiroid nodülü: TSH + US (TI-RADS), şüpheli nodülde FNA (Bethesda); diferansiye kanserde tiroidektomi ± RAI ± TSH supresyonu, medüllerde kalsitonin/C RET ve MEN2",
+      "Primer hiperparatiroidi: kalsiyum yüksek, fosfor düşük, PTH yüksek; cerrahi endikasyonları: Ca üst sınırın >1 mg/dL üzeri, eGFR <60, osteoporoz/kırık, taş, 24 saatlik idrar Ca >400 mg; bifosfonatlar adenomu iyileştirmez",
+      "Hiperkalsemik kriz: IV izotonik salin → zoledronik asit ± kalsitonin → denosumab (böbrek yetmezliği/direnç); hipokalsemi: akut semptomatikte IV kalsiyum glukonat + magnezyum, kronik hipoparatiroidide aktif D (kalsitriol) + oral kalsiyum"
+    ],
+    "confusions": [
+      {
+        "title": "Metimazol mu PTU mu?",
+        "left": "Metimazol: Graves tedavisinde ilk sıra, daha potent, hepatotoksisite daha az; 1. trimesterde malformasyon riski",
+        "right": "PTU: tiroid fırtınası ve 1. trimester tercihi; TPO inhibisyonu + periferik T4→T3 dönüşüm inhibisyonu; hepatotoksisite riski yüksek"
+      },
+      {
+        "title": "Primer hipoparatiroidi mi hiperparatiroidi mi?",
+        "left": "Hipoparatiroidi: PTH düşük, fosfor yüksek, kalsiyum düşük → kalsitriol + oral kalsiyum",
+        "right": "Primer hiperparatiroidi: PTH yüksek, fosfor düşük, kalsiyum yüksek → cerrahi endikasyonu değerlendir"
+      },
+      {
+        "title": "Levotiroksin dozu kimde düşük başlanır?",
+        "left": "Yaşlı veya koroner arter hastalığı: 12,5–25 µg/gün ile başla, 4–6 haftada titre et; angina/aritmi izle",
+        "right": "Genç, kardiyak hastalığı olmayan: tam replasman 1,6 µg/kg/gün ile başlanabilir; kontrol TSH 6–8 hafta"
+      }
+    ],
+    "trapNote": "I-131 gebelik ve emzirmede kesin kontrendikedir; sütten kesilme sonrası ve 6 ay gebelik erteleme gerekir. Bifosfonatlar primer hiperparatiroidi adenomunu iyileştirmez. Düzeltilmiş kalsiyum = ölçülen Ca + 0,8 × (4,0 − albümin); magnezyum düşükse hipokalsemi düzelmez.",
+    "bridgeNote": "Ailevi hipokalsiürik hiperkalsemi idrar kalsiyumu düşük, benign seyirlidir ve cerrahi gerektirmez; litiyum ve tiyazidler hiperkalsemiyi tetikleyebilir. Kalsiyum, fosfor ve PTH birlikte değerlendirilmelidir.",
+    "reference": "Endocrine Society Guidelines / Harrison's (21. baskı)"
   }
 ]
