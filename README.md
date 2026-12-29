@@ -20,10 +20,12 @@
 
 ## Hazır APK İndirme
 
-### v1.2.2 (Yayınlanan APK — 361 Öğe, Hematoloji Özel Paketi; yayınlandığı dönemde manifest v5)
-- **[TUS-Pro-2027-v1.2.2-arm64-v8a.apk (~19.9 MB — Modern Android telefonlar için önerilen)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.2-arm64-v8a.apk)**
+### v1.2.6 (Yayınlanan APK — 1055 Öğe, Faz 1 TTBT 4 Büyük + Dahiliye Batch 3/4; manifest v9)
+- **[TUS-Pro-2027-v1.2.6-arm64-v8a.apk (~20.2 MB — Modern Android telefonlar için önerilen)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.6-arm64-v8a.apk)**
 
 ### Arşiv
+- **[TUS-Pro-2027-v1.2.3-arm64-v8a.apk (19.9 MB — 395 Öğe, Hematoloji Batch 2)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.3-arm64-v8a.apk)**
+- **[TUS-Pro-2027-v1.2.2-arm64-v8a.apk (19.8 MB — 361 Öğe, Hematoloji Özel Paketi)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.2-arm64-v8a.apk)**
 - **[TUS-Pro-2027-v1.2.1-arm64-v8a.apk (19.8 MB — 311 Öğe, Katman 1 Batch 1–2)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.1-arm64-v8a.apk)**
 - **[TUS-Pro-2027-v1.2.0-arm64-v8a.apk (19.7 MB — Drift/SQLite + Hap Föyler, 81 öğe)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.0-arm64-v8a.apk)**
 - **[TUS-Pro-2027-v1.0.0-pilot-arm64-v8a.apk (17.1 MB)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.0.0-pilot-arm64-v8a.apk)**
