@@ -8,16 +8,18 @@
 
 ## 1. Branş Kotaları (2023–2026 ÖSYM Ağırlığına Göre)
 
-| Branş | Sınav Payı | Hedef MCQ | Hedef Kart | Hedef D/Y | Mevcut (Pilot+B1+B2: M/K/D/Föy) | Dosya Adları |
+| Branş | Sınav Payı | Hedef MCQ | Hedef Kart | Hedef D/Y | Mevcut (Faz 1 sonrası: M/K/D/Föy) | Dosya Adları |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Dahiliye** | 24/96 (%25,0) | 375 | 500 | 125 | **33 / 33 / 23 / 13** *(B2: +20/+20/+10/+5)* | `mcq_dahiliye.json`, `fc_dahiliye.json`, `tf_dahiliye.json`, `notes_dahiliye.json` |
-| **Biyokimya** | 18/96 (%18,75) | 280 | 375 | 94 | 12 / 12 / 12 / 7 | `mcq_biyokimya.json`, `fc_biyokimya.json`, `tf_biyokimya.json`, `notes_biyokimya.json` |
-| **Mikrobiyoloji** | 18/96 (%18,75) | 280 | 375 | 94 | 12 / 12 / 12 / 7 | `mcq_mikrobiyoloji.json`, `fc_mikrobiyoloji.json`, `tf_mikrobiyoloji.json`, `notes_mikrobiyoloji.json` |
-| **Patoloji** | 18/96 (%18,75) | 280 | 375 | 94 | 12 / 11 / 11 / 7 | `mcq_patoloji.json`, `fc_patoloji.json`, `tf_patoloji.json`, `notes_patoloji.json` |
-| **Farmakoloji** | 18/96 (%18,75) | 285 | 375 | 93 | 12 / 12 / 12 / 7 | `mcq_farmakoloji.json`, `fc_farmakoloji.json`, `tf_farmakoloji.json`, `notes_farmakoloji.json` |
-| **Hematoloji** *(Özel Paket)* | — | *(Yüksek Getiri)* | — | — | **20 / 10 / 10 / 10** *(+50 öğe)* | `mcq_hematoloji.json`, `fc_hematoloji.json`, `tf_hematoloji.json`, `notes_hematoloji.json` |
+| **Biyokimya** | 18/96 (%18,75) | 280 | 375 | 94 | **62 / 72 / 27 / 13** *(Faz 1: +50/+60/+15/+6)* | `mcq_biyokimya.json`, `fc_biyokimya.json`, `tf_biyokimya.json`, `notes_biyokimya.json` |
+| **Mikrobiyoloji** | 18/96 (%18,75) | 280 | 375 | 94 | **62 / 72 / 27 / 13** *(Faz 1: +50/+60/+15/+6)* | `mcq_mikrobiyoloji.json`, `fc_mikrobiyoloji.json`, `tf_mikrobiyoloji.json`, `notes_mikrobiyoloji.json` |
+| **Patoloji** | 18/96 (%18,75) | 280 | 375 | 94 | **62 / 71 / 26 / 13** *(Faz 1: +50/+60/+15/+6)* | `mcq_patoloji.json`, `fc_patoloji.json`, `tf_patoloji.json`, `notes_patoloji.json` |
+| **Farmakoloji** | 18/96 (%18,75) | 285 | 375 | 93 | **62 / 72 / 27 / 13** *(Faz 1: +50/+60/+15/+6)* | `mcq_farmakoloji.json`, `fc_farmakoloji.json`, `tf_farmakoloji.json`, `notes_farmakoloji.json` |
+| **Hematoloji** *(Özel Paket)* | — | *(Yüksek Getiri)* | — | — | **33 / 20 / 20 / 11** *(84 öğe)* | `mcq_hematoloji.json`, `fc_hematoloji.json`, `tf_hematoloji.json`, `notes_hematoloji.json` |
 | **Diğer 7 Branş** *(Pilot)* | — | *(Katman 2–3)* | — | — | 9 / 10 / 10 / 10 | `mcq_questions.json` vb. |
-| **TOPLAM** | — | **1.500** | **2.000** | **500** | **110 / 100 / 90 / 61 (361 öğe)** | **`manifest v5`** |
+| **TOPLAM** | — | **1.500** | **2.000** | **500** | **323 / 350 / 160 / 86 (919 öğe)** | **`manifest v7`** |
+
+> **Faz 1 durumu (tamamlandı):** TTBT 4 Büyük branşta (Biyokimya, Mikrobiyoloji, Patoloji, Farmakoloji) her biri 2 mikro-parti halinde toplam **+200 MCQ, +240 FSRS kart, +60 D/Y, +24 Hap Föy** eklendi (her branş +50/+60/+15/+6). Tüm partilerde A–E (`correctIndex 0..4`) dengeli (her biri 5×), 15 vaka (`isVignette`), 5 olumsuz kök (`hasNegativeStem`) ve zorluk 1/2/3 = 5/14/6 dağılımı sağlandı; D/Y partileri 4D/4Y (A) ve 3D/4Y (B) olarak dengelendi. `tools/validate_content.py`: 0 hata, 0 uyarı. **Katman 1 hedef ilerlemesi (MCQ): 323 / 1.500 = %21,5.**
 
 ---
 

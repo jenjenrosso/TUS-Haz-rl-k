@@ -123,5 +123,247 @@
     "trapNote": "Beta-bloker doz aşımının özgül antidotu IV glukagondur (Gs/cAMP artışı); propranololde QRS genişse NaHCO3 eklenir.",
     "bridgeNote": "Atropin dozunu belirleyen en doğru klinik hedef taşikardi değil, bronşiyal sekresyonların kurumasıdır.",
     "reference": "Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "note_farm_006",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Antitüberküloz ve Antilepra İlaçlar",
+    "title": "Antitüberküloz ve Antilepra İlaçlar: RIPE, Direnç Yönetimi ve Lepra Tedavisi",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Tüberküloz tedavisi, hızlı direnç gelişimini önlemek için birden fazla bakterisidal ilacın birlikte ve yeterli süre kullanılmasına dayanır. Lepra tedavisi ise dapson, rifampisin ve klofazimin kombinasyonuyla yürütülür; her iki hastalıkta da ilaç toksisiteleri ve etkileşimler yakın izlem gerektirir.",
+    "keyPoints": [
+      "Standart TB rejimi: yoğun faz 2 ay izoniazid + rifampisin + pirazinamid + etambutol (RIPE), idame fazı 4 ay izoniazid + rifampisin; menenjit ve kemik TB'sinde süre 9–12 ay",
+      "İzoniazid: mikolik asit sentezi inhibisyonu; periferik nöropati (piridoksin 25–50 mg/gün ile önlenir) ve hepatotoksisite; direnç katG/inhA mutasyonu",
+      "Rifampisin: RNA polimeraz inhibisyonu; güçlü CYP3A4 indükleyicisi (OKS, varfarin, steroid, takrolimus, ART etkinliği azalır), kırmızı-turuncu vücut sıvıları, hepatotoksisite",
+      "Pirazinamid: hepatotoksisite (en hepatotoksik), hiperürisemi/gut, artralji; etambutol: optik nörit (kırmızı-yeşil renk görme kaybı), görme keskinliği izlemi",
+      "İlaç direnci: MDR-TB = izoniazid + rifampisine direnç; XDR-TB = MDR + florokinolon ve grup A ilaçlardan birine direnç. İkinci sıra ajanlar: bedakilin (QT), linezolid (miyelosupresyon, nöropati), florokinolonlar, delamanid/pretomanid, klofazimin, sikloserin, amikasin",
+      "Latent TB: izoniazid 6–9 ay, rifampisin 4 ay veya rifapentin + izoniazid 12 hafta; tedavi öncesi aktif TB dışlanır",
+      "Lepra: dapson + rifampisin (± klofazimin); dapson hemoliz/G6PD eksikliği, methemoglobinemi ve DRESS yapabilir; klofazimin deri/göz pigmentasyonu ve kabızlık yapar; lepra reaksiyonları steroid ve gerekirse talidomid/klofazimin ile tedavi edilir",
+      "Hepatotoksisite izlemi: semptomlu transaminaz >3 kat veya asemptomlu >5 kat yükselmede hepatotoksik ilaçlar kesilir; riskli hastalarda başlangıç ve izlem testleri yapılır"
+    ],
+    "confusions": [
+      {
+        "title": "İzoniazid mi rifampisin mi?",
+        "left": "İzoniazid: periferik nöropati (piridoksin), hepatotoksisite, lupus benzeri sendrom; direnç katG/inhA",
+        "right": "Rifampisin: güçlü CYP3A4 indükleyicisi, kırmızı-turuncu vücut sıvıları, hepatotoksisite, grip benzeri sendrom; direnç rpoB"
+      },
+      {
+        "title": "Pirazinamid mi etambutol mü?",
+        "left": "Pirazinamid: asidik ortamda aktif, hepatotoksisite, hiperürisemi/gut, artralji",
+        "right": "Etambutol: optik nörit (kırmızı-yeşil renk görme), görme keskinliği izlemi, renal doz ayarı"
+      },
+      {
+        "title": "MDR-TB mi XDR-TB mi?",
+        "left": "MDR-TB: en az izoniazid + rifampisine direnç",
+        "right": "XDR-TB: MDR + florokinolon ve grup A ilaçlardan (bedakilin, linezolid) birine direnç; tedavi seçenekleri daha sınırlı"
+      }
+    ],
+    "trapNote": "TB tedavisinde 'tek ilaç = direnç' ilkesi unutulmamalıdır; rifampisinin en güçlü CYP indükleyicilerinden biri olduğu ve transplant/HIV hastalarında alternatif (rifabutin) veya doz düzenlemesi gerektiği akılda tutulmalıdır. Hepatotoksisite belirtileri (bulantı, iştahsızlık, koyu idrar, sarılık) hastaya anlatılmalıdır.",
+    "bridgeNote": "Tüberküloz ilaç toksisiteleri 'H-E-Z' harfleriyle hatırlanabilir: izoniazid (nöropati), pirazinamid (gut/hepatit), etambutol (göz). Leprada dapson öncesi G6PD değerlendirilmesi ve klinik izlem önemlidir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "note_farm_007",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Antiviral ve Antifungal Kemoterapötikler",
+    "title": "Antiviral ve Antifungal Kemoterapötikler: Hedefler, Toksisiteler ve Seçim İlkeleri",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Antiviraller viral replikasyon basamaklarını (kinaz aktivasyonu, DNA/RNA polimeraz, nöraminidaz, proteaz) hedefler ve konak hücreye zararı sınırlamak için viral enzimlere seçicilik gösterir. Antifungaller ise ergosterol sentezi, hücre duvarı ve membran bütünlüğünü hedef alır; toksisiteleri konak hücrelerle benzerlik nedeniyle daha belirgindir.",
+    "keyPoints": [
+      "Asiklovir/valasiklovir: HSV ve VZV; viral timididin kinazla aktive olur, DNA polimerazı inhibe eder; kristal nefropati (hidrasyon) ve nörotoksisite; direnç TK eksikliği",
+      "CMV tedavisi: gansiklovir (UL97 kinazla aktive olur; miyelosupresyon), foskarnet (TK gerektirmez; nefrotoksisite, hipokalsemi), sidofovir (nefrotoksisite; probenesid + hidrasyon)",
+      "İnfluenza: nöraminidaz inhibitörleri (oseltamivir, zanamivir, peramivir, baloksavir) influenza A ve B'ye etkili; ilk 48 saatte başlanmalı. Amantadin yalnızca influenza A'ya etkili (M2 kanalı) ve direnç nedeniyle terk edilmiştir",
+      "HIV: NRTI (zidovudin anemi, TDF renal, abakavir hipersensitivite — HLA-B*5701), NNRTI (efavirenz SSS, nevirapin hepatotoksisite/döküntü), PI (lipodistrofi, CYP3A4 inhibisyonu), INSTI (iyi tolerans, kilo alımı)",
+      "HBV: tenofovir/entekavir ile uzun süreli baskılama; HCV: DAA kombinasyonları (sofosbuvir + NS5A inhibitörü) 8–12 haftada yüksek kür oranı sağlar; amiodaron + sofosbuvir bradikardi riski",
+      "Amfoterisin B: ergosterole bağlanır; nefrotoksisite (K/Mg kaybı) ve infüzyon reaksiyonları; lipozomal form daha az nefrotoksik; kriptokok menenjitinde flusitozin ile sinerjik",
+      "Azoller: CYP51 (14-alfa-demetilaz) inhibisyonu → ergosterol azalır (flukonazol CYP2C9 inhibisyonu, vorikonazol görme bozuklukları ve hepatotoksisite, itrakonazol negatif inotrop ve CYP3A4 inhibisyonu)",
+      "Ekinokandinler (kaspofungin, mikafungin, anidulafungin): beta-1,3-glukan sentaz inhibisyonu; Candida ve Aspergillus; Cryptococcus ve Mucorales'e etkisiz. Terbinafin: skualen epoksidaz, dermatofitler. Flusitozin: 5-FU'ya dönüşür, kemik iliği baskılaması"
+    ],
+    "confusions": [
+      {
+        "title": "Gansiklovir mi foskarnet mi?",
+        "left": "Gansiklovir: UL97 kinazla aktive olur; miyelosupresyon (nötropeni/trombositopeni) doz sınırlayıcı",
+        "right": "Foskarnet: pirofosfat analogu, TK gerektirmez; gansiklovir dirençli CMV'de etkili; nefrotoksisite ve hipokalsemi/hipomagnezemi yapar"
+      },
+      {
+        "title": "Amfoterisin B mi azol mü?",
+        "left": "Amfoterisin B: ergosterole bağlanır, fungisidal; nefrotoksisite + K/Mg kaybı + infüzyon reaksiyonu (lipozomal form daha güvenli)",
+        "right": "Azoller: CYP51 inhibisyonu, fungistatik; flukonazol (Candida/kriptokok), vorikonazol (Aspergillus); CYP etkileşimleri ve QT"
+      },
+      {
+        "title": "NRTI mı NNRTI mı?",
+        "left": "NRTI: nükleozid analogu, zincir sonlandırıcı; zidovudin anemi, TDF renal, abakavir HLA-B*5701 hipersensitivitesi",
+        "right": "NNRTI: revers transkriptaza doğrudan bağlanır; efavirenz SSS (kabus, baş dönmesi), nevirapin hepatotoksisite ve döküntü"
+      }
+    ],
+    "trapNote": "Antiviral/antifungal sorularında önce etkenin tipi (DNA/RNA virüs, maya/küf/dermatofit) ve konak immün durumu, sonra ilacın aktivasyon mekanizması ve karakteristik organ toksisitesi değerlendirilir. 'Nefrotoksik + elektrolit kaybı' amfoterisin B ve foskarnet/sidofoviri; 'miyelosupresyon' gansiklovir ve flusitozini akla getirir.",
+    "bridgeNote": "Gebede ve yenidoğanda antiviral seçimi sınırlıdır; asiklovir güvenli kabul edilir. Antifungal profilaksi transplant ve nötropenik hastalarda etkene yönelik yapılır; azollerin CYP etkileşimleri nedeniyle transplant immünsüpresanlarının düzeyi izlenmelidir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "note_farm_008",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Antidepresanlar ve Anksiyolitikler",
+    "title": "Antidepresanlar ve Anksiyolitikler: Etki Mekanizmaları, Toksisite ve Etkileşimler",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Antidepresanlar monoamin geri alım inhibisyonu, reseptör antagonizmi veya enzim inhibisyonu yoluyla etki eder; etkileri gecikmeli ortaya çıkar ve yan etkileri hedef reseptör profilleriyle yakından ilişkilidir. Anksiyolitiklerde benzodiazepinler hızlı etkili ancak bağımlılık yapıcıdır; buspiron gibi ajanlar bağımlılık yapmaz ancak etkisi gecikmelidir.",
+    "keyPoints": [
+      "SSRI: SERT inhibisyonu; GI yan etkiler, cinsel işlev bozukluğu, hiponatremi/SIADH, kanama riski, sitalopramda QT uzaması; floksetin uzun yarı ömürlü, paroksetin güçlü CYP2D6 inhibitörü ve kesilme zorluğu",
+      "SNRI: venlafaksin (yüksek dozda tansiyon artışı, kesilme), duloksetin (nöropatik ağrı, hepatotoksisite); bupropion nöbet riski taşır, cinsel yan etki yapmaz; mirtazapin sedasyon ve kilo alımı; trazodon priapizm",
+      "TSA: antikolinerjik + alfa-1 blokaj + sodyum kanal blokajı; aşırı dozda QRS genişlemesi, ventriküler aritmi, nöbet; tedavi sodyum bikarbonat, benzodiazepin, vazopressör. Fizostigmin ve flumazenil önerilmez",
+      "MAOI: tiramin içeren gıdalarla hipertansif kriz (peynir reaksiyonu); serotonerjik ilaçlarla serotonin sendromu; MAOI sonrası yeni antidepresana geçişte en az 2 hafta (fluoksetin sonrası 5 hafta) beklenir",
+      "Benzodiazepinler: GABA-A reseptöründe kanal açma sıklığını artırır; sedasyon, tolerans, bağımlılık ve kesilme; flumazenil antagonist. Uzun süreli kullanımda kademeli azaltma; lorazepam ve oksazepam siroz/yaşlıda tercih edilir",
+      "Buspiron: 5-HT1A kısmi agonisti; bağımlılık ve sedasyon yapmaz, etkisi 2–4 haftada başlar; CYP3A4 etkileşimleri önemlidir",
+      "Lityum: terapötik aralık 0,6–1,2 mEq/L; toksisite tiazid, NSAID, ACEi/ARB, dehidratasyonla tetiklenir; tremor, ataksi, konfüzyon, bulantı; tedavi ilaç kesme, sıvı, ağır vakada hemodiyaliz. Uzun dönem: NDI, hipotiroidi, hiperparatiroidi",
+      "Antidepresan kesilme sendromu: baş dönmesi, elektrik çarpması hissi, grip benzeri semptomlar; kademeli azaltma ve gerekirse fluoksetin köprüsü"
+    ],
+    "confusions": [
+      {
+        "title": "SSRI mı TSA mı?",
+        "left": "SSRI: seçici SERT inhibisyonu; GI ve cinsel yan etkiler, hiponatremi, kanama; aşırı dozda nispeten güvenli (sitalopram QT)",
+        "right": "TSA: noradrenalin + serotonin geri alımı, antikolinerjik ve alfa-1 blokaj, sodyum kanal blokajı; aşırı dozda QRS genişlemesi, aritmi, nöbet; tedavi NaHCO3"
+      },
+      {
+        "title": "Serotonin sendromu mu NMS mi?",
+        "left": "Serotonin sendromu: serotonerjik ilaç/etkileşim; ajitasyon, klonus, hiperrefleksi, terleme, diyare; tedavi ilaç kesme, benzodiazepin, siproheptadin",
+        "right": "NMS: dopamin D2 antagonisti; 'kurşun boru' rijidite, hipertermi, otonom instabilite, CK yüksekliği; tedavi ilaç kesme, destek, bromokriptin/dantrolen"
+      },
+      {
+        "title": "Benzodiazepin mi buspiron mu?",
+        "left": "Benzodiazepin: hızlı etkili GABA-A allosterik agonisti; sedasyon, solunum depresyonu, tolerans ve bağımlılık; flumazenil antagonist",
+        "right": "Buspiron: 5-HT1A kısmi agonisti; bağımlılık/sedasyon yapmaz, etkisi gecikmeli; yaygın anksiyete bozukluğunda, panikte etkisiz"
+      }
+    ],
+    "trapNote": "Antidepresan seçiminde yan etki profili (cinsel işlev, kilo, sedasyon, kanama, QT), eşlik eden hastalıklar ve ilaç etkileşimleri belirleyicidir. Aşırı dozda TSA'da QRS genişlemesi ve nöbet, SSRI'da serotonin sendromu akla gelmelidir; tedavi farkları (sodyum bikarbonat vs siproheptadin) sıklıkla sorgulanır.",
+    "bridgeNote": "Antidepresanların etkisi 2–4 haftada başlar; başlangıç döneminde intihar düşüncesi artışı ve ajitasyon açısından hasta izlenmelidir. Gebelikte ilaç seçimi psikiyatri ve kadın doğum işbirliğiyle bireyselleştirilir; paroksetin ve lityumun teratojenik riskleri dikkate alınır.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "note_farm_009",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Opioidler ve Genel Anestezikler",
+    "title": "Opioidler ve Genel Anestezikler: Reseptör Farmakolojisi, Toksisite ve Malign Hipertermi",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Opioidler μ reseptörü üzerinden güçlü analjezi sağlar ancak solunum depresyonu, miyozis, sedasyon ve bağımlılık gibi ciddi etkiler taşır; aşırı dozda nalokson yaşam kurtarıcıdır. Genel anestezikler ise bilinçsizlik, amnezi, analjezi ve kas gevşemesi sağlayacak şekilde seçilir; malign hipertermi gibi nadir ama ölümcül komplikasyonların erken tanınması kritik önemdedir.",
+    "keyPoints": [
+      "Opioid reseptörleri: μ (analjezi, solunum depresyonu, miyozis, öfori, kabızlık), κ (spinal analjezi, disfori), δ. Hücresel etki: Gi/Go → cAMP ↓, presinaptik Ca2+ kanalı kapanır, postsinaptik K+ kanalı açılır",
+      "Önemli ajanlar: morfin (histamin salınımı, M6G böbrek yetmezliğinde birikir), kodein (CYP2D6 → morfin), meperidin (normeperidin → nöbet, serotonin sendromu), fentanil (yüksek potens, toraks rijiditesi), metadon (uzun etkili, QT), buprenorfin (kısmi agonist)",
+      "Aşırı doz: solunum depresyonu + miyozis + koma; nalokson kısa etkili antagonist (30–90 dk), uzun etkili opioidde depresyon tekrarlar, tekrarlayan doz/infüzyon ve izlem gerekir",
+      "Yoksunluk: 6–24 saat sonra lakrimasyon, rinore, esneme, piloereksiyon, midriyazis, kramp, ishal; yaşamı tehdit edici değil. Tedavi: klonidin/lofeksidin, destek; idame metadon veya buprenorfin/nalokson",
+      "Tramadol: zayıf μ agonisti + serotonin/norepinefrin geri alım inhibisyonu; serotonin sendromu ve nöbet riski. Tapentadol: μ + sadece norepinefrin geri alım inhibisyonu",
+      "İnhalasyon anestezikleri: MAC (potens) halotan 0,75 < izofluran 1,15 < sevofluran 2,0 < desfluran 6,0 < N2O 104; hızlılık desfluran > sevofluran > izofluran > halotan. Halotan hepatotoksik ve aritmojenik; N2O difüzyon hipoksi, B12 inaktivasyonu",
+      "İV anestezikler: propofol (hipotansiyon, apne, PRIS), ketamin (NMDA antagonisti, sempatomimetik, emergence), etomidat (adrenal baskılama), tiyopental (porfiride kontrendike, ICP ↓), midazolam (flumazenil), deksmedetomidin (α2 agonisti)",
+      "Nöromusküler blokerler: süksinilkolin (depolarizan, hızlı/kısa, hiperkalemi, malign hipertermi), non-depolarizanlar (roküronyum, vekuronyum; neostigmin geri döndürür; sugammadeks sadece steroidal blokerleri sarar)",
+      "Lokal anestezikler: Na+ kanal blokajı; ester (PABA, alerji) ve amid (CYP metabolizması); LAST tedavisi %20 lipid emülsiyonu + destek",
+      "Malign hipertermi: RYR1 mutasyonu + volatil anestezik/süksinilkolin; erken hiperkapni, taşikardi, rijidite, hipertermi, rabdomiyoliz; tedavi dantrolen 2,5 mg/kg IV tekrarı + soğutma + %100 O2, 48–72 saat izlem"
+    ],
+    "confusions": [
+      {
+        "title": "Nalokson neden tekrarlayan doz gerektirir?",
+        "left": "Nalokson yarı ömrü 30–90 dk, kısa etkili kompetitif antagonist; aşırı dozdan birkaç dakika sonra etkisi geçer",
+        "right": "Metadon gibi uzun etkili opioidlerde veya yüksek doz fentanilde solunum depresyonu tekrarlar; infüzyon veya tekrarlayan doz ve en az 4–6 saat izlem gerekir"
+      },
+      {
+        "title": "Süksinilkolin mi non-depolarizan bloker mi?",
+        "left": "Süksinilkolin: depolarizan, hızlı başlangıç/kısa etki, hiperkalemi (yanık, denervasyon), malign hipertermi, miyalji",
+        "right": "Non-depolarizan (roküronyum, vekuronyum): kompetitif, sugammadeks/neostigmin ile geri döndürülür; aminoglikozid ve magnezyum etkiyi artırır"
+      },
+      {
+        "title": "Opioid yoksunluğu mu opioid aşırı dozu mu?",
+        "left": "Aşırı doz: solunum depresyonu, miyozis, koma → nalokson",
+        "right": "Yoksunluk: midriyazis, lakrimasyon, rinore, piloereksiyon, ishal, taşikardi → klonidin/lofeksidin, destek; nalokson verme"
+      }
+    ],
+    "trapNote": "Opioid ve anestezik sorularında önce hedef reseptör (μ, GABA-A, NMDA, Na+ kanalı), sonra ayırt edici yan etki (nalokson-flumazenil-dantrolen-sugammadeks) ve toksisite yönetimi eşleştirilir. 'Kas rijiditesi + hipertermi + CK yüksekliği' malign hipertermiyi (anestezik/süksinilkolin) veya NMS'yi (antipsikotik) düşündürür; tetikleyici ve antidot farkına dikkat edilir.",
+    "bridgeNote": "Hava yolu ve solunum desteği her iki durumda da ilk basamaktır; ilaç adı hatırlanmasa bile destek tedavisi ve doğru antidot mantığı puan kazandırır. Postoperatif dönemde kalan nöromusküler blokajı değerlendirmek için TOF (train-of-four) izlemi kullanılır.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "note_farm_010",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Parkinson ve Alzheimer İlaçları",
+    "title": "Parkinson ve Alzheimer İlaçları: Dopaminerjik Stratejiler, Motor Dalgalanmalar ve Kognitif Tedavi",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Parkinson hastalığında nigrostriatal dopaminerjik iletim azalır; tedavi dopamin öncüsü levodopa, agonistler ve yıkımı azaltan enzim inhibitörleriyle dopaminerjik tonusu artırmaya dayanır. Alzheimer hastalığında ise kolinerjik açığın kapatılması ve glutamat aracılı eksitotoksisitenin azaltılması semptomatik fayda sağlar; hiçbir mevcut tedavi nörodejenerasyonu tamamen durdurmaz.",
+    "keyPoints": [
+      "Levodopa + karbidopa: levodopa BBB'yi geçer ve dopamina dönüşür (en etkili motor tedavi); karbidopa periferik dopa dekarboksilaz inhibitörüdür, BBB'yi geçmez, periferik yan etkileri azaltır",
+      "Levodopa yan etkileri: akut (bulantı, ortostatik hipotansiyon, halüsinasyon, diskinezi), uzun dönem (wearing-off, on-off, diskinezi, psikoz). Yemeklerden 30–60 dk önce alınır; yüksek proteinli gıdalar emilimi azaltır",
+      "Wearing-off: doz sonu yanıt kaybı → doz aralığını kısaltma, sürekli salınımlı form, COMT inhibitörü (entakapon/tolkapon), MAO-B inhibitörü (rasajilin), agonist, DBS. Diskinezi: pik dopamin → levodopa dozu ↓, amantadin, DBS",
+      "Dopamin agonistleri (pramipeksol, ropinirol, rotigotin): doğrudan D2/D3 uyarımı; impuls kontrol bozukluğu, uyku atakları, halüsinasyon, ödem. Ergot türevleri (bromokriptin, kabergolin) fibrozis ve kapak hastalığı yapabilir",
+      "MAO-B inhibitörleri: selegilin (amfetamin benzeri metabolitler, serotonin sendromu riski) ve rasajilin (daha seçici); COMT inhibitörleri: entakapon ve hepatotoksik tolkapon (karaciğer izlemi)",
+      "Amantadin: dopamin salınımı ↑ + NMDA antagonizmi; akinezi ve diskinezi tedavisinde; livedo retikülaris, ödem, konfüzyon. Antikolinerjikler (triheksifenidil) sadece tremorda etkili, yaşlıda konfüzyon/idrar retansiyonu nedeniyle kaçınılır",
+      "Alzheimer: kolinesteraz inhibitörleri (donepezil, rivastigmin, galantamin) hafif-orta evrede semptomatik; yan etkiler GIS, kilo kaybı, bradikardi/AV blok. Memantin (NMDA antagonisti) orta-şiddetli evrede eklenir",
+      "Anti-amyloid monoklonal antikorlar (lekanemab, donanemab): erken evre + amiloid pozitifliği; ARIA (ödem/mikrokanama) nedeniyle MRG izlemi ve APOE epsilon-4 genotipi değerlendirmesi gerekir"
+    ],
+    "confusions": [
+      {
+        "title": "Levodopa mı dopamin agonisti mi?",
+        "left": "Levodopa: en etkili motor tedavi, BBB'yi geçer; uzun dönemde diskinezi ve motor dalgalanmalar",
+        "right": "Dopamin agonisti: doğrudan reseptör uyarımı; erken evrede monoterapi, impuls kontrol bozukluğu ve uyku atakları"
+      },
+      {
+        "title": "Wearing-off mu diskinezi mi?",
+        "left": "Wearing-off: doz aralığının sonunda motor belirtilerin geri dönmesi → doz aralığı ↓, COMT/MAO-B inhibitörü, agonist",
+        "right": "Diskinezi: dozun etkili olduğu dönemde istemsiz koreiform hareketler → levodopa dozu ↓, amantadin, DBS"
+      },
+      {
+        "title": "Kolinesteraz inhibitörü mü memantin mi?",
+        "left": "Kolinesteraz inhibitörleri: hafif-orta evre, sinaptik ACh ↑; bradikardi/AV blok ve GIS yan etkileri",
+        "right": "Memantin: orta-şiddetli evre, NMDA reseptör antagonisti; kolinesteraz inhibitörüne eklenebilir, renal doz ayarı"
+      }
+    ],
+    "trapNote": "Parkinson/Alzheimer sorularında hastanın evresi ve baskın sorun (motor dalgalanma, diskinezi, kognitif bozukluk, davranışsal belirti) belirleyicidir. Levodopanın nöroprotektif olmadığı, kolinesteraz inhibitörlerinin semptomatik kaldığı ve anti-amyloid antikorların yalnızca erken evrede ve ARIA izlemiyle kullanıldığı unutulmamalıdır.",
+    "bridgeNote": "Yaşlı Parkinson hastasında antikolinerjik ilaçlar konfüzyon, halüsinasyon, idrar retansiyonu ve düşme riskini artırır; demans eşlik ediyorsa kaçınılmalıdır. Lewy cisimcikli demans/Parkinson demansında antipsikotiklere aşırı duyarlılık nedeniyle klozapin veya ketiapin gibi düşük D2 afiniteli ajanlar tercih edilir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "note_farm_011",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Tiroid, Antitiroid ve Kemik Metabolizması İlaçları",
+    "title": "Tiroid, Antitiroid ve Kemik Metabolizması İlaçları: Tiroid Fırtınası, I-131 ve Osteoporoz",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Tiroid hastalıklarının farmakolojisi hormon sentezinin baskılanması (tiyonamidler), hormon etkilerinin kontrolü (beta-blokerler), radyoaktif ablasyon (I-131) ve replasman (levotiroksin) üzerine kuruludur. Kemik metabolizması ilaçları ise osteoklastik rezorpsiyonu azaltan (bifosfonat, denosumab, SERM) ve kemik yapımını uyaran (teriparatid, romosozumab) ajanlar olarak ikiye ayrılır.",
+    "keyPoints": [
+      "Tiyonamidler (metimazol, PTU): tiroid peroksidaz inhibisyonu → hormon sentezi ↓; klinik yanıt 2–6 hafta. PTU ek olarak periferik T4→T3 dönüşümünü inhibe eder; ilk trimesterde PTU (metimazol malformasyonu), sonrasında metimazol (PTU hepatotoksisitesi) tercih edilir",
+      "Tiyonamid yan etkileri: agranülositoz (ateş/boğaz ağrısında kan sayımı), hepatotoksisite, cilt döküntüsü, ANCA pozitif vaskülit. I-131 gebelik ve emzirmede kesin kontrendike; geç ve sık yan etki kalıcı hipotiroidi",
+      "Tiroid fırtınası: ateş + taşikardi/atriyal fibrilasyon + SSS/GIS bulguları; Burch-Wartofsky skoru. Tedavi sırası: PTU → 1 saat sonra iyot → propranolol → hidrokortizon + destek/soğutma; aspirinden kaçın; definitif tedavi stabilizasyon sonrası",
+      "Tiroidektomi hazırlığı: antitiroid + beta-bloker + Lugol (10 gün önce); postoperatif hipokalsemi (paratiroid hasarı), reküren sinir hasarı ve tiroid fırtınası izlenir",
+      "Miksödem koması: hipotermi, bradikardi, hiponatremi, hipoglisemi, koma; IV levotiroksin (± T3) + hidrokortizon + pasif ısıtma + destek. Hipotiroidi replasmanı 1,6 mcg/kg/gün; yaşlı/koroner hastada düşük doz, TSH 6–8 haftada izlenir",
+      "Osteoporoz: bifosfonatlar (osteoklast FPPS inhibisyonu; oral alım aç karnına bol su + 30–60 dk dik; özofajit, hipokalsemi, çene osteonekrozu, atipik femur kırığı; CrCl <30–35 kontrendike)",
+      "Denosumab (RANKL antikoru; renal doz ayarı yok; hipokalsemi, rebound kırık → bifosfonata geçiş), teriparatid (anabolik, 2 yıl, osteosarkom riski), romosozumab (sklerostin, 12 ay, KV kontrendike), raloksifen (SERM; VTE riski)",
+      "Kalsiyum-fosfor: akut semptomatik hipokalsemi → IV kalsiyum glukonat + Mg; kronik → oral kalsiyum + kalsitriol. Hiperkalsemi: IV salin → zoledronik asit (± kalsitonin, denosumab); cinacalcet CaSR aktivatörü → PTH ↓ (hipokalsemi izlemi)"
+    ],
+    "confusions": [
+      {
+        "title": "PTU mu metimazol mü?",
+        "left": "PTU: TPO inhibisyonu + periferik T4→T3 dönüşüm inhibisyonu; hepatotoksisite riski; tiroid fırtınası ve 1. trimester tercihi",
+        "right": "Metimazol: TPO inhibisyonu; daha potent, hepatotoksisite daha az, idame tedavisinde tercih; 1. trimesterde malformasyon riski (aplasia cutis, özofagus atrezisi)"
+      },
+      {
+        "title": "Bifosfonat mı denosumab mı?",
+        "left": "Bifosfonat: osteoklast FPPS inhibisyonu; renal atılım (CrCl <30–35 kontrendike), oral alım kuralı, özofajit",
+        "right": "Denosumab: RANKL monoklonal antikoru; renal doz ayarı yok, hipokalsemi riski, kesilince rebound kırık → bifosfonata geçiş"
+      },
+      {
+        "title": "Teriparatid mi romosozumab mı?",
+        "left": "Teriparatid: PTH (1-34), günlük SC, anabolik, toplam 2 yıl, osteosarkom riski (Paget, radyasyon, kemik tümörü kontrendike)",
+        "right": "Romosozumab: sklerostin antikoru, aylık SC, 12 ay, çift etki (yapım ↑, rezorpsiyon ↓), aterosklerotik KV hastalıkta kontrendike"
+      }
+    ],
+    "trapNote": "Tiroid ve kemik metabolizması sorularında ilaç seçimini trimester, böbrek fonksiyonu, kardiyovasküler komorbidite ve tedavi sırası belirler. 'Ateş + taşikardi + ajitasyon' tiroid fırtınasını düşündürdüğünde tedavi sırasının (tiyonamid → iyot → beta-bloker → steroid) ve aspirinden kaçınılması gerektiğinin bilinmesi kritik puandır.",
+    "bridgeNote": "Gebelikte tiroid hastalıkları ve osteoporoz tedavisi sıkça sorgulanır: I-131, bifosfonatlar, denosumab ve teriparatid gebelikte kontrendikedir; levotiroksin dozu gebelikte %25–50 artırılır. Kalsiyum ve demir preparatları levotiroksin ve bifosfonatların emilimini azalttığı için ayrı zamanlarda alınmalıdır.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
   }
 ]

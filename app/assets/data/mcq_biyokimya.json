@@ -288,5 +288,1455 @@
     "trapNote": "Klasik 2026 preanalitik üçlü: K+↑↑ + Ca2+↓↓ + Mg2+↓↓ + ALP↓↓ = EDTA kontaminasyonu (doğru tüp sırası: kan kültürü → mavi → sarı/kırmızı → yeşil → mor → gri).",
     "bridgeNote": "Normal EKG'de beklenmedik kritik hiperkalemi ve hipokalsemi görüldüğünde acil Ca-glukonat veya insülin vermeden önce tüp sırasını ve yeni örneği kontrol etmek hasta güvenliği için esastır.",
     "reference": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_011",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipitler, Sfingolipitler ve Eikozanoidler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Bir yaşında erkek çocuk, 6. aydan sonra başlayan motor gerileme, hipotoni, ses ve dokunmaya aşırı irkilme (hiperakuzi) ve baş tutamama ile getiriliyor. Göz dibi incelemesinde makula çevresinde kiraz kırmızısı leke saptanıyor; hepatosplenomegali yok.\n\nBu klinik tabloda eksik olan enzim ve biriken metabolit aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Heksozaminidaz A — GM2 gangliozid",
+      "Glukoserebrosidaz — Glukoserebrozid",
+      "Sfingomyelinaz — Sfingomyelin",
+      "Alfa-galaktozidaz A — Globotriaosilseramid",
+      "Beta-galaktozidaz — Galaktoserebrozid"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Tay-Sachs hastalığı (GM2 gangliozidoz) otozomal resesif heksozaminidaz A eksikliğidir; GM2 gangliozid özellikle nöronlarda birikir, erken nörodejenerasyon, hiperakuzi ve kiraz kırmızı makula lekesi görülür; hepatosplenomegali beklenmez.",
+      "Yanlış: Glukoserebrosidaz eksikliği Gaucher hastalığıdır; glukoserebrozid birikir, hepatosplenomegali, kemik krizleri ve buruşuk kâğıt görünümlü makrofajlar tipiktir.",
+      "Yanlış: Sfingomyelinaz eksikliği Niemann-Pick A/B hastalığıdır; sfingomyelin birikir, hepatosplenomegali belirgindir ve kemik iliğinde deniz mavisi histiyosit görülür.",
+      "Yanlış: Alfa-galaktozidaz A eksikliği Fabry hastalığıdır; globotriaosilseramid birikir, X'e bağlı geçişlidir ve anjiyokeratom, akroparestezi, böbrek-kalp tutulumu yapar.",
+      "Yanlış: Beta-galaktozidaz eksikliği Krabbe hastalığıdır; galaktoserebrozid birikir, globoid hücreler ve periferik nöropati ön plandadır."
+    ],
+    "trapNote": "Tay-Sachs dörtlüsü: erken regresyon + hipotoni + hiperakuzi + kiraz kırmızı makula; hepatosplenomegali YOKTUR ve bu ayrım onu Niemann-Pick A'dan ayırır.",
+    "bridgeNote": "Gaucher ve Niemann-Pick'te organomegali ön planda; nörodejenerasyon baskın ve organomegali yoksa gangliozidozları (Tay-Sachs, Sandhoff) düşün.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_012",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipitler, Sfingolipitler ve Eikozanoidler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "28 yaşında erkek hasta, çocukluğundan beri ellerde ve ayaklarda yanma tarzı ağrı, ateş ve egzersizle artan akroparestezi, gövde alt kısmında ve uyluklarda koyu kırmızı anjiyokeratomlar ve hipohidrozis tarif ediyor. Son 1 yıldır eforla nefes darlığı gelişmiş; idrar tetkikinde proteinüri ve ekokardiyografide sol ventrikül hipertrofisi saptanıyor. Dayısında erken yaşta böbrek yetmezliği öyküsü var.\n\nBu hastada tanıyı doğrulamak için öncelikle istenmesi gereken laboratuvar testi aşağıdakilerden hangisidir?",
+    "options": [
+      "Plazma sfingomyelin düzeyi",
+      "Lökosit alfa-galaktozidaz A enzim aktivitesi ölçümü",
+      "Serum heksozaminidaz A aktivitesi",
+      "Kemik iliğinde deniz mavisi histiyosit aranması",
+      "Gözyaşı beta-galaktozidaz aktivitesi"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Plazma sfingomyelin düzeyi Niemann-Pick hastalığıyla ilişkilidir; hepatosplenomegali ve nörodejenerasyon ön plandadır, anjiyokeratom ve akroparestezi beklenmez.",
+      "Doğru: Fabry hastalığı X'e bağlı resesif alfa-galaktozidaz A eksikliğidir; globotriaosilseramid (Gb3) birikir. Erkeklerde lökosit veya plazma alfa-galaktozidaz A aktivitesi düşüklüğü tanıyı doğrular, ardından GLA gen analizi yapılır.",
+      "Yanlış: Heksozaminidaz A aktivitesi Tay-Sachs hastalığında ölçülür; erken nörodejenerasyon, hiperakuzi ve kiraz kırmızı makula lekesi ile seyreder.",
+      "Yanlış: Deniz mavisi histiyositler Niemann-Pick A/B hastalığında kemik iliğinde görülür; Fabry tanısında beklenen bulgu değildir.",
+      "Yanlış: Beta-galaktozidaz eksikliği Krabbe hastalığıdır; globoid hücreler, periferik nöropati ve lökodistrofi bulgularıyla seyreder."
+    ],
+    "trapNote": "Akroparestezi + anjiyokeratom + hipohidrozis üçlüsü Fabry demektir; hastalık X'e bağlı olduğundan erkek hastada enzim aktivitesi düşüktür, kadın taşıyıcılarda aktivite normal veya hafif düşük olabilir.",
+    "bridgeNote": "Fabry nefropatisi proteinüri ve ilerleyici böbrek yetmezliği yapar; enzim replasman tedavisi organ hasarını yavaşlatır. Genç inme veya kriptojenik kardiyomiyopatide de akla gelmelidir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_013",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipitler, Sfingolipitler ve Eikozanoidler",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "26 yaşında kadın hasta, son 2 yılda üç kez akut pankreatit atağı geçiriyor. Serum trigliserid düzeyi 2400 mg/dL, total kolesterol 320 mg/dL, HDL kolesterol 22 mg/dL; açlık glukozu ve karaciğer fonksiyon testleri normal. Buzdolabında +4 °C'de bekletilen plazmasının üst kısmında krema benzeri beyaz bir tabaka oluşuyor; dirsek ve diz çevresinde sarı-turuncu papüler döküntüler (eruptif ksantom) saptanıyor. Kardeşinde benzer yüksek trigliserid öyküsü bulunuyor.\n\nBu hastadaki lipoprotein birikiminden sorumlu temel süreç aşağıdakilerden hangisidir?",
+    "options": [
+      "LDL reseptörünün sayı veya işlev bozukluğuna bağlı LDL klirens azalması",
+      "Apolipoprotein B-48 sentezinin yokluğu nedeniyle şilomikron oluşamaması",
+      "Lipoprotein lipazın ApoC-II kofaktörüne bağımlılığı nedeniyle şilomikron ve VLDL yıkımının bozulması",
+      "LCAT eksikliğine bağlı esterleşmemiş kolesterolün HDL'de birikmesi",
+      "Hepatik lipaz aktivitesinin aşırı artarak HDL'yi yıkması"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: LDL reseptör eksikliği ailevi hiperkolesterolemidir; LDL kolesterol belirgin yüksektir, tendon ksantomları ve erken koroner arter hastalığı görülür; trigliserid genellikle normaldir.",
+      "Yanlış: ApoB-48 sentezi yokluğu abetalipoproteinemidir (MTP eksikliği); plazmada şilomikron ve VLDL bulunmaz, trigliserid çok düşüktür, steatore ve akantositoz görülür.",
+      "Doğru: Lipoprotein lipaz, endotel yüzeyinde şilomikron ve VLDL'deki trigliseridleri hidroliz eder; ApoC-II kofaktör olarak zorunludur. LPL veya ApoC-II eksikliğinde şilomikronemi, soğukta krema tabakası, eruptif ksantom ve tekrarlayan pankreatit gelişir.",
+      "Yanlış: LCAT eksikliğinde kolesterol esterleşemez; korneal opasite, hemolitik anemi ve böbrek yetmezliği görülür. Ağır hipertigliseridemi ve pankreatit tabloyu açıklamaz.",
+      "Yanlış: Hepatik lipaz aktivitesi HDL'nin yıkımını hızlandırır; metabolik sendromda düşük HDL ile ilişkilidir ancak ağır şilomikronemi ve eruptif ksantom yapmaz."
+    ],
+    "trapNote": "Serum trigliserid > 1000 mg/dL + pankreatit + soğukta krema tabakası: Tıp I hiperlipoproteinemi (LPL veya ApoC-II eksikliği). Trigliserid yüksekliği pankreatit nedeni olarak mutlaka dışlanmalıdır.",
+    "bridgeNote": "Ailesel şilomikronemide diyetle yağ kısıtlaması temel tedavidir; ApoC-II eksikliği ayırt edilirse LPL aktivasyonu için kofaktör eksikliği gösterilmelidir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_014",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipitler, Sfingolipitler ve Eikozanoidler",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Sfingolipidozlar ve ilgili enzim eksiklikleriyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Gaucher hastalığında glukoserebrosidaz eksiktir ve kemik iliğinde buruşuk kâğıt görünümlü makrofajlar görülür",
+      "Niemann-Pick A hastalığında sfingomyelinaz eksikliği vardır; nörodejenerasyon ve kiraz kırmızı leke görülebilir",
+      "Krabbe hastalığında beta-galaktozidaz eksiktir; globoid hücreler ve periferik nöropati tipiktir",
+      "Tay-Sachs hastalığında alfa-galaktozidaz A eksikliği sonucu GM2 gangliozid birikir",
+      "Fabry hastalığı X'e bağlı resesif geçişlidir ve anjiyokeratom, akroparestezi ve hipohidrozis görülür"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Gaucher hastalığı glukoserebrosidaz (asit beta-glukozidaz) eksikliğidir; glukoserebrozid birikir, hepatosplenomegali, kemik krizleri ve buruşuk kâğıt görünümlü Gaucher hücreleri tipiktir.",
+      "Doğru ifade: Niemann-Pick A/B sfingomyelinaz eksikliğidir; sfingomyelin birikimi hepatosplenomegali yapar, A tipinde nörodejenerasyon ve kiraz kırmızı leke eşlik eder.",
+      "Doğru ifade: Krabbe hastalığı beta-galaktozidaz eksikliğine bağlı lökodistrofidir; galaktoserebrozid birikir, globoid hücreler ve periferik nöropati görülür.",
+      "YANLIŞ İFADE (Doğru cevap): Tay-Sachs hastalığında heksozaminidaz A eksikliği vardır ve GM2 gangliozid birikir; alfa-galaktozidaz A eksikliği Fabry hastalığına aittir.",
+      "Doğru ifade: Fabry hastalığı X'e bağlı resesif alfa-galaktozidaz A eksikliğidir; anjiyokeratom, akroparestezik ağrı, hipohidrozis, böbrek ve kalp tutulumu görülür."
+    ],
+    "trapNote": "Fabry (alfa-galaktozidaz A, globotriaosilseramid) ile Tay-Sachs (heksozaminidaz A, GM2 gangliozid) enzim ve biriken madde eşleşmesi sık karıştırılır.",
+    "bridgeNote": "Kiraz kırmızı leke Tay-Sachs, Niemann-Pick A ve Sandhoff'ta görülebilir; organomegali ve enzim profili ayrımı yapar.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_015",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipitler, Sfingolipitler ve Eikozanoidler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "58 yaşında erkek hasta, kararlı koroner arter hastalığı nedeniyle günde 81 mg aspirin kullanıyor. Hekim, aspirin kesildikten sonra bile trombosit agregasyonundaki baskılanmanın yaklaşık 7–10 gün sürdüğünü açıklıyor.\n\nDüşük doz aspirinin trombosit fonksiyonunu bu kadar uzun süre baskılamasının temel mekanizması aşağıdakilerden hangisidir?",
+    "options": [
+      "COX-2'yi seçici inhibe ederek endotelyal prostasiklin sentezini artırması",
+      "Fosfolipaz A2'yi inhibe ederek araşidonik asit salınımını engellemesi",
+      "Lökotrien sentezini artırarak trombosit agregasyonunu doğrudan baskılaması",
+      "Trombosit GP IIb/IIIa reseptörünü geri dönüşümlü olarak bloke etmesi",
+      "COX-1'i serin kalıntısını asetillemek suretiyle geri dönüşümsüz inaktive etmesi; çekirdeksiz trombosit yeni enzim sentezleyemez"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Düşük doz aspirin COX-2'yi seçici inhibe etmez; selektif COX-2 inhibitörleri prostasiklin sentezini azaltır ve kardiyovasküler risk tartışmalıdır.",
+      "Yanlış: Fosfolipaz A2 inhibisyonu kortikosteroidlerin ve lipokortinlerin etki mekanizmasıdır; aspirin doğrudan COX enzimini asetillemektedir.",
+      "Yanlış: Aspirin COX'u bloke edince araşidonik asit 5-lipoksijenaz yoluna kayar ve lökotrienler artabilir; ancak bu durum trombosit agregasyonunu baskılamaz, aksine astımı kötüleştirebilir.",
+      "Yanlış: GP IIb/IIIa reseptör antagonistleri (abciximab, tirofiban, eptifibatid) intravenöz kullanılır ve trombosit agregasyonunun son ortak yolunu bloke eder; aspirin bu reseptöre bağlanmaz.",
+      "Doğru: Aspirin, COX-1'in aktif bölgesindeki serin kalıntısını geri dönüşümsüz asetiller. Trombositler çekirdeksiz olduğundan yeni COX-1 sentezleyemez; etki trombosit ömrü (7–10 gün) boyunca sürer."
+    ],
+    "trapNote": "Aspirin = geri dönüşümsüz COX-1 asetilasyonu → TXA2 sentezi trombosit ömrü boyunca baskılanır. Endotel hücreleri çekirdekli olduğundan PGI2 sentezini yeniden başlatabilir; bu nedenle düşük doz tercih edilir.",
+    "bridgeNote": "Kararlı koroner arter hastalığında düşük doz aspirin ikincil korumada standarttır; selektif COX-2 inhibitörleri miyokard infarktüsü riskini artırabilir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_016",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipitler, Sfingolipitler ve Eikozanoidler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Astım atağı sırasında mast hücrelerinden salgılanan, 5-lipoksijenaz yoluyla üretilen ve bronkokonstriksiyon ile mukus sekresyonunu en güçlü biçimde artıran mediatör grubu aşağıdakilerden hangisidir?",
+    "options": [
+      "Kisteinil lökotrienler (LTC4, LTD4 ve LTE4)",
+      "Lökotrien B4 (LTB4)",
+      "Tromboksan A2 (TXA2)",
+      "Prostasiklin (PGI2)",
+      "Lipoksin A4 (LXA4)"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: 5-lipoksijenaz yolu LTA4'ü oluşturur; LTC4 sentaz ile kisteinil lökotrienler (LTC4, LTD4, LTE4) meydana gelir. Bu mediatörler güçlü bronkokonstriksiyon, mukus sekresyonu ve vasküler permeabilite artışı yapar; etkileri montelukast gibi reseptör antagonistleriyle bloke edilir.",
+      "Yanlış: LTB4 de 5-lipoksijenaz ürünüdür ancak bronkokonstriksiyonun başlıca mediatörü değildir; güçlü nötrofil kemotaksisi ve aktivasyonu yapar.",
+      "Yanlış: TXA2 siklooksijenaz yoluyla trombositlerden üretilir; trombosit agregasyonu ve vazokonstriksiyon yapar, astımda bronkokonstriksiyonun ana mediatörü değildir.",
+      "Yanlış: PGI2 endotel kaynaklıdır; vazodilatasyon ve trombosit inhibisyonu yapar, bronkokonstriksiyon yapmaz.",
+      "Yanlış: Lipoksin A4 inflamasyonun gerilemesine katkıda bulunur; nötrofil toplanmasını azaltır ve bronkokonstriksiyonun başlıca mediatörü değildir."
+    ],
+    "trapNote": "Astımda 5-LOX ürünleri hedeflenir: montelukast/zafirlukast kisteinil lökotrien reseptörünü, zileuton ise 5-lipoksijenazı bloke eder.",
+    "bridgeNote": "Aspirin duyarlı astımda COX blokajı araşidonik asidi lökotrien yoluna kaydırır; bu nedenle lökotrien reseptör antagonistleri bu hastalarda özellikle değerlidir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_017",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipitler, Sfingolipitler ve Eikozanoidler",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "9 yaşında erkek çocuk, her iki Achilles tendonunda ve el sırtı ekstansör tendonlarında kalınlaşmış nodüler kitlelerle getiriliyor. Serum LDL kolesterol düzeyi 460 mg/dL, trigliserid 140 mg/dL bulunuyor; anne ve babasında da LDL yüksekliği mevcut ve 36 yaşındaki babası miyokard infarktüsü geçirmiş.\n\nBu hastalıktan sorumlu temel moleküler mekanizma aşağıdakilerden hangisidir?",
+    "options": [
+      "Lipoprotein lipazın ApoC-II kofaktörü yokluğunda etkinleşememesi",
+      "LDL reseptör sayısında veya işlevinde azalma sonucu LDL klirensinin düşmesi",
+      "Apolipoprotein A-I eksikliğine bağlı HDL'nin hızla katabolize olması",
+      "Mikrozomal trigliserid transfer protein (MTP) eksikliği nedeniyle ApoB içeren lipoproteinlerin sentezlenememesi",
+      "LCAT eksikliğine bağlı esterleşmemiş kolesterolün plazmada birikmesi"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Lipoprotein lipaz veya ApoC-II eksikliği Tip I hiperlipoproteinemidir; trigliserid çok yüksek, LDL normaldir ve eruptif ksantom ile pankreatit görülür.",
+      "Doğru: Ailevi hiperkolesterolemi otozomal dominant LDL reseptör (LDLR) veya ilgili genlerdeki kayıp fonksiyon mutasyonlarıyla olur; hepatositler LDL'yi endositozla yeterince temizleyemez, plazma LDL kolesterolü belirgin yükselir, tendon ksantomları ve erken ateroskleroz gelişir.",
+      "Yanlış: ApoA-I eksikliğinde HDL düşüktür; erken ateroskleroz riski artar ancak tendon ksantomu ve ağır LDL yüksekliği beklenmez.",
+      "Yanlış: MTP eksikliği abetalipoproteinemidir; şilomikron, VLDL ve LDL sentezlenemez, LDL çok düşüktür ve yağ malabsorpsiyonu görülür.",
+      "Yanlış: LCAT eksikliğinde korneal opasite, hemolitik anemi ve böbrek yetmezliği görülür; tendon ksantomu ve LDL 460 mg/dL tabloya uymaz."
+    ],
+    "trapNote": "Ailevi hiperkolesterolemi: LDL ↑↑ + tendon ksantomu + erken koroner arter hastalığı aile öyküsü. Homozigot formda LDL > 500 mg/dL, çocuklukta koroner hastalık ve arküs planus (korneal arkus) görülebilir.",
+    "bridgeNote": "Tedavide yüksek yoğunluklu statin ilk basamaktır; ezetimib eklenir, hedefe ulaşılamazsa PCSK9 inhibitörleri düşünülür. Çocuklarda erken tarama aile öyküsü varlığında önerilir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_018",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipitler, Sfingolipitler ve Eikozanoidler",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Eikozanoidler ve siklooksijenaz yolu ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Tromboksan A2 trombositlerden salgılanır; trombosit agregasyonunu güçlendirir ve vazokonstriksiyon yapar",
+      "Prostasiklin (PGI2) endotel hücrelerinde üretilir; trombositleri inhibe eder ve vazodilatasyon yapar",
+      "Aspirin yüksek dozda COX-2'yi seçici olarak bloke eder ve mide mukozasını korur",
+      "Lökotrien B4 nötrofiller için güçlü bir kemotaktik faktördür",
+      "Lipoksinler inflamasyonun gerilemesine katkıda bulunan lipid mediatörlerdir"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Doğru ifade: TXA2 trombosit kaynaklıdır; trombosit agregasyonunu güçlendirir ve vazokonstriksiyon yapar.",
+      "Doğru ifade: PGI2 endotel kaynaklıdır; trombositlerde cAMP'yi artırarak agregasyonu inhibe eder ve vazodilatasyon yapar.",
+      "YANLIŞ İFADE (Doğru cevap): Aspirin COX-1 ve COX-2'yi geri dönüşümsüz olarak non-selektif inhibe eder; mide mukozasını korumaz, gastrointestinal ülser ve kanama riskini artırır.",
+      "Doğru ifade: LTB4 5-lipoksijenaz yolu ürünüdür ve güçlü nötrofil kemotaksisi ile aktivasyonu yapar.",
+      "Doğru ifade: Lipoksinler transhücresel sentezle oluşan ve nötrofil toplanmasını azaltan pro-rezolüsyon mediatörlerdir."
+    ],
+    "trapNote": "Aspirin non-selektif COX inhibitörüdür; mide koruyucu etkisi yoktur, aksine gastrik prostaglandin sentezini azaltarak mukoza hasarını kolaylaştırır.",
+    "bridgeNote": "Düşük doz aspirin kardiyoprotektif etki için TXA2 baskılamayı hedeflerken PGI2 sentezini göreceli korur; COX-2 seçici inhibitörlerde bu denge kardiyovasküler risk açısından farklıdır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_019",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nörotransmitter Biyokimyası ve Haberci Amino Asitler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Doğumdan sonraki ilk haftada başlayan, fenobarbital ve fenitoine dirençli tekrarlayan jeneralize konvülsiyonları olan yenidoğana intravenöz piridoksin uygulanıyor ve nöbetler kısa süre içinde duruyor.\n\nBu tedavi yanıtından sorumlu temel mekanizma aşağıdakilerden hangisidir?",
+    "options": [
+      "Tirozin hidroksilaz aktivitesinde azalma",
+      "Dopamin beta-hidroksilaz eksikliği",
+      "Triptofan hidroksilaz eksikliği",
+      "Glutamik asit dekarboksilaz (GAD) eksikliğine bağlı GABA sentezinde azalma",
+      "Histidin dekarboksilaz eksikliğine bağlı histamin sentezinde azalma"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Tirozin hidroksilaz katekolamin sentezinin hız kısıtlayıcı enzimidir; eksikliği distoni ve Parkinson benzeri bulgulara yol açar, piridoksin yanıtlı neonatal nöbetlerin nedeni değildir.",
+      "Yanlış: Dopamin beta-hidroksilaz eksikliğinde norepinefrin ve epinefrin sentezlenemez; hipotansiyon, pitoz ve egzersiz intoleransı görülür, piridoksinle düzelmez.",
+      "Yanlış: Triptofan hidroksilaz serotonin sentezinin hız kısıtlayıcı enzimidir; eksikliği serotonerjik disfonksiyonla ilişkilendirilir, B6 bağımlı değildir.",
+      "Doğru: Piridoksale bağımlı epilepsi, glutamik asit dekarboksilazın kofaktörü olan B6'nın (piridoksal fosfat) yetersizliği veya GAD eksikliğiyle GABA sentezinin azalması sonucu ortaya çıkar; yüksek doz piridoksin nöbetleri kontrol altına alır.",
+      "Yanlış: Histidin dekarboksilaz histamin sentezi için piridoksal fosfat bağımlı bir enzimdir; eksikliği nadir görülen nörogelişimsel sorunlarla ilişkilendirilir ancak klasik B6 bağımlı epilepsinin temel mekanizması GAD eksikliğidir."
+    ],
+    "trapNote": "B6 bağımlı nörotransmitter enzimleri: GAD (GABA), AADC (dopamin/serotonin/norepinefrin), histidin dekarboksilaz. Piridoksine dirençli neonatal nöbetlerde GAD eksikliği ve B6 bağımlı epilepsi düşünülür.",
+    "bridgeNote": "İzoniazid kullananlarda B6 profilaksisi nöropatiyi önler; nadir doğumsal metabolik bozukluklarda yüksek doz B6 tanısal ve tedavi edicidir.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_020",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nörotransmitter Biyokimyası ve Haberci Amino Asitler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "45 yaşında erkek hasta, son 6 aydır günde birkaç kez gelen baş ağrısı, aşırı terleme ve çarpıntı ataklarıyla başvuruyor. Atak sırasında kan basıncı 210/120 mmHg ölçülen hastanın plazma serbest metanefrinleri belirgin yüksek; batın manyetik rezonans görüntülemesinde sağ adrenal bezde 4 cm kitle saptanıyor.\n\nBu hastadaki katekolamin aşırı üretimine yol açan metabolik yolun hız kısıtlayıcı basamağını katalizleyen enzim aşağıdakilerden hangisidir?",
+    "options": [
+      "Dopamin beta-hidroksilaz",
+      "Feniletanolamin N-metiltransferaz (PNMT)",
+      "Aromatik L-aminoasit dekarboksilaz",
+      "Katekol-O-metiltransferaz (COMT)",
+      "Tirozin hidroksilaz"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Dopamin beta-hidroksilaz vezikül içinde dopamini norepinefrine çevirir; kofaktör olarak bakır ve askorbik asit kullanır, ancak hız kısıtlayıcı basamak değildir.",
+      "Yanlış: PNMT norepinefrini epinefrine metilleştirir; adrenal medullada kortizol etkisiyle yüksektir ve hız kısıtlayıcı basamak değildir.",
+      "Yanlış: Aromatik L-aminoasit dekarboksilaz L-DOPA'yı dopamina çevirir; B6 bağımlıdır ancak katekolamin sentezini sınırlayan basamak tirozin hidroksilazdır.",
+      "Yanlış: COMT katekolaminlerin yıkımında katekol halkasını metilleştirir; metanefrin ve metanormetanefrin üretiminden sorumludur, sentezin hız kısıtlayıcı basamağı değildir.",
+      "Doğru: Katekolamin sentezinin hız kısıtlayıcı ve düzenleyici basamağı L-tirozinin L-DOPA'ya dönüşümüdür; bu reaksiyonu tetrahidrobiyopterin (BH4) ve demir bağımlı tirozin hidroksilaz katalizler."
+    ],
+    "trapNote": "Katekolamin sentez sırası: Tirozin → L-DOPA (tirozin hidroksilaz, hız kısıtlayıcı) → Dopamin (AADC, B6) → Norepinefrin (DBH, Cu/C vitamini) → Epinefrin (PNMT, kortizol).",
+    "bridgeNote": "Feokromositomada plazma serbest metanefrinleri tanısal duyarlılığı en yüksek testlerdir; tümörün yıkım ürünü artışı COMT aracılığıyladır.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_021",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nörotransmitter Biyokimyası ve Haberci Amino Asitler",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "31 yaşında kadın hasta, yüz ve boyunda tekrarlayan kızarma atakları, sulu ishal ve sağ alt kadranda ele gelen kitleyle başvuruyor. 24 saatlik idrarda 5-hidroksiindolasetik asit (5-HIAA) atılımı belirgin yüksek bulunuyor; cerrahi sonrası histopatolojik inceleme nöroendokrin tümör olarak raporlanıyor.\n\nBu tümörde aşırı üretilen ve idrar 5-HIAA düzeyini yükselten molekül aşağıdakilerden hangisidir?",
+    "options": [
+      "Serotonin (5-hidroksitriptamin)",
+      "Histamin",
+      "Dopamin",
+      "Norepinefrin",
+      "Glutamat"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: 5-HIAA serotoninin ana yıkım ürünüdür. Karsinoid tümörde triptofan serotonin yoluna kayar; triptofan hidroksilaz hız kısıtlayıcı basamak, AADC B6 bağımlı ikinci basamaktır. Serotonin MAO-A ve aldehit dehidrogenaz ile 5-HIAA'ya dönüşür ve idrarla atılır.",
+      "Yanlış: Histamin histidinden histidin dekarboksilaz (B6 bağımlı) ile sentezlenir; ürtiker, bronkospazm ve gastrik asit salınımı yapar, karsinoid tümörün 5-HIAA artışından sorumlu değildir.",
+      "Yanlış: Dopamin tirozinden L-DOPA üzerinden sentezlenir; yıkım ürünü homovalinik asittir (HVA), 5-HIAA değildir.",
+      "Yanlış: Norepinefrin dopaminden dopamin beta-hidroksilaz ile sentezlenir; yıkım ürünü vanilmandelik asittir (VMA).",
+      "Yanlış: Glutamat başlıca eksitatör nörotransmitterdir; GABA'nın öncüsüdür ve karsinoid tümörde 5-HIAA kaynağı değildir."
+    ],
+    "trapNote": "Karsinoid tümör belirteci idrar 5-HIAA'dır. Triptofanın serotonin yoluna aşırı kayması niasin (B3) eksikliğine yol açabilir; pellegra benzeri dermatit ve diare tabloya eşlik edebilir.",
+    "bridgeNote": "Karsinoid sendromda yüz kızarması, ishal ve bronkospazm görülür; serotonin etkisiyle sağ kalp kapak fibrozisi gelişebilir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_022",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nörotransmitter Biyokimyası ve Haberci Amino Asitler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Nörotransmitter biyokimyası ve haberci aminoasitlerle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Katekolamin sentezinin hız kısıtlayıcı basamağı tirozin hidroksilazdır ve bu enzim tetrahidrobiyopterin (BH4) ile demir gerektirir",
+      "Dopamin beta-hidroksilaz sitozolde çözünmüş bir enzim olup bakır içermez; dopamini sitozolde norepinefrine çevirir",
+      "Aromatik L-aminoasit dekarboksilaz ve glutamik asit dekarboksilaz piridoksal fosfat (B6) bağımlı enzimlerdir",
+      "Histidin dekarboksilaz ürünü olan histamin, mast hücrelerinde salgılanır ve H2 reseptörü üzerinden gastrik asit salınımını uyarır",
+      "Glisin omurilik ve beyin sapında inhibitör bir nörotransmitter iken glutamat başlıca eksitatör nörotransmitterdir"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Doğru ifade: Tirozin hidroksilaz L-tirozini L-DOPA'ya çevirir; BH4 ve demir kofaktörlerdir ve enzim katekolamin sentezinin hız kısıtlayıcı basamağıdır.",
+      "YANLIŞ İFADE (Doğru cevap): Dopamin beta-hidroksilaz vezikül içinde yer alır, bakır ve askorbik asit (C vitamini) bağımlıdır; dopamini vezikül içinde norepinefrine çevirir.",
+      "Doğru ifade: AADC aminoasit dekarboksilasyonlarında, GAD ise glutamatın GABA'ya dönüşümünde piridoksal fosfat (B6) kullanır.",
+      "Doğru ifade: Histamin histidinden histidin dekarboksilaz (B6) ile üretilir; mast hücrelerinde depolanır ve H2 reseptörü üzerinden pariyetal hücrelerden asit salınımını uyarır.",
+      "Doğru ifade: Glisin omurilik ve beyin sapında inhibitör, glutamat ise merkezi sinir sisteminde başlıca eksitatör nörotransmitterdir."
+    ],
+    "trapNote": "Dopamin beta-hidroksilaz sitozolde değil vezikül içindedir ve bakır içerir; DBH eksikliğinde norepinefrin-epinefrin yapılamaz, hipotansiyon ve pitoz görülür.",
+    "bridgeNote": "Dopa-responsive distoni ve B6 bağımlı nöbetler, nörotransmitter sentez basamaklarının klinik yansımalarıdır; kofaktör eksiklikleri tedavi edilebilir metabolik nedenler arasındadır.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_023",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nörotransmitter Biyokimyası ve Haberci Amino Asitler",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Beyinde başlıca inhibitör nörotransmitter olan gama-aminobütirik asidin (GABA) sentezlendiği substrat aminoasit aşağıdakilerden hangisidir?",
+    "options": [
+      "Glisin",
+      "Histidin",
+      "Glutamat",
+      "Tirozin",
+      "Triptofan"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Glisin kendisi inhibitör bir nörotransmitterdir ancak GABA'nın öncüsü değildir; glutamatın GABA'ya dönüşümü için GAD enzimi gerekir.",
+      "Yanlış: Histidin histidin dekarboksilaz ile histamine dönüşür; GABA senteziyle ilgisi yoktur.",
+      "Doğru: Glutamat, glutamik asit dekarboksilaz (GAD) tarafından piridoksal fosfat (B6) bağımlı olarak dekarboksile edilir ve GABA oluşur.",
+      "Yanlış: Tirozin katekolaminlerin (dopamin, norepinefrin, epinefrin) öncüsüdür; GABA sentezinde substrat değildir.",
+      "Yanlış: Triptofan serotonin ve melatonin sentezinin öncüsüdür; GABA ile doğrudan ilişkili değildir."
+    ],
+    "trapNote": "GABA = Glutamat - CO2 (GAD, B6). GABA'nın yıkımı GABA transaminaz (GABA-T, B6) ile süksinik semialdehite, ardından süksinata olur.",
+    "bridgeNote": "Vigabatrin GABA-T'yi inhibe ederek GABA düzeyini artırır; B6 eksikliğinde GAD aktivitesi düşer ve nöbet eşiği azalır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_024",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nörotransmitter Biyokimyası ve Haberci Amino Asitler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "68 yaşında Parkinson hastasına levodopa monoterapisi başlanıyor. Tedavinin ilk haftalarında şiddetli bulantı, kusma ve halsizlik gelişiyor; hekim levodopayı kesmeden tedaviye karbidopa ekliyor ve hem yan etkiler geriliyor hem de ilacın etkinliği belirgin artıyor.\n\nBu eklemenin temel amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "MAO-B'yi inhibe ederek striatal dopamin yıkımını azaltmak",
+      "COMT'yi inhibe ederek levodopanın plazma yarı ömrünü uzatmak",
+      "Postsinaptik D2 reseptörlerini doğrudan uyararak dopamin etkisini taklit etmek",
+      "Periferik dopa dekarboksilazı inhibe ederek levodopanın kan-beyin bariyerini geçişini artırmak ve periferik dopamin yan etkilerini azaltmak",
+      "Kan-beyin bariyerindeki L-aminoasit taşıyıcıyı bloke ederek levodopanın beyne geçişini engellemek"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: MAO-B inhibitörleri (selegilin, rasajilin) striatumda dopamin yıkımını azaltır; karbidopanın mekanizması periferik dekarboksilaz inhibisyonudur.",
+      "Yanlış: COMT inhibitörleri (entakapon, tolkapon) levodopanın periferik metabolizmasını azaltır; karbidopa ise dekarboksilazı inhibe eder.",
+      "Yanlış: D2 agonistleri (pramipeksol, ropinirol, bromokriptin) postsinaptik reseptörleri doğrudan uyarır; karbidopa reseptör agonisti değildir.",
+      "Doğru: Levodopa, dopaminin kan-beyin bariyerini geçebilen öncüsüdür. Karbidopa kan-beyin bariyerini geçmez; periferik dopa dekarboksilazı inhibe ederek levodopanın periferde dopamina dönüşmesini engeller, böylece daha fazla levodopa beyne ulaşır ve periferik dopaminin neden olduğu bulantı, kusma ve kardiyovasküler etkiler azalır.",
+      "Yanlış: Karbidopa LAT1 taşıyıcısını bloke etmez ve kan-beyin bariyerini geçmez; aksine levodopanın beyne ulaşan miktarını artırır."
+    ],
+    "trapNote": "Levodopa + karbidopa: karbidopa kan-beyin bariyerini geçmeyen periferik AADC inhibitörüdür. Yüksek doz B6, periferik levodopa yıkımını artırarak etkiyi azaltabilir; karbidopa bu dönüşümü engellediği için levodopanın beyne ulaşan miktarını korur.",
+    "bridgeNote": "Levodopa etkisi dalgalıysa (wearing-off) COMT inhibitörü veya MAO-B inhibitörü eklenir; karbidopa/levodopa oranı artırılarak periferik yan etkiler yönetilir.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_025",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nörotransmitter Biyokimyası ve Haberci Amino Asitler",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Katekolamin sentez basamakları aşağıdakilerin hangisinde doğru sırayla verilmiştir?",
+    "options": [
+      "Tirozin → Dopamin → L-DOPA → Norepinefrin → Epinefrin",
+      "Tirozin → L-DOPA → Norepinefrin → Dopamin → Epinefrin",
+      "Triptofan → 5-HTP → Dopamin → Norepinefrin → Epinefrin",
+      "Fenilalanin → Tirozin → Epinefrin → Norepinefrin → Dopamin",
+      "Tirozin → L-DOPA → Dopamin → Norepinefrin → Epinefrin"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Bu sırada dopamin L-DOPA'dan önce gelmiştir; L-DOPA, tirozin hidroksilaz ile tirozinden oluşan dopamin öncüsüdür.",
+      "Yanlış: Norepinefrin dopaminden sentezlenir, dopamin ise norepinefrinden sentezlenmez; sıralama hatalıdır.",
+      "Yanlış: Triptofan serotonin ve melatonin sentezinin öncüsüdür; katekolamin sentezinin başlangıcı tirozindir.",
+      "Yanlış: Fenilalanin tirozine dönüşebilir ancak epinefrin sentez sırasının sonundadır; norepinefrin ve dopamin epinefrinden sonra gelmez.",
+      "Doğru: Tirozin → L-DOPA (tirozin hidroksilaz) → Dopamin (AADC) → Norepinefrin (dopamin beta-hidroksilaz) → Epinefrin (PNMT). Adrenal medullada epinefrin sentezi kortizol etkisiyle PNMT indüksiyonuna bağlıdır."
+    ],
+    "trapNote": "Sıralamayı bozan enzimler: tirozin hidroksilaz (hız kısıtlayıcı, BH4/Fe), AADC (B6), DBH (vezikül içi, Cu/C vitamini), PNMT (adrenal medulla, kortizol).",
+    "bridgeNote": "Nöroblastomada HVA ve VMA, feokromositomada metanefrinler yükselir; MAO/COMT yıkım ürünleri klinik belirteçlerdir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_026",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Glikojen Depo Hastalıkları, Fruktoz ve Galaktoz Metabolizması",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "4 yaşında çocuk, sabahları zor uyanma, açlıkta titreme ve terleme atakları, belirgin karaciğer büyümesi ve büyüme geriliği ile değerlendiriliyor. Serum laktat, ürik asit ve lipid düzeyleri normal sınırlarda; kreatin kinaz hafif yüksek. Enzim analizinde amilo-1,6-glukozidaz aktivitesi düşük bulunuyor.\n\nBu hastalıkla ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+    "options": [
+      "Glikojen dallanma enzimi (debranching) eksikliği — Cori/Forbes hastalığı; açlık hipoglisemisi ve hepatomegali vardır, laktik asidoz beklenmez",
+      "Glukoz-6-fosfataz eksikliği — Von Gierke hastalığı; laktik asidoz ve hiperürisemi belirgindir",
+      "Asit alfa-glukozidaz eksikliği — Pompe hastalığı; kardiyomegali ve hipotoni ön plandadır",
+      "Miyofosforilaz eksikliği — McArdle hastalığı; egzersiz intoleransı ve myoglobinüri görülür",
+      "Glikojen sentaz eksikliği — açlık hipoglisemisi olmadan karaciğerde glikojen birikimi yapar"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Cori/Forbes hastalığı (GSD III) glikojen dallanma enzim eksikliğidir; dallanmamış glikojen birikir. Karaciğer tutulumunda açlık hipoglisemisi ve hepatomegali, kas tutulumunda hafif güçsüzlük görülür; laktat ve ürik asit genellikle normaldir.",
+      "Yanlış: Glukoz-6-fosfataz eksikliği Von Gierke hastalığıdır; glukoz-6-fosfat glukoza çevrilemediği için belirgin laktik asidoz, hiperürisemi ve hiperlipidemi gelişir.",
+      "Yanlış: Asit alfa-glukozidaz eksikliği Pompe hastalığıdır; glikojen lizozomda birikir, infantil formda kardiyomegali ve hipotoni baskındır.",
+      "Yanlış: Miyofosforilaz eksikliği McArdle hastalığıdır; istirahatte açlık hipoglisemisi ya da hepatomegali yapmaz, egzersiz intoleransı ön plandadır.",
+      "Yanlış: Glikojen sentaz eksikliği çok nadirdir ve ağırlıklı olarak hipoglisemiyle değil, glikojen depolarının azalmasıyla ilişkilidir."
+    ],
+    "trapNote": "Cori/Forbes: glikojen yapısı bozuk (dallanma az) → karaciğer + kas tutulumu; laktat NORMAL. Von Gierke'de laktat YÜKSEK, Pompe'de kalp YÜKSEK sesi.",
+    "bridgeNote": "GSD III tedavisi glisemi kontrolü ve nişasta bazlı diyetle yapılır; karaciğer fibrozisi ve siroz gelişimi açısından takip gerekir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_027",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Glikojen Depo Hastalıkları, Fruktoz ve Galaktoz Metabolizması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "22 yaşında erkek hasta, merdiven çıkarken ve hızlı yürürken gelişen bacak krampları ve güçsüzlükten yakınıyor. Egzersiz sonrası idrarının koyu kırmızı-kahverengi olduğunu tarif ediyor; istirahatle birkaç günde düzeliyor. Nörolojik muayene normal, ekokardiyografi normal. İskemik ön kol egzersiz testinde laktat düzeyi beklenen şekilde yükselmiyor. Serum kreatin kinaz yüksek.\n\nBu hastadaki en olası enzim eksikliği aşağıdakilerden hangisidir?",
+    "options": [
+      "Karnitin palmitoiltransferaz II",
+      "Kas glikojen fosforilazı (miyofosforilaz)",
+      "Asit alfa-glukozidaz",
+      "Glikojen dallanma enzimi (debranching)",
+      "Kas fosfofruktokinazı"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: CPT II eksikliğinde uzun süreli egzersiz, açlık veya ateşli hastalık sonrası epizodik myoglobinüri ve rabdomiyoliz görülür; iskemik egzersiz testinde laktat artışı genellikle normaldir.",
+      "Doğru: McArdle hastalığı (GSD V) kas glikojen fosforilazı (miyofosforilaz) eksikliğidir. Kas glikojeni glikolize giremez; egzersizle kramp, yorgunluk, myoglobinüri ve egzersiz sonrası laktat artışının yokluğu tipiktir.",
+      "Yanlış: Asit alfa-glukozidaz eksikliği Pompe hastalığıdır; infantil formda kardiyomegali ve hipotoni, erişkin formda proksimal kas güçsüzlüğü ve solunum yetmezliği görülür.",
+      "Yanlış: Dallanma enzimi eksikliği Cori/Forbes hastalığıdır; hepatomegali ve hipoglisemi ön plandadır, izole egzersiz ile tetiklenen myoglobinüri beklenmez.",
+      "Yanlış: Kas fosfofruktokinazı eksikliği Tarui hastalığıdır (GSD VII); egzersiz intoleransına hemoliz ve hiperürisemi eşlik eder."
+    ],
+    "trapNote": "McArdle: glikojenoliz bloklu → egzersizde laktat yükselmez, ikinci rüzgar fenomeni (yağ asidi kullanımına geçiş) görülür. Myoglobinüri idrar rengini koyulaştırır.",
+    "bridgeNote": "Tarui (PFK) ile ayrımda hemoliz ve hiperürisemi; CPT II'de laktat yanıtı normaldir ve myoglobinüri uzun egzersiz/açlıkla tetiklenir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_028",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Glikojen Depo Hastalıkları, Fruktoz ve Galaktoz Metabolizması",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "7 aylık bebek, meyve püresi ve tatlı bebek bisküvisi başlandıktan sonra tekrarlayan kusma, letarji, terleme nöbetleri ve sarılıkla getiriliyor. Fizik muayenede belirgin hepatomegali var; kan glukozu 38 mg/dL ölçülüyor. İdrarda indirgeyici madde pozitif, idrar kromatografisinde fruktoz saptanıyor. Bebek tatlı yiyecekleri reddediyor.\n\nBu klinik tabloya neden olan enzim eksikliği aşağıdakilerden hangisidir?",
+    "options": [
+      "Fruktokinaz",
+      "Galaktokinaz",
+      "Aldolaz B",
+      "Galaktoz-1-fosfat üridiltransferaz",
+      "Glukoz-6-fosfataz"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Fruktokinaz eksikliği esansiyel früktozüridir; fruktoz idrarla atılır ancak karaciğer hasarı, hipoglisemi ve tatlı gıda reddi beklenmez, benign seyirlidir.",
+      "Yanlış: Galaktokinaz eksikliği yenidoğanda beslenme sonrası kataraktla seyreder; fruktoz yüklemesiyle tetiklenen hepatosellüler hasar ve hipoglisemi tabloya uymaz.",
+      "Doğru: Herediter früktoz intoleransı aldolaz B eksikliğidir. Fruktoz-1-fosfat birikir, ATP ve fosfat tükenir; glukoneogenez ve glikojenoliz baskılanır, hipoglisemi, kusma, hepatosellüler hasar ve tatlı gıda reddi gelişir.",
+      "Yanlış: GALT eksikliği klasik galaktozemidir; süt ve laktoz alımıyla sarılık, hepatomegali, katarakt ve sepsis gelişir, idrarda fruktoz değil galaktoz birikir.",
+      "Yanlış: Glukoz-6-fosfataz eksikliği Von Gierke hastalığıdır; açlık hipoglisemisi ve laktik asidoz görülür, fruktoz yüklemesiyle ilişkili değildir."
+    ],
+    "trapNote": "Herediter früktoz intoleransı: aldolaz B eksikliği → fruktoz-1-fosfat birikimi → hipoglisemi + hepatosellüler hasar; tedavi fruktoz, sükroz ve sorbitolden kaçınmaktır.",
+    "bridgeNote": "Esansiyel früktozüri (fruktokinaz eksikliği) benign seyreder ve hipoglisemi yapmaz; galaktozemide ise indirgeyici madde pozitifliği galaktoz kaynaklıdır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_029",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Glikojen Depo Hastalıkları, Fruktoz ve Galaktoz Metabolizması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "17 günlük yenidoğan, inek sütü bazlı mama başlandıktan sonra inatçı kusma, sarılık, hepatomegali ve letarji ile başvuruyor. Aynı dönemde idrarında indirgeyici madde pozitif saptanıyor ancak glukoz oksidaz şeridi negatif; idrarda galaktoz yüksek bulunuyor. Göz muayenesinde erken katarakt başlangıcı görülüyor; kan kültüründe Escherichia coli üremesi var.\n\nBu hastadaki en olası enzim eksikliği ve buna eşlik eden klasik komplikasyon aşağıdakilerden hangisidir?",
+    "options": [
+      "Fruktokinaz eksikliği — esansiyel früktozüri",
+      "Aldolaz B eksikliği — herediter früktoz intoleransı",
+      "Galaktoserebroidaz eksikliği — Krabbe hastalığı",
+      "Galaktoz-1-fosfat üridiltransferaz (GALT) eksikliği — katarakt, hepatosellüler hasar ve E. coli sepsisi",
+      "UDP-galaktoz-4-epimeraz eksikliği — benign hafif seyir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Fruktokinaz eksikliği esansiyel früktozüridir; sütle tetiklenmez, hipoglisemi ve hepatosellüler hasar yapmaz.",
+      "Yanlış: Aldolaz B eksikliği fruktoz alımıyla tetiklenen hipoglisemi ve karaciğer hasarı yapar; yenidoğan süt alımıyla başlayan bu tablo galaktozemiye uyar.",
+      "Yanlış: Krabbe hastalığı beta-galaktozidaz eksikliğidir; lökodistrofi, globoid hücreler ve periferik nöropati ile seyreder, indirgeyici madde pozitifliği beklenmez.",
+      "Doğru: Klasik galaktozemi GALT eksikliğidir; galaktoz-1-fosfat birikir. Süt alımı sonrası sarılık, hepatomegali, katarakt, hipoglisemi ve E. coli sepsisine yatkınlık gelişir; idrarda indirgeyici madde pozitif, glukoz oksidaz negatiftir.",
+      "Yanlış: Epimeraz eksikliği nadir ve daha hafif seyreder; klasik yenidoğan galaktozemi tablosunun tipik nedeni GALT eksikliğidir."
+    ],
+    "trapNote": "Klasik galaktozemi = GALT eksikliği. İndirgeyici madde (+), glukoz oksidaz (−) → galaktoz düşün. Tedavi laktoz ve galaktozdan kısıtlı diyet; erken başlanmazsa konuşma geriliği, ataksi ve over yetmezliği görülür.",
+    "bridgeNote": "Galaktokinaz eksikliğinde sarılık ve hepatosellüler hasar olmadan izole katarakt görülür; GALT eksikliğinde ise sistemik toksisite belirgindir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_030",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Glikojen Depo Hastalıkları, Fruktoz ve Galaktoz Metabolizması",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Glikojen depo hastalıkları ile fruktoz ve galaktoz metabolizmasıyla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Von Gierke hastalığı (GSD I) glukoz-6-fosfataz eksikliğidir; açlık hipoglisemisi, laktik asidoz, hiperürisemi ve hepatomegali görülür",
+      "Pompe hastalığı (GSD II) asit alfa-glukozidaz eksikliğidir; infantil formda kardiyomegali ve hipotoni beklenir",
+      "McArdle hastalığı (GSD V) miyofosforilaz eksikliğidir; egzersiz sonrası laktat yükselmez ve myoglobinüri olabilir",
+      "Herediter früktoz intoleransında aldolaz B eksikliği vardır; fruktoz-1-fosfat birikir ve hipoglisemi gelişir",
+      "Esansiyel früktozüri fruktokinaz eksikliğine bağlıdır ve hipoglisemi ile karaciğer hasarına yol açar"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: GSD I glukoz-6-fosfataz eksikliğidir; glukoz-6-fosfat glukoza çevrilemez, laktik asidoz, hiperürisemi ve hiperlipidemi gelişir.",
+      "Doğru ifade: GSD II asit alfa-glukozidaz eksikliğidir; lizozomal glikojen birikimi infantil dönemde kardiyomegali ve hipotoni yapar.",
+      "Doğru ifade: GSD V kas miyofosforilaz eksikliğidir; egzersizle laktat artışı olmaz, myoglobinüri ve kramplar görülür.",
+      "Doğru ifade: Herediter früktoz intoleransı aldolaz B eksikliğine bağlıdır; fruktoz-1-fosfat birikimi ATP tükenmesine ve hipoglisemiye yol açar.",
+      "YANLIŞ İFADE (Doğru cevap): Esansiyel früktozüri fruktokinaz eksikliğine bağlıdır ancak benign seyirlidir; fruktoz idrarla atılır, hipoglisemi ve karaciğer hasarı gelişmez."
+    ],
+    "trapNote": "Esansiyel früktozüriyi herediter früktoz intoleransından ayıran tek anahtar: benign seyir, hipoglisemi ve hepatosellüler hasarın olmamasıdır.",
+    "bridgeNote": "Galaktozemi taramasında idrarda indirgeyici madde bakılır; glukoz oksidaz negatifliği galaktoz/ fruktoz gibi glukoz dışı şekerleri işaret eder.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_031",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Aminoasitler ve Üre Döngüsü",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "5 günlük yenidoğan beslenmeyi reddetme, letarji ve takipne ile getiriliyor. Plazma amonyağı belirgin yüksek; plazma sitrülin ve idrar arjininosüksinik asit düzeyleri çok yüksek saptanıyor. Saç tellerinin kolay kırıldığı ve düzensiz olduğu (trikoreksis nodoza) görülüyor.\n\nBu hastadaki enzim eksikliği aşağıdakilerden hangisidir?",
+    "options": [
+      "Arjininosüksinat liyaz eksikliği",
+      "Arjininosüksinat sentetaz eksikliği",
+      "Ornitin transkarbamoilaz eksikliği",
+      "N-asetilglutamat sentaz eksikliği",
+      "Arjinaz eksikliği"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Arjininosüksinat liyaz (ASL) eksikliğinde arjininosüksinik asit birikir ve idrarla atılır; plazma sitrülin yüksektir. Erken hiperamonyemi, nörogelişimsel gerilik ve trikoreksis nodoza klasik bulgulardır; tedavide arjinin desteği ve azot tutucuları kullanılır.",
+      "Yanlış: Arjininosüksinat sentetaz eksikliği sitrüllinemidir; sitrülin çok yüksektir ancak arjininosüksinik asit birikmez ve trikoreksis nodoza beklenmez.",
+      "Yanlış: OTC eksikliği X'e bağlı üre döngüsü bozukluğudur; sitrülin düşük, idrar orotik asidi yüksektir ve megaloblastik anemi yoktur.",
+      "Yanlış: NAGS eksikliğinde karbamoil fosfat üretilemez; amonyak yüksek, sitrülin düşük ve orotik asit artışı yoktur.",
+      "Yanlış: Arjinaz eksikliği hiperarjineminidir; amonyak hafif yüksek olabilir, spastik dipleji ve gelişme geriliği ön plandadır, arjininosüksinik asit atılımı beklenmez."
+    ],
+    "trapNote": "Üre döngüsü ayırıcı anahtarları: yüksek sitrülin + ASA atılımı = ASL eksikliği; yüksek sitrülin + ASA yok = sitrüllinemi; düşük sitrülin + yüksek orotik asit = OTC.",
+    "bridgeNote": "Trikoreksis nodoza, ASL eksikliğinin kendine özgü ipucudur; arjinin yarı esansiyel kabul edildiği için eksikliğinde beslenme desteği gerekir.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_032",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Aminoasit ve Protein Metabolizması",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Kollajen tipleri, sentezi ve bağ dokusu hastalıklarıyla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Tip I kollajen kemik, deri, tendon ve dentinde en yaygın bulunan kollajendir; osteogenezis imperfektada COL1A1 veya COL1A2 mutasyonları görülür",
+      "Tip IV kollajen kas ve tendonlarda gerilme kuvvetini sağlayan fibriller kollajendir; osteogenezis imperfektada COL1A1 mutasyonu Tip IV kollajeni etkiler",
+      "Kollajen sentezinde prolin ve lizin hidroksilasyonu için C vitamini, lizil hidroksilaz için Fe2+ ve alfa-ketoglutarat gerekir",
+      "Lizil oksidaz bakır bağımlıdır; bakır eksikliğinde kollajen ve elastinin çapraz bağlanması bozulur",
+      "Ehlers-Danlos sendromu kollajen sentezi veya işlenmesindeki defektlerden kaynaklanır; eklem hipermobilitesi, deri hiperelastisitesi ve doku kırılganlığı görülür"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Doğru ifade: Tip I kollajen en yaygın kollajendir; osteogenezis imperfektada kemik kırılganlığı, mavi sklera ve işitme kaybı görülür.",
+      "YANLIŞ İFADE (Doğru cevap): Tip IV kollajen bazal laminae yapısında ağ oluşturan non-fibriller kollajendir; gerilme kuvvetini sağlayan fibriller kollajen Tip I'dir ve osteogenezis imperfektada Tip I etkilenir.",
+      "Doğru ifade: Prolil ve lizil hidroksilaz reaksiyonları Fe2+, alfa-ketoglutarat, O2 ve askorbik asit gerektirir; C vitamini eksikliğinde skorbüt gelişir.",
+      "Doğru ifade: Lizil oksidaz kollajen ve elastindeki lizin kalıntılarını oksidatif deaminasyona uğratır; bakır kofaktördür. Menkes hastalığında bakır emilimi bozuktur ve bağ dokusu hasarı görülür.",
+      "Doğru ifade: Ehlers-Danlos sendromları kollajen genlerindeki veya işleme enzimlerindeki defektlerdir; eklem hipermobilitesi, deri hiperelastisitesi ve damar/doku kırılganlığı tipiktir."
+    ],
+    "trapNote": "Fibriller kollajenler (Tip I, II, III) gerilme kuvveti sağlar; Tip IV ağ yapıp bazal membranı oluşturur. Osteogenezis imperfekta Tip I kollajen hastalığıdır.",
+    "bridgeNote": "Skorbütte hidroksilasyon bozulur; Menkes bakır bağımlı lizil oksidazı etkiler. Alport sendromunda ise Tip IV kollajen defekti vardır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_033",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Karbonhidrat Metabolizması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "3 aylık bebek, doğumdan sonra başlayan takipne, letarji, kas hipotonisi ve büyüme geriliği ile değerlendiriliyor. Kan glukozu düşük, laktatı yüksek, ketonları düşük bulunuyor; aminotransferazlar normal. Kromatografik analizde plazma laktat/piruvat oranı normal saptanıyor. Ailede benzer ölüm öyküsü var.\n\nBu tabloyu açıklayan enzim eksikliği ve kofaktörü aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "Piruvat dehidrogenaz — tiamin pirofosfat",
+      "Fosfoenolpiruvat karboksikinaz — GTP",
+      "Piruvat karboksilaz — biotin",
+      "Fruktoz-1,6-bisfosfataz — AMP",
+      "Glikojen sentaz — UDP-glikoz"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Piruvat dehidrogenaz eksikliğinde laktat/piruvat oranı YÜKSELİR; B1 tedavisi bazı formlarda yararlıdır ancak en sık nörolojik bulgular ön plandadır.",
+      "Yanlış: PEP karboksikinaz eksikliği glukoneogenezi bozar; laktik asidoz daha hafif olabilir ve enzim GTP bağımlıdır, klasik infantil laktik asidoz + hipoglisemi tablosunun tipik nedeni piruvat karboksilaz eksikliğidir.",
+      "Doğru: Piruvat karboksilaz piruvatı oksaloasetata çevirir; biotin ve ATP gerektirir. Eksikliğinde glukoneogenez ve TCA döngüsü için oksaloasetat üretilemez; ciddi laktik asidoz, hipoglisemi, hipotoni ve ketozis yokluğu gelişir.",
+      "Yanlış: Fruktoz-1,6-bisfosfataz eksikliği fruktoz, alanin ve gliserol gibi glukoneojenik öncüller verildiğinde hipoglisemi ve laktik asidoz yapar; enzim AMP ile allosterik olarak inhibe edilir.",
+      "Yanlış: Glikojen sentaz eksikliği glikojen depolarını azaltır; ağır laktik asidoz ve hipoglisemi ile seyreden letarji tablosuna yol açmaz."
+    ],
+    "trapNote": "Piruvat karboksilaz = biotin bağımlı, mitokondriyal; laktat/piruvat oranı normal seyri PDH eksikliğinden ayırır. Tedavide biotin ve ketojenik diyet denenir.",
+    "bridgeNote": "PDH eksikliğinde laktat/piruvat oranı yüksek ve nörolojik tutulum baskın; PCB eksikliğinde ise laktik asidoz daha ağır ve ketozis beklenmez.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_034",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nükleik Asitler, Pürin-Pirimidin ve Klinik Biyokimya",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Timidilat sentaz enzimini inhibe ederek deoksitimidilat (dTMP) üretimini engelleyen ve böylece DNA sentezini bozan antimetabolit ilaç aşağıdakilerden hangisidir?",
+    "options": [
+      "6-merkaptopürin",
+      "Metotreksat",
+      "Hidroksiüre",
+      "5-florourasil",
+      "Allopürinol"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: 6-merkaptopürin pürin sentezini bloke eden tiyopürin analoğudur; amidofosforiboziltransferaz üzerinden 6-MP ribonükleotide dönüşür ve de novo pürin sentezini inhibe eder.",
+      "Yanlış: Metotreksat dihidrofolat reduktazı inhibe eder; tetrahidrofolat tükenir ve timidilat sentaz dahil folat bağımlı tepkimeler dolaylı etkilenir.",
+      "Yanlış: Hidroksiüre ribonükleotid reduktazı inhibe ederek deoksiribonükleotid üretimini azaltır; S fazına spesifik değildir.",
+      "Doğru: 5-florourasil, 5-florodeoksiüridin monofosfata (5-FdUMP) dönüşür; timidilat sentazın yalancı substratı olarak enzimi inhibe eder ve dTMP sentezini durdurur. Etki özellikle hızlı bölünen tümör hücrelerinde DNA sentezini bloke eder.",
+      "Yanlış: Allopürinol ksantin oksidazı inhibe eder; pürin yıkımını azaltarak ürik asit düzeyini düşürür, timidilat sentazla ilgili değildir."
+    ],
+    "trapNote": "5-FU → 5-FdUMP → timidilat sentaz inhibisyonu. Folat eksikliğinde de dTMP sentezi bozulur; ancak 5-FU doğrudan enzime bağlanan mekanizma ile etki eder.",
+    "bridgeNote": "Metotreksat daha çok S fazında DNA sentezini folat tükenmesi üzerinden durdurur; her iki ilacın toksisiteleri folinik asit (lökoverin) ile kurtarılabilir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_035",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hormon Biyokimyası ve Sinyal İletimi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "5 yaşında çocuk, son 2 gündür akut başlayan bol pirinç suyu görünümünde ishal ve kusmayla getiriliyor. Fizik muayenede belirgin dehidratasyon, taşikardi ve hipotansiyon saptanıyor. Dışkı mikroskopisinde hematoşeflik yok; kültürde Vibrio cholerae ürüyor.\n\nBu hastadaki sulu ishalin moleküler temeli aşağıdakilerden hangisidir?",
+    "options": [
+      "Gi proteini ADP-ribozillenerek cAMP üretiminin azalması",
+      "Fosfolipaz C'nin doğrudan aktivasyonuyla IP3 ve DAG artışı",
+      "Reseptör tirozin kinazın geri dönüşümsüz inhibisyonu",
+      "Beta-adrenerjik reseptörlerin internalizasyonuyla desensitizasyon",
+      "Gs alfa alt biriminin ADP-ribozillenmesiyle GTPaz aktivitesinin kaybı ve kalıcı cAMP artışı"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Gi protein ADP-ribozilasyonu boğmaca toksininin etkisidir; cAMP azalır ve hem sistemik etkiler hem de lenfositoz görülür.",
+      "Yanlış: Fosfolipaz C aktivasyonu Gq kenetli reseptörlerin etkisidir; kolera toksini Gs üzerinden cAMP yolunu etkiler.",
+      "Yanlış: Kolera toksini reseptör tirozin kinazı hedeflemez; toksin Gs alfa alt birimini ADP-riboziller.",
+      "Yanlış: Beta-adrenerjik reseptör desensitizasyonu kronik agonist maruziyetinde görülür; kolera toksininin akut ishal mekanizması değildir.",
+      "Doğru: Kolera toksini, Gs alfa alt birimini ADP-riboziller ve GTPaz aktivitesini kaybettirerek Gs'yi kalıcı aktive eder. Adenilat siklaz sürekli uyarılır, cAMP artar; CFTR kanalından klorür ve su sekresyonu hızlanır, bol sulu ishal gelişir."
+    ],
+    "trapNote": "Kolera: Gs kalıcı aktivasyonu → cAMP → CFTR açılması → Cl− ve su sekresyonu. Boğmaca toksini ise Gi'yi ADP-riboziller; lenfositoz ve hipoglisemi yapar.",
+    "bridgeNote": "Tedavi temel olarak agresif oral rehidratasyon ve çinko/antibiyotik desteğidir; toksin mekanizması salgısal ishalin klasik modelidir.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_036",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hemoglobin, Miyoglobin ve Porfirin Metabolizması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "7 yaşında erkek çocuk, tekrarlayan şiddetli kemik ve karın ağrısı atakları, ateş ve sarılıkla başvuruyor. Çocukluğunda el ve ayaklarda şişlik (daktilit) öyküsü var. Hemoglobin elektroforezinde HbS bandı saptanıyor; periferik yaymada orak hücreler görülüyor.\n\nBu hemoglobin varyantına yol açan moleküler değişiklik aşağıdakilerden hangisidir?",
+    "options": [
+      "Beta globin zincirinin 6. aminoasidinde glutamik asit yerine valin bulunması",
+      "Beta globin zincirinin 6. aminoasidinde glutamik asit yerine lizin bulunması",
+      "Alfa globin zincirinin 6. aminoasidinde glutamik asit yerine valin bulunması",
+      "Beta globin zincirinin hiç sentezlenmemesi",
+      "Gama globin zincirinde oluşan bir nokta mutasyonu"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: HbS, beta globin zincirinin 6. pozisyonundaki glutamik asidin valinle yer değiştirmesi (Glu6Val) sonucu oluşur. Deoksijenasyon ortamında HbS polimerleşir, eritrositler oraklaşır; kronik hemoliz, vazo-oklüzif krizler ve tekrarlayan enfeksiyonlar (fonksiyonel aspleni) gelişir.",
+      "Yanlış: Beta zincirinde Glu6Lys değişimi HbC hastalığına yol açar; hafif hemolitik anemi ve hedef hücreler görülür, oraklaşma beklenmez.",
+      "Yanlış: Alfa globin zincirindeki mutasyonlar alfa-talasemilerle ilişkilidir; oraklaşmaya yol açan Glu6Val değişimi beta zincirindedir.",
+      "Yanlış: Beta globin zincirinin hiç sentezlenmemesi beta0-talasemidir; HbS bandı görülmez, mikrositer hemolitik anemi ve transfüzyon bağımlılığı ön plandadır.",
+      "Yanlış: Gama globin zinciri fetal hemoglobin (HbF) yapısına girer; orak hücre hastalığında HbF'in artması hastalığı hafifletici rol oynar, nedeni değildir."
+    ],
+    "trapNote": "HbS = Glu6Val (beta zinciri). HbC = Glu6Lys. HbF = alfa2 gama2; HbA = alfa2 beta2; HbA2 = alfa2 delta2.",
+    "bridgeNote": "Orak hücre hastalığında hidroksiüre HbF'i artırarak krizleri azaltır; penisilin profilaksisi ve pnömokok aşısı ile enfeksiyon riski azaltılır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_037",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hemoglobin, Miyoglobin ve Porfirin Metabolizması",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Hemoglobin varyantları, talasemiler ve hemoglobin A1c ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "HbS, beta globin zincirinin 6. aminoasidinde glutamik asidin valinle yer değiştirmesine bağlıdır",
+      "HbA1c, son 2–3 haftanın ortalama glisemisini yansıtır ve diyabet takibinde kullanılır",
+      "HbF (alfa2 gama2) oksijene erişkin HbA'dan daha yüksek afinite gösterir ve yenidoğanda total hemoglobinin büyük kısmını oluşturur",
+      "Alfa-talasemiler 16. kromozomdaki alfa globin genlerinin delesyonlarıyla ilişkilidir; beta-talasemiler 11. kromozomdaki beta globin genindeki mutasyonlardan kaynaklanır",
+      "Demir eksikliğinde HbA1c yalancı yüksek ölçülebilir; hemoglobinopatilerde HbA1c yorumu etkilenebilir"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Doğru ifade: HbS, beta zincirinin 6. konumunda Glu→Val değişimidir; oraklaşma ve vazo-oklüzif krizlere yol açar.",
+      "YANLIŞ İFADE (Doğru cevap): HbA1c, eritrositlerin yaklaşık 120 günlük ömrü boyunca oluşan nonenzimatik glikasyonu yansıtır; son 2–3 ayın (yaklaşık 8–12 hafta) ortalama glisemisini gösterir.",
+      "Doğru ifade: HbF, gama zinciri içerdiği için 2,3-BPG'ye daha az bağlanır ve oksijene daha yüksek afinite gösterir; yenidoğanda HbF baskındır.",
+      "Doğru ifade: Alfa globin gen kümesi 16. kromozomda dört kopya halindedir; delesyonlar alfa-talasemi yapar. Beta globin geni 11. kromozomdadır.",
+      "Doğru ifade: HbA1c, eritrosit ömrü ve hemoglobin varyantlarından etkilenebilir; enzimatik olmayan yöntemlerde HbS, HbE ve HbC gibi varyantlar ölçümü bozabilir."
+    ],
+    "trapNote": "HbA1c 3 aylık ortalamayı yansıtır (eritrosit ömrü ~120 gün); HbF 2,3-BPG'ye daha az bağlandığı için oksijen afinitesi yüksektir.",
+    "bridgeNote": "Diyabette HbA1c'nin güvenilir olmadığı durumlarda (hemolitik anemi, hemoglobinopati, gebelik, böbrek yetmezliği) fruktozamin veya CGM kullanılabilir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_038",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hemoglobin, Miyoglobin ve Porfirin Metabolizması",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "29 yaşında kadın hasta, uzun süredir çok miktarda adet kanaması, halsizlik ve egzersizle nefes darlığı tarif ediyor. Fizik muayenede soluk konjunktiva ve taşikardi var. Hemoglobin 9,2 g/dL, MCV 72 fL, RDW yüksek; periferik yaymada mikrositer hipokromik eritrositler görülüyor.\n\nBu hastada demir eksikliği anemisini en iyi destekleyen laboratuvar bulgusu aşağıdakilerden hangisidir?",
+    "options": [
+      "Serum ferritin yüksekliği, total demir bağlama kapasitesinin (TDBK) düşüklüğü ve transferrin satürasyonunun %45 olması",
+      "Serum ferritin normal, TDBK düşük, transferrin satürasyonu normal ve C-reaktif protein yüksek",
+      "Serum ferritin düşüklüğü, TDBK yüksekliği ve transferrin satürasyonunun düşük olması",
+      "Hemoglobin A2 yüksekliği ve serum ferritinin normal olması",
+      "Periferik yaymada hedef hücreler ve bazofilik stippling ile serum ferritin yüksekliği"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Ferritin yüksekliği, TDBK düşüklüğü ve yüksek transferrin satürasyonu kronik hastalık anemisi veya demir yüklenmesi lehinedir; demir eksikliğinde ferritin düşer, TDBK artar.",
+      "Yanlış: Akut faz reaktanı olan ferritin normal/yüksek olabilir; ancak demir eksikliğinde TDBK tipik olarak yükselir, düşük TDBK ve yüksek CRP kronik hastalık anemisini düşündürür.",
+      "Doğru: Demir eksikliğinde ferritin depoları boşaldığı için serum ferritin düşer; karaciğer transferrin sentezini artırır, TDBK yükselir ve transferrin satürasyonu %20'nin altına iner. Periferik yaymada mikrositoz, hipokromi ve trombositoz görülebilir.",
+      "Yanlış: HbA2 yüksekliği beta-talasemi taşıyıcılığını düşündürür; ferritin normaldir ve TDBK genellikle düşük-normaldir.",
+      "Yanlış: Hedef hücreler talasemide görülebilir; bazofilik stippling kurşun zehirlenmesini düşündürür. Ferritin yüksekliği demir eksikliğiyle uyuşmaz."
+    ],
+    "trapNote": "Demir eksikliği: ferritin ↓, TDBK ↑, transferrin satürasyonu ↓, RDW ↑. Kronik hastalık: ferritin normal/↑, TDBK ↓, satürasyon normal/↓, CRP ↑.",
+    "bridgeNote": "TDBK yerine transferrin doygunluğu da kullanılabilir; tedavi sonrası ferritin 3–6 ayda normalleşir, retikülosit yanıtı tedaviden 5–10 gün sonra görülür.",
+    "reference": "Tietz Clinical Chemistry and Molecular Diagnostics (7. baskı)"
+  },
+  {
+    "id": "mcq_biyo_039",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hemoglobin, Miyoglobin ve Porfirin Metabolizması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "45 yaşında erkek hasta, akü üretim fabrikasında çalışıyor. Son aylarda karın ağrısı, kabızlık, baş ağrısı ve unutkanlık gelişmiş. Hemoglobin 10,5 g/dL, MCV 70 fL; periferik yaymada bazofilik stippling, kemik iliğinde ring sideroblastlar görülüyor. Kan kurşun düzeyi yüksek bulunuyor.\n\nBu hastada demir protoporfirin oluşumunu bozan ve hem sentezini inhibe eden enzimler aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Ferroşelataz ve porfobilinojen deaminaz",
+      "ALA sentaz ve ferroportin",
+      "Üroporfirinojen dekarboksilaz ve ALA sentaz",
+      "ALA dehidrataz (porfobilinojen sentaz) ve ferroşelataz",
+      "Koproporfirinojen oksidaz ve ALA dehidrataz"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Ferroşelataz kurşunla inhibe edilir ancak porfobilinojen deaminaz (PBGD) kurşunun klasik hedefi değildir; PBGD eksikliği akut intermittan porfiriyi yapar.",
+      "Yanlış: ALA sentaz kurşunla inhibe edilmez; aksine kurşun zehirlenmesinde ALA yükselir. Ferroportin demir ihracatçısıdır, hem sentezi enzimi değildir.",
+      "Yanlış: Üroporfirinojen dekarboksilaz porfiria kutanea tardada eksiktir; ALA sentaz ise kurşun tarafından inhibe edilmez.",
+      "Doğru: Kurşun, ALA dehidratazı (porfobilinojen sentaz) ve ferroşelatazı inhibe eder. ALA ve protoporfirin birikir; demir protoporfirine bağlanamaz, çinko protoporfirin artar ve ring sideroblastik anemi gelişir. Bazofilik stippling, kabızlık, karın ağrısı ve nöropsikiyatrik bulgular eşlik eder.",
+      "Yanlış: Koproporfirinojen oksidaz porfiria hereditera koproporfiriyada eksiktir; kurşunun iki temel hedefi ALA dehidrataz ve ferroşelatazdır."
+    ],
+    "trapNote": "Kurşun zehirlenmesi: mikrositer anemi + bazofilik stippling + ring sideroblast + karın ağrısı/kabızlık + kan kurşunu yüksekliği. Enzimler: ALA dehidrataz ve ferroşelataz.",
+    "bridgeNote": "Tedavide maruziyetin kesilmesi ve ağır vakalarda şelasyon (CaNa2EDTA, dimerkaprol, dimerkaptosüksinik asit) uygulanır; çinko protoporfirin tanıda yardımcıdır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_040",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hemoglobin, Miyoglobin ve Porfirin Metabolizması",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "27 yaşında kadın hasta, son 2 yılda tekrarlayan şiddetli karın ağrısı, kusma, çarpıntı, huzursuzluk ve konfüzyon ataklarıyla başvuruyor. Ataklar bazı ilaçların kullanımı ve açlıkla tetikleniyor; ciltte kabarcık veya güneş hassasiyeti yok. İdrarının ışıkta beklediğinde koyulaştığını fark ediyor. İdrarda porfobilinojen düzeyi belirgin yüksek bulunuyor.\n\nBu hastadaki enzim eksikliği aşağıdakilerden hangisidir?",
+    "options": [
+      "ALA sentaz",
+      "Ferroşelataz",
+      "Üroporfirinojen dekarboksilaz",
+      "ALA dehidrataz (porfobilinojen sentaz)",
+      "Porfobilinojen deaminaz (hidroksimetilbilan sentaz)"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: ALA sentaz hem sentezinin hız kısıtlayıcı enzimidir ve akut ataklarda indüklenir; eksikliği akut intermittan porfiriye değil, nadir bir porfiriye neden olur.",
+      "Yanlış: Ferroşelataz eksikliği eritropoietik protoporfiriye yol açar; fotosensitivite, cilt yanıkları ve eritrositlerde protoporfirin birikimi görülür.",
+      "Yanlış: Üroporfirinojen dekarboksilaz eksikliği porfiria kutanea tardadır; güneşe maruz kalan bölgelerde büller, erozyonlar ve hipertrichosis görülür.",
+      "Yanlış: ALA dehidrataz eksikliği çok nadirdir; ALA birikimi ile nöropsikiyatrik bulgular görülebilir ancak akut intermittan porfirinin klasik enzim eksikliği değildir.",
+      "Doğru: Akut intermittan porfiri, porfobilinojen deaminaz eksikliğine bağlıdır. ALA ve porfobilinojen birikir; nöropsikiyatrik/visitral semptomlar (karın ağrısı, kusma, nöbet, konfüzyon, nöropati) gelişir, cilt bulguları yoktur. İdrar bekletilince porfobilinojen porfobiline oksitlenerek koyulaşır."
+    ],
+    "trapNote": "Akut intermittan porfiri: karın ağrısı + nöropsikiyatrik bulgular, CİLT BULGUSU YOK, idrar PBG yüksek. En sık akut hepatik porfiri; CYP indükleyicileri, açlık ve enfeksiyon tetikler.",
+    "bridgeNote": "Tedavide glukoz infüzyonu ve hemin uygulanır; güvenli olmayan ilaçlardan kaçınılmalıdır. Porfiria kutanea tarda ise fotosensitif cilt bulgularıyla ayrılır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_041",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hemoglobin, Miyoglobin ve Porfirin Metabolizması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "52 yaşında erkek hasta, kronik alkol kullanımı ve hepatit C öyküsüyle başvuruyor. El sırtlarında güneşe maruz kalan bölgelerde tekrarlayan büller, cilt yaralanmalarında artış, yüzde ve gövdede kıllanma artışı, hiperpigmentasyon ve idrarının portakal-kırmızı renkte olduğu tarif ediliyor. İdrarda üroporfirin yüksek; idrar floresansı karakteristik saptanıyor.\n\nBu hastadaki enzim eksikliği aşağıdakilerden hangisidir?",
+    "options": [
+      "Üroporfirinojen dekarboksilaz",
+      "Porfobilinojen deaminaz",
+      "Ferroşelataz",
+      "ALA dehidrataz",
+      "Koproporfirinojen oksidaz"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Porfiria kutanea tarda, hepatik üroporfirinojen dekarboksilaz (UROD) eksikliğidir. En sık görülen porfiri türüdür; güneş gören alanlarda cilt kırılganlığı, büller, yara izleri, hipertrichosis ve hiperpigmentasyon görülür. Alkol, hepatit C, demir yüklenmesi, östrojen ve HIV sık tetikleyicilerdir.",
+      "Yanlış: PBG deaminaz eksikliği akut intermittan porfiridir; karın ağrısı ve nöropsikiyatrik ataklarla seyreder, büller ve hipertrichosis beklenmez.",
+      "Yanlış: Ferroşelataz eksikliği eritropoietik protoporfiridir; eritrositlerde protoporfirin birikir, güneş sonrası ağrı ve yanıklar görülür; UROD normaldir.",
+      "Yanlış: ALA dehidrataz eksikliği nadir bir porfiridir; idrarda ALA artışı ön plandadır ve kronik hepatit C ile ilişkili cilt bulguları beklenmez.",
+      "Yanlış: Koproporfirinojen oksidaz eksikliği porfiria hereditera koproporfiriyadır; karın ağrısı, nöropati ve nadiren cilt bulguları birlikte görülebilir, UROD aktivitesi normaldir."
+    ],
+    "trapNote": "Porfiria kutanea tarda = UROD eksikliği; en sık porfiri. Tetikleyiciler: alkol, hepatit C, demir, östrojen. Tedavi: flebotomi, hidroksiklorokin, düşük doz antimalaryal.",
+    "bridgeNote": "Akut intermittan porfiride cilt bulgusu yok, idrar PBG ve ALA yüksek; PCT'de idrar üroporfirin yüksek ve floresan verir. Karıştırılırsa tedavi ve tetikleyici yaklaşımı değişir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_042",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hemoglobin, Miyoglobin ve Porfirin Metabolizması",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Hemoglobin katabolizması, bilirubin metabolizması ve yenidoğan sarılığıyla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Hemin, heme oksijenaz ile biliverdine dönüşür; bu reaksiyonda karbon monoksit açığa çıkar",
+      "Fenobarbital, UGT1A1 aktivitesini azaltarak yenidoğan sarılığında bilirubin düzeyini yükseltir",
+      "Konjuge bilirubin suda çözünür ve kolestazda idrarda bilirubinüriye yol açabilir",
+      "UGT1A1 eksikliği Crigler-Najjar ve Gilbert sendromlarına neden olur",
+      "İndirekt bilirubin albumine bağlı olarak taşınır; hemolizde haptoglobin düzeyi düşer"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Doğru ifade: Heme oksijenaz hem halkasını açarak biliverdin ve karbon monoksit oluşturur; demir serbest bırakılır, biliverdin biliverdin reduktaz ile bilirubine dönüşür.",
+      "YANLIŞ İFADE (Doğru cevap): Fenobarbital UGT1A1 aktivitesini artıran (enzim indükleyici) bir ilaçtır; yenidoğanda bilirubin konjugasyonunu hızlandırarak sarılığı azaltabilir, yükseltmez.",
+      "Doğru ifade: Konjuge (direkt) bilirubin glukuronid konjugatıdır, suda çözünür; kolestazda kana dökülüp idrarla atılır ve idrarı koyulaştırır.",
+      "Doğru ifade: UGT1A1 aktivitesinin ciddi eksikliği Crigler-Najjar tip I, kısmi eksikliği tip II ve hafif azalması Gilbert sendromunu yapar.",
+      "Doğru ifade: İndirekt bilirubin albuminle taşınır, yağda çözünür ve kan-beyin bariyerini geçebilir; hemolizde haptoglobin Hb'ye bağlandığı için tükenir ve serum haptoglobulin düşer."
+    ],
+    "trapNote": "Fenobarbital UGT1A1 indükleyicisidir; Crigler-Najjar tip II'de yararlı olabilir. İndirekt bilirubin yüksekliğinde kernikterus riski vardır.",
+    "bridgeNote": "Yenidoğan sarılığında fototerapi bilirubini suda çözünür izomerlere çevirir; kan değişimi kernikterusu önlemek için ağır hiperbilirubinemide uygulanır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_043",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hemoglobin, Miyoglobin ve Porfirin Metabolizması",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Fetal hemoglobin (HbF) ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "İki alfa ve iki delta zincirinden oluşur",
+      "Erişkin HbA'dan daha düşük oksijen afinitesine sahiptir ve dokulara oksijeni daha kolay bırakır",
+      "2,3-bisfosfoglikerata daha az bağlandığı için oksijene daha yüksek afiniteye sahiptir; plasentadan fetal oksijen alımını kolaylaştırır",
+      "Orak hücre hastalığında HbF düzeyinin artması hemolitik krizi ağırlaştırır",
+      "Sağlıklı erişkinde total hemoglobinin yaklaşık %95'ini oluşturur"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: HbF alfa2 gama2 zincirlerinden oluşur; alfa2 delta2 yapısı HbA2'dir ve erişkin hemoglobinin %2'sinden azını oluşturur.",
+      "Yanlış: HbF oksijene daha YÜKSEK afinite gösterir; oksijen dissosiasyon eğrisi sola kaymıştır ve dokulara oksijen bırakması daha zordur.",
+      "Doğru: Gama zinciri, 2,3-BPG bağlanma bölgesindeki pozitif yükleri azalttığı için HbF 2,3-BPG'ye daha az bağlanır. Oksijene afinite artar, oksijen dissosiasyon eğrisi sola kayar; bu, plasentadan fetal dolaşıma oksijen transferini kolaylaştırır.",
+      "Yanlış: HbF oraklaşmaya katılmaz; düzeyinin artması orak hücre hastalığında koruyucudur ve hidroksiüre tedavisinin amacı HbF'i artırmaktır.",
+      "Yanlış: Erişkinde hemoglobinin %95'inden fazlası HbA (alfa2 beta2)'dır; HbF erişkinde %1'in altına düşer."
+    ],
+    "trapNote": "HbF = alfa2 gama2, 2,3-BPG'ye az bağlanır → oksijen afinitesi YÜKSEK → eğri SOLA kayar. HbA2 = alfa2 delta2; HbA = alfa2 beta2.",
+    "bridgeNote": "Fetal dönemde HbF baskındır; doğumdan sonra gama globin sentezi azalır, beta globin artar. Beta-talasemide HbF persiste edebilir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_044",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Yağ Asidi Oksidasyonu ve Keton Cisimleri",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Tokluk döneminde insülin düzeyi yüksekken yağ asidi sentezi artar; buna karşılık mitokondriyal beta-oksidasyonun baskılanması gerekir.\n\nBu baskılanmanın temel moleküler mekanizması aşağıdakilerden hangisidir?",
+    "options": [
+      "İnsülin hormon duyarlı lipazı güçlü şekilde aktive ederek serbest yağ asidi salınımını artırır",
+      "Asetil-CoA karboksilazın insülinle inaktive edilmesi malonil-CoA'yı azaltır",
+      "Karnitin palmitoiltransferaz II malonil-CoA tarafından aktive edilir",
+      "Asetil-CoA karboksilaz ile üretilen malonil-CoA, karnitin palmitoiltransferaz I'i allosterik inhibe eder",
+      "Fruktoz-2,6-bisfosfat karnitin açiltransferazı inhibe eder"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: İnsülin hormon duyarlı lipazı inhibe eder; lipoliz azalır ve serbest yağ asidi salınımı düşer, artmaz.",
+      "Yanlış: İnsülin asetil-CoA karboksilazı defosforilasyonla AKTİVE eder; malonil-CoA artar, azalmaz.",
+      "Yanlış: CPT-II mitokondri iç zarındadır ve malonil-CoA tarafından düzenlenmez; malonil-CoA'nın hedefi CPT-I'dir.",
+      "Doğru: İnsülin asetil-CoA karboksilazı aktive eder, malonil-CoA üretimi artar. Malonil-CoA CPT-I'i allosterik inhibe ederek yağ asitlerinin mitokondriye girişini engeller; böylece sentez ve oksidasyonun aynı anda çalışması önlenir.",
+      "Yanlış: Fruktoz-2,6-bisfosfat glikoliz/glukoneogenez düzenleyicisidir; CPT-I inhibisyonundan sorumlu metabolit malonil-CoA'dır."
+    ],
+    "trapNote": "Malonil-CoA = CPT-I inhibitörü. İnsülin → ACC aktivasyonu → malonil-CoA ↑ → beta-oksidasyon ↓. Açlıkta glukagon → ACC inhibisyonu → malonil-CoA ↓ → CPT-I açılır.",
+    "bridgeNote": "Karnitin taşıma sistemi: CPT-I (dış zar, hız kısıtlayıcı) → karnitin-açilkarnitin translokaz → CPT-II (iç zar). Eksiklikleri farklı klinik tablolara yol açar.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_045",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Yağ Asidi Oksidasyonu ve Keton Cisimleri",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "14 aylık erkek çocuk, 2 gündür ishal ve yetersiz beslenme sonrası uykuya meyil, havale geçirme ve terleme ile acile getiriliyor. Kan glukozu 32 mg/dL, kan pH 7.28, bikarbonat 16 mEq/L, idrarda keton NEGATİF; serum amonyağı hafif yüksek. İdrar organik asit analizinde adipik ve süberik asit (dikarboksilik asidüri) atılımı artmış; kan açilkarnitin profilinde C8 ve C8:1 yüksekliği saptanıyor.\n\nBu hastadaki en olası enzim eksikliği aşağıdakilerden hangisidir?",
+    "options": [
+      "Karnitin palmitoiltransferaz I",
+      "Çok uzun zincirli açil-CoA dehidrogenaz (VLCAD)",
+      "HMG-CoA sentaz",
+      "HMG-CoA liyaz",
+      "Orta zincirli açil-CoA dehidrogenaz (MCAD)"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: CPT-I eksikliğinde karaciğerde uzun zincirli yağ asidi oksidasyonu bozulur; açlıkla hipoketotik hipoglisemi görülür ancak karakteristik açilkarnitin profili ve dikarboksilik asidüri farklıdır (C0 azalması, uzun zincirli açilkarnitinler).",
+      "Yanlış: VLCAD eksikliği daha erken ve ağır seyirlidir; uzun zincirli açilkarnitinler (C14, C14:1) yükselir ve kardiyomiyopati sık eşlik eder.",
+      "Yanlış: HMG-CoA sentaz eksikliği ketogenez defektidir; hipoketotik hipoglisemi ve aseton/keton yokluğu görülür ancak dikarboksilik asidüri tipik değildir.",
+      "Yanlış: HMG-CoA liyaz eksikliğinde ketogenez bozulur, hipoketotik hipoglisemi ve metabolik asidoz gelişir; organik asit profili MCAD'den farklıdır.",
+      "Doğru: Orta zincirli açil-CoA dehidrogenaz (MCAD) eksikliği en sık görülen yağ asidi oksidasyon bozukluğudur. Uzun süreli açlık, gastroenterit veya ateş gibi katabolik streslerde hipoketotik hipoglisemi gelişir. Orta zincirli yağ asitleri beta-oksidasyona giremediği için ω-oksidasyona kayar ve adipik/süberik asit (dikarboksilik asidüri) atılır; C8 ve C8:1 açilkarnitinler yükselir."
+    ],
+    "trapNote": "Hipoketotik hipoglisemi + gastroenterit + dikarboksilik asidüri + C8/C8:1 açilkarnitin = MCAD eksikliği. Tedavi: sık beslenme, uzun açlıktan kaçınma, akut atakta IV glukoz.",
+    "bridgeNote": "MCAD'de karaciğer yağ birikimi (steatoz) görülebilir; yenidoğan taraması ve genetik danışma önemlidir. Açlık süresini uzatmamak temel koruyucu yaklaşımdır.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_046",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Yağ Asidi Oksidasyonu ve Keton Cisimleri",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Yağ asidi oksidasyonu ve keton cisimleriyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Ketogenezde HMG-CoA sentaz hız kısıtlayıcı enzimdir ve oluşan keton cisimleri karaciğerde yıkılarak enerji olarak kullanılır",
+      "Beta-oksidasyon mitokondri matriksinde gerçekleşir; her turda FADH2, NADH ve asetil-CoA üretilir",
+      "Keton cisimleri asetoasetat, beta-hidroksibutirat ve asetondur; aseton solunumla atılır ve solukta meyvemsi koku yapabilir",
+      "Uzun süreli açlıkta insülin düşer, glukagon yükselir; hormon duyarlı lipaz aktive olur ve ketogenez artar",
+      "Karnitin palmitoiltransferaz I mitokondri dış zarında hız kısıtlayıcı basamaktır ve malonil-CoA tarafından inhibe edilir"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "YANLIŞ İFADE (Doğru cevap): HMG-CoA sentaz ketogenezin hız kısıtlayıcı enzimidir ancak karaciğer keton cisimlerini kullanamaz; karaciğerde tiyoforaz (beta-ketoasil-CoA transferaz) yoktur. Keton cisimleri karaciğerden çıkar ve beyin, kalp, iskelet kası gibi ekstrahepatik dokularda oksitlenir.",
+      "Doğru ifade: Her beta-oksidasyon turunda bir FADH2, bir NADH ve bir asetil-CoA oluşur; tek sayılı yağ asitlerinde son turda propionil-CoA da üretilir.",
+      "Doğru ifade: Asetoasetat karaciğerde beta-hidroksibütirata indirgenebilir veya spontan dekarboksilasyonla asetona dönüşür; aseton solunumla atılır.",
+      "Doğru ifade: Açlıkta insülin/glukagon oranı düşer; adipoz dokuda hormon duyarlı lipaz aktive olur, serbest yağ asitleri karaciğere gelir ve ketogenez hızlanır.",
+      "Doğru ifade: CPT-I uzun zincirli açil-CoA'ların mitokondriye girişini katalizler; mutlak hız kısıtlayıcı basamaktır ve malonil-CoA ile allosterik inhibe edilir."
+    ],
+    "trapNote": "Karaciğer keton cisimlerini ÜRETİR ama KULLANAMAZ (tiyoforaz yok). Asetoasetat → asetoaksiil-CoA dönüşümü ekstrahepatik dokularda tiyoforaz ile olur.",
+    "bridgeNote": "Diyabetik ketoasidozda aseton meyvemsi soluk yapar; keton cisimleri anyon gap'i yükseltir. İdrar ketonu, asetoasetat ve asetonu ölçer; beta-hidroksibütirat idrarda saptanmayabilir.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_047",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Yağ Asidi Oksidasyonu ve Keton Cisimleri",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "15 yaşında tip 1 diabetes mellituslu erkek hasta, 2 gündür kusma, karın ağrısı ve hızlı derin solunumla getiriliyor. Kan glukozu 480 mg/dL, pH 7.18, HCO3 8 mEq/L, idrarda keton 3+ saptanıyor; solukta meyvemsi koku alınıyor. Anyon gap yüksek bulunuyor.\n\nBu hastada keton cisimlerinin aşırı üretilmesinin temel mekanizması aşağıdakilerden hangisidir?",
+    "options": [
+      "İnsülin fazlalığı asetil-CoA karboksilazı inhibe ederek yağ asidi sentezini azaltır",
+      "İnsülin yokluğunda hormon duyarlı lipaz aktive olur, hepatik serbest yağ asidi akışı artar; asetil-CoA karboksilaz inhibe olduğundan fazla asetil-CoA ketogeneze kayar",
+      "Karaciğerde beta-oksidasyon baskılanır ve yağ asitleri doğrudan glukoza çevrilir",
+      "Glukagon düzeyi düşer, CPT-I inhibe olur ve yağ asidi mitokondriye girişi azalır",
+      "Kas dokusunda laktat birikimi karaciğerde keton sentezini doğrudan başlatır"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Tip 1 diyabette insülin yokluğu vardır; insülin fazlalığı ketogenezi baskılar. Ayrıca asetil-CoA karboksilaz insülinle aktive edilir.",
+      "Doğru: İnsülin yokluğunda lipoliz serbest kalır; hormon duyarlı lipaz aktive olur ve karaciğere serbest yağ asidi akışı artar. Glukagon baskınlığı asetil-CoA karboksilazı inhibe eder, malonil-CoA azalır; CPT-I açılır ve beta-oksidasyon hızlanır. Fazla asetil-CoA ketogeneze yönelir; asetoasetat ve beta-hidroksibütirat birikir, anyon gap yüksek metabolik asidoz gelişir.",
+      "Yanlış: İnsülin yokluğunda beta-oksidasyon baskılanmaz, tersine artar; ayrıca yağ asitleri glukoza çevrilemez (net karbonhidrata dönüşüm yoktur).",
+      "Yanlış: Glukagon ketogenez sırasında YÜKSELİR; CPT-I inhibe olmaz, malonil-CoA azaldığı için aktive olur.",
+      "Yanlış: Laktat keton sentezini başlatmaz; ketogenezin sürücüsü serbest yağ asidi akışı ve asetil-CoA birikimidir."
+    ],
+    "trapNote": "DKA: insülin yokluğu → lipoliz ↑ → FFA karaciğere ↑ → ACC inhibisyonu → malonil-CoA ↓ → CPT-I açılır → beta-oksidasyon ↑ → ketogenez ↑.",
+    "bridgeNote": "DKA tedavisinde sıvı, insülin ve potasyum replasmanı yapılır; bikarbonat yalnızca ciddi asidemide düşünülür. Keton düzeyi asidozun takibinde kullanılır.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_048",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Yağ Asidi Oksidasyonu ve Keton Cisimleri",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "7 yaşında erkek çocuk, son 6 ayda okul başarısının kötüleşmesi, davranış değişiklikleri, görme ve işitme kaybı, hareket koordinasyonunda bozulma ile değerlendiriliyor. Fizik muayenede ciltte yaygın hiperpigmentasyon saptanıyor; ACTH stimülasyon testinde adrenal yanıt yetersiz. Beyin MR'ında parietooksipital beyaz cevherde simetrik demiyelinizasyon görülüyor; plazmada çok uzun zincirli yağ asitleri (VLCFA) yüksek bulunuyor.\n\nBu hastada biriken metabolit aşağıdakilerden hangisidir?",
+    "options": [
+      "Fitanik asit",
+      "Orta zincirli yağ asitleri",
+      "Çok uzun zincirli yağ asitleri (VLCFA)",
+      "Laktat",
+      "Ürik asit"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Fitanik asit birikimi Refsum hastalığında görülür; peroksizomal alfa-oksidasyon defekti vardır ve retinitis pigmentoza, ataksi, polinöropati ile seyreder.",
+      "Yanlış: Orta zincirli yağ asitleri MCAD eksikliğinde beta-oksidasyon bozukluğu nedeniyle birikir; hipoketotik hipoglisemi ve dikarboksilik asidüri ön plandadır.",
+      "Doğru: X'e bağlı adrenolökodistrofi (X-ALD), peroksizomal ABCD1 taşıyıcı defekti sonucu çok uzun zincirli yağ asitlerinin beta-oksidasyonunun bozulmasıdır. VLCFA beyaz cevherde ve adrenal kortekste birikir; erkek çocuklarda davranış değişiklikleri, ilerleyici demiyelinizasyon, görme-işitme kaybı ve adrenal yetmezlik (bronz cilt, hiponatremi) gelişir.",
+      "Yanlış: Laktat yüksekliği mitokondriyal hastalıklar veya doku hipoperfüzyonunda görülür; X-ALD birikimi VLCFA'dır.",
+      "Yanlış: Ürik asit yüksekliği Lesch-Nyhan veya gut ile ilişkilidir; nörodejenerasyon ve adrenal yetmezlik tablosunu açıklamaz."
+    ],
+    "trapNote": "X-ALD: VLCFA birikimi, ABCD1 geni, adrenal yetmezlik + ilerleyici beyaz cevher hastalığı. Erken evrede kök hücre nakli ve adrenal steroid replasmanı uygulanır.",
+    "bridgeNote": "Refsum: fitanik asit (alfa-oksidasyon); Zellweger: çoklu peroksizomal defekt; X-ALD: VLCFA (beta-oksidasyon). Peroksizom hastalıklarını birbirinden ayır.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_049",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Yağ Asidi Oksidasyonu ve Keton Cisimleri",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Sağlıklı bir erişkinde 3 günlük açlıktan sonra beyin enerji metabolizmasında hangi substratın kullanımı belirgin şekilde artar?",
+    "options": [
+      "Serbest yağ asitleri",
+      "Laktat",
+      "Dallanmış zincirli aminoasitler",
+      "Keton cisimleri",
+      "İntravenöz glukoz"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Uzun zincirli serbest yağ asitleri kan-beyin bariyerini geçemez; beyin doğrudan yağ asidi oksidasyonu yapamaz.",
+      "Yanlış: Laktat bazı koşullarda enerji substratı olabilir ancak uzun süreli açlıkta beynin adaptif ana yakıtı keton cisimleridir.",
+      "Yanlış: Dallanmış zincirli aminoasitler kas dokusunda oksitlenir; açlıkta beyin enerjisinin ana kaynağı değildir.",
+      "Doğru: Açlıkta karaciğerde ketogenez artar; asetoasetat ve beta-hidroksibütirat kan-beyin bariyerini geçerek beyinde asetil-CoA'ya dönüşür ve TCA döngüsüne girer. Uzun süreli açlıkta keton cisimleri beyin enerjisinin önemli bir kısmını karşılar; bu adaptasyon kas protein yıkımını azaltır.",
+      "Yanlış: İntravenöz glukoz dışarıdan verilen bir substrattır; sorulan açlığa adaptasyondur."
+    ],
+    "trapNote": "Açlık sırası: glikojen (ilk 24 saat) → glukoneogenez (kas proteini, gliserol, laktat) → ketogenez (3. günden itibaren beyin keton kullanır).",
+    "bridgeNote": "Keton cisimleri beyinde MCT1 taşıyıcısıyla taşınır; asetoasetat tiyoforazla asetoasetil-CoA'ya çevrilir. Uzun açlıkta ketonlar kas proteinini korur.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_050",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Yağ Asidi Oksidasyonu ve Keton Cisimleri",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "6 yaşında epilepsi nedeniyle valproat kullanan çocuk, 3 gündür kusma ve yetersiz beslenme sonrası uykuya meyil, konfüzyon ve nöbetle getiriliyor. Kan glukozu 40 mg/dL, amonyak yüksek, serum karnitin düzeyi düşük; idrarda keton negatif. Karaciğer enzimleri hafif yüksek bulunuyor.\n\nBu tabloyu açıklayan mekanizma ve tedavi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Valproat karnitin sentezini doğrudan uyarır; karnitin düzeyi yükselir, hipoglisemi gelişmez",
+      "Valproat CPT-I enzimini aktive ederek beta-oksidasyonu hızlandırır",
+      "Valproat tiamin eksikliği yaparak piruvat dehidrogenazı inhibe eder",
+      "Valproat beta-oksidasyonu hızlandırarak keton cisimlerinin aşırı üretimine yol açar",
+      "Valproat, valproil-CoA oluşturarak karnitin havuzunu tüketir; karnitin desteği hipoketotik hipoglisemiyi ve hiperamonyemiyi düzeltebilir"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Valproat karnitin sentezini uyarmaz; aksine valproil-CoA oluşumuyla serbest karnitini tüketir ve karnitin eksikliği yapar.",
+      "Yanlış: Valproat CPT-I'yı aktive etmez; karnitin azalması yağ asidi mitokondriye girişini bozar ve beta-oksidasyonu azaltır.",
+      "Yanlış: Tiamin eksikliği Wernicke benzeri nörolojik bulgular ve laktik asidoz yapar; valproatın buradaki klasik toksisitesi karnitin tükenmesi ve hiperamonyemidir.",
+      "Yanlış: Valproat beta-oksidasyonu hızlandırmaz; karnitin azalması nedeniyle hipoketotik hipoglisemi ve mikromitokondriyal beta-oksidasyon defekti gelişir.",
+      "Doğru: Valproat, valproil-CoA'ya dönüşür ve karnitinle birleşerek karnitin havuzunu tüketir. Karnitin eksikliği uzun zincirli yağ asitlerinin mitokondriye girişini bozar; açlıkta hipoketotik hipoglisemi, hiperamonyemi ve hepatotoksisite gelişir. Karnitin destek tedavisi karnitin depolarını doldurur ve bu bulguları düzeltebilir."
+    ],
+    "trapNote": "Valproat → valproil-CoA + karnitin tüketimi → karnitin eksikliği → hipoketotik hipoglisemi + hiperamonyemi. Risk altındaki çocuklarda karnitin desteği ve hepatik takip önemlidir.",
+    "bridgeNote": "Karnitin eksikliği primer (taşıyıcı defekti) veya sekonder (valproat, pivalat içeren antibiyotikler, düşük karnitinli beslenme) olabilir; tedavi karnitin replasmanıdır.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_051",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Yağ Asidi Oksidasyonu ve Keton Cisimleri",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "19 yaşında erkek hasta, uzun süreli egzersiz, ateşli hastalık veya açlık sonrası ortaya çıkan bacak ağrısı ve koyu renkli idrar ataklarıyla başvuruyor. Ataklar arasında muayenesi normal; serum kreatin kinaz atak sırasında belirgin yüksek, idrar myoglobin pozitif. Kanda uzun zincirli açilkarnitinler yüksek, ketonlar normal; hepatik hipoglisemi öyküsü yok.\n\nBu hastadaki en olası enzim eksikliği aşağıdakilerden hangisidir?",
+    "options": [
+      "Karnitin palmitoiltransferaz II",
+      "Karnitin palmitoiltransferaz I",
+      "Orta zincirli açil-CoA dehidrogenaz",
+      "HMG-CoA liyaz",
+      "Çok uzun zincirli açil-CoA dehidrogenaz"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: CPT-II eksikliği, mitokondri iç zarındaki karnitin palmitoiltransferaz II defektidir. Erişkin formu genç yetişkinlerde uzun süreli egzersiz, açlık, ateş veya soğukla tetiklenen epizodik myoglobinüri ve rabdomiyoliz ile seyreder; hepatik hipoglisemi belirgin değildir. Uzun zincirli açilkarnitinler yükselir.",
+      "Yanlış: CPT-I eksikliği karaciğer ağırlıklıdır; açlıkla hipoketotik hipoglisemi ve hepatomegali yapar, erişkin myoglobinüri atakları tipik değildir.",
+      "Yanlış: MCAD eksikliği bebeklik/çocukluk döneminde hipoketotik hipoglisemi ve dikarboksilik asidüri ile seyreder; C8 açilkarnitin yükselir.",
+      "Yanlış: HMG-CoA liyaz eksikliği ketogenez defektidir; hipoketotik hipoglisemi, metabolik asidoz ve hepatik tutulum görülür.",
+      "Yanlış: VLCAD eksikliği genellikle erken çocuklukta hipoketotik hipoglisemi, kardiyomiyopati ve myoglobinüri ile başlar; C14:1 açilkarnitin yüksekliği tipiktir."
+    ],
+    "trapNote": "CPT-II: erişkin başlangıçlı egzersiz/açlıkla tetiklenen myoglobinüri; uzun zincirli açilkarnitinler yüksek. CPT-I ise karaciğerde hipoketotik hipoglisemi yapar.",
+    "bridgeNote": "Myoglobinüri ataklarında idrar pembemsi-kahverengidir; rabdomiyolizde potasyum, fosfat, kreatin kinaz ve böbrek fonksiyonları takip edilmelidir. Tedavi: tetikleyicilerden kaçınma, sıvı ve karbonhidrat desteği.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "mcq_biyo_052",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Vitaminler, Kofaktörler ve Folat-B12 İlişkisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "62 yaşında erkek hasta, son 6 aydır halsizlik, kilo kaybı, yürümede dengesizlik, el ve ayaklarda karıncalanma ve unutkanlık tarif ediyor. Fizik muayenede soluk cilt, ataksik yürüyüş ve vibrasyon duyusunda azalma var. Hemoglobin 8,8 g/dL, MCV 118 fL; periferik yaymada hipersegmentli nötrofiller görülüyor. Tedaviye folik asit başlanmasına rağmen nörolojik bulguları ilerliyor. Endoskopide kronik atrofik gastrit saptanıyor.\n\nBu hastadaki hematolojik ve nörolojik tabloyu açıklayan en iyi mekanizma aşağıdakilerden hangisidir?",
+    "options": [
+      "Folat eksikliğinde olduğu gibi yalnızca homosistein yükselir; metilmalonik asit normaldir",
+      "Kobalamin eksikliği metiyonin sentazı ve metilmalonil-CoA mutazı bozar; homosistein ve metilmalonik asit yükselir, metil-tetrahidrofolat tuzağı gelişir",
+      "B12 eksikliğinde homosistein düşer, metilmalonik asit yükselir ve idrarda orotik asit atılır",
+      "Piridoksin eksikliği metiyonin sentazı aktive ederek nörotoksik metabolitleri artırır",
+      "Demir eksikliği megaloblastik anemi yaparak subakut kombine dejenerasyona yol açar"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Folat eksikliğinde homosistein yükselir ancak metilmalonik asit genellikle normaldir ve nörolojik tutulum belirgin değildir.",
+      "Doğru: B12 (kobalamin), metiyonin sentazın kofaktörüdür (homosistein → metiyonin; 5-metil-THF → THF). Eksikliğinde folat metil-THF formunda hapsolur (metilfolat tuzağı), DNA sentezi bozulur ve megaloblastik anemi gelişir. B12 ayrıca metilmalonil-CoA mutazın kofaktörüdür; eksikliğinde metilmalonik asit ve homosistein yükselir. subakut kombine dejenerasyon, ataksi ve nöropati görülür.",
+      "Yanlış: B12 eksikliğinde homosistein yükselir, düşmez; orotik asit atılımı herediter orotik asidüri veya OTC eksikliği ile ilişkilidir.",
+      "Yanlış: B6 eksikliği homosistinüri vb. metabolik bulgulara yol açabilir ancak pernisiyöz anemideki mekanizma kobalamin eksikliğidir; B6 metiyonin sentazı aktive etmez.",
+      "Yanlış: Demir eksikliği mikrositer hipokromik anemi yapar; megaloblastik anemi ve subakut kombine dejenerasyon B12 eksikliğinin bulgularıdır."
+    ],
+    "trapNote": "B12 eksikliği: homosistein ↑ + metilmalonik asit ↑ + nörolojik tutulum. Folat eksikliği: homosistein ↑, MMA normal, nörolojik tutulum yok.",
+    "bridgeNote": "Pernisiyöz anemide intrinsik faktöre antikor veya pariyetal hücre antikoru vardır; B12 emilimi terminal ileumda bozulur. Folik asit hematolojik bulguları düzeltebilir ama nörolojik hasarı ilerletebilir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_053",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Vitaminler, Kofaktörler ve Folat-B12 İlişkisi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Vitaminler, kofaktörler ve eksiklik sendromlarıyla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "B1 (tiamin) eksikliği Wernicke-Korsakoff sendromu ve beriberiye yol açar; piruvat dehidrogenaz ve alfa-ketoglutarat dehidrogenaz aktivitesi azalır",
+      "Folat eksikliği nöral tüp defektleri ve megaloblastik anemi yapar; nörolojik tutulum B12 eksikliğine göre geri plandadır",
+      "B12 eksikliğinde nörolojik bulgular görülmezken folat eksikliğinde subakut kombine dejenerasyon gelişir",
+      "Biotin karboksilazların kofaktörüdür; çiğ yumurta akındaki avidin biotini bağlayarak eksikliğe yol açabilir",
+      "Niasin (B3) eksikliği pellegra yapar; triptofan niasin sentezine katkıda bulunur"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Doğru ifade: Tiamin pirofosfat, PDH, alfa-ketoglutarat dehidrogenaz ve transketolaz için kofaktördür; eksikliğinde laktat artar ve Wernicke-Korsakoff/beriberi gelişir.",
+      "Doğru ifade: Folat eksikliği DNA sentezini bozar; megaloblastik anemi ve nöral tüp defektleri görülür. Nörolojik tutulum B12 eksikliğinin aksine tipik değildir.",
+      "YANLIŞ İFADE (Doğru cevap): Nörolojik bulgular (subakut kombine dejenerasyon, periferik nöropati, ataksi) B12 eksikliğinin klasik özelliğidir; folat eksikliğinde nörolojik tutulum beklenmez.",
+      "Doğru ifade: Biotin, piruvat karboksilaz, asetil-CoA karboksilaz, propionil-CoA karboksilaz ve 3-metilkrotonil-CoA karboksilazın kofaktörüdür; avidin biotini bağlayarak emilimini engeller.",
+      "Doğru ifade: Niasin eksikliği dermatit, diyare ve demans (pellegra) yapar; triptofan karaciğerde niasine dönüşebilir, bu nedenle triptofan eksikliği veya karsinoid sendromda pellegra gelişebilir."
+    ],
+    "trapNote": "B12 = nörolojik + hematolojik; folat = hematolojik (nörolojik yok). B6 eksikliğinde dermatit, nöropati ve konvülsiyon; C eksikliğinde skorbüt; K eksikliğinde kanama.",
+    "bridgeNote": "Niasin eksikliği pellegrada 4 D (dermatit, diyare, demans, ölüm) görülür; karsinoid tümör triptofanı serotonine kaydırdığı için pellegra benzeri tablo yapabilir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_054",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Vitaminler, Kofaktörler ve Folat-B12 İlişkisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "50 yaşında erkek hasta, alkol kullanım bozukluğu ve son 2 haftadır yetersiz beslenme öyküsüyle getiriliyor. Muayenede konfüzyon, göz kürelerinde dışa bakış felci, nistagmus ve geniş tabanlı ataksik yürüyüş saptanıyor. Acil serviste serum glukozu düşük bulunuyor.\n\nBu hastada glukoz infüzyonundan önce tiamin verilmesinin temel nedeni olan kofaktör ve etkilenen enzimler aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Riboflavin (FAD) — yağ asidi beta-oksidasyonu",
+      "Niasin (NAD) — glikoliz",
+      "Pantotenik asit (KoA) — TCA döngüsü",
+      "Tiamin pirofosfat (TPP) — piruvat dehidrogenaz, alfa-ketoglutarat dehidrogenaz ve transketolaz",
+      "Piridoksal fosfat (B6) — GABA sentezi"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Riboflavin FAD'ye dönüşür ve beta-oksidasyon dahil birçok oksidoredüksiyonda görev alır; Wernicke-Korsakoff tablosunun akut tedavisinde tiamin tercih edilir.",
+      "Yanlış: Niasin NAD/NADP'nin öncüsüdür; pellegra nedeni olabilir ancak oftalmopleji, ataksi ve konfüzyon triadı tiamin eksikliğidir.",
+      "Yanlış: Pantotenik asit koenzim A yapısına girer; eksikliği nadirdir ve Wernicke sendromunun klasik nedeni değildir.",
+      "Doğru: Tiamin, tiamin pirofosfata (TPP) dönüşür; piruvat dehidrogenaz, alfa-ketoglutarat dehidrogenaz ve transketolazın kofaktörüdür. Eksikliğinde Wernicke ensefalopatisi (konfüzyon, oftalmopleji, ataksi) ve Korsakoff sendromu gelişir. Malnütrisyonlu hastada glukoz yüklemesi TPP gereksinimini artırıp atağı ağırlaştırabileceğinden önce tiamin verilmelidir.",
+      "Yanlış: Piridoksal fosfat GABA ve nörotransmitter sentezinde rol alır; B6 bağımlı nöbetler ve periferik nöropati yapar, Wernicke triadın nedeni değildir."
+    ],
+    "trapNote": "Wernicke triadı: konfüzyon + oftalmopleji + ataksi. Alkollü/malnütrisyonlu hastada glukozdan ÖNCE tiamin; Korsakoff'ta amnezi ve konfabulasyon kalıcı olabilir.",
+    "bridgeNote": "Tiamin ayrıca beriberide kuru (nöropati) ve yaş (yüksek debili kalp yetmezliği) formlar görülür; transketolaz aktivitesi tanıda kullanılabilir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_055",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Vitaminler, Kofaktörler ve Folat-B12 İlişkisi",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "45 yaşında erkek hasta, alkol kullanım bozukluğu ve dengesiz beslenme nedeniyle son aylarda güneşe maruz kalan yüz, boyun ve ellerde kızarıklık, Kabuklanma ve ishal, ayrıca unutkanlık ve saldırgan davranışlar geliştiriyor. Sağlık çalışanı boynunda çevresel hiperpigmente lezyonlar (Casal kolyesi) fark ediyor.\n\nBu hastada eksik olan vitamin aşağıdakilerden hangisidir?",
+    "options": [
+      "Tiamin (B1)",
+      "Riboflavin (B2)",
+      "Piridoksin (B6)",
+      "Kobalamin (B12)",
+      "Niasin (B3)"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Tiamin eksikliği Wernicke-Korsakoff ve beriberi yapar; dermatit, diyare ve demans üçlüsü pellegranın bulgusudur.",
+      "Yanlış: Riboflavin eksikliği köşe stomatiti, keiloz ve glossit yapar; pellegranın tipik 4 D'si görülmez.",
+      "Yanlış: B6 eksikliği seboreik dermatit, periferik nöropati ve nöbetlere yol açabilir; güneşe duyarlı pellegra dermatiti ve diyare klasik değildir.",
+      "Yanlış: B12 eksikliği megaloblastik anemi ve subakut kombine dejenerasyon yapar; pellegra dermatiti görülmez.",
+      "Doğru: Niasin (B3) eksikliği pellegra yapar: dermatit (güneşe maruz kalan alanlarda, Casal kolyesi), diyare, demans ve tedavi edilmezse ölüm. Alkolizm, dengesiz beslenme ve karsinoid sendromda triptofanın serotonine kayması riski artırır."
+    ],
+    "trapNote": "Pellegra = 4 D: Dermatit, Diyare, Demans, ölüm. Triptofan niasin öncüsüdür; karsinoid sendrom ve Hartnup hastalığında pellegra gelişebilir.",
+    "bridgeNote": "Niasin, NAD/NADP sentezi için gerekir; eksikliğinde pellegra ve enflamatuar cilt bulguları görülür. Tedavide niasin veya nikotinamid replasmanı yapılır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_056",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Vitaminler, Kofaktörler ve Folat-B12 İlişkisi",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "B12, folat ve tek karbon metabolizmasıyla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Kobalamin midede intrinsik faktöre bağlanır ve ağırlıklı olarak jejunumda emilir",
+      "Metilmalonil-CoA mutaz kobalamin bağımlıdır; B12 eksikliğinde metilmalonik asit yükselir",
+      "Homosisteinin metiyonine dönüşümü metiyonin sentaz ile olur; B12 veya folat eksikliğinde homosistein yükselir",
+      "Gebelik öncesi folik asit desteği nöral tüp defektlerinin sıklığını azaltır",
+      "Folat eksikliğinde idrarda FIGLU atılımı artabilir ve histidin yükleme testi tanıya yardımcı olabilir"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "YANLIŞ İFADE (Doğru cevap): Kobalamin midede intrinsik faktöre bağlanır ancak emilimi jejunumda değil terminal ileumda olur. İntrinsik faktör pariyetal hücrelerden salgılanır; pernisiyöz anemide eksikliği B12 emilimini bozar.",
+      "Doğru ifade: Metilmalonil-CoA mutaz, metilmalonil-CoA'yı süksinil-CoA'ya çevirir; kobalamin (adenozilkobalamin) kofaktördür. Eksikliğinde metilmalonik asit yükselir.",
+      "Doğru ifade: Metiyonin sentaz, 5-metil-THF'yi metil vericisi olarak kullanarak homosisteini metiyonine dönüştürür; B12 kofaktördür. B12 veya folat eksikliğinde homosistein yükselir.",
+      "Doğru ifade: Nöral tüp kapanması gebeliğin erken döneminde tamamlanır; gebelikten en az 1 ay önce başlanan folik asit (0,4 mg/gün; yüksek riskte 4 mg) nöral tüp defektlerini azaltır.",
+      "Doğru ifade: Folat eksikliğinde histidin katabolizması bozulur ve formiminoglutamik asit (FIGLU) atılımı artar; histidin yükleme testi klasik tanı yöntemidir."
+    ],
+    "trapNote": "B12 emilimi: mide asidi + intrinsik faktör → terminal ileum. B12 eksikliği: MMA ↑ + homosistein ↑; folat eksikliği: MMA normal + homosistein ↑.",
+    "bridgeNote": "B12 replasmanı pernisiyöz anemide ömür boyu intramusküler yapılır; ağızdan yüksek doz kobalamin de pasif difüzyonla emilebilir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_057",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Vitaminler, Kofaktörler ve Folat-B12 İlişkisi",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Kemik ve damar duvarında glutamat kalıntılarının gama-karboksilasyonu ile kalsiyum bağlayan proteinlerin (faktör II, VII, IX, X, protein C/S ve osteokalsin) işlev kazanmasını sağlayan vitamin ve bu reaksiyonun kofaktörü aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Biotin",
+      "Vitamin K",
+      "Folik asit",
+      "Tiamin",
+      "C vitamini"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Biotin karboksilazların kofaktörüdür; karboksilasyon reaksiyonlarında görev alır, gamma-karboksilasyonla ilişkili değildir.",
+      "Doğru: Vitamin K (hidrokinon formu), gamma-glutamil karboksilazın kofaktörüdür; glutamat kalıntılarını gamma-karboksiglutamata çevirir. Bu değişim faktör II, VII, IX, X, protein C, protein S ve osteokalsinin kalsiyum bağlamasını sağlar. Warfarin, vitamin K epoksid reduktazı (VKORC1) inhibe ederek bu döngüyü bloke eder.",
+      "Yanlış: Folik asit tek karbon transferlerinde görev alır; DNA sentezi ve metiyonin döngüsüyle ilgilidir.",
+      "Yanlış: Tiamin pirofosfat, karbohidrat metabolizmasındaki dehidrogenazların ve transketolazın kofaktörüdür.",
+      "Yanlış: C vitamini prolin ve lizin hidroksilasyonunda Fe2+'yı indirgenmiş halde tutar; kollajen senteziyle ilgilidir."
+    ],
+    "trapNote": "Vitamin K bağımlı faktörler: 2, 7, 9, 10 + protein C, protein S. Warfarin VKORC1'i inhibe eder; vitamin K eksikliğinde PT önce uzar.",
+    "bridgeNote": "Yenidoğanlara doğumda vitamin K verilmesinin nedeni hemorajik hastalığı önlemektir; K vitamini yağda çözünür ve yağ malabsorpsiyonunda eksikliği görülür.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_058",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nükleik Asitler, Pürin-Pirimidin ve Klinik Biyokimya",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "9 yaşında erkek çocuğa Burkitt lenfoması tanısı konuluyor ve kemoterapi başlanmadan önce tümör lizis sendromu profilaksisi planlanıyor. Hekim allopürinol başlıyor.\n\nAllopurinolün bu amaçla kullanılmasının mekanizması aşağıdakilerden hangisidir?",
+    "options": [
+      "Ürik asidi allantoine çeviren ürikaz enzimini aktive etmek",
+      "Böbrek tübüllerinde ürik asit sekresyonunu doğrudan artırmak",
+      "Ksantin oksidazı inhibe ederek ürik asit üretimini azaltmak",
+      "De novo pürin sentezini PRPP sentetazı inhibe ederek durdurmak",
+      "İdrarı alkalinize ederek ürat kristalleşmesini azaltmak"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Ürik asidi allantoine çeviren rekombinant ürikaz rasburicase'dir; allopurinol enzim aktivasyonu yapmaz.",
+      "Yanlış: Probenesid gibi ürikozürik ilaçlar renal ürik asit atılımını artırır; allopurinolün etkisi üretim aşamasındadır.",
+      "Doğru: Allopurinol, pürin yıkımının son basamağını katalizleyen ksantin oksidazı inhibe eder. Hipoksantin ve ksantinden ürik asit oluşumu azalır; allopurinol ayrıca oksipurinol metabolitiyle enzimi daha güçlü inhibe eder. Tümör lizis sendromunda ürik asit yükünü azaltmak için kullanılır.",
+      "Yanlış: De novo pürin sentezi 6-merkaptopürin ve mikofenolat gibi ilaçlarla inhibe edilir; allopurinol pürin yıkımını hedefler.",
+      "Yanlış: İdrar alkalinizasyonu ürat kristallerinin çözünürlüğünü artırır ancak allopurinolün mekanizması değildir; alkalizasyon rasburicase kullanımında kontrendike olabilir."
+    ],
+    "trapNote": "Allopurinol → ksantin oksidaz inhibisyonu → ürik asit ↓. Rasburicase → ürik asidi allantoine çevirir (G6PD eksikliğinde kontrendike).",
+    "bridgeNote": "Allopurinol, 6-merkaptopürin ve azatiyoprinin dozunu artırmalıdır (ksantin oksidaz 6-MP yıkımını da katalizler); tümör lizisinde hidrasyon ve idrar çıkışı takibi şarttır.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "mcq_biyo_059",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Nükleik Asitler, Pürin-Pirimidin ve Klinik Biyokimya",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "62 yaşında kadın hasta, diyabetik ketoasidoz nedeniyle acile getiriliyor. Laboratuvarda Na 132 mEq/L, Cl 92 mEq/L, HCO3 10 mEq/L, albümin 2,0 g/dL bulunuyor; kan pH 7,20, keton pozitif.\n\nBu hastada anyon gap ve albümin düzeltilmiş anyon gap değerleri aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "18 ve 23",
+      "30 ve 25",
+      "20 ve 25",
+      "30 ve 35",
+      "35 ve 40"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: 18 ve 23 normal anyon gap aralığına yakındır; Na 132, Cl 92, HCO3 10 değerleriyle AG = 132 − (92 + 10) = 30 bulunur.",
+      "Yanlış: Ölçülen anyon gap 30 doğru hesaplanmıştır ancak hipoalbüminemide anyon gap daha düşük ölçülür; düzeltme değeri 25 değil 35'tir.",
+      "Yanlış: 20 ve 23, albumin düzeltmesi yapılmadan önce beklenenden düşüktür; doğru AG 30'dur.",
+      "Doğru: Anyon gap = Na − (Cl + HCO3) = 132 − (92 + 10) = 30 mEq/L. Albümin 2,0 g/dL olduğundan hipoalbüminemi anyon gap'i düşük gösterir. Düzeltilmiş AG = ölçülen AG + 2,5 × (4,0 − albümin) = 30 + 2,5 × 2 = 35 mEq/L bulunur. Bu yüksek anyon gap'li metabolik asidoz, ketoasidozla uyumludur.",
+      "Yanlış: 35 ve 40 hesaplama hatasıdır; ölçülen AG 30, düzeltilmiş AG 35'tir. Düzeltme 2,5 × (4,0 − 2,0) = 5 mEq/L eklenerek yapılır."
+    ],
+    "trapNote": "AG = Na − (Cl + HCO3); normal 8–12 mEq/L. Hipoalbüminemide her 1 g/dL düşüş için AG +2,5 mEq/L eklenir (düzeltilmiş AG = AG + 2,5 × [4,0 − albümin]).",
+    "bridgeNote": "Yüksek AG metabolik asidoz nedenleri: ketoasidoz, laktik asidoz, üremi, toksik alkooller, salisilat. Normal AG asidoz: diyare, renal tübüler asidoz, asetazolamid.",
+    "reference": "Tietz Clinical Chemistry and Molecular Diagnostics (7. baskı)"
+  },
+  {
+    "id": "mcq_biyo_060",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hormon Biyokimyası ve Sinyal İletimi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "İnce bağırsak L hücrelerinden besin alımı sonrası salgılanan, insülin salınımını glukoz bağımlı olarak artıran, glukagon salınımını baskılayan, mide boşalmasını yavaşlatan ve DPP-4 enzimi tarafından hızla inaktive edilen inkretin hormonu aşağıdakilerden hangisidir?",
+    "options": [
+      "Ghrelin",
+      "Adiponektin",
+      "Kolesistokinin",
+      "Glukoz bağımlı insulinotropik polipeptit (GIP)",
+      "Glukagon benzeri peptit-1 (GLP-1)"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Ghrelin mide kaynaklıdır ve açlıkta artarak iştahı uyarır; inkretin etkisi yoktur.",
+      "Yanlış: Adiponektin adipoz dokudan salgılanır; insülin duyarlılığını artırır, inkretin hormonu değildir.",
+      "Yanlış: Kolesistokinin ince bağırsak I hücrelerinden salgılanır; safra kesesi kasılması ve pankreas enzim salınımını uyarır, inkretin etkinliği sınırlıdır.",
+      "Yanlış: GIP, ince bağırsak K hücrelerinden salgılanan bir inkretindir ve insülin salınımını artırır; ancak glukagonu belirgin baskılamaz ve L hücrelerinden salgılanmaz.",
+      "Doğru: GLP-1, ileum ve kolondaki L hücrelerinden salgılanır; pankreas beta hücrelerinden glukoz bağımlı insülin salınımını artırır, alfa hücrelerinden glukagonu baskılar, mide boşalmasını yavaşlatır ve iştahı azaltır. DPP-4 tarafından hızla yıkılır; GLP-1 reseptör agonistleri ve DPP-4 inhibitörleri tip 2 diyabette kullanılır."
+    ],
+    "trapNote": "GLP-1: L hücreleri, inkretin etkisi, glukoz bağımlı insulinotropik, glukagon baskılayıcı, gastrik boşalmayı yavaşlatıcı, DPP-4 ile yıkılır. GIP: K hücreleri.",
+    "bridgeNote": "GLP-1 reseptör agonistleri (semaglutid, liraglutid) ve DPP-4 inhibitörleri (sitagliptin) inkretin sistemini güçlendirir; SGLT2 inhibitörleri ikinci sıra bir yaklaşımdır.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
   }
 ]

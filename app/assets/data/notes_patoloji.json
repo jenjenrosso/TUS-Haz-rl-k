@@ -123,5 +123,245 @@
     "trapNote": "Dermatitis herpetiformis dermal papillada granüler IgA biriktirir ve Çölyak ile güçlü ilişkilidir.",
     "bridgeNote": "Herediter retinoblastom öykülü adolesanda diz çevresi gece ağrısı osteosarkom alarmıdır.",
     "reference": "Robbins & Cotran Pathologic Basis (10. baskı)"
+  },
+  {
+    "id": "note_pat_006",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tamir, Fibrozis ve Yara İyileşmesi",
+    "title": "Yara İyileşmesi, Fibrozis ve Patolojik Skar Örüntüleri",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Yara iyileşmesi hemostaz, inflamasyon, proliferasyon ve remodelasyon evrelerinden geçer. Granülasyon dokusu, büyüme faktörleri, kollajen dönüşümü ve fibrozis mekanizmaları; keloid, dehissens ve kronik yara gibi patolojik sapmaların temelini oluşturur.",
+    "keyPoints": [
+      "Primer iyileşme: kenarları yaklaşmış temiz yara, ince skar. Sekonder iyileşme: geniş doku kaybı, belirgin granülasyon dokusu ve skar kontraktürü",
+      "Zaman çizelgesi: 24 saat nötrofil; 48–72 saat makrofaj; 5. gün granülasyon dokusu; 2–3. hafta kollajen birikimi (tip III → tip I); aylar remodelasyon. Kırılma gücü 1. hafta %10, 3 ay %70–80",
+      "Granülasyon dokusu: anjiyogenez (VEGF/FGF), fibroblast ve myofibroblastlar, makrofajlar, tip III kollajen/fibronektin/hiyalüronik asit ve ödem",
+      "Büyüme faktörleri: PDGF (kemotaksis), TGF-β (kollajen sentezi/fibrozis), VEGF/FGF (anjiyogenez), EGF/TGF-α (epitelizasyon). Kortikosteroidler TGF-β ve inflamasyonu baskılayarak iyileşmeyi geciktirir",
+      "İyileşmeyi bozan faktörler: enfeksiyon, diyabetes mellitus, iskemi, malnütrisyon (protein, C vitamini, çinko), venöz yetmezlik, ödem, steroid, sigara, ileri yaş",
+      "Keloid: yara sınırını aşar, gerilemez, nüks eder; kalın hiyalinize kollajen. Hipertrofik skar: yara sınırı içinde kalır, geriler",
+      "Dehissens: postoperatif 4–7. gün, pembe-seroz akıntı, kenarların ayrılması; evisserasyonda organlar dışarı çıkar. Risk: obezite, malnütrisyon, diabetes, steroid, enfeksiyon, karın içi basınç artışı",
+      "Fibrozis: kronik hasar → TGF-β/PDGF → fibroblast/stellat hücre aktivasyonu → myofibroblast → kollajen I/III birikimi. Karaciğerde hepatik stellat (Ito) hücreleri ve sinüzoidal kapillerizasyon"
+    ],
+    "confusions": [
+      {
+        "title": "Primer mi sekonder iyileşme mi?",
+        "left": "Primer: cerrahi insizyon, kenarlar yaklaşmış, minimal doku kaybı, ince skar, hızlı iyileşme",
+        "right": "Sekonder: geniş doku kaybı, enfeksiyon, granülasyon dokusu yara tabanını doldurur, belirgin skar ve kontraktür"
+      },
+      {
+        "title": "Keloid mi hipertrofik skar mı?",
+        "left": "Keloid: yara sınırını aşar, gerilemez, nüks eder; kulak memesi, meme, presternal bölge; genetik yatkınlık",
+        "right": "Hipertrofik skar: yara sınırı içinde kalır, zamanla geriler; kesi hattı boyunca sınırlı kalır"
+      },
+      {
+        "title": "Kırılma gücü mü kollajen miktarı mı?",
+        "left": "Kollajen miktarı 2–3. haftada belirgin artar; tip III'ten tip I'e dönüşüm ve çapraz bağlanma artar",
+        "right": "Kırılma gücü kollajen miktarından yavaş artar: 1. hafta ~%10, 3 ay ~%70–80; tam normal güce ulaşmayabilir"
+      }
+    ],
+    "trapNote": "Yara iyileşmesi sorularında zaman çizelgesi, hücre tipi (nötrofil → makrofaj → fibroblast) ve kollajen tipi (III → I) ayrımı yapılmalıdır. Keloid ve hipertrofik skar farkı sık karıştırılır.",
+    "bridgeNote": "Kronik yaralarda altta yatan nedenin (diyabet, iskemi, basınç, venöz staz) düzeltilmesi temel tedavidir. Fibrozis ortak TGF-β yolaklıdır ve ileri evrede geri dönüşsüzdür.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "note_pat_007",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Amiloidoz ve Protein Yanlış Katlanması",
+    "title": "Amiloidoz: Fibril Tipleri, Tanı ve Organ Tutulumu",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Amiloidoz, yanlış katlanmış proteinlerin ekstraselüler beta-kıvrımlı fibriller halinde birikmesiyle organ fonksiyon bozukluğuna yol açan hastalık grubudur. Tip tayini (AL, AA, ATTR, Aβ2M) tedaviyi belirlediği için tanıda zorunludur.",
+    "keyPoints": [
+      "Amiloid: ışık mikroskobunda amorf eozinofilik; elektron mikroskobunda 7,5–10 nm dallanmayan fibriller; antiparalel beta-kıvrımlı tabaka; Kongo kırmızısı (+), polarize ışıkta elma yeşili çift kırılma",
+      "AL: immünoglobulin hafif zinciri (sıklıkla lambda), plazma hücre diskrazisi; makroglossi, periorbital purpura, karpal tünel, restriktif kardiyomiyopati, nefrotik sendrom; tedavi plazma hücre klonuna yönelik",
+      "AA: serum amiloid A (SAA), kronik inflamatuvar hastalıklar (romatoid artrit, İBH, osteomiyelit, bronşektazi, FMF); böbrek (nefrotik sendrom), dalak (sago), karaciğer; tedavi altta yatan hastalığın kontrolü, FMF'de kolşisin",
+      "ATTR: transtiretin; yabanıl tip yaşlı erkeklerde kardiyak amiloidoz (karpal tünel, spinal stenoz, düşük voltaj EKG, 99mTc-PYP tutulumu); mutant tip ailesel polinöropati/kardiyomiyopati; tedavi tafamidis, TTR susturucuları",
+      "Aβ2M: beta-2 mikroglobulin, uzun süreli hemodiyaliz; karpal tünel sendromu, omuz ağrısı, kemik kistleri, patolojik kırık",
+      "Lokalize amiloidoz: Aβ (Alzheimer, serebral amiloid anjiyopati), ACal (medüller tiroid karsinomu), AANF (atriyal), AIns (pankreas adacıkları)",
+      "Tanı: doku biyopsisi + Kongo kırmızısı; tür tayini immünhistokimya veya lazer mikrodiseksiyon + kütle spektrometrisi. AL taraması: serum/idrar immünfiksasyonu + serbest hafif zincir oranı. AL dışlanmadan ATTR tanısı konmaz",
+      "Prognoz: kalp tutulumu (restriktif kardiyomiyopati, düşük voltaj EKG) en önemli belirleyicidir; destek tedavisi + komplikasyon yönetimi"
+    ],
+    "confusions": [
+      {
+        "title": "AL mi AA mı?",
+        "left": "AL: immünoglobulin hafif zinciri (lambda), plazma hücre diskrazisi; makroglossi, periorbital purpura, kalp tutulumu, karpal tünel",
+        "right": "AA: serum amiloid A, kronik inflamasyon (RA, FMF, bronşektazi, osteomiyelit); böbrek/nefrotik sendrom ve dalak tutulumu ön planda"
+      },
+      {
+        "title": "ATTR mi AL mi?",
+        "left": "ATTR: transtiretin; yaşlı erkek, kardiyak tutulum + karpal tünel + spinal stenoz; serbest hafif zincir normal, 99mTc-PYP (+); tafamidis",
+        "right": "AL: plazma hücre klonu; serum/idrar immünfiksasyonu veya serbest hafif zincir pozitif; makroglossi, purpura; kemoterapi + kök hücre nakli"
+      },
+      {
+        "title": "Kongo kırmızısı pozitifliği tanı için yeterli mi?",
+        "left": "Kongo kırmızısı + elma yeşili çift kırılma amiloid birikimini gösterir; tip ayrımı yapmaz",
+        "right": "Tür tayini immünhistokimya veya kütle spektrometrisiyle yapılır; AL/ATTR ayrımı tedaviyi değiştirdiği için zorunludur"
+      }
+    ],
+    "trapNote": "Amiloidozda ilk adım Kongo kırmızısıyla birikimi doğrulamak, ikinci adım immünhistokimya/kütle spektrometrisiyle tipi belirlemektir. Klinik ipuçları (makroglossi → AL, karpal tünel + kardiyomiyopati → ATTR, hemodiyaliz → Aβ2M, kronik inflamasyon → AA) tipi öngörmede yardımcıdır.",
+    "bridgeNote": "Amiloidoz tedavisi tipine göre tamamen farklıdır; AL'de kemoterapi, ATTR'de TTR stabilizatörü, AA'da antiinflamatuvar tedavi kullanılır. Kalp tutulumu prognozu belirler.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "note_pat_008",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hipersensitivite Reaksiyonları Tip I-IV",
+    "title": "Hipersensitivite Reaksiyonları: Tip I-IV Ayırıcı Tanısı",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Coombs ve Gell sınıflamasına göre hipersensitivite reaksiyonları tip I (IgE), tip II (sitotoksik antikor), tip III (immün kompleks) ve tip IV (T hücre aracılı) olarak dört grupta incelenir. Zamanlama, aracı mekanizma ve pasif transfer özellikleri ayırıcı tanının temelidir.",
+    "keyPoints": [
+      "Tip I: IgE + mast hücre/bazofil; dakikalar; mediatörler histamin, triptaz (erken), lökotrien ve prostaglandinler (geç); anafilaksi, ürtiker, astım, alerjik rinit, gıda/ilaç alerjisi",
+      "Anafilaksi: ürtiker/anjiyoödem + bronkospazm + hipotansiyon; ilk tedavi IM adrenalin (uyluk ön-dış), ardından oksijen, sıvı, antihistaminik, kortikosteroid; bifazik reaksiyon için izlem",
+      "Tip II: IgG/IgM hücre yüzeyi veya matriks antijenine bağlanır; kompleman lizisi, opsonizasyon/fagositoz, ADCC, reseptör stimülasyonu/blokajı; otoimmün hemolitik anemi, Rh hastalığı, Goodpasture, romatizmal ateş, pemfigus, miyastenia gravis, Graves",
+      "Tip III: çözünür immün kompleksler damar duvarında/glomerülde birikir; kompleman + nötrofil; saatler-günler; serum hastalığı, Arthus, PSGN, SLE, endokardit, kriyoglobulinemi, polarteritis nodoza",
+      "Tip IV: T hücre aracılı (Th1 → makrofaj/IFN-γ, Th17 → nötrofil/IL-17, CD8+ CTL → sitotoksisite); 48–72 saat; kontakt dermatit, tüberkülin testi, granülomatöz hastalıklar, ilaç döküntüleri, transplant reddi",
+      "Pasif transfer: Tip I-III serum/antikorla; Tip IV T hücreleriyle. Kompleman tip II ve III'te belirgindir",
+      "Hipersensitivite pnömonisi: organik antijen sonrası 4–8 saatte ateş, öksürük, dispne; presipitan IgG; tip III + tip IV birlikte",
+      "İlaç reaksiyonları: tip I (penisilin ürtikeri), tip II (hemolitik anemi), tip III (serum hastalığı, vaskülit), tip IV (morbilliform döküntü, DRESS, SJS/TEN, AGEP)"
+    ],
+    "confusions": [
+      {
+        "title": "Tip II mi Tip III mü?",
+        "left": "Tip II: antikor hücre yüzeyi/matriks antijenine bağlanır; Goodpasture lineer immünfloresan; hemoliz, sitopeni",
+        "right": "Tip III: çözünür immün kompleksler damar/glomerülde birikir; PSGN'de subepitelyal hump ve granüler boyanma; serum hastalığı, vaskülit"
+      },
+      {
+        "title": "Tip I mi Tip IV mü?",
+        "left": "Tip I: IgE + mast hücre, dakikalar, ürtiker/anafilaksi; antihistaminik/steroid yardımcı, adrenalin temel",
+        "right": "Tip IV: T hücre, 48–72 saat, egzamatöz/veziküler kontakt dermatit, PPD, granülom; topikal steroid, antijenden kaçınma"
+      },
+      {
+        "title": "Anafilaksi mi anjiyoödem mi?",
+        "left": "Anafilaksi: akut ürtiker + bronkospazm + hipotansiyon; mast hücre/IgE; adrenalin endike",
+        "right": "Herediter anjiyoödem: C1 inhibitör eksikliği, Bradikinin aracılı; ürtiker yok, larenks ödemi olabilir; adrenalin etkisiz, C1-INH konsantresi, ikatibant veya taze donmuş plazma kullanılır"
+      }
+    ],
+    "trapNote": "Hipersensitivite sorusunda önce zamanlama (dakikalar → I, saatler → II/III, 48–72 saat → IV), sonra aracı (IgE, IgG antikor, immün kompleks, T hücre) ve pasif transfer (serum mu T hücre mi) değerlendirilir.",
+    "bridgeNote": "Anafilaksi ve DRESS/SJS gibi ciddi ilaç reaksiyonları acil tanı-tedavi gerektirir. Tip IV reaksiyonlar T hücreleriyle pasif transfer edilebilir; bu klasik ayrım sınavlarda sık sorgulanır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "note_pat_009",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tümör Genetiği: Onkogenler ve Tümör Baskılayıcı Genler",
+    "title": "Tümör Genetiği: Onkogenler, Tümör Baskılayıcı Genler ve Kalıtsal Kanser Sendromları",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Neoplazi gelişimi, proto-onkogenlerin kazanım işlevli aktivasyonu ve tümör baskılayıcı genlerin işlev kaybıyla hücre çoğalması, apoptoz ve DNA onarımının bozulmasına dayanır. Kalıtsal sendromlar bu mekanizmaların germ hattı mutasyonlarıyla ortaya çıkan klinik yansımalarıdır.",
+    "keyPoints": [
+      "Onkogenler: proto-onkogenlerin kazanım işlevli değişiklikleri; tek allel yeterli, baskın etki. Mekanizmalar: nokta mutasyonu (RAS), amplifikasyon (HER2, MYC), translokasyon (BCR-ABL, c-MYC, BCL2, CCND1)",
+      "Tümör baskılayıcı genler: işlev kaybı, hücresel düzeyde iki allelin inaktivasyonu (iki-hit hipotezi). RB1 (retinoblastom), TP53 (Li-Fraumeni), APC (FAP), BRCA1/2 (meme-over), PTEN (Cowden), VHL, NF1/2, CDKN2A, MEN1",
+      "RB1: pRb E2F'yi bağlar; kaybı G1/S geçişini serbest bırakır. Germ hattı mutasyonu → erken, bilateral, multifokal retinoblastom + osteosarkom riski. Sporadik form geç, tek taraflı",
+      "TP53: 'genomun bekçisi'; DNA hasarında G1/S duraklaması, onarım veya apoptoz. Li-Fraumeni sendromu: sarkom, premenopozal meme kanseri, beyin tümörü, lösemi, adrenokortikal karsinom",
+      "Kolorektal karsinom yolları: CIN (APC → KRAS → SMAD4 → TP53; sol kolon, FAP) ve MSI (MMR kaybı; sağ kolon, müsinöz, Lynch veya sporadik MLH1 hipermetilasyonu; BRAF V600E sporadikte pozitif)",
+      "Hedefe yönelik tedaviler: BCR-ABL1 → imatinib; HER2 → trastuzumab; EGFR mutasyonu → osimertinib; BRAF V600E → vemurafenib/dabrafenib; BRCA + PARP inhibitörü sentetik letalite",
+      "Moleküler tanı: IHC (protein), FISH/CISH (amplifikasyon/translokasyon), RT-PCR (füzyon/mutasyon), NGS (çoklu gen paneli), sıvı biyopsi (ctDNA)",
+      "Kalıtsal sendromlarda germ hattı mutasyonu tüm hücrelerde bulunur; tümör dokusunda ikinci allel kaybı (LOH) gelişir. Genetik danışma, aile taraması ve risk azaltıcı önlemler önemlidir"
+    ],
+    "confusions": [
+      {
+        "title": "Onkogen mi tümör baskılayıcı mı?",
+        "left": "Onkogen: kazanım işlevi, tek allel, baskın; RAS, HER2, MYC, BCR-ABL. Hedefe yönelik inhibitörlerle baskılanır",
+        "right": "Tümör baskılayıcı: işlev kaybı, iki allel, resesif; RB1, TP53, APC, BRCA1/2. Kayıp fonksiyonu geri kazandırılmaya çalışılır"
+      },
+      {
+        "title": "CIN mi MSI mı?",
+        "left": "CIN: APC başlangıçlı adenom-karsinom dizisi, KRAS, TP53; sol kolon, FAP, sporadik tümörlerin çoğu",
+        "right": "MSI: MMR gen kaybı; sağ kolon, müsinöz/medüller histoloji, Lynch sendromu veya sporadik MLH1 hipermetilasyonu; immün kontrol noktası inhibitörlerine duyarlı"
+      },
+      {
+        "title": "Moleküler test mi morfoloji mi?",
+        "left": "Morfoloji + IHC: tümör tipi ve kökeni (sitokeratin, TTF-1, CD20, p40), MMR ve HER2 gibi prognostik/prediktif belirteçler",
+        "right": "Moleküler test: hedeflenebilir mutasyon/füzyon (EGFR, ALK, BRAF, BCR-ABL1, BRCA) ve MSI/TMB; tedavi seçimini belirler"
+      }
+    ],
+    "trapNote": "Tümör genetiğinde 'kazanım mı kayıp mı' sorusu temel ayrımdır: onkogenler kazanım, tümör baskılayıcılar kayıp. Kalıtsal sendromlarda iki-hit kuralı ve ikinci allelin tümör dokusunda kaybı unutulmamalıdır.",
+    "bridgeNote": "Hedefe yönelik tedavilerde direnç mekanizmaları (ikincil mutasyonlar, amplifikasyon, yolak aktivasyonu) sık görülür; tedavi seçimi ve izlem moleküler testlerle yönlendirilir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "note_pat_010",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Vaskülitler: ANCA ve İmmün Kompleks Hastalıkları",
+    "title": "Vaskülitler: Damar Boyutu, ANCA ve İmmün Kompleks Mekanizmaları",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Vaskülitler damar duvarının inflamatuvar hasarıyla seyreder ve tutulan damar boyutu, immün mekanizma (immün kompleks, pauci-immün/ANCA, antikor aracılı) ve granülom varlığına göre sınıflanır. Klinik bulgular tutulan organa ve damar çapına göre değişir.",
+    "keyPoints": [
+      "Büyük damar: dev hücreli arterit (GCA; >50 yaş, temporal arter, çene kladikasyonu, görme kaybı, ESR ↑, granülomatöz inflamasyon) ve Takayasu arteriti (<40 yaş kadın, aort ve ana dalları, nabız kaybı, kan basıncı farkı, hipertansiyon, HLA-B52)",
+      "Orta damar: poliarteritis nodoza (PAN; ANCA (−), glomerülonefrit yok, mikroanevrizma, mononöritis multipleks, HBV ilişkisi, tedavi steroid + siklofosfamid), Kawasaki (<5 yaş, >5 gün ateş + mukokutanöz bulgular, koroner anevrizma, IVIG + aspirin), Buerger (genç sigara içici, ekstremite iskemisi)",
+      "Küçük damar ANCA ilişkili: GPA (c-ANCA/PR3, üst/alt solunum + böbrek, nekrotizan granülom), MPA (p-ANCA/MPO, granülom yok, akciğer-böbrek), EGPA (astım + eozinofili + granülom, p-ANCA)",
+      "ANCA mekanizması: PR3 veya MPO'ya karşı antikorlar nötrofili aktive eder; degranülasyon, ROS ve NET oluşumuyla küçük damar nekrozu. Doku depoziti pauci-immündür",
+      "İmmün kompleks vaskülitleri: IgA vasküliti (çocuk, üst solunum yolu enfeksiyonu sonrası palpabl purpura + artrit + karın ağrısı + glomerülonefrit; trombosit normal; IgA depoziti), SLE, HBV/HCV ilişkili vaskülitler, serum hastalığı",
+      "Değişken damar boyutu: Behçet hastalığı (oral/genital ülser, üveit, paterji, HLA-B51; arter ve ven trombozu/anevrizma)",
+      "Tedavi ilkeleri: ANCA vaskülitlerinde yüksek doz steroid + rituksimab/siklofosfamid, ciddi hastalıkta plazmaferez; GCA'da görme tehdidinde hemen steroid; PAN'da steroid + siklofosfamid; IgA vaskülitinde destek tedavisi",
+      "Prognoz: ANCA vaskülitlerinde hızlı ilerleyen glomerülonefrit ve alveolar hemoraji; GCA'da kalıcı görme kaybı; PAN'da GIS kanama ve nöropati; Kawasaki'de koroner anevrizma ve tromboz"
+    ],
+    "confusions": [
+      {
+        "title": "ANCA ilişkili mi immün kompleks mi?",
+        "left": "ANCA: pauci-immün depozit, GPA/MPA/EGPA, nekrotizan glomerülonefrit, alveolar hemoraji; c-ANCA/PR3 (GPA), p-ANCA/MPO (MPA/EGPA)",
+        "right": "İmmün kompleks: granüler depozit, kompleman tüketimi; IgA vasküliti, SLE, HBV/HCV, serum hastalığı, PSGN (SLE/PAN dışı)"
+      },
+      {
+        "title": "GCA mı Takayasu mu?",
+        "left": "GCA: >50 yaş, temporal arter ve dalları, baş ağrısı, çene kladikasyonu, görme kaybı, ESR/CRP ↑; tanı temporal arter biyopsisi; steroid hemen",
+        "right": "Takayasu: <40 yaş kadın, aort ve ana dalları, nabız kaybı, kollar arası kan basıncı farkı, hipertansiyon, üfürüm; anjiyografi/MRG; HLA-B52"
+      },
+      {
+        "title": "PAN mı MPA mı?",
+        "left": "PAN: orta boy damar, ANCA negatif, glomerülonefrit yok, mikroanevrizma, HBV ilişkisi; steroid + siklofosfamid",
+        "right": "MPA: küçük damar, p-ANCA/MPO pozitif, pauci-immün kresentli glomerülonefrit, pulmoner kapillerit, granülom yok"
+      }
+    ],
+    "trapNote": "Vaskülit sorusunda önce tutulan damar boyutu (büyük/orta/küçük), sonra ANCA durumu ve immün depozit paterni, ardından organ tutulumu (üst solunum yolu, akciğer, böbrek, deri, sinir) değerlendirilir.",
+    "bridgeNote": "ANCA vaskülitlerinde hızlı tanı ve tedavi böbrek ve akciğer hasarını önler. GCA'da görme kaybı acil kabul edilir; Kawasaki'de koroner tutulum ekokardiyografiyle izlenir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "note_pat_011",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Serviks, Endometrium ve Over Patolojisi",
+    "title": "Serviks, Endometrium ve Over Patolojisi: Başlıca Tümörler ve Ayırıcı Tanı",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Kadın genital sistem patolojisinde servikal karsinom HPV ilişkili bir süreçtir; endometrial karsinom östrojen fazlalığı (Tip I) veya atrofi/p53 (Tip II) zemininden gelişir; over tümörleri epitelyal, germ hücre ve sex kord-stromal olarak sınıflanır. Ayırıcı tanı histoloji, immünhistokimya ve tümör belirteçleriyle yapılır.",
+    "keyPoints": [
+      "Serviks: yüksek riskli HPV (16/18) → E6 p53 degradasyonu, E7 pRb inaktivasyonu; p16 blok pozitif; koilositoz → CIN → invaziv skuamöz hücreli karsinom (en sık) veya adenokarsinom. Tarama HPV DNA + Pap smear; HPV aşısı primer korunma",
+      "Endometrium Tip I (endometrioid): obezite, anovulasyon, nulliparite, tamoksifen; endometriyal hiperplazi; PTEN/PIK3CA/KRAS, MSI; reseptör pozitif; iyi prognoz. Tip II (seröz/berrak hücreli): atrofik endometriyum, TP53, agresif",
+      "Endometrial hiperplazi: atipisiz → düşük malignite riski; atipik/EIN → eşzamanlı karsinom riski %25–40, histerektomi veya yüksek doz progestin + izlem",
+      "Endometriozis: uterus dışında endometrial doku; overde çikolata kisti, dismenore, disparoni, infertilite; laparoskopi + histoloji. Adenomyozis: myometrium içinde endometrial doku; diffüz büyük uterus, menometroraji",
+      "Over epitelyal tümörleri: seröz karsinom en sık malign (bilateral, ileri evre, psammoma cisimcikleri, TP53, BRCA1/2, CA-125 ↑; kökeni sıklıkla fallop tüpü STIC); müsinöz (dev multiloküler, metastazdan ayırt et); endometrioid; berrak hücreli; Krukenberg (GIS metastazı, taşlı yüzük hücreli)",
+      "Over germ hücre tümörleri: matür kistik teratom (en sık, benign, saç-diş-yağ, torsiyon riski), immatür teratom (nöroepitelyal doku, malign, BEP), disgerminom (en sık malign germ hücre tümörü, LDH ↑), yolk sac tümörü (AFP ↑, Schiller-Duval), koryokarsinom (hCG ↑)",
+      "Over sex kord-stromal tümörleri: granüloza hücreli (östrojen, endometrial hiperplazi, inhibin ↑, Call-Exner), fibroma (Meigs sendromu), tekoma, Sertoli-Leydig (androjen, virilizasyon)",
+      "Gestasyonel trofoblastik hastalık: komplet mol (diploid, paternal, fetal doku yok, diffüz hidropik villus, risk %15–20), parsiyel mol (triploid, fetal doku var, risk düşük), invaziv mol, koryokarsinom (villus yok, hemoraji/nekroz, akciğer 'top güllesi' metastazı, EMA-CO), PSTT (düşük-orta hCG)"
+    ],
+    "confusions": [
+      {
+        "title": "Endometrial Tip I mi Tip II mi?",
+        "left": "Tip I endometrioid: östrojen fazlalığı, obezite/anovulasyon, hiperplazi zemini, PTEN/MSI, reseptör (+), iyi prognoz",
+        "right": "Tip II seröz/berrak hücreli: atrofik endometriyum, yaşlı hasta, TP53, HER2, agresif, erken peritoneal yayılım"
+      },
+      {
+        "title": "Komplet mol mü parsiyel mol mü?",
+        "left": "Komplet: diploid (46,XX/XY), tamamen paternal, diffüz hidropik villus, fetal doku yok, uterus büyük, hCG çok yüksek, risk %15–20",
+        "right": "Parsiyel: triploid (69,XXY), fetal doku var, fokal değişiklik, hafif trofoblastik hiperplazi, risk düşük"
+      },
+      {
+        "title": "Matür teratom mu immatür teratom mu?",
+        "left": "Matür kistik teratom: benign, genç kadın, ektodermal (saç, diş, yağ) + mezodermal + endodermal dokular, immatür nöroepitelyal doku yok; torsiyon riski",
+        "right": "İmmatür teratom: immatür nöroepitelyal doku içerir, malign davranış; evre/grade'e göre cerrahi + BEP kemoterapisi, AFP takibi"
+      }
+    ],
+    "trapNote": "Jinekolojik patolojide yaş, hormonal durum ve tümör belirteçleri (CA-125, AFP, hCG, LDH, inhibin) ayırıcı tanıyı yönlendirir. Servikste HPV/p16, endometriumda Tip I/II ayrımı, overde epitelyal/germ hücre/sex kord-stromal üçlüsü temel çerçevedir.",
+    "bridgeNote": "Gestasyonel trofoblastik hastalıkta hCG takibi tedavi yanıtının ve nüksün izlenmesinde kritiktir. Over torsiyonu acil cerrahi gerektirir; dermoid kist en yatkın tümördür.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
   }
 ]

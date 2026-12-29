@@ -288,5 +288,1455 @@
     "trapNote": "Kemik tümörü yerleşim kuralı: Epifiz → Dev hücreli tümör / Kondroblastom | Metafiz → Osteosarkom / Osteokondrom | Diyafiz → Ewing sarkomu / Osteoid osteoma.",
     "bridgeNote": "Bilateral retinoblastom öyküsü olan çocukta adolesan dönemde diz ağrısı gelişirse osteosarkom mutlaka dışlanmalıdır.",
     "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_011",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tamir, Fibrozis ve Yara İyileşmesi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "30 yaşında erkek hasta, apandisit nedeniyle laparotomi geçiriyor. Postoperatif 5. günde yara kenarları iyi yaklaşmış, minimal ödem var; yara yerinde hafif kızarıklık ve ince pembe granülasyon dokusu izleniyor. Sütürler sorunsuz alınıyor.\n\nBu Cerrahi yaranın iyileşme tipi ve hücresel-olaylar açısından doğru sıralaması aşağıdakilerden hangisidir?",
+    "options": [
+      "Sekonder iyileşme; 1. günde kollajen sentezi, 3. günde yara gücü %100, skar dokusu geniş",
+      "Primer iyileşme; 3. günde nötrofil ve makrofajlar, 5. günde granülasyon dokusu (fibroblast ve anjiyogenez), 2–3. haftada kollajen birikimi (tip III'ten tip I'e), aylar içinde remodelasyon",
+      "Primer iyileşme; 1. günde nötrofiller kaybolur, 2. günde kollajen tamir edilir, 1. haftada skar olgunlaşır",
+      "Sekonder iyileşme; doku kaybı geniştir, granülasyon dokusu yara tabanını doldurur ve skar kontraktürü gelişir",
+      "Primer iyileşme; iyileşme yalnızca epitel proliferasyonuyla olur, bağ dokusu hiç devreye girmez"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Kenarları iyi yaklaşmış temiz cerrahi yara primer iyileşmeye uyar; sekonder iyileşme geniş doku kaybı ve enfeksiyonla seyreder. Ayrıca kollajen sentezi 1. günde belirgin değildir ve yara gücü 1. haftada %100'e ulaşmaz.",
+      "Doğru: Primer iyileşmede yara kenarları yaklaştırılmıştır. 24 saat içinde nötrofiller gelir ve yüzeyde fibrin pıhtısı oluşur; 3. günde nötrofillerin yerini makrofajlar alır ve granülasyon dokusu gelişmeye başlar. 5. günde granülasyon dokusu (yeni damarlar, fibroblastlar, gevşek ekstraselüler matriks) yara boşluğunu doldurur; kollajen sentezi 2–3. haftada belirginleşir, önce tip III kollajen birikir ve yerini tip I kollajene bırakır. Remodelasyon (MMP aracılı kollajen yıkımı ve yeniden düzenlenmesi) aylar sürer; yara gücü 3 ayda normalin yaklaşık %70–80'ine ulaşır.",
+      "Yanlış: Nötrofiller 1. günde baskındır, 2. günde kaybolmaz; kollajen birikimi 2–3. haftada belirginleşir, 1. haftada olgun skar dokusu oluşmaz.",
+      "Yanlış: Sekonder iyileşme geniş doku kaybı, enfeksiyon veya kenarların yaklaştırılamadığı yaralarda görülür; bu hastada kenarlar iyi yaklaşmıştır ve geniş granülasyon dokusu ile skar kontraktürü beklenmez.",
+      "Yanlış: Yara iyileşmesi yalnızca epitel proliferasyonuyla sınırlı değildir; granülasyon dokusu, anjiyogenez, fibroblast çoğalması ve kollajen sentezi zorunlu bileşenlerdir."
+    ],
+    "trapNote": "Primer iyileşme: temiz, kenarları yaklaşmış yara, minimal doku kaybı. 24 saat: nötrofil; 3. gün: makrofaj + granülasyon başlangıcı; 5. gün: granülasyon dokusu; 2–3. hafta: kollajen (III→I); aylar: remodelasyon.",
+    "bridgeNote": "Yara gücü: 1. hafta ~%10, 3. ay ~%70–80. Kollajenaz (MMP) aktivitesi remodelasyonun temelidir; D vitamini, C vitamini, çinko ve protein eksikliği iyileşmeyi geciktirir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_012",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tamir, Fibrozis ve Yara İyileşmesi",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "62 yaşında erkek hasta, diabetes mellitus ve periferik arter hastalığı nedeniyle ayak tabanında 6 haftadır iyileşmeyen ülserle geliyor. Ülser kenarları düzensiz, tabanı kirli ve sarı nekrotik materyalle kaplı; çevresinde sellülit bulguları var. Hastanın albümini düşük, HbA1c %10,5.\n\nBu hastada yara iyileşmesini geciktiren ve kronik ülsere yol açan faktörler aşağıdakilerin hangisinde en kapsamlı şekilde verilmiştir?",
+    "options": [
+      "Genç yaş, yüksek protein alımı, C vitamini fazlalığı ve sık pansuman",
+      "Diyabetes mellitus (mikrovasküler hastalık, ileri glikasyon ürünleri, nötrofil fonksiyon bozukluğu), enfeksiyon, iskemi, malnütrisyon ve ödem",
+      "Yalnızca yüksek ateş; diyabet ve beslenme durumu iyileşmeyi etkilemez",
+      "Aşırı hareketlilik ve erken sütür alımı",
+      "Kortikosteroid kullanımı iyileşmeyi hızlandırır; bu nedenle steroid bu hastada tedaviye eklenmelidir"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Genç yaş iyileşmeyi olumlu etkiler; yüksek protein ve C vitamini gereksinimi karşılanması iyileşmeyi destekler. Bu hastada sorun kronik metabolik hastalık, iskemi ve enfeksiyondur.",
+      "Doğru: Yara iyileşmesini bozan başlıca faktörler infeksiyon, diyabetes mellitus, malnütrisyon (protein, C vitamini, çinko eksikliği), iskemi/periferik arter hastalığı, venöz yetmezlik, ödem, hematom, yabancı cisim, kortikosteroid ve immünsüpresif kullanımı, ileri yaş, obezite ve sigaradır. Diyabette ileri glikasyon ürünleri kollajen çapraz bağlanmasını bozar, mikrovasküler hastalık doku perfüzyonunu azaltır ve nötrofil-makrofaj fonksiyonları bozulur. Tüm bu etkenler kronik, iyileşmeyen ülsere yol açar.",
+      "Yanlış: Yüksek ateş enfeksiyonu düşündürebilir ancak diyabet, iskemi ve malnütrisyon gibi sistemik faktörler iyileşmeyi doğrudan ve güçlü şekilde etkiler.",
+      "Yanlış: Aşırı hareket veya erken sütür alımı mekanik stresi artırabilir ancak bu hastadaki kronik ülserin asıl nedeni diyabet, iskemi, enfeksiyon ve malnütrisyondur.",
+      "Yanlış: Kortikosteroidler inflamatuvar yanıtı ve fibroblast proliferasyonunu baskılayarak yara iyileşmesini geciktirir; iyileşmeyi hızlandırmaz."
+    ],
+    "trapNote": "Kronik yara nedenleri: diyabet, iskemi (PAH), venöz staz, basınç, enfeksiyon, malnütrisyon, steroid, sigara, yabancı cisim. Diyabetik ülserde nöropati + iskemi + enfeksiyon üçlüsü tipiktir.",
+    "bridgeNote": "Kronik yara yönetiminde altta yatan nedenin düzeltilmesi (glisemi, revaskülarizasyon, basınç boşaltma, debridman, enfeksiyon tedavisi) esastır. Beslenme desteği ve uygun pansuman seçimi iyileşmeyi destekler.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_013",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tamir, Fibrozis ve Yara İyileşmesi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "22 yaşında kadın hasta, kulak memesi kıkırdak piercinginden 3 ay sonra bölgede sert, pembe-kırmızı, gergin bir nodül fark ediyor. Lezyon büyümeye devam ediyor; orijinal yara sınırlarını aşarak kulak memesi çevresine yayılıyor, kaşıntı ve hassasiyet var. Lezyon eksize edildikten sonra aynı bölgede nüks ediyor.\n\nBu lezyonun tanısı ve patolojik özellikleri aşağıdakilerden hangisidir?",
+    "options": [
+      "Hipertrofik skar — yara sınırları içinde kalır, birkaç ay içinde geriler; yalnızca tip III kollajen içerir",
+      "Granülasyon dokusu — bol damar ve inflamatuvar hücre içerir, kendiliğinden geriler",
+      "Keloid — yara sınırlarını aşan aşırı kollajen birikimi (özellikle tip I ve III kollajen), TGF-β aracılı fibroblast aktivasyonu; nüks ve ailevi yatkınlık sıktır",
+      "Yara kontraktürü — miyofibroblastların neden olduğu kalıcı doku kısalması",
+      "Desmoid tümör — monoklonal fibroblast proliferasyonu ve beta-katenin mutasyonu"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Hipertrofik skar yara sınırları içinde kalır ve genellikle zamanla geriler; bu lezyon orijinal yara sınırlarını aşmakta ve nüks etmektedir, bu nedenle keloiddir.",
+      "Yanlış: Granülasyon dokusu yara iyileşmesinin geçici bir evresidir; bol damar, fibroblast ve inflamatuvar hücre içerir ve olgun skara dönüşür. Piercing sonrası sınır aşan kollajenöz nodül keloiddir.",
+      "Doğru: Keloid, yara sınırlarını aşan aşırı kollajen birikimiyle karakterize benign fibroproliferatif lezyondur. Sıklıkla kulak memesi, meme, presternal bölge, omuz ve sırtta görülür; koyu tenli bireylerde ve ailevi yatkınlıkta daha sık. Histolojide kalın, hiyalinize, düzensiz kollajen demetleri (özellikle tip I ve III kollajen) ve artmış TGF-β/fibroblast aktivitesi vardır. Eksizyondan sonra nüks sıktır; intraleyonel steroid, basınç tedavisi ve silicone uygulamaları kullanılır.",
+      "Yanlış: Yara kontraktürü miyofibroblastların neden olduğu, özellikle avuç içi, ayak tabanı ve yanık yaralarında görülen doku kısalmasıdır; kulak memesinde sınır aşan nodül değildir.",
+      "Yanlış: Desmoid tümör (agresif fibromatozis) derin yumuşak dokulardan kaynaklanan, lokal invaziv bir fibroblastik neoplazmdır ve beta-katenin mutasyonuyla ilişkilidir; piercing sonrası kulak memesi lezyonu keloiddir."
+    ],
+    "trapNote": "Keloid = yara sınırını AŞAR, gerilemez, nüks eder. Hipertrofik skar = yara sınırı İÇİNDE kalır, zamanla geriler. Keloidde kollajen demetleri kalın, hiyalinize ve düzensizdir (keloidal kollajen).",
+    "bridgeNote": "Keloid oluşumuna yatkınlık: koyu ten, genç yaş, aile öyküsü, kulak memesi/meme/presternal bölge yaralanması. Tedavide eksizyon + intraleyonel triamsinolon, basınç, silicone jel, radyoterapi veya lazer düşünülebilir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_014",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tamir, Fibrozis ve Yara İyileşmesi",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "55 yaşında erkek hasta, 20 yıldır hepatit C enfeksiyonu ve son 5 yıldır karaciğer sirozu tanısıyla izleniyor. Karında asit, özofagus varisleri ve splenomegali gelişiyor. Karaciğer biyopsisinde geniş bantlar oluşturan kollajen birikimi, rejenerasyon nodülleri ve sinüzoidal kapillerizasyon izleniyor.\n\nBu hastadaki karaciğer fibrozisinin temel hücresel ve moleküler mekanizması aşağıdakilerden hangisidir?",
+    "options": [
+      "Hepatositlerin doğrudan kollajen sentezleyerek bantlar oluşturması",
+      "Kupffer hücrelerinin tek başına kollajen üretmesi ve hepatosit apoptozunu durdurması",
+      "Lenfositlerin safra kanallarını yıkması ve portal ven trombozu",
+      "Disse aralığındaki hepatik stellat (Ito) hücrelerinin TGF-β ve PDGF ile aktive olarak myofibroblastlara dönüşmesi ve tip I/III kollajen biriktirmesi; sinüzoidlerin kapillerizasyonu",
+      "Perisitlerin doğrudan hepatositlere dönüşerek fibrotik nodül oluşturması"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Hepatositler kollajen sentezinin ana kaynağı değildir; hasar gördüklerinde sitokin salgılar ve rejenerasyon nodülleri oluşturur, ancak fibröz bantların kaynağı aktive stellat hücreleridir.",
+      "Yanlış: Kupffer hücreleri makrofajdır; TGF-β ve PDGF salgılayarak stellat hücre aktivasyonuna katkıda bulunur ancak kollajenin ana üreticisi değildirler.",
+      "Yanlış: Kronik hepatit C'de lenfositik infiltrat ve safra hasarı vardır ancak fibrozisin temel mekanizması stellat hücre aktivasyonu ve ekstraselüler matriks birikimidir; portal ven trombozu karaciğer fibrozisinin nedeni değil sonucudur.",
+      "Doğru: Karaciğer fibrozisinin ana hücresi Disse aralığında bulunan hepatik stellat (Ito) hücreleridir. Kronik hasar ve inflamasyon sırasında Kupffer hücreleri ve lenfositlerden salınan TGF-β ve PDGF stellat hücrelerini aktive eder; hücreler vitamin A depolarını kaybeder, myofibroblastlara dönüşür ve tip I ve III kollajen sentezler. Sinüzoidal endotel hücreleri fenestrasyonunu kaybeder (kapillerizasyon), bazal membran oluşur; portal ve santral bölgeler arasında köprüleşen fibrozis nodüler rejenerasyon ve siroza ilerler.",
+      "Yanlış: Perisitler mikrovasküler sistemde bulunur ve kan-beyin bariyeri gibi dokularda rol alır; hepatositlere dönüşmezler ve karaciğer fibrozisinin kaynağı değildirler."
+    ],
+    "trapNote": "Karaciğer fibrozisi: stellat (Ito) hücresi → myofibroblast → kollajen I/III. Aktivatörler: TGF-β, PDGF, ROS. Geri dönüşü erken evrede mümkündür; siroz ileri evrede geri dönüşsüzdür.",
+    "bridgeNote": "Siroz morfolojisi: diffüz fibrozis + rejenerasyon nodülleri; portal hipertansiyon, asit, varis, hepatoselüler karsinom riski. Kronik nedenin (HCV, HBV, alkol, MASH) tedavisi fibrozisin ilerlemesini yavaşlatır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_015",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tamir, Fibrozis ve Yara İyileşmesi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Kırık iyileşmesinin evreleri ve dokularıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "İlk evre hematom ve inflamasyondur; ardından yumuşak kallus (fibrokartilaj, tip II kollajen), sert kallus (örgü kemiği, tip I kollajen) ve remodelasyon (lameller kemik) gelir",
+      "İlk evrede doğrudan lameller kemik oluşur, ardından hematom gelişir",
+      "Yumuşak kallus yalnızca tip I kollajen içerir ve osteoklastlar tarafından oluşturulur",
+      "Remodelasyon evresinde kemik tamamen kıkırdakla yer değiştirir",
+      "Kallus oluşumu için periost ve endostun hiçbir rolü yoktur; iyileşme yalnızca kemik iliği kaynaklıdır"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Kırık iyileşmesi 1) hematom ve akut inflamasyon (ilk günler), 2) yumuşak kallus (fibrokartilaj ve kıkırdak; tip II kollajen; yaklaşık 2–3 hafta), 3) sert kallus (örgü kemiği; osteoblastlar tip I kollajen ve kalsifiye matriks oluşturur; 3–6 hafta), 4) remodelasyon (osteoklast ve osteoblastlarla örgü kemiği lameller kemiğe dönüşür; aylar-yıllar) evrelerinden geçer. Periost ve endost kaynaklı mezenkimal hücreler kallus oluşumunda kritik rol oynar.",
+      "Yanlış: Sıralama tersine çevrilmiştir; kırık sonrası önce hematom ve inflamasyon gelişir, lameller kemik en son remodelasyon evresinde ortaya çıkar.",
+      "Yanlış: Yumuşak kallus kıkırdak ve fibrokartilaj yapısındadır, tip II kollajen içerir; osteoklastlar değil kondrositler ve mezenkimal hücreler oluşturur.",
+      "Yanlış: Remodelasyon evresinde kıkırdak ve örgü kemiği lameller kemiğe dönüşür; kemiğin kıkırdakla yer değiştirmesi doğru değildir.",
+      "Yanlış: Periost ve endost, osteoprogenitör hücrelerin kaynağı olarak kallus oluşumunda temel rol oynar; iyileşme yalnızca kemik iliğine bağlı değildir."
+    ],
+    "trapNote": "Kırık iyileşmesi: hematom/inflamasyon → yumuşak kallus (fibrokartilaj, tip II) → sert kallus (örgü kemiği, tip I) → remodelasyon (lameller kemik). Periost/endost kaynaklı mezenkimal hücreler esastır.",
+    "bridgeNote": "Kırık iyileşmesini bozan faktörler: instabilite, yetersiz kanlanma, enfeksiyon, beslenme yetersizliği, steroid, sigara, diabetes, paratiroid/C vitamini bozuklukları. Kaynamama (nonunion) ve malunion komplikasyonlarıdır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_016",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tamir, Fibrozis ve Yara İyileşmesi",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Granülasyon dokusunun hücresel ve ekstraselüler bileşenleri aşağıdakilerin hangisinde en doğru şekilde verilmiştir?",
+    "options": [
+      "Yeni oluşan kapillerler (anjiyogenez), fibroblastlar ve myofibroblastlar, makrofajlar, gevşek ekstraselüler matriks (tip III kollajen, fibronektin, hiyalüronik asit) ve ödem",
+      "Yoğun, hiyalinize tip I kollajen demetleri ve az sayıda damar içeren olgun skar dokusu",
+      "Yalnızca nötrofiller ve fibrin pıhtısı içeren eksüda",
+      "Kireçlenmiş matriks ve osteoblastlar içeren örgü kemiği",
+      "Lenfositler ve plazma hücreleriyle çevrili kazeöz granülom"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Granülasyon dokusu, yara iyileşmesinin proliferatif evresinde oluşan, pembe, yumuşak ve bol damarlı dokudur. Bileşenleri: VEGF ve FGF etkisiyle tomurcuklanan yeni kapillerler (anjiyogenez), çoğalan fibroblastlar ve miyofibroblastlar (kontraksiyon), temizlik ve büyüme faktörü salgılayan makrofajlar, gevşek ekstraselüler matriks (tip III kollajen, fibronektin, hiyalüronik asit, proteoglikanlar) ve ödemdir. Zamanla damarlar geriler, kollajen tip I'e dönüşür ve olgun skar oluşur.",
+      "Yanlış: Yoğun hiyalinize tip I kollajen ve az damar olgun skar dokusunun özelliğidir; granülasyon dokusu bol damarlı ve gevşek matriksli, erken dönem dokusudur.",
+      "Yanlış: Nötrofiller ve fibrin pıhtısı inflamasyon evresinin başlangıcında görülür; granülasyon dokusu proliferatif evrenin özelliğidir.",
+      "Yanlış: Kireçlenmiş matriks ve osteoblastlar kemik oluşumu/kırık iyileşmesiyle ilişkilidir; granülasyon dokusunun bileşeni değildir.",
+      "Yanlış: Kazeöz granülom tüberküloz gibi kronik enfeksiyonlarda görülür; granülasyon dokusu yara iyileşmesinin normal bileşenidir."
+    ],
+    "trapNote": "Granülasyon dokusu = anjiyogenez + fibroblast/myofibroblast + makrofaj + gevşek ECM (tip III kollajen, fibronektin, hiyalüronik asit) + ödem. Olgun skar = tip I kollajen + az damar.",
+    "bridgeNote": "Myofibroblastlar α-düz kas aktini içerir ve yara kontraksiyonunu sağlar. Granülasyon dokusunun aşırı oluşumu pyojenik granülom gibi lezyonlara yol açabilir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_017",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tamir, Fibrozis ve Yara İyileşmesi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Yara iyileşmesini düzenleyen büyüme faktörleri ve sitokinlerle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "PDGF, fibroblastlar, myofibroblastlar ve makrofajlar için kemotaktiktir ve erken yara iyileşmesinde etkilidir",
+      "TGF-β, kollajen sentezini azaltarak ve fibroblast proliferasyonunu baskılayarak fibrozisi önler",
+      "VEGF ve FGF, anjiyogenezi uyararak granülasyon dokusundaki yeni damar oluşumunu destekler",
+      "EGF ve TGF-α, epitel hücrelerinin proliferasyonunu ve reepitelizasyonu uyarır",
+      "Kortikosteroidler TGF-β ve inflamatuvar yanıtı baskılayarak yara iyileşmesini geciktirir"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Doğru ifade: PDGF trombositler, makrofajlar ve endotel tarafından salgılanır; fibroblast ve düz kas hücrelerini yara bölgesine çeker, erken granülasyon dokusu oluşumunu başlatır.",
+      "YANLIŞ İFADE (Doğru cevap): TGF-β, yara iyileşmesinin en güçlü profibrotik sitokinidir; fibroblast proliferasyonunu ve kollajen sentezini artırır, fibrozisi teşvik eder. Bu nedenle ifadedeki etki tam tersidir.",
+      "Doğru ifade: VEGF endotel hücre proliferasyonu ve permeabiliteyi artırarak anjiyogenezi başlatır; FGF de endotel ve fibroblast çoğalmasını uyarır. Böylece granülasyon dokusunun damarlanması sağlanır.",
+      "Doğru ifade: EGF ve TGF-α keratinosit proliferasyonu ve migrasyonunu uyararak yara yüzeyinin epitelle kaplanmasını (reepitelizasyon) sağlar.",
+      "Doğru ifade: Kortikosteroidler inflamatuvar hücre infiltrasyonunu, sitokin salınımını ve fibroblast proliferasyonunu baskılar; bu nedenle yara iyileşmesini geciktirir ve enfeksiyon riskini artırır."
+    ],
+    "trapNote": "Büyüme faktörleri: PDGF (fibroblast kemotaksisi), TGF-β (fibrozis, kollajen), VEGF/FGF (anjiyogenez), EGF/TGF-α (epitelizasyon). Kortikosteroid ve kötü beslenme iyileşmeyi geciktirir.",
+    "bridgeNote": "TGF-β aşırı aktivitesi keloid, siroz, pulmoner fibrozis ve sistemik sklerozisin patogenezinde rol oynar. Anti-TGF-β tedaviler fibrozis için araştırılmaktadır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_018",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tamir, Fibrozis ve Yara İyileşmesi",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "58 yaşında obez erkek hasta, acil kolon cerrahisi sonrası 5. günde ani başlayan karın ağrısı, yara yerinden bol pembe-seroz kanlı akıntı ve pansumanın ıslanmasıyla bildiriliyor. Yara kenarları ayrılmış; pansuman açıldığında barsak anslarının yara aralığından dışarı çıktığı görülüyor. Hastanın serum albümini 2,4 mg/dL, kan şekeri 280 mg/dL; postoperatif dönemde öksürük ve karın içi basınç artışı öyküsü var.\n\nBu komplikasyon ve en önemli risk faktörleri aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Yara enfeksiyonu — yalnızca yüzeyel cerrahi alan enfeksiyonu, barsak evisserasyonuyla ilişkili değildir",
+      "Keloid oluşumu — aşırı kollajen birikimi, yara kenarlarının ayrılmasına yol açmaz",
+      "Yara dehissensı ve evisserasyon — obezite, malnütrisyon/hipoalbüminemi, diabetes mellitus, enfeksiyon, kortikosteroid kullanımı ve karın içi basınç artışı (öksürük, ileus, asit)",
+      "Normal granülasyon dokusu gelişimi — 5. günde barsak anslarının görünmesi beklenen bir bulgudur",
+      "Flebit ve pulmoner emboli — yara ayrılmasıyla ilişkisiz ayrı bir komplikasyondur"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Yara enfeksiyonu iyileşmeyi geciktirir ve dehissense katkıda bulunabilir ancak burada barsak anslarının dışarı çıkması evisserasyondur; yüzeyel enfeksiyon tek başına bu tabloyu açıklamaz.",
+      "Yanlış: Keloid aşırı kollajen birikimiyle oluşan, yara sınırını aşan nodüler lezyondur; yara kenarlarının ayrılması ve organ evisserasyonu yapmaz.",
+      "Doğru: Yara dehissensı (kenarların ayrılması) ve evisserasyon (organların dışarı çıkması) postoperatif 4–7. günlerde görülen ciddi komplikasyondur. Risk faktörleri obezite, malnütrisyon ve hipoalbüminemi, diabetes mellitus, enfeksiyon, yetersiz dikiş tekniği, kortikosteroid ve immünsüpresif kullanımı, yaş, sigara ve postoperatif karın içi basıncı artıran durumlar (öksürük, kusma, ileus, asit) ile erken dönemde karın duvarına aşırı yük bindiren aktivitelerdir. Tedavi acil cerrahi yara kapatılmasıdır.",
+      "Yanlış: Postoperatif 5. günde barsak anslarının yara yerinden dışarı çıkması normal granülasyon dokusu değil, evisserasyon gibi acil cerrahi gerektiren bir komplikasyondur.",
+      "Yanlış: Flebit ve pulmoner emboli postoperatif dönemde görülebilir ancak yara ayrılması ve barsak anslarının görünmesiyle ilişkili değildir; bu tablo dehissens/evisserasyondur."
+    ],
+    "trapNote": "Dehissens: 4–7. gün, pembe-seroz akıntı, yara kenarlarının ayrılması. Evisserasyon: organların dışarı çıkması; acil cerrahi. Risk: obezite, malnütrisyon, diabetes, steroid, enfeksiyon, karın içi basınç artışı.",
+    "bridgeNote": "Dehissens öncesi tipik uyarı: ani pembe-seroz kanlı akıntı (periton sıvısı). Tam kat yara ayrılmasında acil laparotomi ve onarım gerekir; yüzeyel ayrılmada ise ikincil iyileşme düşünülebilir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_019",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tamir, Fibrozis ve Yara İyileşmesi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Yara iyileşmesinin evreleri ve doku özellikleriyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Yara iyileşmesi hemostaz, inflamasyon, proliferasyon ve remodelasyon evrelerinden oluşur",
+      "İnflamasyon evresinde nötrofiller ilk saatlerde gelir; ardından makrofajlar doku temizliğini yapar ve büyüme faktörleri salgılar",
+      "Remodelasyon evresinde tip III kollajen yerini tip I kollajene bırakır; kollajenaz (MMP) aktivitesi artar ve doku kırılma gücü 3 ayda normalin yaklaşık %70–80'ine ulaşır",
+      "Cerrahi sütürler 24. saatte alınmalıdır; cilt yara iyileşmesi 2. günde tamamen tamamlanır ve doku kırılma gücü 1. haftada %100'e ulaşır",
+      "C vitamini, çinko, protein eksikliği ve E vitamini fazlalığı kollajen sentezini bozarak iyileşmeyi geciktirebilir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Yara iyileşmesi 1) hemostaz (vazokonstriksiyon, trombosit agregasyonu, fibrin pıhtısı), 2) inflamasyon, 3) proliferasyon (granülasyon dokusu, anjiyogenez, reepitelizasyon) ve 4) remodelasyon (kollajen yeniden düzenlenmesi, skar olgunlaşması) evrelerini içerir.",
+      "Doğru ifade: Nötrofiller yara bölgesine ilk 24–48 saatte hakimdir; 48–72 saatte makrofajlar baskın hale gelir. Makrofajlar debridman yapar ve PDGF, TGF-β, VEGF, FGF gibi büyüme faktörleri salgılar.",
+      "Doğru ifade: Remodelasyon evresinde kollajen tip III, MMP (kollajenaz) aracılı yıkımla tip I kollajene dönüşür ve çapraz bağlanma artar. Doku kırılma gücü 1. haftada ~%10, 3 ayda ~%70–80'e ulaşır; hiçbir zaman %100 olmayabilir.",
+      "YANLIŞ İFADE (Doğru cevap): Cerrahi sütürler yara bölgesine göre genellikle 5–14. günlerde alınır; 24. saatte alınması yara ayrılmasına yol açar. Cilt yara iyileşmesi 2. günde tamamlanmaz; yara kırılma gücü 1. haftada yalnızca ~%10 civarındadır ve %100'e 1 haftada ulaşmaz.",
+      "Doğru ifade: Kollajen sentezi için C vitamini (prolil ve lizin hidroksilasyonu kofaktörü), çinko, demir ve protein gereklidir; eksiklikleri iyileşmeyi geciktirir. E vitamininin yüksek dozları antioksidan ve antikoagülan etkileriyle kollajen sentezini ve yara gücünü olumsuz etkileyebilir."
+    ],
+    "trapNote": "Zaman çizelgesi: 24 saat nötrofil; 3. gün makrofaj + granülasyon başlangıcı; 5. gün granülasyon dokusu; 2–3. hafta kollajen birikimi; aylar remodelasyon. Kırılma gücü: 1 hafta %10, 3 ay %70–80.",
+    "bridgeNote": "Sütür alma zamanı yara bölgesine göre değişir: yüz 3–5 gün, gövde 7–10 gün, ekstremite 10–14 gün, yüksek gerilim alanları daha uzun. Yara bakımı ve beslenme desteği iyileşmenin hızını belirler.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_020",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Amiloidoz ve Protein Yanlış Katlanması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "62 yaşında kadın hasta, 15 yıldır romatoid artrit nedeniyle izleniyor. Son 1 yılda giderek artan ödem, proteinüri (4,5 g/gün), hipoalbüminemi ve hiperlipidemi gelişiyor. Böbrek biyopsisinde glomerüler mezangium ve kapiller duvarlarda amorf, eozinofilik, hücresiz birikimler saptanıyor; Kongo kırmızısı ile kırmızı boyanıyor ve polarize ışıkta elma yeşili çift kırılma veriyor. İmmünhistokimyasal incelemede amiloid A proteini pozitif bulunuyor.\n\nBu hastadaki amiloidoz tipi ve fibril proteini aşağıdakilerden hangisidir?",
+    "options": [
+      "AL amiloidozu — immünoglobulin hafif zinciri",
+      "ATTR amiloidozu — transtiretin",
+      "Aβ2M amiloidozu — beta-2 mikroglobulin",
+      "Aβ amiloidozu — amiloid beta peptidi",
+      "AA amiloidozu — serum amiloid A (SAA) proteini; kronik inflamatuvar hastalığa ikincil"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: AL amiloidozu plazma hücre diskrazisi (miyelom, monoklonal gammopati) zemininde gelişir; fibril proteini immünoglobulin hafif zinciridir. Bu hastada romatoid artrit öyküsü ve amiloid A pozitifliği AA amiloidozunu gösterir.",
+      "Yanlış: ATTR amiloidozu transtiretin kaynaklıdır; ailesel polinöropati veya yaşlılarda kardiyak tutulumla seyreder. Amiloid A pozitifliği AA tipini gösterir.",
+      "Yanlış: Aβ2M amiloidozu uzun süreli hemodiyaliz alan hastalarda beta-2 mikroglobulin birikimiyle gelişir; karpal tünel ve kemik lezyonları yapar. Bu hastada romatoid artrit ve amiloid A pozitifliği vardır.",
+      "Yanlış: Aβ amiloidi Alzheimer hastalığında beyin parenkiminde ve serebral amiloid anjiyopatide birikir; sistemik amiloidozun nedeni değildir.",
+      "Doğru: Kronik inflamatuvar hastalıklar (romatoid artrit, inflamatuvar barsak hastalığı, kronik osteomiyelit, bronşektazi) ve ailesel Akdeniz ateşi gibi durumlarda karaciğer tarafından üretilen serum amiloid A (SAA) proteini amiloid fibrillerine dönüşür ve böbrek, dalak, karaciğer, lenf düğümleri gibi organlarda birikir (sekonder/AA amiloidoz). Böbrek tutulumu sıklıkla nefrotik sendromla seyreder. Kongo kırmızısı pozitifliği ve polarize ışıkta elma yeşili çift kırılma tanısaldır; tür tayini immünhistokimya veya kütle spektrometrisiyle yapılır."
+    ],
+    "trapNote": "AA = serum amiloid A (SAA), kronik inflamasyon (romatoid artrit, FMF, bronşektazi, osteomiyelit); sıklıkla böbrek (nefrotik sendrom), dalak, karaciğer. AL = hafif zincir (plazma hücre diskrazisi).",
+    "bridgeNote": "AA amiloidozunda altta yatan inflamatuvar hastalığın kontrolü birikimi yavaşlatır. FMF'de kolşisin amiloidozu önler. Tanı doku biyopsisiyle (rektal, abdominal yağ, böbrek) konur.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_021",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Amiloidoz ve Protein Yanlış Katlanması",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "AL amiloidozunun fibril proteini, kaynağı ve ilişkili olduğu durum aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "İmmünoglobulin hafif zinciri (sıklıkla lambda) — plazma hücre diskrazisi (multipl miyelom, monoklonal gammopati); Kongo kırmızısı pozitif",
+      "Serum amiloid A proteini — kronik inflamatuvar hastalıklar; Kongo kırmızısı negatif",
+      "Transtiretin — yaşlılarda kardiyak tutulum; Kongo kırmızısı negatif",
+      "Beta-2 mikroglobulin — uzun süreli hemodiyaliz; Kongo kırmızısı negatif",
+      "Amiloid beta peptidi — Alzheimer hastalığı; sistemik tutulum yapar"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: AL (amiloid hafif zincir) amiloidozu, klonal plazma hücre diskrazileri (multipl miyelom, MGUS, Waldenström) zemininde ortaya çıkar. Fibril proteini immünoglobulin hafif zinciridir; sıklıkla lambda tipi (λ) hafif zincir baskındır. Biyopside Kongo kırmızısı pozitif, polarize ışıkta elma yeşili çift kırılma görülür. Kalp, böbrek, dil, periferik sinir ve cilt tutulumu sıktır.",
+      "Yanlış: Serum amiloid A (AA) amiloidozu kronik inflamatuvar hastalıklara ikincildir ve Kongo kırmızısı pozitiftir; AL amiloidozunun proteini immünoglobulin hafif zinciridir.",
+      "Yanlış: Transtiretin (ATTR) amiloidozu da Kongo kırmızısı pozitiftir; AL amiloidozunun fibril proteini değildir.",
+      "Yanlış: Beta-2 mikroglobulin (Aβ2M) amiloidozu hemodiyaliz ilişkilidir ve Kongo kırmızısı pozitiftir; AL amiloidozu immünoglobulin hafif zinciri kaynaklıdır.",
+      "Yanlış: Amiloid beta (Aβ) peptidi Alzheimer hastalığında beyinde lokalize amiloid birikimi yapar; sistemik tutulum ve AL amiloidozu ile ilişkisi yoktur."
+    ],
+    "trapNote": "AL: immünoglobulin hafif zinciri (lambda > kappa), plazma hücre diskrazisi; kalp, böbrek, dil (makroglossi), periferik sinir, cilt (periorbital purpura). Kongo kırmızısı (+), polarize ışıkta elma yeşili.",
+    "bridgeNote": "AL amiloidoz tanısında serum/ idrar immünfiksasyonu, serum serbest hafif zincir ölçümü ve doku biyopsisi kullanılır. Tedavi plazma hücre klonuna yöneliktir (kemoterapi + otolog kök hücre nakli veya daratumumab kombinasyonları).",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_022",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Amiloidoz ve Protein Yanlış Katlanması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "64 yaşında erkek hasta, son 6 ayda dilinin giderek büyümesi (makroglossi), göz çevresinde hafif travmalarla ortaya çıkan morluklar (periorbital purpura), ellerde uyuşma (karpal tünel sendromu), nefes darlığı ve bacaklarda şişlik yakınmalarıyla başvuruyor. EKG'de düşük voltaj, ekokardiyografide ventrikül duvarlarında kalınlaşma ve restriktif patern saptanıyor. Serum immünfiksasyonunda monoklonal lambda hafif zinciri pozitif; kreatinin yüksek, proteinüri 3,8 g/gün. Rektal yağ biyopsisinde Kongo kırmızısı pozitif, elma yeşili çift kırılma veren birikimler görülüyor.\n\nBu hastadaki en olası tanı aşağıdakilerden hangisidir?",
+    "options": [
+      "AA amiloidozu — romatoid artrit ilişkili",
+      "AL amiloidozu — plazma hücre diskrazisi ilişkili immünoglobulin hafif zincir birikimi",
+      "ATTR amiloidozu — transtiretin birikimi",
+      "Aβ2M amiloidozu — hemodiyaliz ilişkili",
+      "Fibriller glomerülonefrit — immün kompleks birikimi; Kongo kırmızısı negatif"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: AA amiloidozunda fibril proteini serum amiloid A'dır ve kronik inflamatuvar hastalık öyküsü vardır; bu hastada monoklonal lambda hafif zinciri pozitiftir ve makroglossi, periorbital purpura, karpal tünel AL amiloidozunun klasik bulgularıdır.",
+      "Doğru: AL amiloidozu, klonal plazma hücrelerinin aşırı ürettiği immünoglobulin hafif zincirlerinin (sıklıkla lambda) amiloid fibrillerine dönüşmesiyle gelişir. Klinik bulgular: makroglossi, periorbital purpura, karpal tünel sendromu, restriktif kardiyomiyopati (EKG'de düşük voltaj, ekokardiyografide duvar kalınlaşması), nefrotik sendrom ve periferik nöropati. Tanı doku biyopsisinde Kongo kırmızısı pozitifliği ve serbest hafif zincir/immünfiksasyon ile konur.",
+      "Yanlış: ATTR amiloidozu transtiretin birikimiyle olur; genellikle kardiyak tutulum ve nöropati ön plandadır ancak makroglossi ve monoklonal lambda hafif zinciri beklenmez.",
+      "Yanlış: Aβ2M amiloidozu uzun süreli hemodiyaliz hastalarında görülür; karpal tünel ve kemik lezyonları olabilir ancak makroglossi, periorbital purpura ve monoklonal hafif zincir pozitifliği AL amiloidozunu gösterir.",
+      "Yanlış: Fibriller glomerülonefrit immün kompleks kaynaklı glomerüler hastalıktır; Kongo kırmızısı negatiftir ve sistemik amiloidoz bulguları (makroglossi, kardiyomiyopati) görülmez."
+    ],
+    "trapNote": "AL amiloidoz bulguları: makroglossi, periorbital purpura, karpal tünel, restriktif kardiyomiyopati (düşük voltaj EKG), nefrotik sendrom, periferik nöropati. Tanı: Kongo kırmızısı + elma yeşili çift kırılma, serum serbest hafif zincir, immünfiksasyon.",
+    "bridgeNote": "AL amiloidozunda prognoz kalp tutulumuna bağlıdır; NT-proBNP ve troponin risk sınıflamasında kullanılır. Tedavi plazma hücre klonuna yönelik sistemik tedavidir; destek tedavisi ve komplikasyon yönetimi önemlidir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_023",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Amiloidoz ve Protein Yanlış Katlanması",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "58 yaşında kadın hasta, 12 yıldır kronik böbrek yetmezliği nedeniyle hemodiyaliz programında. Son 2 yılda her iki elde gece artan uyuşma ve karıncalanma (karpal tünel sendromu), omuz ağrıları ve hareket kısıtlılığı; el bileği grafisinde kistik kemik lezyonları saptanıyor. El bileği dokusundan alınan biyopside amorf eozinofilik birikimler Kongo kırmızısı ile pozitif boyanıyor; immünhistokimyasal incelemede beta-2 mikroglobulin pozitifliği görülüyor.\n\nBu hastadaki amiloidoz tipi ve fibril proteini aşağıdakilerden hangisidir?",
+    "options": [
+      "AL amiloidozu — immünoglobulin hafif zinciri",
+      "AA amiloidozu — serum amiloid A",
+      "Aβ2M amiloidozu — beta-2 mikroglobulin; uzun süreli hemodiyalizle ilişkili",
+      "ATTR amiloidozu — transtiretin",
+      "Aβ amiloidozu — amiloid beta peptidi"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: AL amiloidozu plazma hücre diskrazisiyle ilişkilidir ve kalp, böbrek, dil tutulumu yapar; hemodiyaliz öyküsü ve beta-2 mikroglobulin pozitifliği Aβ2M amiloidozunu gösterir.",
+      "Yanlış: AA amiloidozu kronik inflamatuvar hastalıklara ikincildir; fibril proteini serum amiloid A'dır, beta-2 mikroglobulin değildir.",
+      "Doğru: Aβ2M (dializ ilişkili) amiloidozu, uzun süreli hemodiyaliz alan hastalarda beta-2 mikroglobulinin retiküloendotelyal sistemde ve kas-iskelet dokularında birikmesiyle gelişir. Karpal tünel sendromu, omuz/diz eklem ağrıları, kemik kistleri ve patolojik kırıklar görülür. Tanı biyopside Kongo kırmızısı pozitifliği ve beta-2 mikroglobulin immünboyamasıyla konur. Yüksek geçirgenlikli diyaliz membranları ve böbrek nakli birikimi azaltabilir.",
+      "Yanlış: ATTR amiloidozu transtiretin birikimiyle gelişir; ailesel polinöropati veya yaşlılarda kardiyak amiloidozla seyreder. Hemodiyaliz öyküsü ve beta-2 mikroglobulin pozitifliği Aβ2M amiloidozunu gösterir.",
+      "Yanlış: Aβ amiloidi Alzheimer hastalığında beyinde birikir; hemodiyaliz ilişkili sistemik amiloidozun fibril proteini beta-2 mikroglobulindir."
+    ],
+    "trapNote": "Aβ2M amiloidozu: uzun süreli hemodiyaliz, karpal tünel sendromu, omuz ağrısı, kemik kistleri, patolojik kırık; Kongo kırmızısı (+), beta-2 mikroglobulin immünhistokimyası (+).",
+    "bridgeNote": "Hemodiyaliz hastalarında karpal tünel sendromu ve amiloid artropati ayırıcı tanıda düşünülmelidir. Uygun diyaliz membranı seçimi, böbrek nakli ve erken transplantasyon birikimi azaltabilir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_024",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Amiloidoz ve Protein Yanlış Katlanması",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Orta-Sık",
+    "stem": "72 yaşında erkek hasta, 1 yıldır ilerleyen nefes darlığı, bacaklarda şişlik ve çarpıntı yakınmalarıyla başvuruyor. Fizik muayenede boyun ven distansiyonu ve pretibial ödem var. EKG'de düşük QRS voltajı; ekokardiyografide ventrikül duvarları kalın, granüler 'parıldayan' görünüm ve restriktif doluş paterni; kardiyak MR'da yaygın geç gadolinyum tutulumu saptanıyor. Serum serbest hafif zincirleri normal, immünfiksasyon negatif. Kemik sintigrafisinde (99mTc-PYP) miyokardiyumda yoğun diffüz tutulum izleniyor. Hastanın 5 yıl önce bilateral karpal tünel ameliyatı ve lomber spinal stenoz öyküsü var.\n\nBu hastadaki en olası tanı ve ayırıcı tanıda en kritik adım aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "AL amiloidozu — serum hafif zincirleri normal olsa da tanı kesindir; tedavi kemoterapi",
+      "AA amiloidozu — altta yatan kronik inflamatuvar hastalık araştırılmalıdır",
+      "Aβ2M amiloidozu — hemodiyaliz öyküsü olmadan görülmez",
+      "ATTR (transtiretin) amiloidozu — yaşlı erkekte kardiyak tutulum, karpal tünel ve spinal stenoz öyküsü tipik; TTR gen dizi analizi ile mutant ve yabanıl tip ayrımı yapılır, doku biyopsisi tanıyı doğrular",
+      "Hipertrofik kardiyomiyopati — septal asimetri ve SAM beklenir; amiloidozla ilişkili değildir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: AL amiloidozunda serum/idrar serbest hafif zincirleri veya immünfiksasyon genellikle pozitiftir; bu hastada negatiflik ve kemik sintigrafisinde yoğun miyokardiyal tutulum AL'yi değil ATTR'yi destekler.",
+      "Yanlış: AA amiloidozu kronik inflamatuvar hastalık zemininde gelişir ve böbrek tutulumu ön plandadır; yaşlı erkekte kardiyak tutulum, karpal tünel ve spinal stenoz öyküsü ATTR amiloidozunu düşündürür.",
+      "Yanlış: Aβ2M amiloidozu uzun süreli hemodiyalizle ilişkilidir; bu hastada hemodiyaliz öyküsü yoktur ve bulgular kardiyak ATTR amiloidozuna uymaktadır.",
+      "Doğru: ATTR amiloidozu, transtiretin (TTR) proteininin amiloid fibrillerine dönüşmesiyle gelişir. Yaşlı erkeklerde yabanıl tip (eski adıyla senil sistemik amiloidoz) olarak ortaya çıkar; restriktif kardiyomiyopati, düşük voltajlı EKG, ekokardiyografide granüler görünüm, karpal tünel sendromu ve spinal stenoz öyküsü tipiktir. 99mTc-PYP kemik sintigrafisi miyokardiyal TTR birikimini gösterir. AL amiloidozunu dışlamak için serum/idrar immünfiksasyonu ve serbest hafif zincirler bakılır; TTR gen dizi analiziyle mutant (ailesel) ve yabanıl tip ayrımı yapılır; kesin tanı doku biyopsisinde Kongo kırmızısı ile konur. Tedavide TTR stabilizatörleri (tafamidis) ve mutant formda susturucu ajanlar kullanılır.",
+      "Yanlış: Hipertrofik kardiyomiyopati sarkomer gen mutasyonlarıyla gelişir; asimetrik septal hipertrofi, SAM ve yüksek voltajlı EKG beklenir. Bu hastadaki düşük voltaj, granüler görünüm ve extracardiac bulgular (karpal tünel, spinal stenoz) amiloidozu düşündürür."
+    ],
+    "trapNote": "ATTR amiloidozu: transtiretin birikimi; yabanıl tip yaşlı erkeklerde kardiyak tutulum, karpal tünel, spinal stenoz; mutant tip ailesel polinöropati + kardiyomiyopati. Tanı: AL dışlanması + 99mTc-PYP + TTR gen analizi + biyopsi (Kongo kırmızısı).",
+    "bridgeNote": "Kardiyak amiloidozda düşük voltaj EKG'ye rağmen ekokardiyografide duvar kalınlığı artmıştır (voltaj/kütle uyumsuzluğu). Tafamidis yabanıl tip ve mutant ATTR kardiyomiyopatisinde mortaliteyi ve hastaneye yatışı azaltır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_025",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Amiloidoz ve Protein Yanlış Katlanması",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Orta-Sık",
+    "stem": "Amiloidozun patogenezi, yapısı ve tipleriyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Amiloid, ışık mikroskobunda amorf eozinofilik, elektron mikroskobunda 7,5–10 nm çapında dallanmayan fibrillerden oluşur",
+      "Amiloid proteinleri antiparalel beta-kıvrımlı tabaka (beta-pleated sheet) yapısındadır; Kongo kırmızısı ile boyanır ve polarize ışıkta elma yeşili çift kırılma verir",
+      "AA amiloidozu kronik inflamatuvar hastalıklara ikincildir; fibril proteini karaciğerde üretilen serum amiloid A (SAA) proteininin parçasıdır",
+      "ATTR amiloidozu transtiretin kaynaklıdır; yaşlılarda yabanıl tip (senil sistemik) veya genetik mutasyonlarla ailesel formlar görülebilir",
+      "Amiloid birikimi her zaman sistemiktir; lokalize amiloidoz diye bir antite yoktur ve Kongo kırmızısı pozitifliği tanı için gerekli değildir"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: Amiloid fibrilleri elektron mikroskobunda 7,5–10 nm çaplı, dallanmayan, sert, rastgele dizilmiş fibrillerdir; ışık mikroskobunda amorf, eozinofilik, hücresiz birikimler olarak görülür.",
+      "Doğru ifade: Amiloidin ortak yapısal özelliği antiparalel beta-kıvrımlı tabakadır (cross-beta sheet). Bu yapı Kongo kırmızısı bağlanmasına ve polarize ışıkta elma yeşili çift kırılmaya yol açar; tanı bu özellikle konur.",
+      "Doğru ifade: AA amiloidozunda karaciğerden salgılanan akut faz proteini serum amiloid A (SAA), dolaşımdaki makrofajlarda kısmen yıkılıp amiloid fibriline dönüşür. Romatoid artrit, inflamatuvar barsak hastalığı, kronik osteomiyelit ve ailesel Akdeniz ateşi başlıca nedenlerdir.",
+      "Doğru ifade: ATTR amiloidozu transtiretin kaynaklıdır. Yabanıl tip TTR yaşla birlikte birikerek yaşlılarda kardiyak amiloidoz yapar; mutant TTR ailesel polinöropati ve kardiyomiyopatiye yol açar.",
+      "YANLIŞ İFADE (Doğru cevap): Amiloid birikimi her zaman sistemik değildir; lokalize amiloidoz formları vardır (Alzheimer hastalığında Aβ, hemodiyalizde Aβ2M, medüller tiroid karsinomunda kalsitonin kaynaklı, izole atriyal amiloidoz vb.). Ayrıca Kongo kırmızısı pozitifliği ve polarize ışıkta elma yeşili çift kırılma tanı için gereklidir."
+    ],
+    "trapNote": "Amiloid: cross-beta pleated sheet, 7,5–10 nm dallanmayan fibriller, Kongo kırmızısı (+), elma yeşili çift kırılma. Lokalize formlar (Aβ, Aβ2M, kalsitonin) sistemik değildir.",
+    "bridgeNote": "Amiloidoz tür tayininde immünhistokimya ve lazer mikrodiseksiyon + kütle spektrometrisi kullanılır; tedavi altta yatan nedenin ortadan kaldırılması, kardiyak tutulumda destek tedavisi ve ATTR'de tafamidis gibi TTR stabilizatörleridir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_026",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Amiloidoz ve Protein Yanlış Katlanması",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Amiloidoz tipleri ve klinik özellikleriyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "AL amiloidozunda fibril proteini serum amiloid A'dır ve kronik osteomiyelit zemininde gelişir",
+      "AL amiloidozunda plazma hücre klonu immünoglobulin hafif zinciri (sıklıkla lambda) üretir; makroglossi, karpal tünel sendromu ve kardiyomiyopati görülebilir",
+      "Renal amiloidozda birikim sıklıkla glomerüler mezangium ve kapiller duvarlarda olur; nefrotik sendrom gelişir",
+      "Amiloidoz tanısı doku biyopsisinde Kongo kırmızısı pozitifliği ve polarize ışıkta elma yeşili çift kırılma ile konur; tür tayini immünhistokimya veya kütle spektrometrisiyle yapılır",
+      "Amiloidozda kalp tutulumu restriktif kardiyomiyopati, düşük voltajlı EKG ve diyastolik yetmezlikle seyreder"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "YANLIŞ İFADE (Doğru cevap): AL amiloidozunda fibril proteini serum amiloid A değil, immünoglobulin hafif zinciridir; AL plazma hücre diskrazileri (multipl miyelom, monoklonal gammopati) zemininde gelişir. Serum amiloid A kaynaklı AA amiloidozu ise kronik inflamatuvar hastalıklara ikincildir.",
+      "Doğru ifade: AL amiloidozunda klonal plazma hücreleri aşırı miktarda immünoglobulin hafif zinciri (sıklıkla lambda) üretir. Makroglossi, periorbital purpura, karpal tünel sendromu, nefrotik sendrom, periferik nöropati ve restriktif kardiyomiyopati görülebilir.",
+      "Doğru ifade: Amiloid fibrilleri glomerüler mezangium, kapiller duvar ve damarlarda birikir; bazal membran hasarına ve nefrotik sendroma (proteinüri, ödem, hipoalbüminemi, hiperlipidemi) yol açar. Renal tutulum AA ve AL amiloidozunda sıktır.",
+      "Doğru ifade: Kongo kırmızısı boyası amiloidin beta-kıvrımlı tabakasına bağlanır; polarize ışıkta elma yeşili çift kırılma tanısal kabul edilir. Amiloid tipi immünhistokimya (AA, AL, ATTR, Aβ2M) veya kütle spektrometrisiyle belirlenir.",
+      "Doğru ifade: Kardiyak amiloidozda amiloid birikimi ventrikül duvarlarının sertleşmesine ve restriktif doluş bozukluğuna yol açar; EKG'de düşük voltaj, ekokardiyografide duvar kalınlaşması ve granüler görünüm izlenir. Kalp yetmezliği tedavisi diüretik ve destek şeklindedir; bazı ilaçlar (beta-bloker, ACE inhibitörü) toleransı zorlaştırabilir."
+    ],
+    "trapNote": "AL = immünoglobulin hafif zinciri (plazma hücre diskrazisi); AA = serum amiloid A (kronik inflamasyon); ATTR = transtiretin; Aβ2M = beta-2 mikroglobulin (hemodiyaliz); Aβ = amiloid beta (Alzheimer). Kongo kırmızısı tüm amiloid tiplerinde pozitiftir.",
+    "bridgeNote": "Amiloidozda organ tutulumuna göre klinik: böbrek (nefrotik sendrom), kalp (restriktif kardiyomiyopati), dil (makroglossi), periferik sinir (nöropati), GI (malabsorpsiyon, kanama), cilt (purpura).",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_027",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Amiloidoz ve Protein Yanlış Katlanması",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Amiloidoz tipleri ve fibril proteinleri eşleştirmelerinden hangisi doğrudur?",
+    "options": [
+      "AL — serum amiloid A; AA — immünoglobulin hafif zinciri; ATTR — beta-2 mikroglobulin",
+      "AL — immünoglobulin hafif zinciri; AA — serum amiloid A; ATTR — transtiretin; Aβ2M — beta-2 mikroglobulin",
+      "AL — transtiretin; AA — immünoglobulin hafif zinciri; ATTR — serum amiloid A",
+      "Aβ2M — immünoglobulin hafif zinciri; AL — beta-2 mikroglobulin; AA — transtiretin",
+      "AA — amiloid beta peptidi; AL — kalsitonin; ATTR — serum amiloid A"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Eşleştirmeler yer değiştirmiştir; AL immünoglobulin hafif zinciri, AA serum amiloid A, ATTR transtiretindir.",
+      "Doğru: AL amiloidozu immünoglobulin hafif zinciri (plazma hücre diskrazisi), AA amiloidozu serum amiloid A (kronik inflamatuvar hastalıklar), ATTR amiloidozu transtiretin (yaşlıda yabanıl tip veya ailesel mutant), Aβ2M amiloidozu beta-2 mikroglobulin (uzun süreli hemodiyaliz) kaynaklıdır. Aβ (amiloid beta) Alzheimer hastalığında lokalize; AApoAI, Afib (fibrinojen), Alys (lizozim) gibi nadir herediter tipler de vardır.",
+      "Yanlış: AL transtiretin değil immünoglobulin hafif zinciridir; AA immünoglobulin değil serum amiloid A'dır; ATTR serum amiloid A değil transtiretindir.",
+      "Yanlış: Aβ2M beta-2 mikroglobulindir, immünoglobulin hafif zinciri değildir; AL immünoglobulin hafif zinciri, AA serum amiloid A kaynaklıdır.",
+      "Yanlış: AA serum amiloid A kaynaklıdır, amiloid beta peptidi Alzheimer hastalığındaki lokalize amiloiddir; AL immünoglobulin hafif zinciri kaynaklıdır, kalsitonin medüller tiroid karsinomundaki lokalize amiloidi oluşturur."
+    ],
+    "trapNote": "Amiloid tipleri: AL (hafif zincir), AA (SAA; kronik inflamasyon), ATTR (transtiretin), Aβ2M (hemodiyaliz), Aβ (Alzheimer), ACal (kalsitonin; medüller tiroid karsinomu). Kongo kırmızısı tüm tiplerde pozitiftir; tür tayini immünhistokimya/kütle spektrometrisiyle yapılır.",
+    "bridgeNote": "Amiloid tür tayini tedaviyi belirler: AL'de plazma hücre klonuna yönelik tedavi, AA'da altta yatan inflamasyonun kontrolü, ATTR'de TTR stabilizatörleri (tafamidis) veya susturucu ajanlar kullanılır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_028",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hipersensitivite Reaksiyonları Tip I-IV",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "16 yaşında kız hasta, okulda fıstık ezmesi yedikten birkaç dakika sonra dudaklarda ve göz kapaklarında şişlik, vücutta yaygın ürtiker, hırıltılı solunum ve nefes darlığı geliştiriyor. Acile geldiğinde tansiyon 78/40 mmHg, nabız 124/dk, solunum sayısı 32/dk; konuşmakta zorlanıyor. Olay öncesi bilinen alerjisi yok, ancak ailesinde benzer gıda alerjisi öyküsü var.\n\nBu reaksiyonun immünolojik mekanizması ve ilk tedavisi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "T hücre aracılı gecikmiş hipersensitivite — sistemik kortikosteroid",
+      "Immün kompleks birikimi — H1 antihistaminik",
+      "Tip I (IgE aracılı) hipersensitivite — allerjenin mast hücre ve bazofillerdeki IgE'yi çapraz bağlaması sonucu histamin, triptaz, lökotrien ve prostaglandin salınımı; ilk tedavi intramusküler adrenalin",
+      "Tip II sitotoksik hipersensitivite — intravenöz immünoglobulin",
+      "Tip III hipersensitivite — plazmaferez"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Tip IV reaksiyon T hücre aracılıdır ve saatler-günler sonra gelişir; bu hastada dakikalar içinde gelişen ürtiker, anjiyoödem, bronkospazm ve hipotansiyon tip I anafilaksidir. Kortikosteroid etkisi geç başlar ve ilk tedavi değildir.",
+      "Yanlış: Tip III reaksiyon immün kompleks birikimiyle saatler içinde gelişir (serum hastalığı, vaskülit); buradaki dakikalar içinde başlayan akut ürtiker-bronkospazm-hipotansiyon tablosu IgE aracılı tip I anafilaksidir. Antihistaminik yardımcı tedavidir, tek başına yetersizdir.",
+      "Doğru: Anafilaksi tip I (IgE aracılı) hipersensitivitedir. Daha önce duyarlanmış bireyde allerjen, mast hücreleri ve bazofillerdeki yüzey IgE'sini çapraz bağlar; hücreler hızla histamin ve triptaz gibi önceden oluşmuş mediatörleri, ardından lökotrienler, prostaglandinler, platelet aktive edici faktör ve sitokinleri salgılar. Sonuçta vazodilatasyon, damar geçirgenliği artışı, bronkokonstriksiyon, miyokard depresyonu ve şok gelişir. İlk ve hayat kurtarıcı tedavi intramusküler adrenalin (epinefrin) olup uyluk ön-dış kasına uygulanır; hastane başvurusu öncesi otoenjektör kullanılabilir. Ardından oksijen, sıvı replasmanı, H1/H2 antihistaminik ve kortikosteroid eklenir; dirençli vakada IV adrenalin infüzyonu düşünülür.",
+      "Yanlış: Tip II sitotoksik hipersensitivite IgG/IgM antikorlarının hücre yüzeyi antijenlerine bağlanmasıyla gelişir (hemolitik anemi, Goodpasture); ürtiker-anafilaksi tablosu IgE aracılıdır ve IVIG tedavisi yeri yoktur.",
+      "Yanlış: Tip III hipersensitivite immün kompleks birikimiyle saatler içinde gelişir; anafilakside immün kompleks değil mast hücre/bazofil degranülasyonu rol oynar ve plazmaferez endikasyonu yoktur."
+    ],
+    "trapNote": "Anafilaksi = tip I, IgE + mast hücre/bazofil; dakikalar içinde ürtiker, anjiyoödem, bronkospazm, hipotansiyon. İlk tedavi IM adrenalin (uyluk); antihistaminik ve steroid ikincildir. Triptaz tanıyı destekler.",
+    "bridgeNote": "Adrenalin alfa-1 (vazokonstriksiyon, ödem azalması), beta-1 (kardiyak output artışı) ve beta-2 (bronkodilatasyon, mast hücre stabilizasyonu) etkileriyle çalışır. Taburculukta otoenjektör reçetesi ve alerji konsültasyonu yapılmalıdır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_029",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hipersensitivite Reaksiyonları Tip I-IV",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "45 yaşında kadın hasta, tonsillit nedeniyle 10 gün önce başlanan penisilin tedavisinden sonra halsizlik, sarılık, koyu renkli idrar ve soluklukla başvuruyor. Laboratuvarda hemoglobin 8,0 g/dL, retikülosit %6, LDH yüksek, indirekt bilirubin 3,2 mg/dL, haptoglobin düşük; periferik yaymada sferositler görülüyor. Direkt Coombs testi (IgG + C3d) pozitif; idrarda hemoglobin yok; paroksismal nokturnal hemoglobinüri düşünülmüyor. Penisilin kesilince hemoliz geriliyor.\n\nBu tablodaki hipersensitivite tipi ve mekanizması aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Tip I — IgE aracılı mast hücre degranülasyonu",
+      "Tip III — immün komplekslerin damar duvarında birikmesi",
+      "Tip IV — T hücre aracılı sitotoksisite",
+      "Tip II — ilaca karşı oluşan IgG/komplement aracılı sitotoksik yanıt; eritrosit yüzeyine bağlanan ilaç-antikor kompleksleri ekstravasküler hemolize yol açar",
+      "Non-immün enzimatik hemoliz — G6PD eksikliği ilişkili"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Tip I reaksiyon ürtiker, anjiyoödem, bronkospazm gibi ani bulgularla seyreder; bu hastada ilaç sonrası subakut hemolitik anemi ve pozitif Coombs testi tip II sitotoksik reaksiyonu gösterir.",
+      "Yanlış: Tip III reaksiyonda immün kompleksler damar duvarında birikir ve vaskülit/serum hastalığı yapar; burada IgG/komplement kaplı eritrositlerin dalakta yıkımıyla ekstravasküler hemolitik anemi vardır.",
+      "Yanlış: Tip IV T hücre aracılı gecikmiş reaksiyondur; kontakt dermatit, tüberkülin testi ve ilaç döküntüleriyle seyreder. Hemolitik anemi IgG ve komplement aracılıdır.",
+      "Doğru: İlaç kaynaklı immün hemolitik anemi tip II hipersensitivitedir. Penisilin gibi ilaçlar eritrosit membranına bağlanabilir (hapten) veya eritrosit yüzey proteinlerine bağlanarak antikor oluşumunu tetikler; IgG ve/veya komplement eritrosit yüzeyine yerleşir. Dalak makrofajları antikor kaplı eritrositleri Fc reseptörleri ve kompleman reseptörleriyle tanıyıp ekstravasküler hemolize (sferositler, retikülositoz, indirekt hiperbilirubinemi) yol açar. Direkt Coombs testi pozitiftir; ilacın kesilmesiyle hemoliz geriler.",
+      "Yanlış: G6PD eksikliği oksidatif streste (prima kin, dapson, nitrofurantoin, favizm) intravasküler hemoliz ve Heinz cisimleriyle seyreder; Coombs testi negatiftir ve immün mekanizma yoktur. Bu hastada pozitif Coombs tip II immün hemolizi gösterir."
+    ],
+    "trapNote": "İlaç kaynaklı immün hemolitik anemi = tip II: IgG/komplement + eritrosit yüzeyi → ekstravasküler hemoliz (dalak), sferositler, retikülositoz, direkt Coombs (+). İlaç kesilince düzelir.",
+    "bridgeNote": "Tip II örnekleri: otoimmün hemolitik anemi, Goodpasture sendromu (anti-GBM), akut romatizmal ateş (anti-streptokokal antikorların kalp kapaklarıyla çapraz reaksiyonu), miyastenia gravis (ACh reseptörüne karşı antikor; fonksiyon kaybı), Graves (TSH reseptörünü uyaran antikor).",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_030",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hipersensitivite Reaksiyonları Tip I-IV",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "7 yaşında erkek çocuk, 2 hafta önce tedavi edilmemiş boğaz enfeksiyonu sonrası göz kapaklarında sabah belirginleşen şişlik, koyu çay renkli idrar, baş ağrısı ve karın ağrısıyla getiriliyor. Tansiyon 140/90 mmHg; idrar tetkikinde hematüri, proteinüri ve eritrosit silendirleri var. Serum C3 düşük, ASTO yüksek. Böbrek biyopsisinde glomerüllerde hiper sellülarite, nötrofil infiltrasyonu ve elektron mikroskopide subepitelyal 'hump' benzeri elektron yoğun depozitler görülüyor.\n\nBu hastalığın immünolojik mekanizması (hipersensitivite tipi) aşağıdakilerden hangisidir?",
+    "options": [
+      "Tip I IgE aracılı mast hücre degranülasyonu",
+      "Tip II antikor aracılı doğrudan bazal membran hasarı",
+      "Kompleman alternatif yolunun genetik disregülasyonu (C3 nefrit faktörü) dışında mekanizma yoktur",
+      "Tip IV T hücre aracılı gecikmiş hipersensitivite",
+      "Tip III immün kompleks aracılı glomerülonefrit — streptokokal antijenlerle antikorların oluşturduğu komplekslerin glomerülde birikmesi"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Tip I reaksiyon ürtiker, anjiyoödem ve anafilaksiyle seyreder; bu hastada streptokok sonrası glomerülonefrit immün kompleks aracılı tip III reaksiyondur.",
+      "Yanlış: Tip II doğrudan bazal membran antikorları Goodpasture sendromunda görülür (anti-GBM, lineer immünfloresan); poststreptokokal glomerülonefritte granüler immünfloresan ve subepitelyal depozitler vardır, mekanizma immün komplekstir.",
+      "Yanlış: C3 glomerülopatileri (C3 glomerülonefrit, yoğun depozit hastalığı) alternatif kompleman yolunun disregülasyonuyla ilişkilidir; ancak bu hastada streptokok öyküsü, ASTO yüksekliği, subepitelyal hump'lar ve düşük C3 PSGN'ye özgüdür.",
+      "Yanlış: Tip IV T hücre aracılıdır ve gecikmiş reaksiyonlarla (tüberkülin, kontakt dermatit) seyreder; PSGN antikor ve kompleman aracılı glomerüler hasardır.",
+      "Doğru: Akut poststreptokokal glomerülonefrit (PSGN), A grubu beta-hemolitik streptokok farenjit veya impetigo sonrası 1–3 hafta içinde gelişir. Streptokokal antijenlere karşı oluşan antikorlar çözünür immün kompleksler oluşturur; bu kompleksler glomerüler bazal membran ve mezangiumda birikir (tip III hipersensitivite). Kompleman (özellikle C3) tüketilir, nötrofil ve makrofajlar aktive olur, glomerüler hasar ve nefritik sendrom gelişir. Biyopside diffüz endokapiller proliferasyon, nötrofil infiltrasyonu, elektron mikroskopide subepitelyal hump'lar ve immünfloresanda granüler IgG/C3 boyanması tipiktir."
+    ],
+    "trapNote": "PSGN = streptokok sonrası 1–3 hafta, nefritik sendrom (hematüri, hipertansiyon, ödem, oligüri), düşük C3, ASTO (+), subepitelyal hump'lar, granüler IgG/C3. Tip III immün kompleks.",
+    "bridgeNote": "PSGN çocuklarda iyi prognozludur ve destek tedaviyle düzelir; C3 6–8 haftada normalleşir. Erişkinde prognoz daha kötüdür. IgA nefropatisi ise farenjitten 1–3 gün sonra makroskobik hematüri ve normal C3 ile ayrılır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_031",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hipersensitivite Reaksiyonları Tip I-IV",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "24 yaşında kadın hasta, ormanda yürüyüş sırasında zehirli sarmaşık (poison ivy) yapraklarına temas ettikten 2 gün sonra temas bölgelerinde şiddetli kaşıntı, kızarıklık, ödemli papüller ve veziküller geliştiriyor. Lezyonlar temas eden açık cilt bölgeleriyle sınırlı; ateş ve sistemik bulgu yok. Benzer döküntü daha önce de aynı bitkiyle temasında olmuş.\n\nBu reaksiyonun immünolojik mekanizması ve sorumlu hücreler aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Tip IV (gecikmiş) hipersensitivite — CD4+ Th1/Th17 ve CD8+ T hücreleri, IFN-γ ve TNF-α aracılı makrofaj aktivasyonu ve doku hasarı",
+      "Tip I hipersensitivite — IgE ve mast hücreleri",
+      "Tip II hipersensitivite — IgG ve komplement aracılı sitotoksisite",
+      "Tip III hipersensitivite — immün kompleks birikimi",
+      "Non-immün irritan kontakt dermatit — T hücreleri rol oynamaz"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Kontakt dermatit (zehirli sarmaşık, nikel, kozmetikler) tipik bir tip IV (gecikmiş) hipersensitivite reaksiyonudur. Düşük molekül ağırlıklı kimyasallar (haptenler) cilt proteinlerine bağlanır ve Langerhans hücreleri tarafından işlenip bölgesel lenf düğümlerinde T hücrelerine sunulur. Daha önce duyarlanmış bireyde tekrar temasta CD4+ Th1/Th17 ve CD8+ T hücreleri aktive olur, IFN-γ, TNF-α, IL-17 gibi sitokinler salgılanır; makrofajlar ve sitotoksik T hücreleri doku hasarına yol açar. Reaksiyon 48–72 saatte gelişir; tanı kliniktir, yama testiyle etken doğrulanabilir.",
+      "Yanlış: Tip I reaksiyon dakikalar içinde ürtiker ve anjiyoödemle seyreder; kontakt dermatit 48–72 saatte gelişen veziküler egzama tablosudur ve IgE aracılı değildir.",
+      "Yanlış: Tip II reaksiyon hücre yüzeyi antijenlerine karşı antikorlarla gelişir (hemolitik anemi, Goodpasture); kontakt dermatit T hücre aracılıdır.",
+      "Yanlış: Tip III reaksiyon immün kompleks birikimiyle gelişir (serum hastalığı, vaskülit); burada immün kompleks birikimi yoktur, lezyonlar temas bölgesiyle sınırlıdır ve T hücreleri rol oynar.",
+      "Yanlış: Non-immün irritan kontakt dermatit güçlü kimyasallarla (asit, alkali, deterjan) herkeste hızla gelişir; bu hastada daha önce duyarlanma öyküsü ve gecikmiş kaşıntılı veziküler reaksiyon immünolojik tip IV hipersensitiviteyi gösterir."
+    ],
+    "trapNote": "Tip IV = T hücre aracılı, 48–72 saat; kontakt dermatit (poison ivy, nikel), tüberkülin deri testi, granülomatöz hastalıklar (TB, sarkoidoz, lepra), ilaç döküntüleri, transplant reddi (akut hücresel).",
+    "bridgeNote": "Kontakt dermatit tedavisi: etkenden kaçınma, topikal kortikosteroid, antipruritik; yaygın vakada sistemik kortikosteroid. Tip IV reaksiyon hücrelerle pasif transfer edilebilir (serumla değil).",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_032",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hipersensitivite Reaksiyonları Tip I-IV",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Tip IV (gecikmiş tip) hipersensitivite reaksiyonuyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Dakikalar içinde gelişir ve IgE aracılıdır",
+      "Yalnızca IgG antikorları ve NK hücreleri aracılığıyla gelişir",
+      "Dolaşımdaki immün komplekslerin damar duvarında birikmesiyle gelişir",
+      "Kompleman C3a ve C5a aracılı mast hücre degranülasyonuyla seyreder",
+      "T hücre aracılıdır; CD4+ Th1 hücreleri IFN-γ ile makrofajları aktive eder, CD8+ sitotoksik T hücreleri hedef hücreleri öldürür ve reaksiyon genellikle 48–72 saatte belirginleşir"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Dakikalar içinde gelişen ve IgE aracılı olan reaksiyon tip I hipersensitivitedir; tip IV 48–72 saatte belirginleşir ve T hücre aracılıdır.",
+      "Yanlış: Tip IV T hücre aracılıdır; IgG ve NK hücreleri daha çok tip II (ADCC) mekanizmasında rol alır.",
+      "Yanlış: Dolaşımdaki immün komplekslerin damar duvarında birikmesi tip III hipersensitivitedir (serum hastalığı, Arthus, SLE); tip IV'te immün kompleks temel mekanizma değildir.",
+      "Yanlış: Kompleman C3a/C5a aracılı mast hücre degranülasyonu ve ani reaksiyon tip I anafilatoksindir; tip IV T hücre ve sitokin aracılıdır.",
+      "Doğru: Tip IV hipersensitivite T hücre aracılıdır. CD4+ Th1 hücreleri IFN-γ ve TNF-α salgılayarak makrofajları aktive eder (tüberkülin testi, granülomatöz inflamasyon); Th17 hücreleri nötrofilleri çeker (kontakt dermatit, psoriazis); CD8+ sitotoksik T hücreleri ise hedef hücreleri doğrudan öldürür (viral enfeksiyonlar, bazı ilaç döküntüleri, transplant reddi). Reaksiyon antijenle karşılaşmadan sonra 48–72 saatte gelişir ve pasif olarak T hücreleriyle transfer edilebilir, serumla değil."
+    ],
+    "trapNote": "Tip IV mekanizması: Th1 → IFN-γ → makrofaj aktivasyonu (DTH, tüberkülin, granülom); Th17 → nötrofil (kontakt dermatit); CD8+ CTL → direkt sitotoksisite. 48–72 saat; hücrelerle transfer edilir.",
+    "bridgeNote": "Tip IV örnekleri: tüberkülin (PPD) deri testi, kontakt dermatit, hipersensitivite pnömonisi (tip III + IV), TB/sarkoidoz granülomları, transplant reddi, bazı ilaç döküntüleri (SJS/TEN, morbilliform), tip 1 diabetes mellitus patogenezi.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_033",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hipersensitivite Reaksiyonları Tip I-IV",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Hipersensitivite reaksiyonları Tip I-IV ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Tip I hipersensitivite IgE, mast hücre/bazofil ve dakikalar içinde gelişen reaksiyonlarla seyreder; atopi, anafilaksi ve ürtiker örnekleridir",
+      "Tip II hipersensitivitede IgG/IgM hücre yüzeyi veya ekstraselüler matriks antijenlerine bağlanır; komplement, opsonizasyon, ADCC veya reseptör aracılı fonksiyon değişikliği olur; Goodpasture, immün hemolitik anemi, miyastenia gravis örnekleridir",
+      "Tip III hipersensitivite antikor aracılı değil T hücre aracılıdır; immün kompleksler rol oynamaz ve reaksiyon genellikle 48–72 saatte gelişir",
+      "Tip III hipersensitivite çözünür antijen-antikor (IgG/IgM) komplekslerinin damar duvarında birikmesiyle gelişir; serum hastalığı, SLE, poststreptokokal glomerülonefrit ve Arthus reaksiyonu örnekleridir",
+      "Tip IV hipersensitivite T hücre aracılıdır (Th1/Th17, CD8+ CTL), IFN-γ ve makrofaj aktivasyonuyla 48–72 saatte seyreder; tüberkülin testi, kontakt dermatit ve ilaç döküntüleri örnekleridir"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Doğru ifade: Tip I hipersensitivite IgE'nin mast hücre ve bazofillerdeki FcεRI reseptörlerine bağlanması ve antijenle çapraz bağlanmasıyla oluşur; histamin, triptaz, lökotrienler ve prostaglandinler dakikalar içinde semptomlara yol açar.",
+      "Doğru ifade: Tip II hipersensitivitede antikorlar hücre yüzeyi (eritrosit, trombosit, bazal membran) veya ekstraselüler matriks antijenlerine bağlanır. Mekanizmalar: kompleman aracılı lizis, opsonizasyon ve fagositoz, ADCC (NK hücreleri), reseptör stimülasyonu/blokajı (Graves, miyastenia gravis).",
+      "YANLIŞ İFADE (Doğru cevap): Tip III hipersensitivite antikor aracılıdır; çözünür antijen-antikor (IgG/IgM) immün kompleksleri damar duvarında birikir, komplemanı aktive eder ve nötrofilleri çekerek vasküler hasar yapar. T hücre aracılı ve 48–72 saatte gelişen reaksiyon tip IV'tür.",
+      "Doğru ifade: Tip III reaksiyon immün kompleks birikimiyle gelişir; kompleman aktivasyonu (C3a, C5a) nötrofil kemotaksisi ve lizozomal enzim salınımına yol açar. Serum hastalığı, SLE (glomerülonefrit, vaskülit), poststreptokokal glomerülonefrit, Arthus reaksiyonu ve bazı ilaç reaksiyonları örnektir.",
+      "Doğru ifade: Tip IV gecikmiş tiptir; CD4+ Th1 hücreleri IFN-γ ile makrofajları aktive eder, CD8+ sitotoksik T hücreleri hedef hücreleri öldürür. Tüberkülin testi, kontakt dermatit, granülomatöz hastalıklar ve bazı ilaç döküntüleri tipik örneklerdir."
+    ],
+    "trapNote": "Tip I: IgE + mast hücre/bazofil, dakikalar; Tip II: IgG/IgM + hücre yüzeyi/matriks, dakikalar-saatler; Tip III: immün kompleks + kompleman + nötrofil, saatler; Tip IV: T hücre + sitokin/makrofaj, 48–72 saat.",
+    "bridgeNote": "Antikor aracılı (I, II, III) reaksiyonlar serum/antikorla pasif transfer edilebilir; tip IV ise T hücreleriyle pasif transfer edilir, serumla değil. Bu ayrım klasik sınav sorusudur.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_034",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hipersensitivite Reaksiyonları Tip I-IV",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Orta-Sık",
+    "stem": "35 yaşında erkek çiftçi, küflü saman balyalarının bulunduğu ahıra girdikten 6 saat sonra nefes darlığı, kuru öksürük, titreme, ateş ve halsizlik geliştiriyor. Akciğer grafisinde yaygın ince nodüler ve retiküler infiltrasyonlar izleniyor; serumda termofilik aktinomisetlere karşı presipitan IgG antikorları pozitif bulunuyor. Ahırdan uzaklaştıktan sonra birkaç gün içinde yakınmaları geriliyor; ancak aynı ortama her girişte benzer tablo tekrarlıyor.\n\nBu hastalığın patogenezi ve hipersensitivite sınıflandırması aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Tip I hipersensitivite — IgE aracılı bronkospazm; tedavi adrenalin",
+      "Tip II hipersensitivite — antikor aracılı alveoler bazal membran hasarı",
+      "Tip IV hipersensitivite — yalnızca T hücre aracılı granülom",
+      "Tip III (immün kompleks) ve Tip IV (T hücre) reaksiyonlarının birlikte rol oynadığı hipersensitivite pnömonisi (çiftçi akciğeri); antijenle tekrar temastan 4–8 saat sonra gelişen pnömonit tablosu",
+      "Non-immün toksik pnömoni — maruziyetten saatler sonra kendiliğinden geriler ve immünolojik mekanizma yoktur"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Tip I reaksiyon astım benzeri ani wheezing ve bronkospazmla saniyeler-dakikalar içinde gelişir; bu hastada antijen maruziyetinden 4–8 saat sonra ateş, öksürük ve infiltrasyonlarla seyreden pnömonit tablosu hipersensitivite pnömonisidir.",
+      "Yanlış: Tip II antikor aracılı hücre/bazal membran hasarı Goodpasture sendromunda görülür; hipersensitivite pnömonisinde immün kompleks birikimi ve T hücre aracılı granülomatöz inflamasyon vardır.",
+      "Yanlış: Tip IV rol oynar ancak tek mekanizma değildir; serum presipitan IgG antikorları ve kompleman aracılı immün kompleks birikimi (tip III) de patogenezde yer alır.",
+      "Doğru: Hipersensitivite pnömonisi (ekzojen alerjik alveolit; çiftçi akciğeri, kuş besleyicici akciğeri, klima akciğeri) inhale edilen organik antijenlere (termofilik aktinomisetler, kuş proteinleri, mantar sporları) karşı gelişen immünolojik akciğer hastalığıdır. Patogenezde tip III (antijen-antikor kompleksleri, kompleman aktivasyonu) ve tip IV (T hücre aracılı gecikmiş reaksiyon, granülomatöz inflamasyon) birlikte rol oynar. Antijen maruziyetinden 4–8 saat sonra ateş, titreme, öksürük, dispne ve akciğer infiltrasyonları gelişir; antijenden uzaklaşınca geriler. Kronik tekrarlayan maruziyet pulmoner fibrozise yol açabilir.",
+      "Yanlış: Toksik pnömoni kimyasal irritanlarla (klor, amonyak, izosiyanat) akut hasarla gelişir; bu hastada organik antijen öyküsü, presipitan IgG antikorları ve tekrarlayan maruziyetle alevlenen immünolojik tablo hipersensitivite pnömonisini gösterir."
+    ],
+    "trapNote": "Hipersensitivite pnömonisi: organik antijen (çiftçi akciğeri — termofilik aktinomiset; kuş besleyici — kuş proteinleri), 4–8 saatte ateş-öksürük-dispne, presipitan IgG, tip III + IV; antijenden uzaklaşma tedavinin temeli, kronikte fibrozis.",
+    "bridgeNote": "Hipersensitivite pnömonisinde BAL lenfositozu (CD8+ baskın) görülür; kronik formda fibrozis ve restriktif patern gelişir. Tedavi antijen maruziyetinin sonlandırılması, gerektiğinde kortikosteroiddir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_035",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Hipersensitivite Reaksiyonları Tip I-IV",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Rh negatif anne, Rh pozitif bebekten sonraki gebelikte yenidoğan bebeğinde ilk 24 saat içinde sarılık, solukluk, hepatosplenomegali ve yaygın ödem (hidrops) saptanıyor. Direkt Coombs testi pozitif, periferik yaymada bol sferosit ve retikülositoz var; bebeğin kan grubu Rh pozitif. Annenin ilk gebeliğinde doğum sonrası anti-D immünoglobulin profilaksisi yapılmamış.\n\nBu tablodaki hipersensitivite tipi ve temel mekanizma aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Tip I — IgE aracılı hemoliz",
+      "Tip III — immün komplekslerin eritrosit yüzeyinde çökmesi",
+      "Tip IV — T hücre aracılı eritrosit hasarı",
+      "Non-immün hemolitik anemi — G6PD eksikliği",
+      "Tip II — anneden geçen anti-D IgG antikorlarının fetal Rh pozitif eritrositlere bağlanması; opsonizasyon ve dalak makrofajlarında ekstravasküler hemoliz"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Tip I reaksiyon IgE ve mast hücreleriyle gelişir; Rh hemolitik hastalığında IgG antikorları eritrosit yüzeyine bağlanır ve ekstravasküler hemoliz yapar (tip II).",
+      "Yanlış: Tip III reaksiyonda çözünür immün kompleksler damar duvarında birikir; Rh izoimmünizasyonunda antikorlar fetal eritrosit yüzeyindeki RhD antijenine doğrudan bağlanır, bu tip II sitotoksik mekanizmadır.",
+      "Yanlış: Tip IV T hücre aracılı gecikmiş hipersensitivitedir; Rh hemolitik hastalığı antikor aracılıdır ve T hücreleri temel mekanizma değildir.",
+      "Yanlış: G6PD eksikliği oksidatif hemoliz yapar ancak burada direkt Coombs pozitifliği ve anne Rh uyuşmazlığı immün mekanizmayı (tip II) gösterir.",
+      "Doğru: Rh hemolitik hastalığı tip II hipersensitivite örneğidir. Rh negatif anne, Rh pozitif fetal eritrositlerle duyarlanır ve anti-D IgG antikorları üretir. IgG plasentayı geçerek fetal dolaşıma girer; fetal Rh pozitif eritrosit yüzeyine bağlanır. Dalak makrofajları antikor kaplı eritrositleri Fc reseptörleriyle tanıyıp fagositozla yıkar (ekstravasküler hemoliz); sonuçta fetal anemi, sarılık (bilirubin ensefalopatisi riski), hepatosplenomegali ve ciddi vakada hidrops fetalis gelişir. Anti-D immünoglobulinle antenatal/postnatal profilaksi önlenebilir bir hastalıktır."
+    ],
+    "trapNote": "Rh hemolitik hastalığı = tip II; anti-D IgG plasentadan geçer, fetal Rh+ eritrositlere bağlanır → dalakta ekstravasküler hemoliz; direkt Coombs (+), sferositoz. Korunma anti-D immünoglobulin (antenatal 28. hafta ve doğum sonrası).",
+    "bridgeNote": "Yenidoğan hemolitik hastalığında fototerapi, gerekirse kan değişimi ve IVIG kullanılır; anne duyarlanmasını önlemek için Rh negatif annelere doğum sonrası 72 saat içinde anti-D immünoglobulin yapılır. ABO uyuşmazlığı daha hafif seyreder.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_036",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tümör Genetiği: Onkogenler ve Tümör Baskılayıcı Genler",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "2 yaşında erkek çocuk, her iki gözde beyaz refleks (lökokori) ve şaşılık nedeniyle getiriliyor. Fundoskopik incelemede bilateral, multifokal retina tümörleri saptanıyor; aile öyküsünde babanın çocukluk çağında tek taraflı retinoblastom geçirdiği öğreniliyor. Genetik incelemede RB1 geninde germ hattı mutasyonu saptanıyor.\n\nBu hastadaki tümör gelişiminin genetik mekanizması aşağıdakilerden hangisidir?",
+    "options": [
+      "İki-hit hipotezi: ilk RB1 allel mutasyonu germ hattında tüm hücrelerde mevcut olup ikinci somatik hit retinada gelişir; erken yaş, bilateral ve multifokal tümör gelişir",
+      "Tek bir RB1 allelinin kazanım işlevli mutasyonu onkogen aktivasyonuna yol açmıştır",
+      "Tümör baskılayıcı RB1 geninin hipermetilasyonu tek başına yeterlidir ve ikinci bir hit gerekmez",
+      "Retinoblastom yalnızca t(9;22) BCR-ABL translokasyonuyla gelişir",
+      "RB1 mutasyonları otozomal dominant kalıtılırken tümör dokusunda her iki allel de normaldir"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Retinoblastom, RB1 tümör baskılayıcı geninin iki allelinin de inaktivasyonuyla gelişir (Knudson iki-hit hipotezi). Kalıtsal formda ilk hit germ hattındadır ve tüm vücut hücrelerinde bulunur; retinada ikinci somatik hit gerçekleştiğinde tümör oluşur. Bu nedenle kalıtsal retinoblastom daha erken yaşta, sıklıkla bilateral ve multifokaldir; osteosarkom gibi ikincil tümör riski de artar. Sporadik formda her iki hit retinadaki tek bir hücrede somatik olarak gelişir ve tümör genellikle tek taraflıdır.",
+      "Yanlış: RB1 bir tümör baskılayıcı gendir; işlev kazanımı değil işlev kaybı mutasyonları tümör gelişimine yol açar. Onkogen aktivasyonu için tek allel kazanım mutasyonu yeterli olabilirken RB1 için iki allelin de kaybı gerekir.",
+      "Yanlış: RB1 inaktivasyonu için tek bir epigenetik değişiklik yeterli değildir; iki vuruş hipotezine göre her iki allelin işlev kaybı gerekir. Hipermetilasyon epigenetik bir inaktivasyon mekanizması olabilir ancak tek başına yeterli değildir.",
+      "Yanlış: t(9;22) BCR-ABL kronik miyeloid löseminin karakteristik translokasyonudur; retinoblastom RB1 yolak defektiyle ilişkilidir.",
+      "Yanlış: Kalıtsal retinoblastomda RB1 mutasyonu tüm hücrelerde bulunur; tümör dokusunda ikinci allel de mutasyona uğrar (loss of heterozygosity). Ayrıca RB1 germ hattı mutasyonu otozomal dominant yatkınlık şeklinde kalıtılır ancak tümör gelişimi hücresel düzeyde resesiftir."
+    ],
+    "trapNote": "İki-hit hipotezi: RB1 için her iki allelin kaybı gerekir. Germ hattı mutasyonu → erken, bilateral, multifokal retinoblastom + osteosarkom riski. Sporadik → geç, unilateral, tek tümör.",
+    "bridgeNote": "RB1 proteini (pRb) E2F transkripsiyon faktörünü bağlayarak hücre döngüsünün G1/S geçişini engeller; kaybı hücrenin kontrolsüz çoğalmasına yol açar. Aile öyküsünde retinoblastom olan çocuklarda oftalmolojik tarama ve genetik danışma gerekir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_037",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tümör Genetiği: Onkogenler ve Tümör Baskılayıcı Genler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "28 yaşında kadın hasta, femur proksimalinde osteosarkom tanısıyla tedavi ediliyor. Aile öyküsünde annesinde 29 yaşında premenopozal meme kanseri, kız kardeşinde 12 yaşında akut lösemi ve teyzesinde 35 yaşında beyin tümörü olduğu öğreniliyor. Genetik danışma için değerlendirilen hastada germ hattı TP53 mutasyonu saptanıyor.\n\nBu hastadaki kalıtsal kanser sendromu ve TP53'ün temel işlevi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Li-Fraumeni sendromu — TP53 hücre döngüsü kontrol noktasında DNA hasarlı hücrelerin apoptozunu ve G1 duraklamasını sağlar; mutasyonu hem erken başlangıçlı çoklu tümörler hem de osteosarkom riskini artırır",
+      "Li-Fraumeni sendromu — TP53 onkogen olarak RAS yolunu aktive eder; mutasyonu işlev kazanımıyla tümör yapar",
+      "Lynch sendromu — TP53 DNA uyuşmazlık onarımında görev alır; mutasyonu mikrosatellit instabiliteye yol açar",
+      "Ailesel adenomatöz polipozis — TP53 APC'yi inhibe ederek polip oluşumunu başlatır",
+      "Cowden sendromu — TP53 PTEN'i baskılar; meme, tiroid ve endometrium kanseri riskini artırır"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Li-Fraumeni sendromu germ hattı TP53 mutasyonuyla otozomal dominant kalıtılan bir kanser yatkınlık sendromudur. Taşıyıcılarda osteosarkom, yumuşak doku sarkomu, premenopozal meme kanseri, beyin tümörü, akut lösemi ve adrenokortikal karsinom gibi erken başlangıçlı çoklu tümörler görülür. TP53 'genomun bekçisi' olarak DNA hasarı sonrası G1/S kontrol noktasını durdurur, DNA onarımını sağlar veya onarılamayan hasarda apoptozu başlatır; işlev kaybı genomik instabiliteye ve tümör gelişimine yol açar.",
+      "Yanlış: TP53 bir tümör baskılayıcı gendir, onkogen değildir; Li-Fraumeni mutasyonları işlev kaybına yol açar, RAS yolunu aktive etmez.",
+      "Yanlış: Lynch sendromu DNA uyuşmazlık onarım genlerindeki (MLH1, MSH2, MSH6, PMS2) germ hattı mutasyonlarla ilişkilidir ve mikrosatellit instabiliteye yol açar; TP53 mutasyonu Li-Fraumeni sendromuna aittir.",
+      "Yanlış: Ailesel adenomatöz polipozis APC tümör baskılayıcı gen mutasyonuyla gelişir; TP53 bu sendromun nedeni değildir.",
+      "Yanlış: Cowden sendromu PTEN mutasyonuyla ilişkilidir; TP53 mutasyonu Li-Fraumeni sendromuna yol açar."
+    ],
+    "trapNote": "Li-Fraumeni = germ hattı TP53; osteosarkom, sarkom, premenopozal meme kanseri, beyin tümörü, lösemi, adrenokortikal karsinom. TP53 = genomun bekçisi; G1/S duraklaması, DNA onarımı, apoptoz.",
+    "bridgeNote": "TP53 mutasyonu insan kanserlerinde en sık görülen genetik değişikliktir; sporadik tümörlerin yarısından fazlasında saptanır. Li-Fraumeni taşıyıcılarında radyasyon maruziyetinden mümkün olduğunca kaçınılır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_038",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tümör Genetiği: Onkogenler ve Tümör Baskılayıcı Genler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Proto-onkogenlerin onkogenlere dönüşüm mekanizmalarıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Onkogenler yalnızca işlev kaybı mutasyonlarıyla oluşur ve her iki allelin inaktivasyonu gerekir",
+      "Proto-onkogenler tümör baskılayıcı genlerden kaynaklanır ve aktivasyonları apoptozu artırır",
+      "Kazanım işlevli nokta mutasyonları (RAS), gen amplifikasyonu (HER2, MYC) ve translokasyonlar (BCR-ABL, c-MYC) proto-onkogenleri onkogene dönüştürebilir; tek allel değişikliği hücreye büyüme avantajı sağlar",
+      "Translokasyonlar yalnızca tümör baskılayıcı genleri inaktive eder ve onkogen aktivasyonuna yol açmaz",
+      "Onkogen aktivasyonu için germ hattı mutasyonu zorunludur; somatik mutasyonlar onkogen oluşturmaz"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Onkogenler proto-onkogenlerin kazanım işlevli mutasyonlarıyla oluşur ve baskın etki gösterir; tek allel değişikliği yeterlidir. İşlev kaybı ve iki allelin inaktivasyonu tümör baskılayıcı genler için geçerlidir.",
+      "Yanlış: Proto-onkogenler normal hücre büyümesini ve farklılaşmasını düzenleyen genlerdir (RAS, MYC, HER2, ABL); tümör baskılayıcı genlerden kaynaklanmaz ve aktivasyonları apoptozu artırmaz, aksine hücre sağkalımını ve çoğalmayı artırır.",
+      "Doğru: Proto-onkogenler üç ana mekanizmayla onkogene dönüşür: 1) nokta mutasyonu (örneğin RAS G12D; sürekli GTP bağlı aktif form), 2) gen amplifikasyonu (HER2 meme kanserinde, MYC nöroblastomda, N-MYC), 3) kromozomal translokasyon (t(9;22) BCR-ABL kronik miyeloid lösemi; t(8;14) c-MYC Burkitt lenfoması). Bu kazanım işlevli değişiklikler dominant etki gösterir; tek allel bile hücreye büyüme/sağkalım avantajı sağlar.",
+      "Yanlış: Translokasyonlar onkogen aktivasyonuna da yol açabilir; t(9;22) BCR-ABL ve t(8;14) c-MYC bunun klasik örnekleridir. Translokasyonlar tümör baskılayıcı genleri de inaktive edebilir ancak bu, onkogen aktivasyonu yapmadıkları anlamına gelmez.",
+      "Yanlış: Onkogen aktivasyonu çoğunlukla somatik mutasyonlarla (kazanılmış) gelişir; germ hattı mutasyonu zorunlu değildir. Bazı kalıtsal sendromlarda germ hattı proto-onkogen mutasyonları (örneğin RET — MEN2) da görülebilir."
+    ],
+    "trapNote": "Onkogen aktivasyonu: nokta mutasyonu (RAS), amplifikasyon (HER2, MYC), translokasyon (BCR-ABL, c-MYC). Tümör baskılayıcı inaktivasyonu: işlev kaybı, genellikle iki allel (RB1, TP53, APC).",
+    "bridgeNote": "Onkogenler baskın (tek allel), tümör baskılayıcı genler hücresel düzeyde resesiftir (iki allel). Hedefe yönelik tedaviler (imatinib, trastuzumab, EGFR inhibitörleri) aktive onkogen ürünlerini inhibe eder.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_039",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tümör Genetiği: Onkogenler ve Tümör Baskılayıcı Genler",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "45 yaşında erkek hasta, halsizlik, kilo kaybı ve sol üst kadranda dolgunluk hissiyle başvuruyor. Fizik muayenede masif splenomegali saptanıyor. Tam kan sayımında lökosit 85.000/µL (miyeloid seri tüm basamakları), bazofili ve trombositoz var; periferik yaymada 'miyelosit-miyelosit' benzeri olgunlaşan miyeloid hücreler görülüyor. Kemik iliği biyopsisi hiperhücreli; sitogenetik incelemede t(9;22)(q34;q11) saptanıyor. RT-PCR ile BCR-ABL1 füzyon transkripti pozitif bulunuyor.\n\nBu hastalığın moleküler patogenezi ve hedefe yönelik tedavisi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "t(15;17) PML-RARA füzyonu — ATRA + arsenik trioksit",
+      "t(8;14) c-MYC-IGH translokasyonu — rituksimab + CHOP",
+      "JAK2 V617F mutasyonu — rüksolitinib",
+      "t(9;22) BCR-ABL1 füzyon tirozin kinazı; sürekli aktif ABL kinaz sinyali hücre çoğalmasını ve apoptozdan kaçışı artırır — imatinib gibi tirozin kinaz inhibitörleri",
+      "TP53 kaybı ve 17p delegasyonu — yüksek doz kemoterapi ve kök hücre nakli"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: t(15;17) PML-RARA akut promiyelositik lösemiye özgüdür ve ATRA + arsenik trioksitle tedavi edilir; bu hastada t(9;22) BCR-ABL1 vardır ve tablo kronik miyeloid lösemiyle uyumludur.",
+      "Yanlış: t(8;14) c-MYC translokasyonu Burkitt lenfomasında görülür; miyeloid lösemi tablosu ve t(9;22) BCR-ABL1 bu hastalığın özelliğidir.",
+      "Yanlış: JAK2 V617F polisitemi vera, esansiyel trombositemi ve primer miyelofibroziste görülür; CML'nin ayırt edici transkripsiyonu BCR-ABL1'dir.",
+      "Doğru: Kronik miyeloid lösemi (KML), t(9;22)(q34;q11) Philadelphia kromozomu sonucu oluşan BCR-ABL1 füzyon geniyle karakterizedir. Füzyon proteini ABL tirozin kinaz aktivitesini sürekli açık tutar; RAS/MAPK, PI3K/AKT ve JAK/STAT yolakları aktive olarak miyeloid hücrelerin kontrolsüz çoğalmasına ve apoptozdan kaçışına yol açar. İmatinib (yanı sıra dasatinib, nilotinib) BCR-ABL1'in ATP bağlanma bölgesini hedefleyen tirozin kinaz inhibitörüdür ve kronik fazda dokuz moleküler yanıt oranı yüksektir.",
+      "Yanlış: TP53 kaybı ve 17p delegasyonu kronik lenfositik löseminin kötü prognoz göstergeleri arasındadır; CML'nin moleküler sürücüsü BCR-ABL1 füzyonudur."
+    ],
+    "trapNote": "KML = t(9;22) Philadelphia kromozomu → BCR-ABL1 tirozin kinaz → imatinib. Kronik fazda belirgin lökositoz, bazofili, splenomegali; blast kriziyle akut lösemiye dönüşebilir.",
+    "bridgeNote": "KML tanısında periferik yayma, kemik iliği, sitogenetik (Philadelphia kromozomu) ve RT-PCR (BCR-ABL1) kullanılır. Tedavi yanıtı BCR-ABL1 transkript düzeyiyle izlenir; dirençte mutasyon analizi yapılır ve ikinci/üçüncü kuşak TKI'lar seçilir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_040",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tümör Genetiği: Onkogenler ve Tümör Baskılayıcı Genler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "BRCA1 ve BRCA2 germ hattı mutasyonlarının kalıtsal kanser riski ve tedaviyle ilişkisiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "BRCA1 yalnızca erkeklerde meme kanserine, BRCA2 yalnızca kadınlarda over kanserine neden olur; homolog rekombinasyon onarımıyla ilişkisizdir",
+      "BRCA1/2 mutasyonları kazanım işlevli onkogen mutasyonlarıdır ve tek başına yeterlidir",
+      "BRCA1 yalnızca kolon kanseriyle, BRCA2 yalnızca mide kanseriyle ilişkilidir; PARP inhibitörleri etkisizdir",
+      "BRCA1 ve BRCA2 mutasyonları sporadik meme kanserlerinin en sık nedenidir ve kalıtsal değildir",
+      "BRCA1/2 homolog rekombinasyonla DNA çift zincir kırığı onarımında görev alır; BRCA1 meme (özellikle triple-negatif) ve over kanseri, BRCA2 meme (erkek meme kanseri dahil), over, pankreas ve prostat kanseri riskini artırır; PARP inhibitörleri sentetik letalite ile etkilidir"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: BRCA1 ve BRCA2 her iki cinsiyette de meme kanseri riskini artırır; BRCA1 ayrıca over kanseri, BRCA2 pankreas ve prostat kanseri riskini de yükseltir. Her iki gen de homolog rekombinasyon onarımında görev alır.",
+      "Yanlış: BRCA1 ve BRCA2 tümör baskılayıcı genlerdir; kalıtsal mutasyonlar işlev kaybına yol açar ve tümör gelişimi için ikinci allelin de inaktivasyonu gerekir (iki-hit hipotezi).",
+      "Yanlış: BRCA1/2 mutasyonları herediter meme ve over kanseri sendromuyla ilişkilidir; PARP inhibitörleri (olaparib, niraparib, talazoparib) BRCA mutasyonlu tümörlerde etkilidir.",
+      "Yanlış: BRCA1/2 mutasyonları meme ve over kanserlerinin küçük bir kısmını oluşturan kalıtsal formlarla ilişkilidir; sporadik meme kanserlerinin çoğunda sürücü değişiklikler farklıdır (PIK3CA, TP53, HER2 amplifikasyonu vb.).",
+      "Doğru: BRCA1 ve BRCA2, DNA çift zincir kırıklarının homolog rekombinasyonla hatasız onarımında kritik rol oynar. Germ hattı işlev kaybı mutasyonları herediter meme-over kanseri sendromuna yol açar: BRCA1 mutasyonu meme (sıklıkla bazal benzeri/triple-negatif) ve over kanseri, BRCA2 mutasyonu kadın ve erkek meme kanseri, over, pankreas, prostat ve melanom riskini artırır. Tümör hücrelerinde bir allel zaten kayıp olduğundan PARP inhibisyonuyla tek zincir onarımının bloke edilmesi sentetik letalite yaratır ve tümör hücresi ölür."
+    ],
+    "trapNote": "BRCA1/2 = homolog rekombinasyon (çift zincir kırık onarımı); BRCA1: over + triple-negatif meme; BRCA2: over, meme (erkek dahil), pankreas, prostat. PARP inhibitörleri sentetik letaliteyle etki eder.",
+    "bridgeNote": "BRCA mutasyonu taşıyıcılarında risk azaltıcı cerrahi (profilaktik bilateral salpingo-ooferektomi/mastektomi), yoğun tarama ve genetik danışma önerilir. PARP inhibitörleri BRCA mutasyonlu over, meme, pankreas ve prostat kanserlerinde kullanılır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_041",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tümör Genetiği: Onkogenler ve Tümör Baskılayıcı Genler",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Tümör baskılayıcı genlerle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Onkogenler gibi tek allel kazanım mutasyonuyla baskın etki gösterir",
+      "Hücre çoğalmasını sürekli uyaran büyüme faktörü reseptörlerini kodlar",
+      "Yalnızca virüslerle taşınır ve kalıtsal mutasyonları kanser riskiyle ilişkili değildir",
+      "İnaktivasyonu apoptozu azaltır ve DNA onarımını hızlandırarak genomik stabiliteyi artırır",
+      "İşlev kaybı mutasyonlarıyla tümör gelişimine yol açar; RB1, TP53, APC, BRCA1/2 ve PTEN bu gruptadır ve hücresel düzeyde her iki allelin inaktivasyonu gerekir"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Tek allel kazanım mutasyonuyla baskın etki gösteren genler onkogenlerdir (RAS, MYC, HER2); tümör baskılayıcı genler işlev kaybıyla ve genellikle iki allelin inaktivasyonuyla etki eder.",
+      "Yanlış: Büyüme faktörü reseptörlerini (EGFR, HER2) sürekli aktive eden değişiklikler onkogen aktivasyonudur; tümör baskılayıcı genler hücre çoğalmasını baskılayan, DNA onaran veya apoptozu başlatan proteinleri kodlar.",
+      "Yanlış: Tümör baskılayıcı gen mutasyonları germ hattında kalıtsal olabilir (RB1 — retinoblastom, APC — FAP, BRCA1/2 — meme-over kanseri, TP53 — Li-Fraumeni) ve virüs taşınması zorunlu değildir.",
+      "Yanlış: Tümör baskılayıcı genlerin kaybı apoptozdan kaçışa ve DNA onarımının bozulmasına yol açar; genomik instabilite artar. İfade tam tersini söylemektedir.",
+      "Doğru: Tümör baskılayıcı genler normalde hücre çoğalmasını frenler, DNA onarımını veya apoptozu sağlar. İşlev kaybı mutasyonları tümör gelişimine yol açar; iki-hit hipotezine göre hücre düzeyinde her iki allelin de inaktivasyonu gerekir (kalıtsal formda ilk hit germ hattında bulunur, ikinci hit somatiktir). RB1, TP53, APC, BRCA1/2, PTEN, VHL, NF1/2, CDKN2A ve MEN1 klasik örneklerdir."
+    ],
+    "trapNote": "Tümör baskılayıcı genler: RB1 (retinoblastom), TP53 (Li-Fraumeni, 'genomun bekçisi'), APC (FAP), BRCA1/2 (meme-over), PTEN (Cowden), VHL (von Hippel-Lindau), NF1/2, CDKN2A (p16), MEN1.",
+    "bridgeNote": "Onkogen = tek allel kazanım mutasyonu, dominant. Tümör baskılayıcı = iki allel kaybı, hücresel resesif. Kalıtsal kanser sendromlarında germ hattı mutasyonu tüm hücrelerde bulunur ve ikinci hit tümör dokusunda gelişir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_042",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tümör Genetiği: Onkogenler ve Tümör Baskılayıcı Genler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Onkogenler ve tümör baskılayıcı genlerle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Onkogenler proto-onkogenlerin kazanım işlevli mutasyonları sonucu oluşur; tek bir allel mutasyonu yeterlidir (baskın etki)",
+      "RAS nokta mutasyonu, HER2 amplifikasyonu, t(9;22) BCR-ABL ve t(8;14) c-MYC onkogen aktivasyonuna örnektir",
+      "Tümör baskılayıcı genlerin inaktivasyonu için tek bir allel mutasyonu yeterlidir; RB1 ve TP53 baskın kazanım mutasyonlarıyla onkogene dönüşür",
+      "APC, RB1, TP53, BRCA1/2, PTEN, VHL ve NF1 tümör baskılayıcı genlerdir; kalıtsal mutasyonları FAP, Li-Fraumeni, von Hippel-Lindau gibi sendromlara yol açar",
+      "İki-hit hipotezine göre tümör baskılayıcı genin her iki alleli de inaktive olduğunda tümör gelişir; kalıtsal retinoblastomda ilk hit germ hattında, ikinci hit retinada olur"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Doğru ifade: Onkogenler proto-onkogenlerin kazanım işlevli değişiklikleriyle oluşur; nokta mutasyonu, amplifikasyon veya translokasyon tek allelde bile protein ürününü aşırı aktif veya aşırı eksprese hale getirir ve dominant etki gösterir.",
+      "Doğru ifade: RAS ailesi (KRAS, NRAS, HRAS) nokta mutasyonlarıyla sürekli aktif GTP bağlı formda kalır; HER2 amplifikasyonu reseptör aşırı ekspresyonuna; BCR-ABL ve c-MYC translokasyonları ise füzyon veya aşırı ekspresyonla onkogen aktivasyonuna yol açar.",
+      "YANLIŞ İFADE (Doğru cevap): Tümör baskılayıcı genlerin inaktivasyonu için genellikle her iki allelin de kaybı gerekir (iki-hit hipotezi); bunlar baskın kazanım mutasyonlarıyla onkogene dönüşmez. Kalıtsal formda ilk hit germ hattında bulunur, ikinci hit somatik olarak gelişir.",
+      "Doğru ifade: APC mutasyonu ailesel adenomatöz polipozise, RB1 germ hattı mutasyonu kalıtsal retinoblastoma, TP53 mutasyonu Li-Fraumeni sendromuna, BRCA1/2 meme-over kanseri sendromuna, PTEN Cowden sendromuna, VHL von Hippel-Lindau hastalığına, NF1 nörofibromatozis tip 1'e yol açar.",
+      "Doğru ifade: Knudson iki-hit hipotezine göre tümör baskılayıcı genin iki alleli de inaktive olmalıdır. Kalıtsal retinoblastomda tüm hücrelerde bir mutasyon vardır; retinada ikinci hit gelişince tümör ortaya çıkar ve bu nedenle tümör erken yaşta, sıklıkla bilateral ve multifokal olur."
+    ],
+    "trapNote": "Onkogen: kazanım, tek allel, dominant (RAS, HER2, MYC, BCR-ABL). Tümör baskılayıcı: kayıp, iki allel, hücresel resesif (RB1, TP53, APC, BRCA1/2, PTEN, VHL, NF1).",
+    "bridgeNote": "Tümör baskılayıcı gen kaybı 'loss of heterozygosity' (LOH) ile gösterilebilir. Kalıtsal sendromlarda germ hattı mutasyonu saptanması aile taraması ve risk azaltıcı önlemler açısından önemlidir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_043",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tümör Genetiği: Onkogenler ve Tümör Baskılayıcı Genler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "45 yaşında kadın hasta, sağ kolonda çıkan tümör nedeniyle sağ hemikolektomi geçiriyor. Patolojik incelemede müsinöz adenokarsinom, tümörde mikrosatellit instabilite (MSI-yüksek) ve immünhistokimyada MLH1 ve PMS2 ekspresyon kaybı saptanıyor; BRAF V600E mutasyonu negatif. Aile öyküsünde annesinde 48 yaşında endometrium kanseri ve dayısında 52 yaşında kolon kanseri olduğu öğreniliyor.\n\nBu hastadaki tümör gelişim mekanizması ve en olası kalıtsal sendrom aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Kromozomal instabilite yolağı — APC mutasyonuyla başlayan adenom-karsinom dizisi; ailesel adenomatöz polipozis",
+      "DNA uyuşmazlık onarımı genlerinde (MLH1, MSH2, MSH6, PMS2) germ hattı mutasyonu veya epigenetik inaktivasyon → mikrosatellit instabilite; Lynch sendromu (HNPCC) ve sağ kolon, endometrium, over, mide, ince barsak, ürotelyal kanser riski",
+      "t(9;22) BCR-ABL füzyonu — kronik miyeloid lösemi",
+      "RB1 iki-hit inaktivasyonu — retinoblastom",
+      "VHL tümör baskılayıcı gen kaybı — böbrek hücreli karsinom ve feokromositoma"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Kromozomal instabilite yolağı APC mutasyonu, KRAS aktivasyonu ve TP53 kaybıyla seyreder; FAP'te yüzlerce adenomatöz polip gelişir. Bu hastada MSI-yükseklik, MMR protein kaybı ve aile öyküsü Lynch sendromunu gösterir.",
+      "Doğru: Lynch sendromu (kalıtsal nonpolipozis kolorektal kanser, HNPCC), DNA uyuşmazlık onarımı (mismatch repair) genlerindeki (MLH1, MSH2, MSH6, PMS2) germ hattı mutasyonlarıyla gelişir. Onarım bozukluğu mikrosatellit instabiliteye (MSI-yüksek) ve tümör dokusunda MMR proteinlerinin kaybına yol açar. Lynch sendromunda kolon kanseri sıklıkla sağ tarafta ve müsinöz/medüller histolojide olur; endometrium, over, mide, ince barsak, hepatobiliyer sistem ve ürotelyal kanser riski de artar. BRAF V600E negatifliği sporadik MLH1 hipermetilasyonunu dışlamaya yardımcı olur.",
+      "Yanlış: t(9;22) BCR-ABL kronik miyeloid lösemiyle ilişkilidir; bu hastada kolon adenokarsinomu ve MMR kaybı vardır.",
+      "Yanlış: RB1 inaktivasyonu retinoblastom ve osteosarkom riskiyle ilişkilidir; kolon kanseri ve MSI tablosu Lynch sendromuna aittir.",
+      "Yanlış: VHL mutasyonu von Hippel-Lindau hastalığına (böbrek hücreli karsinom, feokromositoma, hemanjiyoblastom) yol açar; kolon kanseri ve MMR eksikliği ile ilişkili değildir."
+    ],
+    "trapNote": "Lynch sendromu = MMR genleri (MLH1, MSH2, MSH6, PMS2) germ hattı mutasyonu → MSI-yüksek; sağ kolon kanseri, endometrium, over, mide, ince barsak, ürotelyal kanser. Sporadik MSI'da BRAF V600E veya MLH1 hipermetilasyonu sıktır.",
+    "bridgeNote": "MSI/MMR testi tüm kolorektal kanserlerde Lynch taraması için önerilir. Lynch sendromu tanısında germ hattı MMR mutasyon analizi, immünhistokimya ve MSI-PCR kullanılır. Tedavide bağışıklık kontrol noktası inhibitörleri MSI-yüksek tümörlerde etkilidir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_044",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tümör Genetiği: Onkogenler ve Tümör Baskılayıcı Genler",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "52 yaşında kadın hasta, sol memede 2,5 cm palpable kitle ile başvuruyor. Tru-cut biyopside invaziv duktal karsinom saptanıyor. İmmünhistokimyada HER2 3+ (ve FISH ile HER2 amplifikasyonu doğrulanıyor), östrojen reseptörü negatif, progesteron reseptörü negatif, Ki-67 yüksek. Aksilla lenf düğümü tutulumu yok; uzak metastaz saptanmıyor.\n\nBu hastadaki onkogen değişikliği ve hedefe yönelik tedavi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "BCR-ABL füzyonu — imatinib",
+      "EGFR mutasyonu — osimertinib",
+      "KRAS G12C mutasyonu — sotorasib",
+      "HER2 (ERBB2) amplifikasyonu — trastuzumab gibi anti-HER2 monoklonal antikorlar (gerektiğinde pertuzumab, T-DM1 gibi konjugatlar) ile hedeflenir",
+      "ALK translokasyonu — krizotinib"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: BCR-ABL füzyonu kronik miyeloid lösemi ve bazı akut lenfoblastik lösemilerde görülür; imatinib bu füzyon tirozin kinazını hedefler. Meme kanserinde HER2 amplifikasyonu hedeflenir.",
+      "Yanlış: EGFR mutasyonları küçük hücreli dışı akciğer adenokarsinomunda (özellikle hiç sigara içmeyenlerde, kadınlarda) görülür; osimertinib EGFR TKI'dir. Bu hastada göğüs kanseri ve HER2 amplifikasyonu vardır.",
+      "Yanlış: KRAS G12C mutasyonu küçük hücreli dışı akciğer kanseri ve kolorektal kanserde görülür; sotorasib bu mutasyona yönelik inhibitördür. Meme kanserinde KRAS G12C hedeflenmesi klasik değildir.",
+      "Doğru: HER2 (ERBB2), 17. kromozomda yer alan bir reseptör tirozin kinazı kodlar; amplifikasyonu protein aşırı ekspresyonuna ve PI3K/AKT, MAPK yolaklarıyla kontrolsüz büyümeye yol açar. Meme kanserinin %15–20'sinde görülür; tedavi öncesi kötü prognoz göstergesiydi. Trastuzumab HER2'ye bağlanan insanlaştırılmış monoklonal antikordur; pertuzumab farklı bir epitopa bağlanır, T-DM1 ve trastuzumab derukstekan gibi antikor-ilaç konjugatları sitotoksik ajanı HER2 pozitif hücre içine taşır. Ayrıca küçük molekül TKI'lar (lapatinib, neratinib) ve antikor-ilaç konjugatları da kullanılır.",
+      "Yanlış: ALK translokasyonu (EML4-ALK) küçük hücreli dışı akciğer adenokarsinomunda görülür ve krizotinib, alectinib gibi ALK inhibitörleriyle hedeflenir; bu hastada göğüs kanseri ve HER2 amplifikasyonu vardır."
+    ],
+    "trapNote": "HER2 amplifikasyonu = meme kanserinde kötü prognoz, trastuzumab/pertuzumab ve antikor-ilaç konjugatlarıyla hedeflenir. Akciğer adenokarsinomunda hedeflenebilir sürücüler: EGFR, ALK, ROS1, BRAF, KRAS G12C, RET, MET.",
+    "bridgeNote": "Meme kanserinde HER2 durumu immünhistokimya (0, 1+, 2+, 3+) ve gerektiğinde FISH/CISH ile değerlendirilir; 3+ veya ISH (+) HER2 pozitif kabul edilir. Hedefe yönelik tedaviler tümörün moleküler profilini belirlemeyi gerektirir.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_045",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Tümör Genetiği: Onkogenler ve Tümör Baskılayıcı Genler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "60 yaşında erkek hasta, 6 aydır ilerleyen ağrısız lenfadenopati, gece terlemesi ve halsizlik yakınmalarıyla başvuruyor. Servikal ve aksiller lenf düğümleri lastik kıvamında ve mobildir; batın ultrasonografisinde dalak ve retroperitoneal lenf düğümleri tutulmuş. Lenf düğümü eksizyonel biyopsisinde foliküler yapıda, küçük-orta boyutlu kesikli nükleuslu lenfositler (sentrositler) ve az sayıda sentroblast içeren nodüller görülüyor. İmmünhistokimyada CD20, CD10 ve BCL2 pozitif; sitogenetik incelemede t(14;18)(q32;q21) saptanıyor.\n\nBu translokasyonun moleküler sonucu ve patogenezdeki rolü aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "t(14;18) IGH-BCL2 füzyonu — BCL2 anti-apoptotik proteininin aşırı ekspresyonu ile germinal merkez B hücrelerinin apoptozdan kaçışı",
+      "t(14;18) IGH-MYC füzyonu — MYC aşırı ekspresyonuyla hücre çoğalmasının artışı",
+      "t(11;14) CCND1-IGH füzyonu — siklin D1 aşırı ekspresyonu",
+      "t(15;17) PML-RARA füzyonu — promiyelositik farklılaşmanın blokajı",
+      "t(8;14) IGH-MYC füzyonu — Burkitt lenfomasında apoptozun baskılanması"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Foliküler lenfoma, t(14;18)(q32;q21) translokasyonuyla karakterizedir; 18. kromozomdaki BCL2 geni, 14. kromozomdaki immünoglobulin ağır zincir (IGH) promotörüne yerleşir. Sonuçta BCL2 anti-apoptotik proteini aşırı eksprese edilir; germinal merkez B hücreleri apoptozdan kaçar ve foliküler yapıda birikir. Klinik olarak yavaş seyirli, lenfadenopati, hepatosplenomegali ve kemik iliği tutulumuyla giden nodal lenfomadır; CD20+, CD10+, BCL2+ immünfenotip tipiktir.",
+      "Yanlış: t(14;18) ile IGH'in yanına yerleşen gen BCL2'dir, MYC değildir. MYC translokasyonu (t(8;14)) Burkitt lenfomasında görülür ve yüksek proliferasyon hızıyla seyreder.",
+      "Yanlış: t(11;14) CCND1-IGH füzyonu mantle hücreli lenfomada siklin D1 aşırı ekspresyonuna yol açar; foliküler lenfoma t(14;18) BCL2 ile ilişkilidir.",
+      "Yanlış: t(15;17) PML-RARA akut promiyelositik lösemide görülür; lenfoma patogeneziyle ilgisi yoktur.",
+      "Yanlış: t(8;14) IGH-MYC Burkitt lenfomasında görülür ve MYC aşırı ekspresyonu hücre çoğalmasını artırır; BCL2 apoptozu baskılar ve t(14;18) ile foliküler lenfomada aşırı eksprese edilir."
+    ],
+    "trapNote": "Foliküler lenfoma = t(14;18) IGH-BCL2 → anti-apoptotik BCL2 aşırı ekspresyonu; CD10+, BCL2+, CD20+; yavaş seyirli, 'küçük-orta boyutlu kesikli nükleuslu' hücreler. Burkitt = t(8;14) MYC; mantle = t(11;14) CCND1.",
+    "bridgeNote": "Foliküler lenfomada BCL2 immünhistokimyası tanıda önemlidir (reaktif foliküler hiperplazide BCL2 negatiftir). Tedavide rituksimab (anti-CD20) + kemoterapi, idame rituksimab; erken evrede radyoterapi düşünülebilir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_046",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Vaskülitler: ANCA ve İmmün Kompleks Hastalıkları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "26 yaşında kadın hasta, 3 aydır halsizlik, ateş, kilo kaybı, baş dönmesi ve kollarda uyuşma yakınmalarıyla başvuruyor. Fizik muayenede sağ kolda nabızlar zayıf, sol kolda kan basıncı 160/95 mmHg iken sağ kolda ölçülememesi dikkat çekiyor; ayrıca sol klavikula üzerinde üfürüm duyuluyor. Laboratuvarda ESR 78 mm/saat, CRP yüksek; anemi ve trombositoz var. Anjiyografide aort ve büyük dallarında segmenter stenoz ve dilatasyonlar saptanıyor.\n\nBu hastadaki vaskülitin tipi, tutulan damar boyutu ve patolojik özelliği aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Dev hücreli arterit — büyük damar vasküliti; temporal arter tutulumu ve görme kaybı riski",
+      "Kawasaki hastalığı — orta boy damar vasküliti; koroner arter anevrizmaları",
+      "Mikroskobik polianjiitis — küçük damar vasküliti; p-ANCA pozitifliği ve glomerülonefrit",
+      "Buerger hastalığı — küçük-orta damar vasküliti; sigara içenlerde ekstremite iskemisi",
+      "Takayasu arteriti — büyük damar vasküliti; aort ve ana dallarında granülomatöz panarterit, adventisyal kalınlaşma ve intimal fibrozis; genç kadınlarda nabız kaybı ve kan basıncı farkı"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Dev hücreli arterit de büyük damar vaskülitidir ancak 50 yaş üzerinde görülür ve temporal arter tutulumu, baş ağrısı, çene kladikasyonu ve görme kaybıyla seyreder; bu hastada genç yaş ve aort dallarının segmenter tutulumu Takayasu arteritini gösterir.",
+      "Yanlış: Kawasaki hastalığı çocuklarda görülen orta boy damar vaskülitidir; uzamış ateş, mukokutanöz bulgular ve koroner arter anevrizmalarıyla seyreder. Bu hastada hipertansiyon, nabız kaybı ve aortit bulguları Takayasu arteritine aittir.",
+      "Yanlış: Mikroskobik polianjiitis küçük damar vaskülitidir; p-ANCA/anti-MPO pozitifliği, pauci-immün glomerülonefrit ve pulmoner kapillaritle seyreder. Büyük damar stenozları ve nabız kaybı Takayasu arteritinin özelliğidir.",
+      "Yanlış: Buerger hastalığı (tromboanjiitis obliterans) genç sigara içicilerde küçük-orta damar tutulumuyla ekstremite iskemisi ve dijital ülserlere yol açar; aortit ve kan basıncı farkı beklenmez.",
+      "Doğru: Takayasu arteriti, aort ve ana dallarını tutan granülomatöz büyük damar vaskülitidir; sıklıkla 40 yaş altı kadınlarda görülür. Sistemik inflamatuvar belirtiler (ateş, halsizlik, kilo kaybı, ESR yüksekliği) ve damar darlığına bağlı bulgular (nabız kaybı, kan basıncı farkı, ekstremite kladikasyonu, renal arter darlığına bağlı hipertansiyon, aort yetersizliği) gelişir. Patolojide adventisyada lenfosit-makrofaj ve dev hücre içeren granülomatöz inflamasyon, intimal hiperplazi ve fibrozis vardır. HLA-B52 ile ilişki bildirilmiştir."
+    ],
+    "trapNote": "Takayasu arteriti: genç kadın, aort ve ana dalları, granülomatöz panarterit, nabız kaybı, kan basıncı farkı, hipertansiyon, ESR yüksekliği; HLA-B52. Dev hücreli arterit ayırıcı tanısında yaş (>50) ve temporal arter tutulumu belirleyicidir.",
+    "bridgeNote": "Takayasu arteritinde tanı anjiyografi/MRG/CTA ile konur; tedavide sistemik kortikosteroid ve gerektiğinde immünsüpresif ajanlar (metotreksat, azatiyoprin, biyolojik ajanlar) kullanılır; kritik stenozlarda revaskülarizasyon gerekebilir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_047",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Vaskülitler: ANCA ve İmmün Kompleks Hastalıkları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "52 yaşında erkek hasta, 2 aydır burun tıkanıklığı, burun kanaması ve tekrarlayan sinüzit yakınmalarıyla izleniyor. Son 2 haftada ateş, yaygın halsizlik, öksürükle birlikte kanlı balgam ve idrar miktarında azalma gelişiyor. Fizik muayenede burun septumunda perforasyon ve hematomlu kabuklanma; akciğer grafisinde iki taraflı nodüler-kaviter lezyonlar var. Laboratuvarda kreatinin 3,8 mg/dL, idrarda eritrosit silendirleri ve proteinüri; c-ANCA (anti-PR3) pozitif saptanıyor. Böbrek biyopsisinde nekrotizan, pauci-immün, kresentli glomerülonefrit görülüyor.\n\nBu hastadaki en olası tanı ve tedavi yaklaşımı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Mikroskobik polianjiitis — p-ANCA/anti-MPO; tedavi destek",
+      "Granülomatöz polianjiitis (GPA) — c-ANCA/anti-PR3; üst ve alt solunum yolu ile böbrek tutulumu; yüksek doz kortikosteroid + rituksimab veya siklofosfamid",
+      "Eozinofilik granülomatöz polianjiitis — astım ve eozinofili ön planda; yalnızca antihistaminik",
+      "IgA vasküliti — çocuklarda palpable purpura; kendiliğinden geriler",
+      "Poliarteritis nodoza — orta boy damarlar; anevrizma ve HBV ilişkisi"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Mikroskobik polianjiitis p-ANCA/anti-MPO pozitiftir; nekrotizan glomerülonefrit ve pulmoner kapillaritle seyreder ancak granülomatöz üst solunum yolu lezyonları (septum perforasyonu, kaviter akciğer nodülleri) GPA'ya özgüdür. Ayrıca MPA'da tedavi destek değil immünsüpresif tedavidir.",
+      "Doğru: Granülomatöz polianjiitis (GPA; eski adı Wegener granülomatozu), küçük-orta damar vasküliti olup üst solunum yolu (kronik sinüzit, burun kanaması, septal perforasyon, semer burun), alt solunum yolu (nodül, kavite, hemoraji) ve böbrek (pauci-immün kresentli glomerülonefrit) tutulumu ile karakterizedir. Nekrotizan granülomatöz inflamasyon ve vaskülit görülür; c-ANCA (anti-PR3) vakaların çoğunda pozitiftir. Tedavi yüksek doz kortikosteroid ve rituksimab veya siklofosfamid ile remisyon indüksiyonu, ardından idame tedavidir; plazmaferez ciddi alveolar hemoraji ve hızlı ilerleyen glomerülonefritte düşünülebilir.",
+      "Yanlış: EGPA (Churg-Strauss) astım, eozinofili ve eozinofilik granülomatöz vaskülitle seyreder; p-ANCA sıktır. Bu hastada c-ANCA pozitifliği ve kaviter akciğer lezyonları GPA'yı gösterir; tedavi yalnızca antihistaminik değildir.",
+      "Yanlış: IgA vasküliti çocuklarda palpable purpura, artrit, karın ağrısı ve hafif glomerülonefrit yapar; c-ANCA pozitifliği, kaviter akciğer lezyonları ve septal perforasyon beklenmez.",
+      "Yanlış: Poliarteritis nodoza orta boy damarları tutar; glomerülonefrit ve ANCA pozitifliği tipik değildir, mikroanevrizmalar ve HBV ilişkisi görülür. Bu hastada pauci-immün kresentli glomerülonefrit ve c-ANCA GPA'yı gösterir."
+    ],
+    "trapNote": "GPA: c-ANCA/PR3; üst solunum (sinüzit, septal perforasyon, semer burun) + alt solunum (nodül/kavite/hemoraji) + böbrek (pauci-immün RPGN). Tedavi: steroid + rituksimab/siklofosfamid.",
+    "bridgeNote": "ANCA ilişkili vaskülitlerde (GPA, MPA, EGPA) damar duvarında immünoglobulin birikimi pauci-immündür; immünfloresan negatif veya zayıftır. Tedavi edilmezse hızlı ilerleyen glomerülonefrit ve ölümcül pulmoner hemoraji gelişebilir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_048",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Vaskülitler: ANCA ve İmmün Kompleks Hastalıkları",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "ANCA ilişkili vaskülitler ve özellikleriyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Granülomatöz polianjiitis (GPA): c-ANCA/anti-PR3 sıktır; üst solunum yolu (sinüzit, burun kanaması, septal perforasyon), alt solunum yolu (nodül, kavite, hemoraji) ve böbrek (pauci-immün kresentli glomerülonefrit) tutulumu yapar; nekrotizan granülomatöz inflamasyon görülür",
+      "Mikroskobik polianjiitis (MPA): p-ANCA/anti-MPO sıktır; pauci-immün nekrotizan glomerülonefrit ve pulmoner kapillaritle seyreder; granülom yoktur",
+      "Eozinofilik granülomatöz polianjiitis (EGPA): p-ANCA/anti-MPO sıktır; astım, eozinofili ve granülomatöz vaskülit yapar; tedavide antibiyotik tek başına yeterlidir",
+      "ANCA'lar nötrofil granüllerindeki PR3 veya MPO'ya karşı oluşur; nötrofil aktivasyonu, degranülasyon ve nötrofil ekstraselüler tuzak (NET) oluşumuyla küçük damar hasarına yol açar",
+      "Pauci-immün glomerülonefritte immünfloresan incelemede immünoglobulin ve kompleman birikimi zayıf veya negatiftir; bu ANCA ilişkili vaskülitler için tipiktir"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Doğru ifade: GPA, üst ve alt solunum yolu ile böbreği tutan nekrotizan granülomatöz vaskülittir; c-ANCA (anti-PR3) sıklıkla pozitiftir. Tedavi steroid + rituksimab veya siklofosfamiddir.",
+      "Doğru ifade: MPA küçük damar vaskülitidir; nekrotizan pauci-immün glomerülonefrit ve pulmoner kapillaritle seyreder, granülomatöz inflamasyon yoktur; p-ANCA (anti-MPO) sık pozitiftir.",
+      "YANLIŞ İFADE (Doğru cevap): EGPA'da astım, eozinofili ve eozinofilik granülomatöz vaskülit vardır; p-ANCA pozitif olabilir. Tedavi tek başına antibiyotik değildir; sistemik kortikosteroid ve gerektiğinde immünsüpresif/biyolojik tedavi (örneğin mepolizumab) gerekir. Antibiyotik yalnızca eşlik eden enfeksiyonlar için düşünülür.",
+      "Doğru ifade: ANCA'lar nötrofillerdeki serin proteaz PR3 (c-ANCA) veya miyeloperoksidaz MPO'ya (p-ANCA) karşıdır. ANCA-nötrofil etkileşimi nötrofilleri aktive eder, degranülasyon ve nötrofil ekstraselüler tuzak (NET) oluşumunu tetikler; küçük damar endotel hasarı ve nekrotizan vaskülit gelişir.",
+      "Doğru ifade: ANCA ilişkili vaskülitlerde glomerülde immünoglobulin ve kompleman birikimi çok zayıf veya yoktur (pauci-immün); elektron mikroskopide depozit görülmez. Bu bulgu immün kompleks aracılı glomerülonefritlerden ayrımda önemlidir."
+    ],
+    "trapNote": "GPA: c-ANCA/PR3 + granülom + üst/alt solunum + böbrek. MPA: p-ANCA/MPO + granülom yok + akciğer-böbrek. EGPA: astım + eozinofili + granülom + p-ANCA. Tedavi: steroid + immünsüpresif/biyolojik.",
+    "bridgeNote": "ANCA testleri indirect immünfloresan (c-ANCA, p-ANCA) ve ELISA (anti-PR3, anti-MPO) ile değerlendirilir. Pauci-immün kresentli glomerülonefrit ANCA ilişkili vaskülitin en ciddi böbrek komplikasyonudur.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_049",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Vaskülitler: ANCA ve İmmün Kompleks Hastalıkları",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "6 yaşında erkek çocuk, 3 gündür her iki bacakta ve kalçada simetrik, basmakla solmayan, hafif kabarık mor-kırmızı döküntüler (palpabl purpura), ayak bileklerinde ağrı-şişlik, karın ağrısı ve kanlı dışkılama ile getiriliyor. Öyküde 2 hafta önce geçirilmiş üst solunum yolu enfeksiyonu var. Trombosit sayısı normal, PT/aPTT normal; idrarda hematüri ve proteinüri saptanıyor. Deri biyopsisinde küçük damarlarda nekrotizan vaskülit ve immünfloresanda IgA birikimi görülüyor.\n\nBu hastadaki en olası tanı, patogenez ve prognoz aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "İmmün trombositopenik purpura — trombositopeni ve mukozal kanama; steroid tedavisi",
+      "IgA vasküliti (Henoch-Schönlein purpurası) — IgA içeren immün komplekslerin küçük damarlarda birikmesi; çocukluk çağının en sık vasküliti; genellikle kendi kendini sınırlar, böbrek tutulumu izlenmelidir",
+      "Hemofili A — faktör VIII eksikliği; hemartroz ve aPTT uzaması",
+      "Kawasaki hastalığı — uzamış ateş ve koroner anevrizma riski; IVIG tedavisi",
+      "Trombotik trombositopenik purpura — ADAMTS13 eksikliği; mikroanjiyopatik hemolitik anemi"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: İTP trombositopeniyle seyreder ve palpable purpura tipik değildir; bu hastada trombosit sayısı normaldir ve deri biyopsisinde IgA depoziti olan lökositoklastik vaskülit vardır.",
+      "Doğru: IgA vasküliti (Henoch-Schönlein purpurası) çocukluk çağının en sık görülen vaskülitidir. Üst solunum yolu enfeksiyonu sonrası IgA içeren immün komplekslerin küçük damarlarda birikmesiyle gelişir. Klasik triad/dörtlü: simetrik palpabl purpura (alt ekstremite ve kalça), artralji/artrit, kolik tarzında karın ağrısı (barsak invajinasyonu veya kanama), böbrek tutulumu (hematüri, proteinüri; IgA nefropatisi benzeri). Trombosit sayısı ve koagülasyon testleri normaldir. Hastalık çoğunlukla kendi kendini sınırlar; tedavi semptomatik ve destekleyicidir, böbrek fonksiyonu ve idrar takibi gerekir.",
+      "Yanlış: Hemofili A faktör VIII eksikliğidir; hemartroz, derin doku kanaması ve aPTT uzaması ile seyreder. Bu hastada koagülasyon testleri normaldir ve döküntü palpable purpuradır.",
+      "Yanlış: Kawasaki hastalığı 5 yaş altı çocuklarda uzamış ateş, mukokutanöz bulgular ve koroner arter anevrizmalarıyla seyreder; bu hastada ateş yoktur ve purpura, karın ağrısı, hematüri IgA vaskülitini gösterir.",
+      "Yanlış: TTP ADAMTS13 eksikliğiyle gelişir; mikroanjiyopatik hemolitik anemi, trombositopeni, ateş, nörolojik tutulum ve akut böbrek hasarı triadı görülür. Bu hastada trombositopeni ve hemoliz yoktur."
+    ],
+    "trapNote": "IgA vasküliti (Henoch-Schönlein): çocuklarda en sık vaskülit; üst solunum yolu enfeksiyonu sonrası; palpabl purpura (bacak/kalça), artrit, kolik karın ağrısı, glomerülonefrit; trombosit ve koagülasyon normal; IgA depoziti. Çoğunlukla kendini sınırlar.",
+    "bridgeNote": "IgA vaskülitinde böbrek tutulumu (IgA nefropatisi) uzun dönem prognozu belirler; hematüri/proteinüri için idrar takibi yapılır. Şiddetli karın ağrısında invajinasyon ve GIS kanaması açısından dikkatli olunmalıdır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_050",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Vaskülitler: ANCA ve İmmün Kompleks Hastalıkları",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Poliarteritis nodoza (PAN) ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Küçük damarları tutar, ANCA pozitifliği ve kresentli glomerülonefrit tipiktir",
+      "Granülomatöz inflamasyon ve dev hücrelerle seyreder; üst solunum yolu tutulumu karakteristiktir",
+      "IgA immün kompleksleriyle çocuklarda palpabl purpura yapar",
+      "Orta boy damarların nekrotizan vaskülitidir; glomerülonefrit ve ANCA tipik olarak yoktur, mikroanevrizmalar görülür ve HBV ile ilişkili olabilir; tedavi kortikosteroid ve siklofosfamiddir",
+      "Dalak arteriyollerinde hyalin arterioloskleroz ve trombosit tüketimiyle hemolitik anemi yapar"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: PAN orta boy damar vaskülitidir; ANCA negatiftir ve glomerülonefrit tipik değildir. Küçük damar tutulumu, ANCA pozitifliği ve kresentli glomerülonefrit ANCA ilişkili vaskülitlerde (GPA, MPA) görülür.",
+      "Yanlış: Granülomatöz inflamasyon ve dev hücreler dev hücreli arterit, Takayasu arteriti ve GPA'da görülür; PAN nekrotizan, granülom içermeyen bir vaskülittir ve üst solunum yolu tutulumu yapmaz.",
+      "Yanlış: Çocuklarda IgA immün kompleksleriyle palpabl purpura, artrit ve karın ağrısı yapan hastalık IgA vaskülitidir (Henoch-Schönlein); PAN farklı bir orta damar vaskülitidir.",
+      "Doğru: Poliarteritis nodoza (PAN), orta boy ve küçük kas arterlerini tutan segmenter, nekrotizan bir vaskülittir; damar duvarında fibrinoid nekroz ve lökosit infiltrasyonu görülür, anevrizma oluşabilir. Klinik bulgular tutulan organa göre değişir: ateş, kilo kaybı, halsizlik, böbrek dışı organ tutulumu (periferik nöropati, deri, GIS, kalp) ve renal arter tutulumuna bağlı hipertansiyon; glomerülonefrit ve ANCA pozitifliği tipik değildir. Anjiyografide renal, hepatik ve mezenterik arterlerde mikroanevrizmalar tanısal değer taşır. HBV enfeksiyonuyla ilişkisi iyi bilinir. Tedavi yüksek doz kortikosteroid + siklofosfamiddir; HBV ilişkili vakada antiviral tedavi de eklenir.",
+      "Yanlış: Trombotik trombositopenik purpura, ADAMTS13 aktivitesinin kaybıyla ultra-büyük von Willebrand faktör multimellerinin birikmesine bağlı trombosit tüketimi ve mikroanjiyopatik hemolitik anemiyle seyreder; PAN'ın mekanizması inflamatuvar nekrotizan vaskülittir."
+    ],
+    "trapNote": "PAN: orta boy damar nekrotizan vaskülit; ANCA (−), glomerülonefrit yok; mikroanevrizmalar (renal/mezenterik/hepatik), periferik nöropati, GIS kanama; HBV ilişkisi. Tedavi: steroid + siklofosfamid (± antiviral).",
+    "bridgeNote": "PAN ile MPA ayrımı: MPA küçük damarları tutar, p-ANCA pozitiftir ve glomerülonefrit yapar; PAN orta boy damarları tutar, ANCA negatiftir ve glomerülonefrit genellikle yoktur. Anjiyografi PAN tanısında yardımcıdır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_051",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Vaskülitler: ANCA ve İmmün Kompleks Hastalıkları",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Orta-Sık",
+    "stem": "Vaskülitler ve sınıflandırılmasıyla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Büyük damar vaskülitleri yalnızca küçük damarları tutar; dev hücreli arterit ve Takayasu arteriti glomerüler kapiller tutulumla karakterizedir",
+      "Dev hücreli arterit yaşlılarda görülen, temporal arter ve dallarının granülomatöz vaskülitidir; baş ağrısı, çene kladikasyonu, görme kaybı ve ESR yüksekliği tipiktir",
+      "Takayasu arteriti genç kadınlarda aort ve ana dallarının granülomatöz panarteritidir; nabız kaybı, kan basıncı farkı ve sistemik enflamasyon bulguları görülür",
+      "Poliarteritis nodoza orta boy damar nekrotizan vaskülitidir; glomerülonefrit ve ANCA pozitifliği tipik değildir; mikroanevrizmalar ve HBV ilişkisi görülebilir",
+      "IgA vasküliti (Henoch-Schönlein) çocuklarda en sık görülen vaskülittir; palpabl purpura, artrit, karın ağrısı ve glomerülonefrit yapar; IgA içeren immün kompleks birikimi vardır"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "YANLIŞ İFADE (Doğru cevap): Büyük damar vaskülitleri aorta ve büyük dallarını tutar; dev hücreli arterit ve Takayasu arteriti büyük damar vaskülitleridir ve glomerüler kapiller tutulumla karakterize DEĞİLDİR. Glomerüler kapiller tutulum daha çok küçük damar vaskülitlerinde (IgA vasküliti, ANCA ilişkili vaskülitler, anti-GBM hastalığı) görülür.",
+      "Doğru ifade: Dev hücreli arterit 50 yaş üzeri bireylerde görülür; temporal arter ve dallarında granülomatöz inflamasyon, intimal hiperplazi ve segmenter darlık yapar. Baş ağrısı, temporal arter hassasiyeti, çene kladikasyonu, görme kaybı (oftalmik arter tutulumu) ve ESR yüksekliği tipiktir.",
+      "Doğru ifade: Takayasu arteriti sıklıkla 40 yaş altı kadınlarda görülür; aort ve ana dallarının granülomatöz panarteritidir. Nabız kaybı, ekstremiteler arasında kan basıncı farkı, üfürümler, hipertansiyon ve sistemik inflamatuvar belirtiler görülür.",
+      "Doğru ifade: PAN orta boy kas arterlerini tutan nekrotizan vaskülittir; glomerülonefrit tipik değildir, ANCA negatiftir ve renal/hepatik/mezenterik arterlerde mikroanevrizmalar görülür. HBV enfeksiyonuyla ilişkili olabilir.",
+      "Doğru ifade: IgA vasküliti çocukluk çağının en sık vaskülitidir; üst solunum yolu enfeksiyonu sonrası IgA içeren immün komplekslerin küçük damarlarda birikmesiyle palpabl purpura, artrit, kolik karın ağrısı ve glomerülonefrit gelişir."
+    ],
+    "trapNote": "Damar boyutu sınıflaması: Büyük — dev hücreli arterit, Takayasu; Orta — poliarteritis nodoza, Kawasaki, Buerger; Küçük — ANCA ilişkili (GPA, MPA, EGPA), IgA vasküliti, immün kompleks vaskülitleri, anti-GBM hastalığı. Değişken — Behçet, PAN benzeri.",
+    "bridgeNote": "Vaskülit tanısında tutulan damar boyutu, ANCA durumu, immün kompleks varlığı ve organ tutulumu (glomerülonefrit, akciğer, üst solunum yolu) belirleyicidir. Dev hücreli arteritte görme kaybı tehdidi varsa steroid tedavisi biyopsi sonucu beklenmeden başlanmalıdır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_052",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Vaskülitler: ANCA ve İmmün Kompleks Hastalıkları",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "3 yaşında erkek çocuk, 6 gündür süren yüksek ateş (39,5 °C), huzursuzluk ve iştahsızlık ile getiriliyor. Fizik muayenede her iki gözde konjunktival kızarıklık (eksüda yok), kırmızı çatlak dudaklar ve 'çilek dil', gövdede polimorf makülopapüler döküntü, el ve ayaklarda sert ödem ve servikal lenfadenopati saptanıyor. Ateş antibiyotiklere yanıt vermiyor. Ekokardiyografide sol ana koroner arterde 4 mm anevrizma ve perikardiyal effüzyon izleniyor; laboratuvarda ESR ve CRP belirgin yüksek, trombositoz var.\n\nBu hastadaki en olası tanı, komplikasyon ve tedavi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Kawasaki hastalığı — orta boy damar vasküliti, koroner arter anevrizması riski; intravenöz immünoglobulin (IVIG) + aspirin",
+      "IgA vasküliti — palpabl purpura ve glomerülonefrit; destek tedavi",
+      "Akut romatizmal ateş — mitral kapak tutulumu; penisilin profilaksisi",
+      "Enfeksiyöz mononükleoz — EBV; asiklovir",
+      "Juvenil idiyopatik artrit — kronik eklem tutulumu; metotreksat"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Kawasaki hastalığı, sıklıkla 5 yaş altı çocuklarda görülen orta boy damar vaskülitidir. Tanı klinik olarak konur: 5 günden uzun süren ateşe eşlik eden klasik bulgulardan en az dördü (konjunktivit, oral mukozal değişiklikler, polimorf döküntü, ekstremite değişiklikleri, servikal lenfadenopati). En ciddi komplikasyonu koroner arter anevrizması ve trombozu, miyokardit ve ani ölümdür. Tedavi ateş başlangıcından sonraki ilk 10 gün içinde IVIG ve yüksek doz aspirindir; IVIG'ye dirençli vakalarda ikinci IVIG dozu veya infliksimab düşünülebilir.",
+      "Yanlış: IgA vasküliti palpabl purpura, artrit, karın ağrısı ve hematüriyle seyreder; uzamış ateş, mukokutanöz bulgular ve koroner anevrizma Kawasaki hastalığına özgüdür.",
+      "Yanlış: Akut romatizmal ateş streptokok farenjiti sonrası 2–3 hafta içinde migratuar poliartrit, kardit, kore, eritema marjinatum ve subkutan nodüllerle seyreder; göz konjunktiviti, çilek dil ve koroner anevrizma Kawasaki'nin bulgularıdır.",
+      "Yanlış: Enfeksiyöz mononükleoz ateş, farenjit, lenfadenopati ve atipik lenfositozla seyreder; konjunktivit, ekstremite ödemi ve koroner anevrizma beklenmez.",
+      "Yanlış: JIA kronik eklem artritiyle seyreder; uzamış ateş, mukokutanöz değişiklikler ve koroner arter anevrizması Kawasaki hastalığını gösterir."
+    ],
+    "trapNote": "Kawasaki: <5 yaş, >5 gün ateş + klasik bulgulardan en az dördü (konjunktivit, oral mukozal değişiklikler, polimorf döküntü, ekstremite değişiklikleri, servikal lenfadenopati); en ciddi komplikasyon koroner arter anevrizması; ilk 10 günde IVIG + yüksek doz aspirin.",
+    "bridgeNote": "Kawasaki tanısında ekokardiyografi koroner tutulumu değerlendirmek için yapılır; IVIG direncinde ikinci doz veya infliksimab düşünülür. IgA vaskülitinde palpabl purpura ve GIS/renal tutulum ön plandadır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_053",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Serviks, Endometrium ve Over Patolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "38 yaşında kadın hasta, 6 aydır ilişki sonrası kanama ve kötü kokulu akıntı yakınmalarıyla başvuruyor. Pelvik muayenede serviks düzensiz, kolay kanayan ve kirli bir kitle olarak izleniyor. Servikal biyopside invaziv skuamöz hücreli karsinom saptanıyor; komşu servikal dokuda koilositoz ve CIN 3 alanları görülüyor; immünhistokimyada p16 diffüz blok pozitifliği var. HPV DNA testi yüksek riskli tip 16 pozitif bulunuyor.\n\nBu tümörün gelişiminde rol oynayan temel moleküler mekanizma aşağıdakilerden hangisidir?",
+    "options": [
+      "HPV E6 proteini pRb'yi, E7 proteini p53'ü bağlayarak inaktive eder; erken genler onkogen gibi davranmaz",
+      "HPV E6 proteini p53'ü ubikütin aracılı proteazomal degradasyona yönlendirir, E7 proteini pRb'yi inaktive ederek E2F transkripsiyon faktörlerini serbest bırakır; sonuçta G1/S kontrol noktası kaybolur, genomik instabilite ve koilositozdan invaziv karsinoma ilerleme olur",
+      "Yüksek riskli HPV tipleri 6 ve 11'dir; E6/E7 proteinleri yalnızca benign siğil oluşumundan sorumludur",
+      "HPV DNA'sı konak genomuna entegre olmaz ve yalnızca sitoplazmada epizom olarak kalır; onkogenez viral replikasyonun doğrudan sitotoksik etkisiyle gelişir",
+      "Servikal skuamöz hücreli karsinom glandüler kolumnar epitelden köken alır ve HPV ile ilişkisizdir"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Roller yer değiştirilmiştir. HPV E6 p53'ü, E7 pRb'yi hedef alır; her iki viral onkoprotein de hücre döngüsü kontrolünü bozar ve onkogen gibi davranır.",
+      "Doğru: Yüksek riskli HPV tipleri (özellikle 16 ve 18) servikal skuamöz hücreli karsinomun başlıca nedenidir. Viral E6 proteini p53'e bağlanarak ubikütin aracılı degradasyonunu hızlandırır; E7 proteini pRb'yi inaktive ederek E2F'yi serbest bırakır ve G1/S geçişini sağlar. Sonuçta DNA hasarına yanıt ve apoptoz bozulur, genomik instabilite artar; koilositoz (perinükleer halo, çift çekirdek, hiperkromazi), CIN ve invaziv karsinom gelişir. p16 aşırı ekspresyonu E7 aracılı pRb inaktivasyonunun sürrogat belirtecidir.",
+      "Yanlış: HPV tip 6 ve 11 düşük risklidir ve condyloma acuminatum gibi benign lezyonlarla ilişkilidir; yüksek riskli tipler 16, 18, 31, 33, 45, 52, 58'dir ve E6/E7 onkoproteinleri onkogenezde doğrudan rol oynar.",
+      "Yanlış: Servikal karsinomda yüksek riskli HPV DNA'sı sıklıkla konak genomuna entegre olur; bu entegrasyon E2 geninin kaybına ve E6/E7 ekspresyonunun artmasına yol açar. Onkogenez viral replikasyonun sitotoksik etkisiyle değil onkoproteinlerin konak hücre döngüsünü bozmasıyla gelişir.",
+      "Yanlış: Servikal skuamöz hücreli karsinom transformasyon zonundaki skuamöz epitelden köken alır ve yaklaşık tüm vakalar yüksek riskli HPV ile ilişkilidir; glandüler kolumnar epitelden köken alan tümör servikal adenokarsinomdur."
+    ],
+    "trapNote": "Servikal karsinom: HPV 16/18, E6 → p53 degradasyonu, E7 → pRb inaktivasyonu → E2F salınımı; p16 blok pozitif. Koilositoz → CIN → invaziv karsinom. Tarama: HPV DNA testi + Pap smear.",
+    "bridgeNote": "Servikal karsinomda erken evre tanı ve HPV aşısı önemlidir. Aşı, HPV 16/18 dahil yüksek riskli tiplere karşı koruma sağlar; düzenli tarama ile prekanseröz lezyonlar (CIN) tedavi edilebilir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_054",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Serviks, Endometrium ve Over Patolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "62 yaşında kadın hasta, 4 aydır aralıklı postmenopozal vajinal kanama yakınmasıyla geliyor. Özgeçmişinde obezite, tip 2 diabetes mellitus ve hiç doğum yapmamış olmak var; 10 yıldır dışarıdan östrojen kullanmıyor ancak polikistik over öyküsü nedeniyle uzun süreli anovulatuvar dönem geçirmiş. Pelvik ultrasonografide endometrial kalınlık 18 mm; endometrial biyopside endometrioid adenokarsinom saptanıyor. Tümör östrojen/progesteron reseptörü pozitif, p53 yabanıl tip, MMR proteinlerinden MLH1/PMS2 kaybı ve PTEN ekspresyon kaybı izleniyor.\n\nBu hastadaki endometrial karsinomun tipi, patogenezi ve moleküler özellikleri aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Tip II seröz karsinom — atrofik endometriyumdan gelişir, p53 mutasyonu tipiktir, agresif seyreder",
+      "Servikal adenokarsinom — HPV 18 ilişkili, glandüler yapı oluşturur, endometrial kaviteyi dıştan invaze eder",
+      "Tip I endometrioid karsinom — uzun süreli karşılanmamış östrojen etkisi (obezite, anovulasyon, nulliparite), PTEN/PIK3CA/KRAS mutasyonları, mikrosatellit instabilite ve iyi prognoz; endometriyal hiperplaziden gelişir",
+      "Leiomyosarkom — myometriumdaki düz kas hücrelerinden köken alır, endometrial biyopside glandüler tümör izlenmez",
+      "Berrak hücreli karsinom — in utero dietilstilbestrol maruziyetiyle ilişkilidir, genellikle genç kadınlarda görülür"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Tip II seröz karsinom atrofik endometriyumdan gelişir, p53 mutasyonu ve HER2 amplifikasyonu sıktır, agresif seyreder; bu hastada östrojen fazlalığı öyküsü, endometrioid histoloji, reseptör pozitifliği ve PTEN kaybı Tip I endometrioid karsinomu gösterir.",
+      "Yanlış: Servikal adenokarsinom serviks kaynaklıdır ve HPV ile ilişkilidir; bu hastada endometrial kaviteden kaynaklanan endometrioid adenokarsinom vardır.",
+      "Doğru: Tip I endometrial karsinom (endometrioid tip) endometrial adenokarsinomların yaklaşık %80'ini oluşturur ve uzun süreli karşılanmamış östrojen etkisiyle ilişkilidir: obezite (adipoz dokuda aromataz aracılı östrojen üretimi), anovulatuar sikluslar (polikistik over), nulliparite, erken menarş, geç menopoz, tamoksifen kullanımı. Endometriyal hiperplazi zemininden gelişir; PTEN inaktivasyonu, PIK3CA/KRAS mutasyonları, mikrosatellit instabilite (Lynch sendromu ile ilişkili olabilir) sıktır. Tümör genellikle östrojen/progesteron reseptörü pozitiftir ve prognozu Tip II'ye göre daha iyidir.",
+      "Yanlış: Leiomyosarkom myometrium kaynaklı düz kas tümörüdür ve biyopside iğsi hücreli, atipik, mitotik aktivitesi yüksek tümör olarak görülür; bu hastada glandüler endometrioid karsinom vardır.",
+      "Yanlış: Berrak hücreli karsinom nadir ve agresif bir endometrial kanser türüdür; in utero dietilstilbestrol (DES) maruziyeti daha çok servikal ve vajinal berrak hücreli adenokarsinomla ilişkilidir. Bu hastada endometrioid histoloji ve östrojen fazlalığı Tip I karsinomu gösterir."
+    ],
+    "trapNote": "Tip I endometrioid: karşılanmamış östrojen (obezite, anovulasyon, nulliparite, tamoksifen), endometriyal hiperplazi, PTEN/PIK3CA/KRAS, MSI, iyi prognoz. Tip II seröz: atrofik endometriyum, p53, agresif.",
+    "bridgeNote": "Endometrial karsinomda evre cerrahi-patolojik olarak belirlenir (histerektomi + bilateral salpingo-ooferektomi + lenf nodu değerlendirmesi). Tip I tümörlerde hormon reseptörü pozitifliği ve MMR/MSI durumu prognoz ve tedavi seçiminde yol göstericidir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_055",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Serviks, Endometrium ve Over Patolojisi",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Over seröz karsinomuyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Overin en sık benign tümörüdür; genç kadınlarda görülür ve psammoma cisimcikleri içermez",
+      "Overin en sık metastatik tümörüdür; Krukenberg tümörü olarak bilinir ve bilateral görülür",
+      "Germ hücre kaynaklıdır; genç kadınlarda görülür ve içinde saç, diş, yağ dokusu bulunur",
+      "Overin en sık malign epitelyal tümörüdür; sıklıkla bilateral ve ileri evrede tanı alır, psammoma cisimcikleri içerir, BRCA1/2 mutasyonları ve p53 mutasyonuyla ilişkilidir; CA-125 sıklıkla yüksektir",
+      "Sex kord-stromal tümördür; östrojen üreterek endometrial hiperplaziye yol açar ve inhibin salgılar"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Overin en sık benign tümörü seröz kistadenomdur; seröz karsinom malign epitelyal tümördür, ileri yaşta görülür ve psammoma cisimcikleri sıklıkla içerir.",
+      "Yanlış: Overin en sık metastatik tümörü gastrointestinal sistem (mide, kolon) kaynaklı Krukenberg tümörüdür; bilateral, müsinöz ve taşlı yüzük hücreli yapıdadır. Primer over seröz karsinomu epitelyal malign tümördür.",
+      "Yanlış: İçinde saç, diş, yağ dokusu bulunan tümör matür kistik teratom (dermoid kist) olup overin en sık germ hücre tümörüdür ve genç kadınlarda görülür; seröz karsinom epitelyal malign tümördür.",
+      "Doğru: Seröz karsinom, overin en sık görülen malign epitelyal tümörüdür (malign over tümörlerinin yaklaşık %50–60'ı). Sıklıkla 50 yaş üzeri kadınlarda görülür; bilateral olabilir ve çoğu vakada tanı ileri evrede (peritoneal karsinomatozis, asit) konur. Histolojide papiller yapılar, psammoma cisimcikleri (kalsifiye lamelli yapılar) ve yüksek dereceli nükleer atipi vardır. Yüksek dereceli seröz karsinomlarda TP53 mutasyonu neredeyse evrenseldir; BRCA1/2 germ hattı veya somatik mutasyonları ve homolog rekombinasyon onarım kusuru sıktır. Serum CA-125 sıklıkla yüksektir ve tedavi yanıtının izlenmesinde kullanılır.",
+      "Yanlış: Sex kord-stromal tümörler (granüloza hücreli tümör, fibroma, tekoma) östrojen veya androjen salgılayabilir; granüloza hücreli tümör endometrial hiperplaziye yol açar ve inhibin salgılar. Seröz karsinom epitelyal kaynaklıdır."
+    ],
+    "trapNote": "Seröz karsinom: en sık malign over tümörü, sıklıkla bilateral/ileri evre, psammoma cisimcikleri, CA-125 ↑, TP53 + BRCA1/2. Krukenberg = metastatik taşlı yüzük hücreli (mide/kolon). Dermoid = matür kistik teratom.",
+    "bridgeNote": "Yüksek dereceli seröz karsinomun çoğu fallop tüpünün fimbrial ucundaki seröz intraepitelyal karsinom (STIC) lezyonundan köken alır. BRCA mutasyonlu hastalarda risk azaltıcı cerrahi ve PARP inhibitörleri tedavi seçenekleri arasındadır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_056",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Serviks, Endometrium ve Over Patolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "24 yaşında kadın hasta, 12 haftalık amenore sonrası beklenmeyen vajinal kanama ve şiddetli bulantı-kusma ile başvuruyor. Fizik muayenede uterus gebelik haftasından büyük (20 hafta boyutunda), adnekslerde bilateral hassas kitleler (teka lutein kistleri) saptanıyor. Serum beta-hCG düzeyi 250.000 mIU/mL'nin üzerinde; ultrasonografide uterus içinde diffüz, çok sayıda küçük kistik boşluklarla karakterize 'kar fırtınası' veya 'üzüm salkımı' görünümü izleniyor, fetüs veya amniyon kesesi yok. Küretaj materyalinin histolojik incelemesinde tüm villuslar diffüz hidropik dejenerasyon göstermiş, trofoblastik hiperplazi ve atipi mevcut; fetal doku izlenmiyor. Karyotip analizi 46,XX saptanıyor.\n\nBu hastadaki en olası tanı, karyotip kökeni ve komplikasyon riski aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Parsiyel hidatidiform mol — triploid karyotip (69,XXY), fetal doku mevcut, düşük malignite riski",
+      "Plasental site trofoblastik tümör — intermediary trofoblastlardan köken alır, hCG hafif yüksek",
+      "Tam (komplet) hidatidiform mol — tüm kromozomlar paternal kaynaklı (46,XX veya 46,XY; boş ovumun duplike/fertilize spermle döllenmesi), diffüz hidropik villuslar, fetal doku yok; yüksek hCG ve persistans/gestasyonel trofoblastik neoplazi riski (yaklaşık %15–20)",
+      "Koryokarsinom — tanı anında akciğer metastazı ve hemorajik nekroz tipiktir; mol öncüsü olmadan gelişmez",
+      "Ektopik gebelik — tubal yerleşimli, uterus boş, hCG düşük seyreder"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Parsiyel mol genellikle triploid (69,XXY veya 69,XXX) karyotiptir, normal bir ovumun iki spermle döllenmesiyle oluşur; fetal doku ve amniyon kesesi bulunabilir, villuslar fokal hidropiktir ve trofoblastik hiperplazi hafiftir. Persistans riski komplet mole göre belirgin düşüktür. Bu hastada tüm villuslar diffüz etkilenmiş, fetal doku yok ve karyotip 46,XX'tir.",
+      "Yanlış: Plasental site trofoblastik tümör, intermediate trofoblastlardan köken alan nadir bir gestasyonel trofoblastik neoplazidir; genellikle önceki gebelik sonrası aylar-yıllar içinde menometroraji ile ortaya çıkar, hCG yalnızca hafif-orta yüksektir ve histolojide vasküler invazyon yapan mononükleer trofoblastik hücreler görülür. Bu hastada akut mol kliniği ve çok yüksek hCG vardır.",
+      "Doğru: Tam (komplet) hidatidiform mol, genetik olarak tüm kromozomların paternal kaynaklı olduğu (46,XX çoğunlukla, boş ovumun bir spermle döllenip duplike olması; veya 46,XY, iki spermle döllenme), fetal doku içermeyen gestasyonel trofoblastik hastalıktır. Klinik: amenore sonrası vajinal kanama, uterusun gebelik haftasından büyük olması, yüksek beta-hCG (sıklıkla >100.000 mIU/mL), hiperemezis, erken preeklampsi, teka lutein kistleri; ultrasonda 'kar fırtınası/üzüm salkımı' görünümü. Histoloji: diffüz hidropik villuslar, trofoblastik hiperplazi ve atipi, fetal doku yok. Tedavi vakumla boşaltma ve hCG takibidir; persistans/gestasyonel trofoblastik neoplazi riski %15–20 civarındadır.",
+      "Yanlış: Koryokarsinom gestasyonel trofoblastik neoplazinin en agresif formudur; tanı anında sıklıkla akciğer, vajina ve beyin metastazları vardır, tümörde koryonik villus yoktur ve hemorajik nekroz tipiktir. Koryokarsinom çoğunlukla önceki mol, abortus veya normal doğumdan sonra gelişir; ancak bu hastada mevcut klinik ve histoloji henüz mol aşamasındadır.",
+      "Yanlış: Ektopik gebelikte uterus boştur, hCG beklenenden düşük veya yavaş artar, adneksal kitle ve karın ağrısı-kanama ön plandadır; bu hastada uterus büyük, hCG çok yüksek ve uterusta mol görünümü vardır."
+    ],
+    "trapNote": "Komplet mol: tüm kromozomlar paternal (46,XX/46,XY), diffüz hidropik villuslar, fetal doku yok, uterus büyük, hCG çok yüksek, risk %15–20 persists/GTP. Parsiyel mol: triploid (69,XXY), fokal değişiklik, fetal doku var, risk düşük.",
+    "bridgeNote": "Mol tedavisi vakum küretaj + haftalık hCG takibi (normalizasyona kadar, sonra aylık takip). hCG platoları veya yükselmesi gestasyonel trofoblastik neoplazi lehinedir ve kemoterapi (metotreksat/aktinomisin D) gerektirebilir. Kesin tanı histopatoloji ve genetik incelemeyle konur.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_057",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Serviks, Endometrium ve Over Patolojisi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Endometriozis ve adenomyozis ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Endometriozis, endometrial gland ve stromanın uterus dışında (over, tuba, pelvik periton, rektovajinal septum vb.) bulunmasıdır; overde tekrarlayan kanamalar 'çikolata kisti' (endometrioma) oluşturur",
+      "Endometrioziste dismenore, disparoni, kronik pelvik ağrı, infertilite ve pelvik adezyonlar sık görülür; over kanseri (özellikle berrak hücreli ve endometrioid) riski hafif artmıştır",
+      "Adenomyozis endometrial gland ve stromanın myometrium içine yerleşmesidir; uterus diffüz ve simetrik büyür, menometroraji ve dismenore görülür; myometriumda hipertrofik düz kas ve küçük kanama odakları izlenir",
+      "Endometriozis tanısı kesin olarak histopatolojik incelemeyle konur; laparoskopide tipik lezyonlar (mavi-siyah 'barut yanığı' nodüller, periton defektleri, adezyonlar) görülebilir ve hormonal baskılama (kombine oral kontraseptif, progestin, GnRH analoğu) semptomları azaltır",
+      "Adenomyozis yalnızca endometrium kanserinin bir öncüsü olup her vakada zorunlu olarak maligniteye dönüşür; endometriozis ise her zaman over kanserine ilerler"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: Endometriozis endometrial dokunun uterus dışında bulunmasıdır; over tutulumunda tekrarlayan siklus kanamaları kist içinde eski kan birikimiyle koyu kahverengi 'çikolata kisti' oluşturur. En sık over ve pelvik peritonda görülür.",
+      "Doğru ifade: Endometrioziste ektopik endometriyal dokunun siklus kanamaları inflamasyon, fibrozis ve adezyonlara yol açar; dismenore, disparoni, kronik pelvik ağrı ve infertilite klasik yakınmalardır. Endometriozisli kadınlarda epitelyal over kanseri (berrak hücreli ve endometrioid tipler) riski hafifçe artmıştır.",
+      "Doğru ifade: Adenomyoziste endometrial gland ve stroma myometrium içinde bulunur; çevresindeki myometriumda reaktif düz kas hipertrofisi gelişir, uterus diffüz ve simetrik olarak büyür. Menometroraji, dismenore ve pelvik ağrı görülür; kesin tanı histerektomi veya biyopsi materyalinin histolojik incelemesiyle konur.",
+      "Doğru ifade: Endometriozis klinik ve laparoskopik olarak düşünülür; kesin tanı biyopsi ile histolojik olarak doğrulanır. Laparoskopide tipik lezyonlar görülebilir; hormonal tedavi (kombine oral kontraseptif, progestin, GnRH analoğu, danazol) ve cerrahi tedavi semptomları azaltır. İnfertilitede cerrahi ve yardımcı üreme teknikleri düşünülür.",
+      "YANLIŞ İFADE (Doğru cevap): Adenomyozis her vakada maligniteye dönüşmez; endometrium kanseri için bir öncü lezyon değildir ve sıklıkla 40 yaş üzeri multipar kadınlarda menometroraji ile seyreder. Benzer şekilde endometriozis de her zaman over kanserine ilerlemez; over kanseri riski yalnızca hafifçe artmıştır ve malign transformasyon zorunlu değildir."
+    ],
+    "trapNote": "Endometriozis: uterus DIŞINDA endometrial doku (over → çikolata kisti, periton, rektovajinal septum); dismenore, disparoni, infertilite. Adenomyozis: myometrium İÇİNDE endometrial doku; diffüz büyük uterus, menometroraji. İkisi de zorunlu prekanseröz değildir.",
+    "bridgeNote": "Endometrioziste hormonal baskılama (kontraseptif, progestin, GnRH analoğu) ve laparoskopik eksizyon/ablation; adenomyoziste LNG-IUD, hormonal tedavi veya histerektomi (aile tamamlandıysa) düşünülür.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_058",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Serviks, Endometrium ve Over Patolojisi",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Orta-Sık",
+    "stem": "Serviks, endometrium ve over patolojisiyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Servikal skuamöz hücreli karsinomun başlıca nedeni yüksek riskli HPV (özellikle tip 16 ve 18) enfeksiyonudur; E6 p53'ü, E7 pRb'yi inaktive eder; koilositoz ve CIN invaziv karsinomun öncüleridir",
+      "Tip I endometrial endometrioid karsinom karşılanmamış östrojenle (obezite, anovulasyon, nulliparite) ilişkilidir; PTEN mutasyonu ve mikrosatellit instabilite sıktır, prognozu Tip II seröz karsinoma göre daha iyidir",
+      "Overin en sık malign tümörü seröz karsinomdur; sıklıkla bilateral ve ileri evrede tanı alır, psammoma cisimcikleri içerir, TP53 ve BRCA1/2 mutasyonlarıyla ilişkilidir",
+      "Overin en sık benign tümörü seröz kistadenomdur; matür kistik teratom (dermoid kist) genç kadınlarda görülen ve içinde ektodermal elemanlar (saç, diş, yağ) bulunan benign germ hücre tümörüdür",
+      "Tam hidatidiform mol triploid karyotipe (69,XXY) sahiptir ve fetal doku içerir; parsiyel mol ise diploid (46,XX) olup fetal doku içermez ve persistans riski komplet mole göre daha yüksektir"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: Servikal karsinomun neredeyse tamamı yüksek riskli HPV enfeksiyonuyla ilişkilidir; HPV 16 ve 18 en sık tiplerdir. E6 p53'ü degrade eder, E7 pRb'yi inaktive eder; p16 aşırı ekspresyonu ve koilositoz eşlik eder. CIN lezyonları invaziv karsinomun öncüleridir.",
+      "Doğru ifade: Tip I endometrioid karsinom uzun süreli östrojen etkisiyle (obezite, anovulatuvar sikluslar, nulliparite, tamoksifen) gelişir ve endometrial hiperplazi zemininden ortaya çıkar. PTEN, PIK3CA, KRAS mutasyonları ve MSI sıktır; Tip II seröz karsinoma göre daha iyi prognozludur.",
+      "Doğru ifade: Overin en sık malign tümörü seröz karsinomdur; sıklıkla bilateral olur ve tanı anında peritoneal yayılım vardır. Histolojide papiller yapılar ve psammoma cisimcikleri görülür; yüksek dereceli tümörlerde TP53 mutasyonu ve BRCA1/2 ilişkisi tipiktir.",
+      "Doğru ifade: Overin en sık benign tümörü seröz kistadenomdur (fibroma, müsinöz kistadenom ve matür kistik teratom diğer sık benign tümörlerdir). Matür kistik teratom (dermoid kist) genç kadınlarda görülür ve ektodermal (saç, diş, keratin), mezodermal ve endodermal dokular içerebilir.",
+      "YANLIŞ İFADE (Doğru cevap): Tam (komplet) hidatidiform mol diploid (46,XX veya 46,XY) karyotipe sahiptir, tüm kromozomlar paternal kaynaklıdır ve fetal doku İÇERMEZ; parsiyel mol ise genellikle triploiddir (69,XXY), fetal doku içerebilir ve persistans riski komplet mole göre daha DÜŞÜKTÜR. İfadede tam ve parsiyel molün karyotip ve risk özellikleri yer değiştirmiştir."
+    ],
+    "trapNote": "Tam mol: diploid (46,XX/XY), tamamen paternal, fetal doku yok, risk %15–20. Parsiyel mol: triploid (69,XXY), fetal doku var, risk düşük. Tam mol daha sık ve daha malign potansiyellidir.",
+    "bridgeNote": "Gestasyonel trofoblastik hastalıkta tanı histoloji, karyotip ve hCG takibiyle konur. Komplet mol sonrası hCG'nin 6 ay içinde normalleşmemesi veya yükselmesi gestasyonel trofoblastik neoplazi lehinedir; kemoterapi çoğu vakada küratiftir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "mcq_pat_059",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Serviks, Endometrium ve Over Patolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "22 yaşında kadın hasta, sağ alt kadranda ani başlayan şiddetli ağrı, bulantı-kusma ile acil servise getiriliyor. Muayenede sağ adneksal bölgede hassas, yaklaşık 7 cm'lik mobil kitle palpe ediliyor. Ultrasonografide sağ overde içinde heterojen ekojenik yağ, hiperekojen kalsifikasyonlar (diş benzeri) ve saç yumaklarına ait lineer ekolar içeren kistik kitle saptanıyor; Doppler incelemede kitlede kanlanma azalmış. Serum CA-125 hafif yüksek, AFP ve beta-hCG normal sınırlarda; LDH normal. Hasta acil laparoskopik cerrahiye alınıyor; kitlede torsiyon saptanıyor ve over koruyucu kistektomi yapılıyor. Patolojide kistik kitle içinde matür ektodermal (skuamöz epitel, saç folikülü, diş), mezodermal ve endodermal dokular izleniyor; immatür nöroepitelyal eleman yok.\n\nBu hastadaki over tümörünün tipi, kökeni ve klinik önemi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Granüloza hücreli tümör — sex kord-stromal kökenli, östrojen salgılar, endometrial hiperplazi yapar",
+      "Disgerminom — overin en sık malign germ hücre tümörü; genç kadınlarda solid kitle, LDH yüksekliği ve disgenetik gonadlarla ilişkilidir",
+      "Krukenberg tümörü — gastrointestinal sistemden metastaz, bilateral ve taşlı yüzük hücreli yapıdadır",
+      "Matür kistik teratom (dermoid kist) — overin en sık germ hücre tümörü; ektodermal/mezodermal/endodermal matür dokular içerir; genç kadınlarda görülür, torsiyon ve rüptür riski taşır; immatür teratomdan farkı immatür nöroepitelyal dokunun bulunmamasıdır",
+      "Müsinöz kistadenokarsinom — overin en sık malign epitelyal tümörü; psammoma cisimcikleri ve CA-125 yüksekliğiyle seyreder"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Granüloza hücreli tümör sex kord-stromal tümördür; östrojen salgılayarak endometrial hiperplazi ve anormal uterin kanamaya yol açar, inhibin salgılar ve Call-Exner cisimcikleri içerir. Bu hastada yağ, diş ve saç gibi ektodermal elemanlar içeren germ hücre tümörü vardır.",
+      "Yanlış: Disgerminom overin en sık malign germ hücre tümörüdür; genç kadınlarda solid kitle, LDH yüksekliği, bazen hiperkalsemi ve disgenetik gonad (gonadoblastom) ile ilişkilidir. Bu hastada kistik, yağ ve diş içeren benign matür teratom vardır; immatür nöroepitelyal doku yoktur.",
+      "Yanlış: Krukenberg tümörü overe metastaz yapan müsinöz adenokarsinomdur (sıklıkla mide, kolon); bilateral, solid ve taşlı yüzük hücreli yapıdadır. Bu hastada matür teratomun tipik ektodermal elemanları vardır.",
+      "Doğru: Matür kistik teratom (dermoid kist), overin en sık germ hücre tümörüdür ve genç doğurganlık çağındaki kadınlarda görülür. Benign tümör, iyi diferansiye ektodermal (skuamöz epitel, saç folikülü, yağ ve diş), mezodermal (kıkırdak, kemik, düz kas) ve endodermal (tiroid, bronş epiteli) dokular içerir. Görüntülemede yağ ve kalsifikasyon (diş) tipiktir. En sık komplikasyonu over torsiyonudur; rüptür kimyasal peritonite yol açabilir. Malign transformasyon (skuamöz hücreli karsinom) nadirdir ve genellikle postmenopozal kadınlarda görülür. İmmatür teratom ise immatür nöroepitelyal doku içerir ve malign davranış gösterir.",
+      "Yanlış: Overin en sık malign epitelyal tümörü seröz karsinomdur; psammoma cisimcikleri, CA-125 yüksekliği ve ileri yaş ile seyreder. Müsinöz tümörler daha nadirdir ve genellikle dev, multiloküler kistik kitlelerdir."
+    ],
+    "trapNote": "Matür kistik teratom: en sık over germ hücre tümörü, genç kadın, ektodermal (saç, diş, yağ) + mezodermal + endodermal dokular, benign; torsiyon riski. İmmatür teratom: immatür nöroepitelyal doku, malign. Disgerminom: en sık malign germ hücre tümörü, LDH ↑.",
+    "bridgeNote": "Matür teratomda tümör belirteçleri genellikle normaldir; tedavi over koruyucu kistektomidir. İmmatür teratomda evre ve grade'e göre cerrahi + kemoterapi (BEP) uygulanır; nüks için AFP takibi yapılır.",
+    "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "mcq_pat_060",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Serviks, Endometrium ve Over Patolojisi",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "28 yaşında kadın hasta, 5 ay önce normal vajinal doğum yaptıktan sonra kesilmeyen düzensiz vajinal kanama, pelvik ağrı ve son 2 haftada hızla artan nefes darlığı, öksürük ve hemoptizi ile başvuruyor. Fizik muayenede uterus gebelikten biraz büyük ve yumuşak, adnekste 3 cm kistik kitle (teka lutein kisti) palpe ediliyor. Serum beta-hCG çok yüksek (>500.000 mIU/mL) bulunuyor. Akciğer grafisinde her iki akciğerde çok sayıda yuvarlak, iyi sınırlı kitle lezyonları ('top güllesi' görünümü) izleniyor; beyin MR'da multipl hemorajik metastaz odakları saptanıyor. Uterus küretaj materyalinin histolojisinde koryonik villus yok; atipik sitotrofoblast ve sinsityotrofoblastlardan oluşan, yaygın hemoraji ve nekroz içeren tümör izleniyor.\n\nBu hastadaki tanı, patogenez ve tedavi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Plasental site trofoblastik tümör — düşük hCG düzeyi, lokal invaziv seyir; cerrahi tedavi yeterlidir",
+      "Koryokarsinom — gestasyonel trofoblastik neoplazinin en agresif formu; koryonik villus yok, atipik sitotrofoblast/sinsityotrofoblast proliferasyonu, hemorajik nekroz; erken hematojen metastaz (akciğer, vajina, beyin, karaciğer); yüksek hCG; çok katlı kemoterapi (metotreksat/aktinomisin D bazlı, yüksek riskli hastalıkta EMA-CO) ile yüksek kür oranı",
+      "Tam hidatidiform mol — koryonik villuslar diffüz hidropik ve trofoblastik hiperplazi gösterir; metastaz yapmaz ve kemoterapi gerekmez",
+      "Parsiyel hidatidiform mol — triploid karyotip, fetal doku içerir; hCG düşük seyreder ve metastaz yapmaz",
+      "Endometrial adenokarsinom — glandüler yapılar ve psammoma cisimcikleri içerir; hCG yükselmez ve akciğer metastazı yapmaz"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Plasental site trofoblastik tümör intermediate trofoblastlardan köken alan nadir bir gestasyonel trofoblastik neoplazidir; hCG düşük-orta yükseklikte seyreder, genellikle lokal invazivdir ve metastaz nadirdir. Bu hastada çok yüksek hCG, akciğer ve beyin metastazları ve koryonik villus içermeyen bifazik trofoblastik proliferasyon koryokarsinomu gösterir.",
+      "Doğru: Koryokarsinom, gestasyonel trofoblastik neoplazinin en agresif formudur; çoğunlukla önceki mol, abortus, ektopik gebelik veya normal doğumdan sonra gelişir. Histolojide koryonik villus yoktur; atipik sitotrofoblast ve sinsityotrofoblastlar yaygın hemoraji ve nekroz içinde çoğalır. Tümör erken dönemde hematojen yolla akciğer (%80), vajina, beyin ve karaciğere metastaz yapar; akciğer metastazları tipik olarak 'top güllesi' görünümündedir. Serum beta-hCG çok yüksektir ve hastalık takibinde kullanılır. Koryokarsinom kemoterapiye çok duyarlıdır: düşük riskli hastalıkta tek ajan (metotreksat veya aktinomisin D), yüksek riskli/ileri evre hastalıkta EMA-CO gibi çoklu ajan rejimleriyle kür oranı %90'ın üzerindedir.",
+      "Yanlış: Tam hidatidiform molde koryonik villuslar diffüz hidropik dejenerasyon ve trofoblastik hiperplazi gösterir; koryokarsinomda koryonik villus yoktur. Mol metastaz yapmaz, ancak persistans veya gestasyonel trofoblastik neoplaziye dönüşebilir; bu hastada yaygın metastaz ve villus yokluğu koryokarsinomu gösterir.",
+      "Yanlış: Parsiyel mol triploid karyotiplidir, fetal doku ve fokal hidropik villuslar içerir; hCG genellikle daha düşük seyreder ve metastaz yapmaz. Bu hastada çok yüksek hCG, metastazlar ve koryonik villus yokluğu koryokarsinom tanısını destekler.",
+      "Yanlış: Endometrial adenokarsinom glandüler bir tümördür; hCG salgılamaz ve tipik olarak lenfatik/hematojen yolla pelvis, akciğer ve karaciğere metastaz yapar. Bu hastada postpartum dönemde çok yüksek hCG ve trofoblastik tümör histolojisi koryokarsinomu gösterir."
+    ],
+    "trapNote": "Koryokarsinom: GTP'nin en agresif formu, koryonik villus yok, sitotrofoblast + sinsityotrofoblast, yaygın hemoraji/nekroz, çok yüksek hCG, erken hematojen metastaz (akciğer 'top güllesi', vajina, beyin, karaciğer). Tedavi: metotreksat/aktinomisin D (düşük risk), EMA-CO (yüksek risk); kür oranı yüksek.",
+    "bridgeNote": "Koryokarsinom tanısı klinik (hCG), görüntüleme ve histolojiyle konur; evreleme ve risk skorlaması (FIGO/WHO) tedavi seçimini belirler. Tedavi sonrası hCG düşüşü izlenir; aile planlaması ve kontrasepsiyon hCG normalleşene kadar önerilir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
   }
 ]

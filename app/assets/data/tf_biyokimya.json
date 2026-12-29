@@ -98,5 +98,155 @@
     "isTrue": false,
     "explanation": "YANLIŞ: Enzimler yalnızca aktivasyon enerjisini (ΔG‡) düşürerek hızı artırır; ΔG° ve Keq değerlerini değiştirmez.",
     "reference": "Harper's Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_011",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "statement": "Tay-Sachs hastalığında heksozaminidaz A eksiktir, GM2 gangliozid birikir ve hepatosplenomegali beklenmez.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Tay-Sachs (GM2 gangliozidoz) HEXA eksikliğidir; nörodejenerasyon, hiperakuzi ve kiraz kırmızı makula lekesi görülür, organomegali yoktur.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_012",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "statement": "Fabry hastalığı X'e bağlı resesif geçişlidir; kadın taşıyıcılarda enzim aktivitesi her zaman tamamen normaldir ve klinik bulgu gelişmez.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Fabry X'e bağlı resesif geçişlidir ancak kadın taşıyıcılarda X inaktivasyonuna bağlı olarak kısmi enzim eksikliği ve klinik bulgular (özellikle kardiyak/renal) gelişebilir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_013",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "statement": "Lipoprotein lipazın aktivitesi için ApoC-II kofaktörü gereklidir; ApoC-II veya LPL eksikliğinde ağır hipertigliseridemi, eruptif ksantom ve pankreatit görülür.",
+    "isTrue": true,
+    "explanation": "DOĞRU: LPL endotel yüzeyinde ApoC-II aracılığıyla şilomikron ve VLDL trigliseridlerini hidroliz eder; eksikliğinde Tip I hiperlipoproteinemi gelişir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_014",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "statement": "Düşük doz aspirin COX-1'i geri dönüşümlü inhibe eder; trombositler yeni COX-1 sentezleyerek etkiyi birkaç saat içinde geri çevirir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Aspirin COX-1'i serin kalıntısını asetileyerek geri dönüşümsüz inaktive eder; trombositler çekirdeksizdir ve yeni COX-1 sentezleyemez, etki 7–10 gün sürer.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_015",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Karbonhidrat Metabolizması",
+    "statement": "Herediter früktoz intoleransı aldolaz B eksikliğine bağlıdır; fruktoz-1-fosfat birikir ve fruktoz alımı hipoglisemi ile hepatosellüler hasara yol açar.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Aldolaz B eksikliğinde fruktoz-1-fosfat birikir; ATP tükenir, glikojenoliz ve glukoneogenez baskılanır, hipoglisemi ve karaciğer hasarı gelişir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_016",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Karbonhidrat Metabolizması",
+    "statement": "Esansiyel früktozüri fruktokinaz eksikliğine bağlıdır ve hipoglisemi, hepatomegali ve karaciğer yetmezliği gibi ciddi klinik bulgularla seyreder.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Esansiyel früktozüri fruktokinaz eksikliğidir ancak benign seyirlidir; fruktoz idrarla atılır, hipoglisemi ve karaciğer hasarı gelişmez.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_017",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Karbonhidrat Metabolizması",
+    "statement": "Piruvat karboksilaz biotin bağımlı bir enzimdir; eksikliğinde glukoneogenez ve TCA anaplerozu bozulur, laktik asidoz ile hipoglisemi gelişir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Piruvat karboksilaz piruvatı oksaloasetata çevirir; biotin gerektirir. Eksikliğinde oksaloasetat üretilemez, laktik asidoz ve hipoglisemi ortaya çıkar.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_018",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Hormon Biyokimyası ve Sinyal İletimi",
+    "statement": "Kolera toksini intestinal epitelde Gi proteinini ADP-riboziller ve cAMP düzeyini azaltarak sulu ishale yol açar.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Kolera toksini Gs alfa alt birimini ADP-riboziller; GTPaz aktivitesi kaybolur, adenilat siklaz sürekli aktive olur ve cAMP artar. Gi'yi ADP-ribozilleyen toksin boğmaca toksinidir.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_019",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Karbonhidrat Metabolizması",
+    "statement": "HbA1c, eritrositlerin yaklaşık 120 günlük yaşam süresi boyunca gerçekleşen nonenzimatik glikasyonunu yansıtır ve yaklaşık son 8–12 haftanın ortalama glisemisini gösterir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: HbA1c, hemoglobinin beta zincirinin N-terminal valinine glukozun nonenzimatik bağlanmasıyla oluşur; eritrosit ömrü ~120 gün olduğundan son 2–3 ayın ortalama kan glukozunu yansıtır.",
+    "reference": "Tietz Clinical Chemistry and Molecular Diagnostics (7. baskı)"
+  },
+  {
+    "id": "tf_biyo_020",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "statement": "Yağ asidi beta-oksidasyonu sitozolde gerçekleşir ve açığa çıkan asetil-CoA doğrudan sitozolde ketogeneze girer.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Beta-oksidasyon mitokondri matriksinde gerçekleşir; ketogenez de mitokondride HMG-CoA sentaz ve HMG-CoA liyaz ile olur. Yağ asidi aktivasyonu sitozolde başlar.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_021",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Karbonhidrat Metabolizması",
+    "statement": "MCAD eksikliğinde uzun süreli açlık veya gastroenterit sonrası hipoketotik hipoglisemi gelişir; idrarda dikarboksilik asidüri ve kanda C8/C8:1 açilkarnitin yüksekliği görülür.",
+    "isTrue": true,
+    "explanation": "DOĞRU: MCAD eksikliği en sık yağ asidi oksidasyon bozukluğudur; orta zincirli yağ asitleri beta-oksidasyona giremez, omega-oksidasyonla dikarboksilik asitlere dönüşür ve C8/C8:1 açilkarnitinler birikir.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_022",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Karbonhidrat Metabolizması",
+    "statement": "Karaciğer, tiyoforaz enzimi aracılığıyla keton cisimlerini asetoasetil-CoA'ya çevirerek kendi enerji ihtiyacı için kullanabilir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Karaciğerde tiyoforaz (beta-ketoasil-CoA transferaz) bulunmaz; keton cisimleri karaciğerde üretilir ancak ekstrahepatik dokularda (beyin, kalp, iskelet kası) kullanılır.",
+    "reference": "Harper's Illustrated Biochemistry (32. baskı)"
+  },
+  {
+    "id": "tf_biyo_023",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Aminoasit ve Protein Metabolizması",
+    "statement": "B12 eksikliğinde hem homosistein hem metilmalonik asit yükselir; folat eksikliğinde homosistein yükselirken metilmalonik asit normaldir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: B12, metiyonin sentaz ve metilmalonil-CoA mutazın kofaktörüdür; eksikliğinde her iki metabolit de yükselir. Folat eksikliğinde yalnızca homosistein yükselir, metilmalonik asit etkilenmez.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_024",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Vitaminler, Kofaktörler ve Folat-B12 İlişkisi",
+    "statement": "Tiamin eksikliğinde piruvat dehidrogenaz ve alfa-ketoglutarat dehidrogenaz aktivitesi artar; laktat düzeyi düşer.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Tiamin pirofosfat bu enzimlerin kofaktörüdür; eksikliğinde PDH ve alfa-KGDH aktivitesi azalır, piruvat laktata kayar ve laktik asit yükselir. Wernicke-Korsakoff ve beriberi gelişir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
+  },
+  {
+    "id": "tf_biyo_025",
+    "session": "TTBT",
+    "branch": "Biyokimya",
+    "subtopic": "Lipit ve Lipoprotein Metabolizması",
+    "statement": "Warfarin, vitamin K epoksid reduktazı (VKORC1) aktive ederek faktör II, VII, IX ve X'in gamma-karboksilasyonunu artırır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Warfarin VKORC1'i inhibe eder; vitamin K hidrokinonunun rejenerasyonu bozulur, gamma-karboksilasyon azalır ve faktör II, VII, IX, X ile protein C/S işlevsiz hale gelir.",
+    "reference": "Lippincott Illustrated Reviews: Biochemistry (8. baskı)"
   }
 ]

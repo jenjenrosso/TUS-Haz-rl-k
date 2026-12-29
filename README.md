@@ -10,7 +10,7 @@
 - `docs/TUS_ARASTIRMA_VE_STRATEJI.md` — 2018–2026 yılları TUS soru/konu dağılımı, aday hata analizi, ÖSYM istatistikleri ve Google Play Store ürün stratejisi (6 fazlı rapor).
 - `docs/UYGULAMA_PLANI.md` — Teknik mimari, pilot APK kapsamı ve v1.0 Google Play yayın yol haritası.
 - `app/` — Flutter 3.50 Android uygulama kaynak kodları.
-  - `app/assets/data/content_manifest.json` — Sürümlü içerik manifesti (`contentVersion: 5` → **110 MCQ, 100 FSRS kart, 90 D/Y, 61 Hap Föy = 361 özgün öğe**).
+  - `app/assets/data/content_manifest.json` — Sürümlü içerik manifesti (`contentVersion: 7` → **323 MCQ, 350 FSRS kart, 160 D/Y, 86 Hap Föy = 919 özgün öğe**; Faz 1 TTBT 4 Büyük tamamlandı).
   - `app/assets/data/mcq_questions.json` + `mcq_*.json` — Pilot + Katman 1 + **Hematoloji Özel** branş bazlı 5 şık açıklamalı çoktan seçmeli sorular.
   - `app/assets/data/flashcards.json` + `fc_*.json` — FSRS akıllı hazırlık kartları (skorlamalar, yeni ilaçlar, hematoloji & klinik spotlar).
   - `app/assets/data/true_false.json` + `tf_*.json` — Hızlı Doğru/Yanlış "Nöbet Sprinti" tuzak ifadeleri.
@@ -20,7 +20,7 @@
 
 ## Hazır APK İndirme
 
-### v1.2.2 (Güncel — 361 Öğe, Hematoloji Özel Paketi, manifest v5)
+### v1.2.2 (Yayınlanan APK — 361 Öğe, Hematoloji Özel Paketi; yayınlandığı dönemde manifest v5)
 - **[TUS-Pro-2027-v1.2.2-arm64-v8a.apk (~19.9 MB — Modern Android telefonlar için önerilen)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.2-arm64-v8a.apk)**
 
 ### Arşiv

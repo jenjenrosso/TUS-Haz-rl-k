@@ -124,5 +124,246 @@
     "trapNote": "Cystoisospora belli periferik eozinofiliye neden olabilen nadir bir protozoandır.",
     "bridgeNote": "AIDS'li ishal olgusunda dışkıda modifiye EZN boyaması mutlaka istenmeli ve mikrometre boyutu kontrol edilmelidir.",
     "reference": "Abbas Cellular and Molecular Immunology (10. baskı)"
+  },
+  {
+    "id": "note_mikro_006",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Enterik Gram Negatif Basiller ve İshalli Hastalıklar",
+    "title": "Enterik Gram Negatif Basiller: İshal ve Ateş Örüntüleri",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Enterik gram negatif basiller ishalin mekanizmasına göre toksin aracılı (sulu), invaziv (kanlı-mukuslu) veya sistemik ateş (tifo) tablosu oluşturur. Dışkıda lökosit/kan varlığı, ateş ve epidemiyolojik öykü ayırıcı tanının anahtarıdır.",
+    "keyPoints": [
+      "EHEC O157:H7: iyi pişmemiş kıyma/çiğ süt; Shiga benzeri toksin (Stx1/Stx2) 28S rRNA'yı depürine eder → kanlı ishal, HUS; antibiyotik ve antimotilik kaçınılır",
+      "ETEC: gezgin ishali; LT Gs'yi ADP-ribozilleyerek cAMP'yi, ST guanilat siklazı uyararak cGMP'yi artırır; sulu, kansız ishal",
+      "EPEC: süt çocuklarında sulu ishal; bundle-forming pili + intimin-Tir → attaching-effacing lezyon; invazyon ve toksin yok",
+      "EIEC: Shigella benzeri invaziv kolit; kanlı-mukuslu ishal, tenesmus, ateş. EHEC'ten farkı invaziv olması, Shiga toksini üretmemesidir",
+      "Shigella: düşük inokulum, M hücre invazyonu, IcsA ile aktin kuyruğu oluşturup hücreden hücreye yayılma; kanlı-mukuslu ishal ve tenesmus",
+      "Salmonella Typhi: basamaklı ateş, göreceli bradikardi, gül lekeleri, lökopeni, hepatosplenomegali; ilk hafta kan kültürü, kemik iliği kültürü en duyarlı",
+      "Campylobacter jejuni: kıvrık basil, mikroaerofil, 42 °C; kanlı ishal; enterit sonrası Guillain-Barré (moleküler mimikri) ve reaktif artrit",
+      "Vibrio cholerae: O1/O139, toksin Gs'yi kalıcı aktive eder → cAMP → CFTR → pirinç suyu ishali. V. vulnificus: çiğ istiridye, karaciğer hastalığı/demir yüklenmesi, fulminan sepsis ve büller",
+      "Yersinia enterocolitica: psikrofilik, 4 °C'de çoğalır; demir yüklenmesi riski; terminal ileit, psödöapandisit, reaktif artrit"
+    ],
+    "confusions": [
+      {
+        "title": "EHEC mi EIEC/Shigella mı?",
+        "left": "EHEC: Shiga benzeri toksin, kanlı ishal, az lökosit, HUS riski; invazyon yok, antibiyotik kaçınılır",
+        "right": "EIEC/Shigella: kolon invazyonu, kanlı-mukuslu ishal, bol lökosit, tenesmus, ateş; antibiyotik endike"
+      },
+      {
+        "title": "ETEC mi Vibrio cholerae mi?",
+        "left": "ETEC: gezgin ishali; LT/ST toksinleri; sulu ishal, genellikle kendi kendini sınırlar",
+        "right": "Kolera: bol pirinç suyu ishali, hızlı dehidratasyon; toksin Gs'yi kalıcı aktive eder; agresif sıvı tedavisi şart"
+      },
+      {
+        "title": "Tifo mu yersinyoz mu?",
+        "left": "Tifo: basamaklı ateş, gül lekeleri, göreceli bradikardi, lökopeni; kan kültürü ilk hafta",
+        "right": "Yersinyoz: karın ağrısı sağ alt kadranda belirgin, psödöapandisit, terminal ileit; demir yüklenmesi riski, soğukta çoğalma"
+      }
+    ],
+    "trapNote": "Dışkıda lökosit yoksa toksin aracılı sulu ishal (ETEC, kolera, viral) düşün; bol lökosit varsa invaziv etken (Shigella, EIEC, Campylobacter, Salmonella). EHEC'te kanlı ishal olmasına rağmen lökosit azdır.",
+    "bridgeNote": "Bu etkenler gastroenterit, sistemik ateş ve HUS gibi farklı klinik tablolarla karşımıza çıkar; tedavide sıvı desteği, gereksiz antibiyotikten kaçınma ve etkene özgü seçim esastır.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "note_mikro_007",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Hepatit A-E Virüsleri ve Serolojik Yorum",
+    "title": "Hepatit Serolojisi: Pencereler, Kronikleşme ve Ekstrahepatik Tutulum",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Hepatit A-E virüsleri farklı bulaş yolları, kronikleşme potansiyelleri ve serolojik belirteçleriyle ayrılır. Anti-HBc IgM pencere döneminin, HBsAg altı aydan uzun pozitifliği kronik HBV'nin, HCV RNA pozitifliği aktif HCV'nin anahtarıdır.",
+    "keyPoints": [
+      "HAV: fekal-oral, akut, kendi kendini sınırlar, kronikleşmez; tanı anti-HAV IgM; korunma hijyen + aşı",
+      "HBV: parenteral/cinsel; HBsAg aktif enfeksiyon, >6 ay = kronik; anti-HBs bağışıklık; anti-HBc IgM akut veya pencere dönemi; HBeAg ve HBV DNA replikasyonu gösterir",
+      "Pencere dönemi: HBsAg (−), anti-HBs (−), anti-HBc IgM (+); HBV DNA yüksek olabilir. Aşı bağışıklığında anti-HBc yoktur",
+      "Kronik HBV immün aktif faz: HBeAg (+), HBV DNA yüksek, ALT yüksek, histolojik aktivite; tenofovir/entekavir veya pegIFN endike",
+      "HCV: parenteral; anti-HCV taraması, HCV RNA aktif enfeksiyonu gösterir; DAA'larla SVR >%95. Ekstrahepatik: karışık kriyoglobulinemi (tip II), MPGN, porfiria kutanea tarda, liken planus",
+      "HDV: defektif RNA virüsü, HBsAg kılıfına muhtaç; koenfeksiyon veya süperenfeksiyon; süperenfeksiyon daha ağır, fulminan hepatit riski yüksek; anti-HDV IgM + HDV RNA",
+      "HEV: fekal-oral, su kaynaklı; gebelikte özellikle 3. trimesterde fulminan hepatit ve yüksek maternal mortalite; immün baskılıda kronikleşebilir",
+      "Akut hepatit tablosunda ALT/AST 1000'lerin üzerine çıkar; INR ve bilirubin düzeyi fulminan seyir açısından izlenir"
+    ],
+    "confusions": [
+      {
+        "title": "Akut HBV mi kronik HBV mi?",
+        "left": "Akut: HBsAg (+), anti-HBc IgM (+); pencere döneminde HBsAg (−), anti-HBc IgM (+) tek belirteç olabilir",
+        "right": "Kronik: HBsAg (+) >6 ay, IgG anti-HBc (+), IgM (−); HBeAg ve HBV DNA replikasyonu gösterir"
+      },
+      {
+        "title": "HAV/HEV mi HBV/HCV/HDV mi?",
+        "left": "HAV, HEV: fekal-oral, akut, kendi kendini sınırlar; HEV gebelikte fulminan hepatit yapabilir",
+        "right": "HBV, HCV, HDV: parenteral/cinsel, kronikleşebilir; HDV yalnızca HBsAg varlığında replike olur"
+      },
+      {
+        "title": "HCV ekstrahepatik tutulum mu HDV süperenfeksiyonu mu?",
+        "left": "HCV: karışık kriyoglobulinemi, MPGN, purpura, artralji, nöropati; DAA ile tedavi",
+        "right": "HDV süperenfeksiyonu: HBsAg taşıyıcısında ani ağır hepatit alevlenmesi; anti-HDV IgM/HDV RNA (+)"
+      }
+    ],
+    "trapNote": "HBV serolojisinde HBsAg ve anti-HBs birlikte negatifse anti-HBc IgM'ye bak: pozitifse pencere dönemi. HBsAg >6 ay pozitifse kronik; tedavi kararı HBV DNA, ALT ve histolojiyle verilir.",
+    "bridgeNote": "Hepatit serolojisi; kan bankası taraması, gebelik takibi, immünosüpresyon öncesi tarama ve akut hepatit ayırıcı tanısında kullanılır. HDV ve HDV'nin neden olduğu alevlenmeler HBsAg pozitif hastalarda akılda tutulmalıdır.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "note_mikro_008",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Bakteriyel Genetik Aktarım ve Direnç Mekanizmaları",
+    "title": "Yatay Gen Transferi ve Çoklu İlaç Direnci",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Bakteriler genetik materyali transformasyon, transdüksiyon ve konjugasyonla yatay olarak aktarır; transpozon, integron ve plazmidler antibiyotik direnci ve virülans genlerinin hızla yayılmasını sağlar. MRSA ve karbapenemaz üreten enterik basiller bu mekanizmaların klinik sonuçlarıdır.",
+    "keyPoints": [
+      "Transformasyon: çıplak DNA'nın kompetan bakteri tarafından alınması; pnömokok, H. influenzae, Neisseria doğal kompetan; Avery deneyi DNA'nın genetik materyal olduğunu gösterdi",
+      "Transdüksiyon: bakteriyofaj aracılı DNA aktarımı; difteri, botulinum, Shiga, kolera toksini genleri lizojenik fajlarla aktarılabilir",
+      "Konjugasyon: pilus aracılı plazmid aktarımı; F plazmidi ve R plazmidleri; Hfr suşunda kromozomal gen aktarımı",
+      "Transpozon: transpozaz ile DNA molekülleri arasında hareket eder. Integron: direnç geni kasetlerini toplar. Patojenite adası: GC içeriği farklı hareketli virülans gen kümesi",
+      "MRSA: mecA → PBP2a (beta-laktamlara düşük afinite); SCCmec kaseti. Tedavi: vankomisin, daptomisin, linezolid; apse drenajı",
+      "ESBL: 3. kuşak sefalosporin ve aztreonamı hidrolize eder, klavulanatla inhibe olur; karbapenemler etkili. AmpC: sefalosporin direnci, indüklenebilir/plazmid aracılı",
+      "KPC: sınıf A serin karbapenemaz; seftazidim-avibaktan gibi kombinasyonlar. NDM/VIM/IMP: metallo-beta-laktamaz; aztreonam ± avibaktan. OXA-48: karbapenem hidrolizi, zayıf sefalosporin etkisi",
+      "Antibiyotik yönetimi (stewardship), temas izolasyonu ve sürveyans dirençli organizmaların yayılımını azaltır"
+    ],
+    "confusions": [
+      {
+        "title": "Transformasyon mu transdüksiyon mu konjugasyon mu?",
+        "left": "Transformasyon: serbest/çıplak DNA alımı; DNaz duyarlı, faj yok, hücre teması yok",
+        "right": "Transdüksiyon: faj aracılı; DNaz dirençli. Konjugasyon: pilusla canlı hücreden hücreye plazmid aktarımı"
+      },
+      {
+        "title": "ESBL mi karbapenemaz mı?",
+        "left": "ESBL: sefalosporin/aztreonam direnci, karbapenem duyarlı; klavulanatla inhibisyon",
+        "right": "Karbapenemaz: karbapenemler dahil geniş beta-laktam direnci; KPC serin, NDM/VIM metallo; yeni kombinasyonlar gerekir"
+      },
+      {
+        "title": "Patojenite adası mı plazmid mi?",
+        "left": "Patojenite adası: kromozomda GC içeriği farklı, hareketli virülans gen kümesi; LEE, cagA, TSST-1",
+        "right": "Plazmid: kromozom dışı, kendini replike eden halkasal DNA; konjugasyonla aktarılır; R plazmidi direnç genleri taşır"
+      }
+    ],
+    "trapNote": "Direnç genlerinin çoğu plazmid, transpozon ve integron gibi hareketli elementlerde bulunur; tek bir plazmid birden fazla antibiyotik sınıfına direnç taşıyabilir. Bu nedenle duyarlılık testi ve antibiyotik yönetimi kritiktir.",
+    "bridgeNote": "Bu mekanizmalar hastane kaynaklı çoklu ilaç dirençli enfeksiyonların tedavisini zorlaştırır; yeni beta-laktam/beta-laktamaz inhibitörü kombinasyonları direnç mekanizmasına göre seçilmelidir.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "note_mikro_009",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Mikobakteriler, Anaeroplar ve Spiroketler",
+    "title": "Mikobakteriler, Anaeroplar ve Spiroketler: Tanı ve Tedavi İpuçları",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Mikobakteriler (tüberküloz, lepra), anaerop bakteriler ve spiroketler farklı boyama, kültür ve tedavi özellikleriyle ayrılır. Tüberkülozda ARB + NAAT + kültür, leprada immün spektrum, anaeroplarda apse/gaz/pis koku, spiroketlerde karanlık alan ve seroloji tanı anahtarıdır.",
+    "keyPoints": [
+      "M. tuberculosis: IL-12/IFN-γ/TNF-α aracılı Th1 yanıtı granülom ve kazeöz nekroz oluşturur; TNF-α inhibitörleri latent TB'yi reaktive eder",
+      "Tanı: ardışık balgamda ARB (Ziehl-Neelsen), NAAT (Xpert MTB/RIF; rifampin direncini gösterir), kültür (Lowenstein-Jensen veya MGIT sıvı besiyeri; altın standart). PPD ve IGRA latent tarama testleridir, aktif/latent ayrımı yapamaz",
+      "Latent TB tedavisi: 4R (rifampin 4 ay), 3HP (izoniazid + rifapentin 12 hafta), 3HR veya 6–9 ay izoniazid. BCG çocuklarda miliyer TB ve menenjite karşı korur, PPD'yi pozitifleştirir; IGRA BCG'den etkilenmez",
+      "MDR-TB = INH + RIF direnci; tedavi DST rehberliğinde en az 4–5 etkili ilaç veya BPaLM (bedakilin, pretomanid, linezolid, moksifloksasin). XDR = MDR + florokinolon + grup A ilaç direnci",
+      "Lepra: TT (Th1, az basil, anestetik hipopigmente plak, lepromin +) ↔ LL (Th2, çok basil, aslan yüzü, lepromin −); tedavi dapson + rifampin ± klofazimin",
+      "Tetanos: tetanospasmin inhibitör internöronlardan GABA/glisin salınımını engeller; spastik paralizi. Botulizm: botulinum toksini SNARE'ları parçalar; flask paralizi, kraniyal sinir felci, ağız kuruluğu",
+      "Anaeroplar: Bacteroides fragilis (kapsüllü, apse, beta-laktamaz), C. perfringens (alfa-toksin/lesitinaz, gazlı gangren), C. difficile (toksin A/B, psödomembranöz kolit), Actinomyces (sülfür granülleri, sinüs traktları)",
+      "Spiroketler: T. pallidum kültürü yapılamaz (karanlık alan/PCR/seroloji; ağrısız şankr). Borrelia burgdorferi (Ixodes, eritema migrans, iki basamaklı seroloji). Leptospira (kemirgen idrarı, Weil hastalığı). Relapsing fever (bit veya yumuşak kene, kan yaymasında spiroket)"
+    ],
+    "confusions": [
+      {
+        "title": "Tetanos mu botulizm mi?",
+        "left": "Tetanos: tetanospasmin inhibitör internöronları bloke eder; tonik spazm, trismus, opistotonus, bilinç açık",
+        "right": "Botulizm: botulinum toksini SNARE proteinlerini parçalar; simetrik aşağı doğru flask paralizi, diplopi, pitoz, ağız kuruluğu; ateş yok"
+      },
+      {
+        "title": "Tüberküloit lepra mı lepromatöz lepra mı?",
+        "left": "TT: Th1 baskın, IFN-γ/IL-2, az basil, lepromin pozitif, lokalize anestetik lezyonlar",
+        "right": "LL: Th2 baskın, IL-4/IL-10, çok basil, lepromin negatif, yaygın simetrik nodüller, aslan yüzü"
+      },
+      {
+        "title": "PPD mi IGRA mı?",
+        "left": "PPD: tüberkülin deri testi; BCG ve NTM ile yalancı pozitif; duyarlılığı orta, ucuz",
+        "right": "IGRA: ESAT-6/CFP-10 ile IFN-γ ölçümü; BCG'den etkilenmez, daha spesifik; aktif/latent ayrımı yapamaz, pahalı"
+      }
+    ],
+    "trapNote": "Mikobakteri tanısında kültür altın standarttır; ARB pozitifliği NTM ile de olabilir. Anaerop kültür için özel koşullar şarttır. Spiroketlerde karanlık alan mikroskobisi ve seroloji tanıyı destekler.",
+    "bridgeNote": "Tüberküloz ve lepra tedavisi uzun süreli, kombinasyon ve direnç yönetimi gerektirir; ilaç toksisiteleri ve uyum yakından izlenmelidir. Tetanos ve botulizm toksin aracılı hastalıklardır; antitoksin ve destek tedavi hayat kurtarır.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
+  },
+  {
+    "id": "note_mikro_010",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Herpesvirüsler ve Latency",
+    "title": "Herpesvirüs Latansı ve Antiviral Direnç Haritası",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Herpesvirüsler zarflı, çift sarmallı DNA virüsleridir; ömür boyu latans ve rekürrens gösterir. Latans hücresi virüs tipine göre değişir; antiviral direnç mekanizmaları ve tedavi seçimi klinik dirençli vakalarda belirleyicidir.",
+    "keyPoints": [
+      "HSV-1: orofasiyal herpes, keratokonjunktivit, temporal lob ensefaliti; trigeminal ganglionda latent kalır",
+      "HSV-2: genital herpes, menenjit, yenidoğan enfeksiyonu; sakral dorsal kök ganglionlarında latent kalır",
+      "VZV: suçiçeği (primer) → dorsal kök ve kranial sinir ganglionlarında latans → zoster (dermatomal ağrılı veziküller); postherpetik nevralji en sık komplikasyon",
+      "EBV (HHV-4): B lenfositlerde (CD21 reseptörü) latent kalır; enfeksiyöz mononükleoz (ateş, farenjit, arka servikal lenfadenopati, atipik lenfositoz, heterofil antikor +); Burkitt lenfoması, nazofarenks karsinomu, Hodgkin lenfoması, PTLD",
+      "CMV: monosit/miyeloid progenitörlerde latent; konjenital enfeksiyonda periventriküler kalsifikasyon ve sensorinöral işitme kaybı; immünsüpresifte retinit, kolit, pnömoni",
+      "HHV-6/7: CD4+ T hücrelerde latent; roseola infantum. HHV-8: B lenfositler ve endotel; Kaposi sarkomu, primer efüzyon lenfoması, multisentrik Castleman hastalığı",
+      "Antiviraller: asiklovir/valasiklovir (HSV, VZV; viral TK ile aktive olur), gansiklovir/valgansiklovir (CMV; UL97 kinaz), foskarnet (pirofosfat analogu; viral DNA polimeraz), sidofovir (monofosfat analogu)",
+      "Direnç: HSV'de TK mutasyonu → asiklovir direnci; CMV'de UL97 veya UL54 mutasyonu → gansiklovir direnci; dirençli vakalarda foskarnet veya sidofovir"
+    ],
+    "confusions": [
+      {
+        "title": "Asiklovir mi gansiklovir mi?",
+        "left": "Asiklovir/valasiklovir: HSV ve VZV; viral timididin kinazla fosforilasyon; TK mutasyonu direnç yapar",
+        "right": "Gansiklovir/valgansiklovir: CMV; viral UL97 kinazla fosforilasyon; UL97/UL54 mutasyonu direnç yapar; miyelosüpresyon"
+      },
+      {
+        "title": "Tzanck yayması mı PCR mı?",
+        "left": "Tzanck: vezikül tabanından multinükleer dev hücre gösterir; HSV/VZV ayrımı yapamaz, duyarlılığı düşük",
+        "right": "PCR: en duyarlı ve hızlı yöntem; HSV-1/2 ve VZV ayrımı yapar; BOS'ta ensefalit tanısında zorunlu"
+      },
+      {
+        "title": "EBV mi CMV mi?",
+        "left": "EBV: heterofil antikor (Monospot) sıklıkla pozitif; farenjit, arka servikal lenfadenopati; B lenfositlerde latans",
+        "right": "CMV: heterofil-negatif mononükleoz; konjenital enfeksiyon, retinit, transplant hastalığı; monositlerde latans"
+      }
+    ],
+    "trapNote": "Latans haritası: HSV-1 trigeminal, HSV-2 sakral, VZV dorsal kök/kranial ganglion, EBV ve HHV-8 B lenfosit, CMV monosit/miyeloid progenitör, HHV-6/7 CD4+ T hücreler.",
+    "bridgeNote": "Herpesvirüs enfeksiyonlarının tanısında PCR öncelikli yöntemdir; immünsüpresif ve yenidoğan hastalarda hızlı tanı ve erken antiviral tedavi mortaliteyi belirgin azaltır.",
+    "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology (28. baskı)"
+  },
+  {
+    "id": "note_mikro_011",
+    "session": "TTBT",
+    "branch": "Mikrobiyoloji",
+    "subtopic": "Arbovirüsler ve Hemorajik Ateş Virüsleri",
+    "title": "Arbovirüsler ve Viral Hemorajik Ateşler: Vektör ve Klinik Eşleştirme",
+    "readingMinutes": 3,
+    "frequencyTag": "Sık",
+    "summaryLead": "Arbovirüsler artropodlar aracılığıyla bulaşan flavivirüs, alfavirüs, bunyavirüs ve reovirüsleri kapsar. Vektör eşleştirmesi, ateş-döküntü-kanama örüntüsü ve akut dönemde PCR ile tanı ayırıcı tanının temelidir.",
+    "keyPoints": [
+      "Vektör eşleşmeleri: Aedes → dengue, Zika, sarı humma, chikungunya; Anopheles → sıtma; Culex → Batı Nil; Hyalomma/Ixodes → KKHA, Lyme, kene ensefaliti",
+      "Dengue: 4 serotip; ani ateş, retroorbital ağrı, miyalji, lökopeni, trombositopeni; NS1 antijeni ilk 5–7 günde; şiddetli dengue plazma sızıntısı/şok ile seyreder. Farklı serotiple ikinci enfeksiyonda ADE riski artar",
+      "Sarı humma: flavivirüs; kent tipi Aedes, orman tipi Haemagogus; karaciğer nekrozu (Councilman cisimleri), sarılık, hemoraji, böbrek hasarı; tedavi destek, 17D canlı atenüe aşı korur",
+      "Zika: hafif ateş, döküntü, konjunktivit, artralji; maternal-fetal bulaşla mikrosefali ve intrakranial kalsifikasyon; Guillain-Barré ilişkisi; aşı yok",
+      "Chikungunya: alfavirüs; ateş, döküntü, şiddetli ve kronik poliartrit/artralji; tedavi semptomatik",
+      "Kırım-Kongo: bunyavirüs; Hyalomma kene veya enfekte kan; trombositopeni, hemoraji, karaciğer enzim yüksekliği; destek tedavi, ribavirin düşünülebilir",
+      "Ebola/Marburg: Filoviridae, meyve yarasası rezervuarı, vücut sıvısıyla bulaş, inkübasyon 2–21 gün; hemorajik ateş + DIC + multiorgan yetmezliği; tanı RT-PCR; tedavi destek + Zaire Ebola için monoklonal antikorlar (Inmazeb, Ebanga); korunma rVSV-ZEBOV aşısı",
+      "Lassa: arenavirüs, kemirgen Mastomys rezervuarı; ateş, farenjit, hemoraji, ensefalopati, işitme kaybı; erken ribavirin faydalı olabilir. Tanı akut dönemde RT-PCR, sonrasında IgM"
+    ],
+    "confusions": [
+      {
+        "title": "Dengue mu Zika mı chikungunya mı?",
+        "left": "Dengue: yüksek ateş, retroorbital ağrı, trombositopeni, plazma sızıntısı, hemoraji; NS1 erken tanı; aspirin/NSAİİ kaçınılır",
+        "right": "Zika: hafif ateş, döküntü, konjunktivit, konjenital mikrosefali; GBS ilişkisi. Chikungunya: belirgin, uzun süreli poliartrit"
+      },
+      {
+        "title": "Flavivirüs mü alfavirüs mü?",
+        "left": "Flavivirüs: zarflı, tek sarmallı pozitif polariteli RNA; dengue, sarı humma, Zika, Batı Nil; Aedes/Haemagogus/Culex",
+        "right": "Alfavirüs: zarflı, tek sarmallı pozitif polariteli RNA; chikungunya, Doğu/Batı at ensefaliti; Aedes ve bazı Culex türleri; kronik artralji"
+      },
+      {
+        "title": "Viral hemorajik ateş mi şiddetli dengue mi?",
+        "left": "VHA (Ebola, Marburg, Lassa, KKHA): temas/vektör öyküsü, koagülopati, yüksek mortalite; izolasyon ve KKE gerekir",
+        "right": "Şiddetli dengue: Aedes öyküsü, hemokonsantrasyon ve plazma sızıntısı ön planda; agresif sıvı yönetimi ile mortalite düşürülebilir"
+      }
+    ],
+    "trapNote": "Arbovirüs tanısında örnek zamanlaması: ilk 5–7 günde RT-PCR veya NS1 antijeni, sonrasında IgM. Flavivirüsler arasında serolojik çapraz reaksiyon olabileceğinden PCR tercih edilir.",
+    "bridgeNote": "Vektör kontrolü ve kişisel korunma (repellent, uzun giysi, cibinlik, su birikintilerinin yok edilmesi) arbovirüs ve sıtmadan korunmanın temelidir. Viral hemorajik ateş şüphesinde izolasyon ve halk sağlığı bildirimi zorunludur.",
+    "reference": "Murray's Medical Microbiology (9. baskı)"
   }
 ]

@@ -288,5 +288,1455 @@
     "trapNote": "Organofosfat tedavisinde ilk öncelik havayolu + yüksek doz Atropin (bronkore kuruyana dek!), eşzamanlı olarak Pralidoksim verilir. Karbamat zehirlenmesinde geri dönüşümlü inhibisyon olduğundan atropin genellikle yeterlidir.",
     "bridgeNote": "Atropinizasyonun en önemli klinik göstergesi midriyazis veya taşikardi değil, akciğer oskültasyonunda bronkorenin (sekresyonların) kurumasıdır.",
     "reference": "Goodman & Gilman's (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_011",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Beta-laktam antibiyotiklerin etki mekanizması ve genel özellikleriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Bakteriyel hücre duvarındaki penisilin bağlayan proteinlere (transpeptidaz) bağlanarak peptidoglikan çapraz bağlanmasını inhibe eder; bakterisidal etki gösterir ve IgE aracılı alerjik reaksiyonlar görülebilir",
+      "Bakteriyel 30S ribozomal alt birimine bağlanarak protein sentezini geri dönüşümlü olarak inhibe eder",
+      "Dihidrofolat redüktazı inhibe ederek folik asit sentezini bloke eder",
+      "DNA giraz ve topoizomeraz IV'ü inhibe ederek DNA replikasyonunu durdurur",
+      "Bakteriyel hücre membranındaki ergosterole bağlanarak membran bütünlüğünü bozar"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Beta-laktam antibiyotikler (penisilinler, sefalosporinler, karbapenemler, monobaktamlar) yapısal olarak D-Ala-D-Ala'ya benzer ve bakteriyel transpeptidazlara (PBP) bağlanır; peptidoglikan zincirlerinin çapraz bağlanmasını engeller. Hücre duvarı zayıflar, otolizinler aktive olur ve bakteri ölür (bakterisidal, zaman bağımlı etki). Alerjik reaksiyonlar (ürttiker, anjiyoödem, anafilaksi) ve nörotoksisite (özellikle karbapenemler) görülebilir.",
+      "Yanlış: 30S ribozom alt birimini hedefleyenler aminoglikozidler ve tetrasiklinlerdir; beta-laktamlar hücre duvarı sentezini inhibe eder.",
+      "Yanlış: Dihidrofolat redüktaz inhibitörleri trimetoprim ve metotreksattır; beta-laktamların hedefi transpeptidazlardır.",
+      "Yanlış: DNA giraz/topoizomeraz IV inhibitörleri florokinolonlardır; beta-laktamlar DNA replikasyonunu doğrudan hedeflemez.",
+      "Yanlış: Ergesterole bağlanan antifungal ilaçlar amfoterisin B ve azollerdir; beta-laktamlar bakteriyel hücre duvarına etki eder."
+    ],
+    "trapNote": "Beta-laktamlar = PBP/transpeptidaz inhibisyonu → peptidoglikan çapraz bağlanması bozulur; bakterisidal, zaman bağımlı. Direnç: beta-laktamaz, PBP değişimi (MRSA PBP2a), porin kaybı, efluks.",
+    "bridgeNote": "Beta-laktamlar en sık alerjik reaksiyona neden olan antibiyotik grubudur; penisilin alerjisinde sefalosporinlerle çapraz reaksiyon riski yan zincir benzerliğine bağlıdır. Karbapenemler dirençli Gram-negatif enfeksiyonlarda ve ESBL üreten bakterilerde kullanılır.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_012",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "24 yaşında kadın hasta, 5 gündür ateş, kuru öksürük, baş ağrısı ve halsizlikle başvuruyor. Akciğer grafisinde iki taraflı yaygın interstisyel infiltrasyonlar saptanıyor; laboratuvarda lökositoz olmaksızın hafif CRP yüksekliği var. Klinik tablo atipik pnömoni olarak değerlendiriliyor ve azitromisin başlanıyor. Hastanın öyküsünde uzun QT sendromu ve düzenli olarak simvastatin kullandığı öğreniliyor.\n\nAzitromisinin bu hastada dikkat edilmesi gereken farmakolojik özellikleri aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "50S ribozom alt birimine bağlanır; QT uzaması ve CYP3A4 inhibisyonu yapmaz, statinlerle etkileşimi yoktur",
+      "50S ribozom alt birimine bağlanarak protein sentezini inhibe eder; QT uzaması ve ventriküler aritmi riski taşır; CYP3A4 inhibisyonu nedeniyle simvastatin gibi ilaçların düzeyini artırabilir",
+      "30S ribozom alt birimine bağlanır; QT aralığını kısaltır ve CYP enzimlerini indükler",
+      "Hücre duvarı sentezini inhibe eder; QT uzaması ve ilaç etkileşimi görülmez",
+      "DNA girazı inhibe eder; CYP3A4'ü güçlü indükleyerek simvastatin düzeyini azaltır"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Makrolidler 50S ribozom alt birimine bağlanır; QT uzaması (QT uzunluğu, hipokalemi ve diğer QT uzatan ilaçlarla) ve CYP3A4 inhibisyonu (özellikle eritromisin ve klaritromisin; azitromisinde daha az) bilinen etkileridir. Azitromisin güçlü CYP3A4 inhibitörü olmasa da QT riski vardır ve QT uzunluğu olan hastada dikkat gerektirir.",
+      "Doğru: Makrolidler bakteriyel 50S ribozom alt birimine bağlanarak translokasyonu ve protein sentezini inhibe eder (bakteriyostatik). Azitromisin atipik pnömoni (Mycoplasma, Chlamydia, Legionella) ve toplum kökenli pnömonide kullanılır. QT uzaması, torsades de pointes riski ve gastrointestinal yan etkiler görülebilir; QT uzunluğu olan hastada dikkatli olunmalıdır. Eritromisin ve klaritromisin CYP3A4'ü güçlü inhibe eder; azitromisinin bu etkisi daha zayıftır ancak simvastatin gibi CYP3A4 substratlarıyla birlikte kullanıldığında miyopati riski açısından dikkat önerilir.",
+      "Yanlış: Makrolidler 30S değil 50S alt birimine bağlanır; QT aralığını kısaltmaz, uzatabilir ve CYP enzimlerini indüklemez (eritromisin/klaritromisin inhibe eder).",
+      "Yanlış: Hücre duvarı sentezini beta-laktamlar inhibe eder; makrolidler ribozomal protein sentezini etkiler ve QT uzaması/ilaç etkileşimi görülebilir.",
+      "Yanlış: DNA giraz inhibitörleri florokinolonlardır; makrolidler ribozom hedeflidir. Azitromisin CYP3A4'ü güçlü indüklemez."
+    ],
+    "trapNote": "Makrolidler: 50S ribozom, bakteriyostatik; atipik pnömoni, boğmaca, difteri taşıyıcılığı, klamidya. QT uzaması, GIS yan etkileri; eritromisin/klaritromisin güçlü CYP3A4 inhibitörü (statin, varfarin, kolşisin etkileşimi).",
+    "bridgeNote": "Azitromisin doku yarı ömrü uzun olduğu için kısa süreli tedavi (3–5 gün) yeterlidir. QT uzaması riski olan hastalarda elektrolit (K, Mg) düzeltilmeli ve QT uzatan diğer ilaçlardan kaçınılmalıdır.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_013",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "62 yaşında erkek hasta, idrar yolu enfeksiyonu ve prostatit nedeniyle siprofloksasin tedavisi alıyor. Tedavinin 2. haftasında akşam yürüyüşü sırasında sağ Aşil tendonunda ani 'patlama' sesi ve şiddetli ağrı gelişiyor; muayenede tendon rüptürü saptanıyor. Öyküsünde kronik böbrek yetmezliği, uzun süreli kortikosteroid kullanımı ve diyabetes mellitus var. Ayrıca son 3 gündür sulu, kötü kokulu ishal ve karın krampları başlamış.\n\nBu hastada gelişen advers etkilerin florokinolonlarla ilişkisi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Florokinolonlar tendon rüptürü yapmaz; ishal antibiyotikle ilişkisizdir",
+      "Florokinolonlar yalnızca QT uzaması ve hepatotoksisite yapar; tendon ve barsak etkileri beklenmez",
+      "Florokinolonlar tendonit ve tendon rüptürü riskini artırır (özellikle yaşlı, kortikosteroid kullanan, böbrek yetmezliği ve transplant hastalarında) ve Clostridioides difficile kolitine yol açabilir; tendon ağrısı gelişince ilaç kesilmelidir",
+      "Florokinolonlar DNA girazı inhibe ederek kemik iliği baskılaması yapar; tendon rüptürü ve kolit görülmez",
+      "Tendon rüptürü beta-laktam alerjisinin klasik bulgusudur; siprofloksasinle ilişkili değildir"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Florokinolonlar tendonit ve tendon rüptürü (özellikle Aşil tendonu) ile ilişkilidir; risk ileri yaş, kortikosteroid kullanımı, böbrek yetmezliği, transplant ve yoğun fiziksel aktiviteyle artar. İshal de C. difficile açısından değerlendirilmelidir.",
+      "Yanlış: Florokinolonlar QT uzaması ve hepatotoksisite yanında tendon rüptürü, periferik nöropati, konfüzyon, disglisemi ve C. difficile koliti gibi önemli yan etkiler de yapar.",
+      "Doğru: Florokinolonlar bakteriyel DNA giraz ve topoizomeraz IV'ü inhibe eder. Tendinit ve tendon rüptürü riski (özellikle Aşil tendonu), yaşlılarda, kortikosteroid kullananlarda, böbrek yetmezliği/transplant hastalarında ve yoğun egzersiz yapanlarda artar; tendon ağrısı, şişlik veya iltihap gelişince ilaç kesilmelidir. Barsak florasını bozarak Clostridioides difficile kolitine (sulu ishal, karın krampları, ateş) yol açabilir; şüpheli vakada dışkıda toksin A ve B testi yapılır, tedavi oral vankomisin veya fidaksomisindir.",
+      "Yanlış: Florokinolonlar DNA girazı inhibe eder ancak kemik iliği baskılaması başlıca kloramfenikol, linezolid ve bazı kemoterapötiklerle ilişkilidir; tendon rüptürü ve C. difficile koliti florokinolonların iyi bilinen yan etkileridir.",
+      "Yanlış: Tendon rüptürü beta-laktam alerjisinin klasik bulgusu değildir; florokinolonlarla (özellikle siprofloksasin, levofloksasin, moksifloksasin) ilişkili ciddi bir yan etkidir."
+    ],
+    "trapNote": "Florokinolonlar: DNA giraz/topoizomeraz IV inhibisyonu; tendonit/rüptür (Aşil), QT uzaması, C. difficile koliti, periferik nöropati, disglisemi, aort anevrizma/diseksiyon riski. Tendon semptomunda ilacı kes.",
+    "bridgeNote": "Florokinolonlar gebelikte, çocuklarda (kıkırdak hasarı riski), myastenia graviste ve QT uzunluğunda kontrendikedir. C. difficile tedavisinde ilk basamak oral vankomisin veya fidaksomisindir; şiddetli/fullminan kolitite metronidazol IV eklenebilir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_014",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Tetrasiklin grubu antibiyotiklerle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Bakteriyel 30S ribozom alt birimine bağlanarak aminoasil-tRNA'nın A bölgesine bağlanmasını engeller; bakteriyostatik etkilidir",
+      "Doksisiklin ve minosiklin deri, akciğer, prostat gibi dokulara iyi geçer; atipik pnömoni, akne, klamidya ve Lyme hastalığında kullanılır",
+      "Gebelikte ve 8 yaş altı çocuklarda dişlerde kalıcı renk değişikliği ve kemik büyümesinde bozulma yapabileceği için genellikle kontrendikedir",
+      "Gebelikte ve 8 yaş altı çocuklarda güvenle kullanılır; diş ve kemik dokusuna bağlanmaz, fotosensitivite yapmaz",
+      "Özofajit riski nedeniyle bol suyla ve oturur/ayakta pozisyonda alınmalı; demir, kalsiyum, magnezyum ve süt ürünleri emilimini azalttığı için birlikte alınmamalıdır"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Tetrasiklinler 30S ribozomal alt birime bağlanır, aminoasil-tRNA'nın A bölgesine bağlanmasını engeller ve protein sentezini inhibe eder (bakteriyostatik). Direnç efluks pompaları ve ribozomal koruma proteinleriyle gelişir.",
+      "Doğru ifade: Doksisiklin ve minosiklin lipofiliktir, doku penetrasyonu iyidir. Atipik pnömoni (Mycoplasma, Chlamydia), akne, klamidya enfeksiyonları, Lyme hastalığı, bruselloz ve veba gibi endikasyonlarda kullanılır.",
+      "Doğru ifade: Tetrasiklinler kalsiyumla şelat oluşturarak gelişmekte olan dişlerde kalıcı sarı-gri renk değişikliği ve mine hipoplazisi, kemikte büyüme bozulması yapabilir; bu nedenle gebelikte ve 8 yaş altı çocuklarda genellikle kullanılmaz (yaşamı tehdit eden durumlar hariç).",
+      "YANLIŞ İFADE (Doğru cevap): Tetrasiklinler gebelikte ve 8 yaş altı çocuklarda güvenli değildir; diş ve kemik dokusuna bağlanarak renk değişikliği ve büyüme bozukluğu yaparlar. Ayrıca fotosensitivite (özellikle doksisiklin), özofajit, GIS irritasyonu ve fırsatçı Candida enfeksiyonları görülebilir.",
+      "Doğru ifade: Tetrasiklinler özofajite yol açabilir; bol suyla, oturur veya ayakta pozisyonda ve yatmadan önce alınmamalıdır. Demir, kalsiyum, magnezyum, alüminyum içeren antasitler ve süt ürünleriyle şelat oluşturarak emilimini azaltır; 2 saat ara verilmelidir."
+    ],
+    "trapNote": "Tetrasiklinler: 30S ribozom, bakteriyostatik; diş/kemik kalsiyum şelatı (gebelik ve <8 yaş kontrendike), fotosensitivite, özofajit, GI irritasyon; demir/kalsiyum/antasit ve sütle emilim azalır. Doksisiklin/minosiklin lipofilik, doku penetrasyonu iyi.",
+    "bridgeNote": "Doksisiklin, meningokok taşıyıcılığı ve kene kaynaklı hastalıklarda profilaksi/tedavi için kullanılır. Tetrasiklinler karaciğer ve böbrek yetmezliğinde dikkatle kullanılmalıdır (doksisiklin böbrek dışı atılım nedeniyle daha güvenlidir).",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_015",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "58 yaşında kadın hasta, KOAH alevlenmesi nedeniyle 6 gündür trimetoprim-sülfametoksazol (TMP-SMX) kullanıyor. Son 2 gündür halsizlik, çarpıntı ve kas güçsüzlüğü gelişmesi üzerine başvuruyor. Laboratuvarda serum potasyumu 6,2 mEq/L, kreatinin 1,8 mg/dL (öncesinde 0,9 mg/dL), bikarbonat 17 mEq/L saptanıyor; ilaç kesildikten sonra potasyum ve kreatinin düzeliyor.\n\nBu hastadaki elektrolit ve böbrek fonksiyon bozukluğunun mekanizması aşağıdakilerden hangisidir?",
+    "options": [
+      "Sülfametoksazolün direkt toksik etkisiyle proksimal tübülde glukoz kaybı",
+      "Trimetoprimin aldosteron antagonisti gibi etki ederek sodyum kaybına yol açması",
+      "Sülfametoksazolün kemik iliğini baskılayıp potasyum salınımına neden olması",
+      "Trimetoprimin karaciğerde potasyum üretimini artırması",
+      "Trimetoprimin distal nefron epitelyal sodyum kanallarını amiloride benzeri bloke ederek potasyum atılımını azaltması (hiperkalemi) ve kreatinin sekresyonunu inhibe etmesi"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: TMP-SMX proksimal tübülde glukoz kaybı yapmaz; hiperkalemi ve kreatinin artışı distal nefron ve kreatinin tübüler sekresyonuyla ilişkilidir.",
+      "Yanlış: Trimetoprim aldosteron antagonisti gibi potasyum tutulumuna yol açar; sodyum kaybı değil hiperkalemi ön plandadır. Amiloride benzeri etki distal nefron epitelyal sodyum kanallarının blokajıyla açıklanır.",
+      "Yanlış: Sülfametoksazol kemik iliği baskılaması yapabilir ancak bu hastadaki hiperkalemi ve kreatinin yüksekliği trimetoprimin renal tübüler etkisiyle ilişkilidir.",
+      "Yanlış: Trimetoprim karaciğerde potasyum üretimini artırmaz; böbrekte potasyum atılımını azaltır.",
+      "Doğru: Trimetoprim, distal nefron ve toplayıcı kanallardaki epitelyal sodyum kanallarını (ENaC) amiloride benzeri bloke eder; potasyum atılımı azalır ve hiperkalemi gelişir. Ayrıca kreatinin tübüler sekresyonunu inhibe ederek serum kreatinin düzeyini yükseltir (gerçek GFR azalması olmadan da). Risk, böbrek yetmezliği, yüksek doz, yaşlılık, diabetes mellitus ve RAAS blokerleriyle birlikte kullanımda artar. Sülfametoksazol ise özellikle G6PD eksikliğinde hemoliz, ayrıca hipersensitivite, kernikterus (yenidoğan) ve kemik iliği baskılaması yapabilir."
+    ],
+    "trapNote": "TMP-SMX: folat sentezi inhibisyonu (sülfametoksazol dihidropteroat sentaz, trimetoprim dihidrofolat redüktaz). Yan etkiler: hiperkalemi (amiloride benzeri), kreatinin ↑, hipersensitivite, G6PD hemolizi, kernikterus, megaloblastik anemi, C. difficile.",
+    "bridgeNote": "TMP-SMX PCP profilaksi/tedavisi, idrar yolu enfeksiyonu, nokardiyoz, stenotrophomonas ve toplum kökenli MRSA gibi endikasyonlarda kullanılır. Böbrek yetmezliğinde doz ayarlanır; potasyum yüksekliği izlenmelidir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_016",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Onkoloji ve Biyolojikler",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Platin bileşikleri (sisplatin ve karboplatin) ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Sisplatin güçlü emetojen, nefrotoksik ve ototoksik bir ajandır; hidrasyon ve amifostin nefrotoksisiteyi azaltır. Karboplatinin doz sınırlayıcı toksisitesi miyelosupresyon (özellikle trombositopeni) olup nefrotoksisitesi daha düşüktür",
+      "Sisplatinin doz sınırlayıcı toksisitesi miyelosupresyondur; nefrotoksisite ve ototoksisite görülmez",
+      "Karboplatin güçlü emetojen ve nefrotoksik etkisiyle sisplatinden daha fazla nefrotoksisite yapar",
+      "Her iki ilaç da yalnızca oral yolla kullanılır ve hidrasyon gerektirmez",
+      "Sisplatin toksisitesini önlemek için lökoverin kurtarma tedavisi rutin olarak kullanılır"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Sisplatin DNA zincirleri arasında çapraz bağlanma yaparak apoptozu tetikler. En önemli yan etkileri nefrotoksisite (doz sınırlayıcı; hidrasyon ve amifostin ile azaltılır), güçlü emezis (5-HT3 antagonisti + deksametazon + NK1 antagonisti proflaksisi), ototoksisite, periferik nöropati ve hipomagnezemi/hipokalsemidir. Karboplatinin doz sınırlayıcı toksisitesi miyelosupresyon (özellikle trombositopeni), nefrotoksisitesi daha azdır ve dozu AUC hedefiyle hesaplanır.",
+      "Yanlış: Sisplatinin doz sınırlayıcı toksisitesi nefrotoksisitedir; miyelosupresyon karboplatin için daha tipiktir, sisplatinin belirgin miyelosupresyonu yoktur. Ototoksisite sisplatinin klasik yan etkisidir.",
+      "Yanlış: Karboplatin daha az nefrotoksik ve daha az emetojendir; sisplatin güçlü emetojen ve nefrotoksisitesi yüksek olan ajandır.",
+      "Yanlış: Her iki ilaç intravenöz yolla kullanılır; sisplatin böbrek hasarını azaltmak için mutlaka hidrasyon ve idrar çıkışı takibi gerektirir.",
+      "Yanlış: Lökoverin kurtarma tedavisi yüksek doz metotreksat toksisitesini azaltmak için kullanılır; sisplatin için değildir. Sisplatin toksisitesinde hidrasyon, amifostin ve antiemetik profilaksi kullanılır."
+    ],
+    "trapNote": "Sisplatin: nefrotoksisite (doz sınırlayıcı; hidrasyon + amifostin), güçlü emezis, ototoksisite, nöropati, hipomagnezemi. Karboplatin: miyelosupresyon (trombositopeni), daha az nefrotoksik/emetojen, AUC doz. Oksaliplatin: soğukla tetiklenen nöropati.",
+    "bridgeNote": "Platinler testis, over, akciğer, baş-boyun ve kolorektal kanserlerde kullanılır. Sisplatin öncesi/sonrası hidrasyon nefrotoksisiteyi azaltır; amifostin serbest radikal toplayıcı olarak böbrek ve tükürük bezi koruması sağlar.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_017",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Onkoloji ve Biyolojikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "19 yaşında erkek hasta, femur distali osteosarkomu tanısıyla yüksek doz metotreksat tedavisi alıyor. Tedaviden 24 saat sonra serum metotreksat düzeyi yüksek saptanıyor ve lökoverin (folinik asit) kurtarma tedavisi başlanıyor. Hasta neden bu tedaviyi aldığını soruyor.\n\nLökoverin kurtarma tedavisinin mekanizması ve uygulanışı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Lökoverin metotreksatı doğrudan bağlayarak böbrekten atılımını artırır; tümör hücrelerini de korur",
+      "Lökoverin (folinik asit) normal hücrelere indirgenmiş folat sağlar; metotreksatın dihidrofolat redüktaz inhibisyonunu baypas ederek normal hücreleri kurtarır; tümör hücreleri indirgenmiş folatı etkin almadığından korunmaz",
+      "Lökoverin tümör hücrelerinde dihidrofolat redüktazı aktive ederek metotreksatın etkisini artırır",
+      "Lökoverin metotreksatın renal tübüler sekresyonunu azaltır ve ilacın vücutta kalmasını sağlar",
+      "Lökoverin yalnızca metotreksat kaynaklı bulantıyı azaltır; kemik iliği ve mukozal toksisiteye etkisi yoktur"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Lökoverin metotreksatı bağlamaz; indirgenmiş folat (N5-formil-tetrahidrofolat) sağlayarak metotreksatın etkisini normal hücrelerde baypas eder. Tümör hücrelerini korumaz; seçicilik tümör hücrelerinin folinik asidi etkin almamasına dayanır.",
+      "Doğru: Yüksek doz metotreksat dihidrofolat redüktazı (DHFR) inhibe ederek tetrahidrofolat sentezini durdurur; DNA/RNA sentezi bozulur. Lökoverin (folinik asit, N5-formil-THF) hücre içinde tetrahidrofolata dönüşerek DHFR'yi baypas eder ve normal hücrelerde folat havuzunu yeniler (kurtarma). Tümör hücreleri indirgenmiş folat taşıyıcı sistemini etkin kullanmadığından kurtarma etkisi tümöre sınırlı kalır. Lökoverin genellikle metotreksat infüzyonundan 24 saat sonra başlanır, idrar pH'ı ve metotreksat düzeyi izlenir; yeterli hidrasyon ve alkalinizasyon da gerekir.",
+      "Yanlış: Lökoverin DHFR'yi aktive etmez, DHFR'yi baypas ederek indirgenmiş folat sağlar; metotreksatın tümör hücresindeki etkisini artırmaz, normal hücreleri kurtarır.",
+      "Yanlış: Lökoverin renal tübüler sekresyonu azaltmaz; metotreksatın atılımı idrar pH'ının alkalinizasyonu ve hidrasyonla artırılır. Lökoverin hücre içi folat havuzunu yeniler.",
+      "Yanlış: Lökoverin yalnızca antiemetik değildir; kemik iliği baskılaması ve mukozit gibi ciddi toksisiteleri önler/kurtarır. Antiemetik değil, kurtarma ajanıdır."
+    ],
+    "trapNote": "Metotreksat: DHFR inhibisyonu → THF azalır; yüksek dozda lökoverin (folinik asit) kurtarma, hidrasyon, idrar alkalinizasyonu. Toksisite: kemik iliği baskılaması, mukozit, nefrotoksisite (kristalüri), hepatotoksisite.",
+    "bridgeNote": "Metotreksat romatoid artrit, psoriazis ve ektopik gebelikte düşük dozda; onkolojide yüksek dozda kullanılır. Düşük dozda folik asit takviyesi yan etkileri azaltır; yüksek dozda lökoverin zorunludur. NSAID'ler ve bazı antibiyotikler metotreksat düzeyini etkileyebilir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_018",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Onkoloji ve Biyolojikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "48 yaşında kadın hasta, meme kanseri nedeniyle siklofosfamid içeren kemoterapi alıyor. Tedaviden 2 gün sonra idrarında kan görülmesi ve idrar yaparken yanma yakınması gelişiyor; idrar tetkikinde mikroskobik hematüri saptanıyor. Hekim profilaktik olarak mesna ve yoğun hidrasyon öneriyor.\n\nBu yan etkinin mekanizması ve mesnanın koruyucu etkisi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Siklofosfamid böbrek tübüllerinde kristal birikimi yaparak obstrüksiyona yol açar; mesna kristalleri çözer",
+      "Siklofosfamid karaciğerde akrolein adlı toksik metabolite dönüşür; akrolein idrar yollarında ürotelyal hasar ve hemorajik sistit yapar. Mesna serbest sülfhidril grubuyla akroleini bağlar ve toksik olmayan konjugat oluşturarak ürotelyumu korur",
+      "Siklofosfamid doğrudan trombositopeni yaparak kanamaya yol açar; mesna trombosit transfüzyonunun yerini tutar",
+      "Mesna karaciğerde siklofosfamid aktivasyonunu engelleyerek antitümör etkiyi ortadan kaldırır",
+      "Hemorajik sistit yalnızca radyoterapiyle ilişkilidir; siklofosfamidin mesaneyle ilişkisi yoktur"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Siklofosfamid kristalüri yapmaz; metotreksat yüksek dozda kristal nefropati yapabilir. Siklofosfamidin mesane toksisitesi akrolein metabolitiyle ilişkilidir.",
+      "Doğru: Siklofosfamid karaciğerde CYP450 enzimleriyle aktif 4-hidroksisiklofosfamid ve ardından fosforamid mustard ile akroleine dönüşür. Akrolein idrar yoluyla atılırken ürotelyal hücrelere toksik etki eder; hemorajik sistit, dizüri, hematüri ve nadiren mesane kanseri gelişir. Mesna (2-merkaptoetan sülfonat) serbest sülfhidril grubuyla akroleini bağlar; oluşan konjugat toksik değildir ve idrar yoluyla atılır. Mesna ve yoğun hidrasyon ürotelyal toksisiteyi azaltır; mesna tümör hücresindeki siklofosfamid aktivasyonunu etkilemez.",
+      "Yanlış: Siklofosfamid miyelosupresyon ve trombositopeni yapabilir ancak bu hastadaki hematüri ve dizüri hemorajik sistitle uyumludur; mesna trombositopeni tedavisi değildir.",
+      "Yanlış: Mesna karaciğerde siklofosfamid aktivasyonunu engellemez; yalnızca idrar yolundaki akroleini nötralize eder. Antitümör etki korunur.",
+      "Yanlış: Hemorajik sistit siklofosfamid ve ifosfamid gibi oksazafosforinlerin iyi bilinen yan etkisidir; radyoterapi dışında ilaç kaynaklı da gelişir. Mesane tutulumu ilacın metabolitiyle ilişkilidir."
+    ],
+    "trapNote": "Siklofosfamid/ifosfamid → akrolein → hemorajik sistit; korunma: mesna + yoğun hidrasyon. Diğer toksisite: miyelosupresyon, alopesi, gonad toksisitesi, SIADH, mesane kanseri (uzun dönem).",
+    "bridgeNote": "Mesna idrar rengini pembe-kırmızıya çevirebilir. Siklofosfamid ayrıca immünsüpresif olarak lupus nefriti, vaskülit ve transplantasyon gibi durumlarda da kullanılır; doz ve hidrasyon endikasyona göre değişir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_019",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi Farmakolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "26 yaşında erkek hasta, şizofreni tanısıyla 10 gündür haloperidol kullanıyor. Son 2 günde ateşi 40 °C'ye yükseliyor, kaslarda yaygın rijidite, bilinç bulanıklığı, terleme ve tansiyon oynamaları gelişiyor. Laboratuvarda kreatin kinaz (CK) 8.000 U/L, lökositoz ve miyoglobinüri saptanıyor; meningoensefalit ve enfeksiyon tetkikleri negatif bulunuyor.\n\nBu tablonun tanısı, mekanizması ve tedavisi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Serotonin sendromu — artmış serotonin aktivitesi; siproheptadin ve benzodiazepin",
+      "Malign hipertermi — anestezi tetikli; dantrolen ve soğutma",
+      "Tiroid fırtınası — tirotoksikoz zemininde gelişir; propiltiyourasil ve beta-bloker",
+      "Nöroleptik malign sendrom (NMS) — dopamin D2 reseptör blokajına bağlı kas rijiditesi, hipertermi, otonom instabilite ve CK yükselmesi; antipsikotik kesilir, yoğun destek tedavisi, bromokriptin veya dantrolen düşünülür",
+      "Antikolinerjik toksisite — kuru cilt, miyozis ve barsak seslerinde artış; fizostigmin"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Serotonin sendromu ajitasyon, klonus, hiperrefleksi, myoklonus, diyare ve terleme ile seyreder; dopamin antagonisti kullanımı ve 'kurşun boru' tarzı rijidite NMS'yi düşündürür. Tedavide siproheptadin/benzodiazepin kullanılır.",
+      "Yanlış: Malign hipertermi inhalasyon anestezikleri veya süksinilkolinle tetiklenir; genellikle anestezi sırasında/hemen sonrasında gelişir. Bu hastada haloperidol öyküsü ve subakut seyir NMS'ye uyar.",
+      "Yanlış: Tiroid fırtınası tirotoksikoz zemininde ateş, taşikardi, ajitasyon ve kalp yetmezliğiyle seyreder; dopamin antagonisti kullanımı ve belirgin kas rijiditesi/CK yüksekliği NMS lehinedir.",
+      "Doğru: Nöroleptik malign sendrom (NMS), dopamin D2 reseptör antagonistleri (haloperidol, flufenazin, risperidon, metoklopramid) sonrası gelişen hayatı tehdit edici bir reaksiyondur. Patogenezde nigrostriatal ve hipotalamik dopamin blokajı rol oynar: 'kurşun boru' rijiditesi, hipertermi (>38–40 °C), bilinç değişikliği, otonom instabilite (taşikardi, tansiyon oynamaları, terleme) ve CK yükselmesi (rabdomiyoliz, miyoglobinüri, böbrek yetmezliği) görülür. Tedavi: neden olan ajanın kesilmesi, yoğun hidrasyon ve destek tedavisi, soğutma; şiddetli vakalarda bromokriptin (dopamin agonisti) veya dantrolen, benzodiazepin ile ajitasyon kontrolü. Lökositoz, demans ve Parkinson hastalığı riski artırır.",
+      "Yanlış: Antikolinerjik toksisitede kuru cilt, midriyazis (miyozis değil), idrar retansiyonu, barsak seslerinde azalma ve ajitasyon görülür; ateş genellikle hafiftir ve CK normaldir. Tedavide fizostigmin seçilebilir."
+    ],
+    "trapNote": "NMS: dopamin D2 antagonisti → kurşun boru rijidite + hipertermi + otonom instabilite + CK ↑ + bilinç değişikliği; tedavi ilacı kesme, destek, bromokriptin/dantrolen. Serotonin sendromu: klonus, hiperrefleksi, ajitasyon, diyare; siproheptadin.",
+    "bridgeNote": "NMS antipsikotik başlandıktan sonraki ilk 2 haftada sıktır; yavaş salınımlı (depo) antipsikotiklerde daha uzun sürebilir. Aynı dönemde NMS sonrası antipsikotik yeniden başlanacaksa en az 2 hafta ara verilmesi ve düşük dozla, tercihen farklı sınıftan (örneğin klozapin) başlanması önerilir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_020",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Onkoloji ve Biyolojikler",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Mikrotübül hedefli kemoterapötik ilaçlarla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Vinka alkaloidleri (vinkristin, vinblastin, vinorelbin) tübülin polimerizasyonunu inhibe ederek mikrotübül oluşumunu engeller; mitoz metafazda durur ve periferik nöropati sık görülür",
+      "Paklitaksel ve dosetaksel mikrotübüllerin depolimerizasyonunu engelleyerek stabilize eder; hücreler G2/M'de durur; hipersensitivite için premedikasyon ve periferik nöropati/miyelosupresyon izlenir",
+      "Vinkristin yanlışlıkla intratekal uygulanırsa ölümcül nörotoksisite yapar; bu nedenle yalnızca intravenöz yolla verilir",
+      "Dosetaksel sıvı retansiyonu ve hipersensitivite reaksiyonları yapabilir; deksametazon ve antihistaminik premedikasyonu bu riski azaltır",
+      "Vinka alkaloidleri tübülin polimerizasyonunu hızlandırarak mikrotübülleri stabilize eder; bu nedenle hücreler G1/S kontrol noktasında durur"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: Vinka alkaloidleri tübülin üzerindeki vinkristin bağlanma bölgesine bağlanır, mikrotübül polimerizasyonunu inhibe eder ve mitotik iğciğin oluşmasını engeller; hücreler mitozda (M fazı) durur. Doz sınırlayıcı toksisite periferik nöropatidir (öksürük, kabızlık, parestezi, ayak düşmesi); vinkristin en nörotoksik, vinblastin daha çok miyelosupresandır.",
+      "Doğru ifade: Taksanlar (paklitaksel, dosetaksel) beta-tübüline bağlanarak mikrotübül depolimerizasyonunu inhibe eder, stabilize eder ve mitozu G2/M'de durdurur. Periferik nöropati, miyelosupresyon, alopesi ve hipersensitivite reaksiyonları (Cremophor EL aracılı) görülebilir; steroid + antihistaminik + H2 blokeri ile premedikasyon uygulanır.",
+      "Doğru ifade: Vinkristin nörotoksiktir ve intratekal verildiğinde yükselen paralizi ve ölümle sonuçlanır. Tüm vinka alkaloidleri yalnızca intravenöz uygulanır; intratekal uygulama kesin kontrendikedir.",
+      "Doğru ifade: Dosetaksel ve paklitaksel hipersensitivite reaksiyonları, sıvı retansiyonu/ödem ve nöropati yapabilir. Premedikasyon (deksametazon, difenhidramin, H2 antagonisti) ve infüzyon sırasında izlem standarttır.",
+      "YANLIŞ İFADE (Doğru cevap): Vinka alkaloidleri tübülin polimerizasyonunu inhibe eder, hızlandırmaz; mikrotübül oluşumu engellenir ve hücreler M fazında (metafaz) durur. Mikrotübülleri stabilize eden ajanlar taksanlardır (paklitaksel, dosetaksel) ve G2/M kontrolünde etkilidir. Vinkaların bu etkisi G1/S kontrol noktasıyla ilgili değildir."
+    ],
+    "trapNote": "Mikrotübül hedefleri: vinkalar polimerizasyonu inhibe eder (M fazı, nörotoksik, intratekal ölümcül); taksanlar depolimerizasyonu inhibe eder/stabilize eder (G2/M, miyelosupresyon, nöropati, hipersensitivite).",
+    "bridgeNote": "Vinka alkaloidleri lenfoma, lösemi, pediatrik solid tümörler ve akciğer kanserinde kullanılır. Taksanlar meme, over, akciğer ve pankreas kanserinde; nab-paklitaksel albumin nanopartikül formülasyonuyla premedikasyon gerektirmez ve daha az hipersensitivite yapar.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_021",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Bakteriyel antibiyotik direnç mekanizmalarıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Beta-laktamaz enzimleri beta-laktam halkasını hidrolize ederek ilacı inaktive eder; ESBL ve karbapenemazlar (KPC, NDM, OXA-48) klinikte önemli direnç mekanizmalarıdır",
+      "Efluks pompaları antibiyotiği hücre içinde biriktirerek ilacın etkinliğini artırır",
+      "Porin kaybı Gram-pozitif bakterilerde beta-laktam girişini kolaylaştırarak direnci azaltır",
+      "MRSA, metisiline duyarlı PBP'lere daha yüksek afinite gösteren yeni bir PBP üretimiyle direnç geliştirir",
+      "Aminoglikozid direnci yalnızca ribozomal mutasyonla gelişir; enzimatik inaktivasyon görülmez"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Beta-laktamazlar beta-laktam halkasındaki amid bağını hidrolize ederek ilacı etkisiz hale getirir. Genişletilmiş spektrumlu beta-laktamazlar (ESBL) sefalosporinleri; AmpC sefalosporinleri; karbapenemazlar (KPC, NDM, VIM, OXA-48) karbapenemleri hidrolize eder. Beta-laktamaz inhibitörleri (klavulanat, sulbaktam, tazobaktam, avibaktam) veya karbapenemaz inhibitörleri (avibaktam, vaborbaktam) enzimleri bloke ederek bu direnci aşar.",
+      "Yanlış: Efluks pompaları antibiyotiği hücre dışına atarak hücre içi konsantrasyonunu azaltır; direnci artırır, etkinliği artırmaz. Tetrasiklin, florokinolon ve beta-laktamlarda görülür.",
+      "Yanlış: Porin kaybı Gram-negatif bakterilerde (özellikle Pseudomonas, Klebsiella) beta-laktamların hücre içine girişini azaltarak direnç oluşturur; porinler Gram-pozitiflerde bulunmaz.",
+      "Yanlış: MRSA, beta-laktamlara düşük afinite gösteren PBP2a (mecA geni) üretir; böylece beta-laktamlar transpeptidazı inhibe edemez. Direnç PBP2a üretimiyle ilgilidir, yüksek afiniteyle değil.",
+      "Yanlış: Aminoglikozid direnci en sık aminoglikozid değiştiren enzimlerle (asetiltransferaz, fosfotransferaz, nükleotidiltransferaz) gelişir; ayrıca ribozomal mutasyon, 16S rRNA metilasyonu ve efluks nedeniyle de görülür."
+    ],
+    "trapNote": "Direnç mekanizmaları: enzimatik inaktivasyon (beta-laktamaz, aminoglikozid değiştiren enzimler, kloramfenikol asetiltransferaz), hedef değişimi (PBP2a, VRE D-Ala-D-Lac, ribozom metilasyonu), porin kaybı, efluks pompaları ve plazmid aracılı aktarım.",
+    "bridgeNote": "Dirençli Gram-negatiflerde tedavi seçimi sefalosporin/avibaktam, seftazidim/avibaktam, meropenem/vaborbaktam, sefiderokol gibi yeni ajanlara dayanır. Antibiyotik yönetimi (stewardship) ve kültür-antibiogram direnç gelişimini azaltır.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_022",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi Farmakolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "45 yaşında kadın hasta, bipolar bozukluk tanısıyla 2 yıldır lityum kullanıyor. Son 1 haftadır gastroenterit nedeniyle oral alımı azalmış, ishal ve ateş gelişmiş; hekim hidroklorotiyazid başlamış. Bugün başvuruda kaba el titremesi, ataksi, konfüzyon, bulantı-kusma ve kas seğirmeleri saptanıyor. Serum lityum düzeyi 2,8 mEq/L, kreatinin 1,6 mg/dL, sodyum 133 mEq/L bulunuyor.\n\nBu tablonun nedeni, tedavisi ve uzun süreli lityum kullanımına bağlı komplikasyonlar aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Lityum toksisitesi — serum düzeyi 2,8 mEq/L toksik aralıktadır ve tiazid + dehidratasyon renal atılımı azaltmıştır; tedavi ilacın kesilmesi, hidrasyon ve elektrolit düzeltilmesi, ciddi vakada hemodiyaliz; uzun süreli kullanımda nefrojenik diabetes insipidus, hipotiroidi ve hiperparatiroidi izlenir",
+      "Lityum toksisitesi — tiazid renal atılımı artırdığı için düzey düşmüştür; tedavi lityum dozunun artırılmasıdır",
+      "Serotonin sendromu — lityum MAO inhibisyonu yapar; tedavi siproheptadin ve benzodiazepindir",
+      "Nöroleptik malign sendrom — lityum D2 reseptörlerini bloke eder; tedavi bromokriptin ve dantrolendir",
+      "Hiponatremiye bağlı ensefalopati — lityumun etkisi yoktur; tedavi yalnızca hızlı hipertonik sodyum infüzyonudur"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Lityum renal olarak atılır ve sodyum ile yarışır; sodyum kaybı (dehidratasyon, ishal, tiazid, NSAID, ACE inhibitörü) lityumun proksimal tübülde geri emilimini artırarak toksisiteye yol açar. Terapötik aralık 0,6–1,2 mEq/L olup 1,5 üzeri toksiktir; 2,5 üzeri ağır toksisitedir. Bulgular: kaba tremor, ataksi, dizartri, konfüzyon, bulantı-kusma, ishal, kas seğirmeleri, nadiren nöbet ve koma. Tedavi: ilaç kesilir, intravenöz sıvı ve elektrolit düzeltilir; şiddetli nörotoksisite veya düzey >2,5–4 mEq/L (böbrek yetmezliği varsa daha düşük) durumunda hemodiyaliz uygulanır. Uzun süreli kullanımda nefrojenik diabetes insipidus (poliüri, polidipsi), hipotiroidi, hiperparatiroidi ve nadiren kronik böbrek hastalığı gelişebilir.",
+      "Yanlış: Tiazidler renal sodyum ve lityum atılımını azaltarak serum lityum düzeyini artırır; toksisiteyi tetikler. Bu hastada doz artırımı değil ilacın kesilmesi gerekir.",
+      "Yanlış: Lityum serotonin sendromuna neden olmaz; serotonin sendromu SSRI/SNRI/MAO inhibitörü gibi serotonerjik ilaçlarla veya etkileşimlerle gelişir ve klonus, hiperrefleksi, ajitasyonla seyreder.",
+      "Yanlış: Lityum D2 reseptörlerini bloke etmez; NMS antipsikotiklerle ilişkilidir. Bu hastada lityum kullanımı ve tiazid + dehidratasyon öyküsü lityum toksisitesini açıklar; kas rijiditesi 'kurşun boru' tarzında değildir.",
+      "Yanlış: Lityumun toksik etkisi doğrudan vardır ve hiponatremi lityum toksisitesini kolaylaştırır. Tedavi yalnızca hipertonik sodyum değildir; ilaç kesme, hidrasyon ve gerektiğinde hemodiyaliz uygulanır."
+    ],
+    "trapNote": "Lityum: terapötik 0,6–1,2 mEq/L; toksisite >1,5: tremor, ataksi, konfüzyon, GIS bulguları; tetikleyiciler tiazid, NSAID, ACEi/ARB, dehidratasyon. Tedavi: ilaç kesme, IV sıvı, hemodiyaliz (ağır). Uzun dönem: NDI, hipotiroidi, hiperparatiroidi.",
+    "bridgeNote": "Lityum bipolar bozuklukta mani ve idame tedavisinde kullanılır ve intihar riskini azalttığı bilinir. Düzenli serum düzeyi, TSH, kalsiyum ve renal fonksiyon izlemi gerekir; karbonik anhidraz inhibitörü asetazolamid NDI tedavisinde yardımcıdır. Lityum + antipsikotik birlikte kullanıldığında nörotoksisite riski artar.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_023",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "68 yaşında erkek hasta, tip 2 diabetes mellitus nedeniyle metformin kullanıyor. Son 3 gündür ishal ve ateş nedeniyle beslenemiyor; hekim kontrastlı görüntüleme için randevu vermiş. Acile bilinç bulanıklığı, derin ve hızlı solunum, karın ağrısı yakınmalarıyla getiriliyor. Laboratuvarda pH 7,05, laktat 12 mmol/L, anyon açığı yüksek, bikarbonat 6 mEq/L, kreatinin 3,2 mg/dL saptanıyor; keton negatif.\n\nBu hastadaki asidozun mekanizması ve yönetimi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Diyabetik ketoasidoz — insülin yokluğuna bağlı keton üretimi; tedavi insülin infüzyonu ve potasyum replasmanıdır",
+      "Hiperozmolar hiperglisemik durum — belirgin hiperglisemi ve osmolarite yüksekliğiyle seyreder; keton ve laktat yüksekliği tipik değildir",
+      "Metformin ilişkili laktik asidoz — renal yetmezlik, dehidratasyon, doku hipoperfüzyonu ve kontrast gibi tetikleyicilerle mitokondriyal oksidatif fosforilasyonun inhibisyonu sonucu laktat birikir; tedavi metforminin kesilmesi, sıvı-elektrolit desteği, laktat düşürücü ve altta yatan nedeni düzeltme, böbrek yetmezliğinde hemodiyaliz",
+      "Alkolik ketoasidoz — kronik alkol alımı sonrası beta-hidroksibütirat artışıyla seyreder; tedavi tiamin, glukoz ve sıvıdır",
+      "Üremik asidoz — kronik böbrek yetmezliğinin beklenen komplikasyonudur; tek tedavi diyalizdir ve ilaç ilişkisi yoktur"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: DKA'da keton cisimleri (beta-hidroksibütirat, asetoasetat) belirgin yükselir ve kan şekeri genellikle >250 mg/dL'dir. Bu hastada keton negatif ve laktat yüksekliği ön plandadır; metformin öyküsü ve tetikleyiciler laktik asidozu düşündürür.",
+      "Yanlış: HHS'de belirgin hiperglisemi (>600 mg/dL), yüksek plazma osmolaritesi ve dehidratasyon vardır; laktat yüksekliği ve keton negatifliği ile birlikte metformin kullanımı bu tabloyu açıklamaz.",
+      "Doğru: Metformin mitokondriyal solunum zinciri kompleks I'i inhibe ederek hepatik glukoneogenezi azaltır ve oksidatif fosforilasyonu baskılar; laktat klirensi bozulduğunda laktik asidoz gelişir. Risk faktörleri: böbrek yetmezliği (eGFR <30 kontrendike, 30–45 arasında dikkat), hipoksi, sepsis, dehidratasyon, ağır karaciğer hastalığı, kalp yetmezliği, yüksek doz ve kontrast madde kullanımı. Klinik: derin Kussmaul solunumu, karın ağrısı, bilinç değişikliği, hipotansiyon; tanı yüksek laktat ve anyon açığıyla konur. Tedavi: metforminin kesilmesi, agresif IV sıvı, elektrolit desteği, hipoglisemi varsa glukoz, asidozun düzeltilmesi ve altta yatan nedenin tedavisi; ciddi böbrek yetmezliği/asidozda hemodiyaliz laktatı ve metformini uzaklaştırır.",
+      "Yanlış: Alkolik ketoasidozda alkol öyküsü, yüksek anyon açığı ve keton pozitifliği (beta-hidroksibütirat baskın) beklenir; bu hastada keton negatif ve metformin ilişkisi ön plandadır.",
+      "Yanlış: Üremik asidoz kronik böbrek hastalığında beklenir ancak akut derin laktik asidoz, metformin öyküsü ve tetikleyici faktörlerle akut metformin toksisitesiyle uyumludur; tedavi yalnızca diyaliz değildir, öncelikle ilacın kesilmesi ve destek tedavisidir."
+    ],
+    "trapNote": "Metformin: mitokondriyal kompleks I inhibisyonu → laktat ↑; risk: eGFR <30, hipoksi, sepsis, dehidratasyon, kontrast, alkol, karaciğer hastalığı. Klinik: Kussmaul solunumu, karın ağrısı, hipotansiyon, laktat ↑, keton (−)/hafif. Tedavi: ilacı kes, IV sıvı, bikarbonat (tartışmalı), hemodiyaliz (ağır).",
+    "bridgeNote": "Metformin, ağırlık artışı ve hipoglisemi yapmaması, kardiyovasküler güvenliliği nedeniyle tip 2 diyabette ilk basamak tedavidir; B12 eksikliği, GIS yan etkileri görülebilir. SGLT2 inhibitörleri öglisemik DKA yapabilir; metformin ilişkili asidoz ise laktik asidozdur ve keton genellikle belirgin değildir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_024",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom, Kardiyovasküler ve Toksikoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "56 yaşında kadın hasta, hipertansiyon ve kalp yetmezliği nedeniyle lisinopril ve metoprolol kullanıyor. Son 6 aydır kuru, inatçı öksürük yakınması var. Dün akşam dilinin şişmesi, konuşma güçlüğü ve nefes almada zorlanma gelişmesi üzerine acile getiriliyor. Muayenede dil ve dudaklarda belirgin anjiyoödem, ürtiker yok; stridor ve wheezing saptanıyor. Hastanın benzer şikayetlerle geçmişte de başvurduğu, aspirin veya gıda alerjisi olmadığı öğreniliyor.\n\nBu tablonun mekanizması ve yönetimi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "IgE aracılı anafilaksi — beta-laktam veya besin alerjisi; tedavi adrenalin, antihistaminik ve steroiddir",
+      "Herediter anjiyoödem — C1 inhibitör eksikliği; tedavi taze donmuş plazma veya C1 inhibitör konsantresidir",
+      "Metoprolol kullanımına bağlı bronkospazm — tedavi inhale beta-2 agonist ve ilacın kesilmesidir",
+      "ACE inhibitörü ilişkili bradikinin aracılı anjiyoödem — bradikinin yıkımının bozulmasına bağlı; tedavi ilacın kesilmesi, hava yolu güvenliği, gerektiğinde icatibant (bradikinin B2 antagonisti) veya C1 inhibitörü; ARB veya kalsiyum kanal blokeriyle değiştirilir",
+      "Aspirin ile tetiklenen anjiyoödem — NSAID kullanımına bağlı; tedavi adrenalin ve antihistaminiktir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: IgE aracılı anafilakside genellikle ürtiker, kaşıntı, bronkospazm ve hipotansiyon eşlik eder ve bir alerjen maruziyeti vardır. Bu hastada ürtiker yok, ACE inhibitörü kullanımı ve tekrarlayan anjiyoödem öyküsü bradikinin aracılı anjiyoödem lehinedir.",
+      "Yanlış: Herediter anjiyoödem C1 inhibitör eksikliği veya işlev bozukluğuna bağlıdır; aile öyküsü, karın ağrısı atakları ve travma/stres tetiklemesi tipiktir. Bu hastada başlatıcı ACE inhibitörüdür ve edinilmiş bradikinin aracılı anjiyoödem düşünülür.",
+      "Yanlış: Beta-bloker bronkospazmı astım/KOAH zemininde wheezing ile seyreder; dil-dudak anjiyoödemi yapmaz. Bu hastada dil ve dudak şişliği bradikinin aracılı anjiyoödemi düşündürür.",
+      "Doğru: ACE (anjiyotensin dönüştürücü enzim) aynı zamanda kininaz II'dir ve bradikinin yıkımından sorumludur. ACE inhibitörleri bradikinin ve substance P birikimine yol açar; kuru öksürük (kallikrein-kinin sistemi) ve anjiyoödem (dil, dudak, larenks, barsak) gelişebilir. Anjiyoödem IgE aracılı değildir, ürtiker eşlik etmez ve adrenalin/antihistaminiklere yanıt zayıftır. Yönetim: hava yolunun değerlendirilmesi ve gerekirse entübasyon/trakeostomi, ilacın kesilmesi; icatibant (bradikinin B2 reseptör antagonisti) veya C1 inhibitörü konsantresi/ekallantid (kallikrein inhibitörü) düşünülebilir. Antihistaminik ve steroid genellikle etkisizdir. ACE inhibitörü kesildikten sonra ARB veya kalsiyum kanal blokeri gibi alternatifler seçilir; ARB ile anjiyoödem riski çok daha düşüktür.",
+      "Yanlış: Aspirin/NSAID ile tetiklenen anjiyoödem (pseudoalerjik) genellikle nazal polip, astım ve ürtikerle birliktedir ve aspirin alımıyla ilişkilidir; bu hastada aspirin öyküsü yoktur ve ACE inhibitörü kullanımı vardır."
+    ],
+    "trapNote": "ACEi: kuru öksürük + bradikinin aracılı anjiyoödem (ürtikersiz, dil/dudak/larenks); tedavi ilacı kes, hava yolu, icatibant/C1-INH; ARB veya CCB'ye geç. Herediter anjiyoödem: C1-INH eksikliği, aile öyküsü, karın ağrısı.",
+    "bridgeNote": "ACE inhibitörlerinin kuru öksürük ve anjiyoödem dışında hiperkalemi, hipotansiyon (ilk doz), akut böbrek hasarı (renal arter stenozu, dehidratasyon, NSAID/diüretik ile) ve teratojenite (gebelikte kontrendike) riski vardır. ARB'ler öksürük yapmaz; anjiyoödem riski düşüktür.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_025",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Onkoloji ve Biyolojikler",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Orta-Sık",
+    "stem": "Tümör lizis sendromu ve tedavisiyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Tümör lizis sendromu, hızlı büyüyen ve tedaviye duyarlı tümörlerde (Burkitt lenfoma, ALL, AML, yüksek grade lenfoma) sitotoksik tedavi sonrası hücrelerin hızla yıkılmasıyla gelişir; hiperürisemi, hiperkalemi, hiperfosfatemi ve hipokalsemi görülür",
+      "Profilaksi ve tedavide agresif intravenöz hidrasyon, idrar çıkışı takibi, allopurinol (ksantin oksidaz inhibitörü) veya rasburikaz (ürikaz) ve elektrolit dengesinin düzeltilmesi yer alır",
+      "Allopurinol etkisizdir; tüm hastalarda yalnızca alkalinizasyon yeterlidir",
+      "Hiperkalemi ve hiperfosfatemi hayatı tehdit edebilir; hipokalsemi semptomatik olmadıkça kalsiyum verilmesi fosfat kalsiyum çökelmesi riski nedeniyle dikkat ister",
+      "Rasburikaz ürik asidi allantoine dönüştürür; G6PD eksikliğinde hemoliz ve methemoglobinemi riski nedeniyle kontrendikedir"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Doğru ifade: Tümör lizis sendromu hızlı hücre yıkımı sonucu nükleik asitlerin katabolizmasıyla hiperürisemi, hücre içi iyonların salınımıyla hiperkalemi ve hiperfosfatemi, sekonder hipokalsemi ve böbrek yetmezliğiyle seyreder. Riskli tümörler: Burkitt lenfoma, ALL, AML, yüksek grade lenfoma ve kemoterapiye duyarlı büyük kitleler.",
+      "Doğru ifade: Tümör lizis sendromunda hidrasyon (idrar çıkışı >100 mL/saat), allopurinol veya rasburikaz, hiperkalemi ve hiperfosfatemi tedavisi, sık elektrolit takibi uygulanır. Risk düşükse veya orta-şiddetliyse seçim hastanın risk grubuna göre yapılır. Böbrek yetmezliğinde renal replasman tedavisi gerekebilir.",
+      "YANLIŞ İFADE (Doğru cevap): Tümör lizis sendromunun önlenmesinde allopurinol ksantin oksidazı inhibe ederek ürik asit üretimini azaltır; rasburikaz ürik asidi allantoine dönüştürür. Profilaksi yalnızca idrar alkalinizasyonuna dayanmaz; aslında alkalinizasyon ürik asit çözünürlüğünü artırsa da kalsiyum-fosfat çökelme riskini artırabildiği için rutin önerilmez. Hidrasyon, ürik asit düşürücü tedavi ve elektrolit yönetimi esastır.",
+      "Doğru ifade: Hiperkalemi kardiyak aritmi yapabilir; hiperfosfatemi kalsiyumla çökerek hipokalsemiye ve akut böbrek hasarına yol açar. Semptomatik hipokalsemi yoksa kalsiyum replasmanından kaçınılır çünkü kalsiyum-fosfat çökelmesi ve metastatik kalsifikasyon riski vardır.",
+      "Doğru ifade: Rasburikaz (rekombinant ürat oksidaz) ürik asidi suda çözünür allantoine dönüştürür. G6PD eksikliğinde hidrojen peroksit birikimiyle hemoliz ve methemoglobinemi gelişebileceğinden kontrendikedir; tedavi öncesi G6PD taraması önerilir."
+    ],
+    "trapNote": "Tümör lizis: hidrasyon + allopurinol (ürik asit yapımını azaltır) veya rasburikaz (ürik asiti allantoine çevirir; G6PD kontrendike). Hiperkalemi, hiperfosfatemi, hipokalsemi, hiperürisemi; alkalinizasyon rutin değil.",
+    "bridgeNote": "Tümör lizis sendromu risk değerlendirmesi tümör tipi, lökosit sayısı, LDH ve böbrek fonksiyonuna göre yapılır. Allopurinol CYP450 indükleyici değildir ancak azatioprin/merkaptopürin ile etkileşir (ksantin oksidaz inhibisyonu ile toksisite artar); bu kombinasyondan kaçınılır veya dozlar azaltılır.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_026",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi Farmakolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "35 yaşında erkek hasta, tedaviye dirençli şizofreni nedeniyle 6 haftadır klozapin kullanıyor. Son 3 gündür ateş, titreme, boğaz ağrısı ve halsizlikle başvuruyor. Fizik muayenede ateş 39 °C, tonsillerde eksüda ve servikal lenfadenopati saptanıyor; akciğer grafisinde sağ alt lobda pnömoni bulguları var. Laboratuvarda lökosit 1.800/mm³, nötrofil 300/mm³ saptanıyor.\n\nBu hastadaki advers etkinin mekanizması, izlemi ve yönetimi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Klozapine bağlı doz bağımlı ekstrapiramidal sendrom — ilaç dozu artırılarak tedaviye devam edilir",
+      "Klozapine bağlı hipersensitivite reaksiyonu — eozinofili ve döküntü beklenir; antibiyotiksiz yalnızca steroid yeterlidir",
+      "Antikolinerjik toksisite — ateş, kuru cilt ve idrar retansiyonuyla seyreder; fizostigmin kullanılır",
+      "Klozapin ilişkili nöroleptik malign sendrom — rijidite ve CK yüksekliği beklenir; bromokriptin ve dantrolen kullanılır",
+      "Klozapine bağlı agranülositoz — idiyosinkratik kemik iliği baskılanması; ilaç kesilir, geniş spektrumlu antibiyotik ve granülosit koloni uyarıcı faktör (G-CSF) düşünülür; tedavi sırasında mutlak nötrofil sayısı düzenli izlenir"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Klozapin ekstrapiramidal semptomları en az yapan antipsikotiktir ve doz artırımı agranülositozu düzeltmez. Bu hastada nötrofil 300/mm³ ve ateş agranülositozu gösterir; ilaç hemen kesilmelidir.",
+      "Yanlış: Bu tablo enfeksiyon bulguları (pnömoni, fokal enfeksiyon) ve derin nötropeniyle uyumludur; klozapin hipersensitivitesi eozinofili ve döküntüyle seyreder. Agranülositozda antibiyotik ve G-CSF gerekir.",
+      "Yanlış: Antikolinerjik toksisitede ateş hafif, cilt kuru ve eritematözdür, miyozis (çoğu zaman midriyazis) ve barsak seslerinde azalma olur; bu hastada fokal enfeksiyon ve nötropeni vardır.",
+      "Yanlış: NMS'de 'kurşun boru' rijidite, CK yüksekliği ve otonom instabilite ön plandadır. Bu hastada ateş ve nötropeni agranülositoz + enfeksiyonla ilişkilidir.",
+      "Doğru: Klozapin, tedaviye dirençli şizofrenide etkin bir atipik antipsikotiktir ancak agranülositoz (mutlak nötrofil sayısı <500/mm³) riski yaklaşık %0,5–1'dir ve idiyosinkratiktir, dozdan bağımsızdır. Ayrıca miyokardit, kardiyomiyopati, nöbet eşiğinde azalma, hipersalivasyon, ağır kabızlık/ileus ve metabolik sendrom yapabilir. Agranülositoz gelişirse ilaç kalıcı olarak kesilir, ateş/enfeksiyon geniş spektrumlu antibiyotikle tedavi edilir, G-CSF (filgrastim) düşünülür; nötropeni geri dönene kadar izlem yapılır. Tedavi sırasında başlangıçta haftalık, sonra aylık lökosit/nötrofil takibi zorunludur. Etkisi diğer antipsikotiklere dirençli hastalarda yüksektir ve intihar riskini azalttığı bilinir."
+    ],
+    "trapNote": "Klozapin: agranülositoz (idiyosinkratik, zorunlu nötrofil izlemi), miyokardit/kardiyomiyopati, nöbet eşiği ↓, hipersalivasyon, kabızlık/ileus, metabolik sendrom. Tedaviye dirençli şizofreni ve intihar riski azaltmada üstündür.",
+    "bridgeNote": "Agranülositoz saptanması durumunda klozapin bir daha kullanılmaz; hastaya bu konuda uyarı verilmeli ve enfeksiyon semptomları (ateş, boğaz ağrısı) gelişirse acil başvurması öğretilmelidir. Diğer antipsikotiklerde nöroleptik malign sendrom ve tardif diskinezi riski daha yüksektir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_027",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "3 günlük yenidoğan bebek, doğumdan sonra sepsis nedeniyle kloramfenikol tedavisi alıyor. Tedavinin 2. gününde karnı şişiyor, kusma ve soluk görünüm gelişiyor; vücut ısısı düşüyor, dolaşım bozukluğu ve kardiyovasküler kollaps bulguları saptanıyor. Bebeğin anne sütüyle beslenemediği ve karaciğer enzimlerinin henüz olgunlaşmadığı biliniyor.\n\nBu tablonun tanısı ve kloramfenikole bağlı diğer önemli toksisiteler aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Gri bebek sendromu — kloramfenikolün glukuronidasyon ve renal atılımının yenidoğanda yetersizliği sonucu ilacın birikmesiyle gelişir; kloramfenikol ayrıca doza bağlı geri dönüşümlü kemik iliği baskılaması ve idiyosinkratik aplastik anemi yapabilir",
+      "Gri bebek sendromu — kloramfenikolün beta-laktam halkasını hidrolize eden enzimlerin yokluğu; tedavi beta-laktamaz inhibitörüdür",
+      "Kernikterus — kloramfenikol bilirubini albuminden ayırarak kan-beyin bariyerini geçirir; tedavi fototerapi ve exchange transfüzyondur",
+      "Malign hipertermi — kloramfenikol ryanodin reseptörünü etkiler; tedavi dantrolendir",
+      "Tedaviye bağlı hemoliz — G6PD eksikliği zemininde gelişir; tedavi fenobarbital ve fototerapidir"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Kloramfenikol yenidoğanda karaciğerde üridin difosfat glukuroniltransferaz (UGT) yetersizliği ve renal atılımın azlığı nedeniyle birikir; gri bebek sendromu (kardiyovasküler kollaps, hipotermi, abdominal distansiyon, kusma, siyanoz, soluk gri renk) gelişir ve ölümcül olabilir. Bu nedenle yenidoğanda doz dikkatle ayarlanır veya kaçınılır. Kloramfenikol ayrıca doza bağlı, geri dönüşümlü kemik iliği baskılaması (retikülositopeni, anemi, lökopeni, trombositopeni) ve idiyosinkratik, genellikle dozdan bağımsız aplastik anemi (nadir ama ölümcül) yapabilir. Optik nörit ve periferik nöropati uzun süreli kullanımda görülebilir. Etki mekanizması 50S ribozomal alt birime bağlanarak peptidil transferazı inhibe etmektir (bakteriyostatik).",
+      "Yanlış: Kloramfenikol beta-laktam değildir, beta-laktamazla ilişkisi yoktur; 50S ribozomda protein sentezini inhibe eder. Gri bebek sendromu ilaç birikimine bağlıdır.",
+      "Yanlış: Kernikterus, albumine bağlı bilirubinin serbestleşmesi ve kan-beyin bariyerini geçmesiyle sülfametoksazol, seftriakson gibi ilaçlarda da görülebilir ancak kloramfenikolün klasik yenidoğan toksisitesi gri bebek sendromudur (hipotermi, kollaps, abdominal distansiyon).",
+      "Yanlış: Malign hipertermi inhalasyon anestezikleri ve süksinilkolinle ryanodin reseptörü disfonksiyonu sonucu gelişir; kloramfenikol ile ilişkili değildir.",
+      "Yanlış: Kloramfenikol G6PD eksikliğinde hemoliz yapabilir ancak bu hastadaki tablo gri bebek sendromudur; fenobarbital ve fototerapi hiperbilirubinemi tedavisidir, gri bebek sendromunun tedavisi ilacın kesilmesi ve destek tedavisidir."
+    ],
+    "trapNote": "Kloramfenikol: 50S ribozom, bakteriyostatik; gri bebek sendromu (UGT immatür), doza bağlı geri dönüşümlü kemik iliği baskılaması, idiyosinkratik aplastik anemi, optik nörit; menenjit etkenleri SSS'e iyi geçer.",
+    "bridgeNote": "Kloramfenikol günümüzde menenjit, rickettsiyal hastalıklar, beyin absesi gibi seçilmiş endikasyonlarda kullanılır. Tedavi sırasında tam kan sayımı izlenir; anemi, lökopeni veya trombositopeni gelişirse ilaç kesilir. Yenidoğanda ve emziren annelerde kontrendikedir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_028",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "60 yaşında kadın hasta, romatoid artrit nedeniyle 8 aydır prednizon 15 mg/gün kullanıyor. Son kontrolde kan basıncı 160/95 mmHg, açlık kan şekeri 148 mg/dL, kemik dansitometresinde T skoru −2,8 (femur boynu) saptanıyor; yüzde yuvarlaklaşma, gövdesel kilo alımı, ciltte kolay morarma ve uykusuzluk yakınmaları var. Hasta ilacı aniden bırakmayı düşünüyor.\n\nUzun süreli glukokortikoid tedavisine bağlı bu bulgular ve yönetimi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Cushing sendromu — glukokortikoidler yalnızca mineralokortikoid etki gösterir; tedavi potasyum takviyesiyle ilaca devam etmektir",
+      "Steroid kaynaklı adrenal yetmezlik — adrenal bezlerde hiperplazi gelişir; tedavi adrenalektomidir",
+      "İyatrojenik Cushing sendromu — glukokortikoidler hepatik glukoneogenezi artırır, insülin direnci yapar, osteoblastik kemik yapımını azaltır, tuz tutulumuna ve santral yağ dağılımına yol açar; adrenal süpresyonu nedeniyle aniden kesilmemeli, kademeli azaltılmalı; bifosfonat, D vitamini/kalsiyum, kan şekeri ve tansiyon kontrolü eklenmelidir",
+      "Steroid kaynaklı osteomalazi — kalsiyum emiliminin artmasına bağlıdır; tek tedavi kalsiyum yüklemesidir",
+      "Hiperaldosteronizm — glukokortikoidler aldosteron sentezini artırır; tedavi spironolaktondur"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Glukokortikoidler (prednizon, hidrokortizon, metilprednizolon, deksametazon) mineralokortikoid etkiden çok antiinflamatuvar ve metabolik etkilere sahiptir; Cushing bulguları glukokortikoid fazlalığıyla ilişkilidir. Tedavi ilaca devam değil, kademeli azaltma ve yan etki yönetimidir.",
+      "Yanlış: Uzun süreli ekzojen glukokortikoid kullanımı ACTH süpresyonu yoluyla adrenal atrofi ve yetmezliğe yol açar; adrenalektomi tedavi değildir. Ani kesilme adrenal krizi tetikleyebilir.",
+      "Doğru: Uzun süreli glukokortikoid tedavisi iyatrojenik Cushing sendromuna yol açar: santral obezite, aydede yüzü, buffalo hörgücü, ince cilt, kolay morarma, kas atrofisi, hiperglisemi (hepatik glukoneogenez artışı, insülin direnci), hipertansiyon (sodyum tutulumu, mineralokortikoid etki), dislipidemi, peptik ülser, katarakt, glokom, enfeksiyonlara yatkınlık, akne, depresyon/uykusuzluk. Kemik: osteoblastik kemik yapımını azaltır, kalsiyum emilimini azaltır ve renal kalsiyum atılımını artırır → osteoporoz ve kırık riski. HPA aksı baskılanır; tedavi aniden kesilirse adrenal yetmezlik/adrenal kriz gelişir. Bu nedenle doz kademeli azaltılır; osteoporoz için bifosfonat, kalsiyum + D vitamini, yeterli protein alımı ve egzersiz; hiperglisemi/tansiyon için uygun antidiyabetik/antihipertansif tedavi eklenir. Uzun süreli kullanımda Cushing bulguları doz bağımsız olarak gelişebilir; en düşük etkili doz hedeflenir.",
+      "Yanlış: Glukokortikoidler barsakta kalsiyum emilimini azaltır ve kemik yapımını baskılar; osteomalazi değil osteoporoz yaparlar. Tedavi yalnızca kalsiyum yüklemesi değildir; bifosfonat ve D vitamini gerekir.",
+      "Yanlış: Hiperaldosteronizm adrenal adenom/hiperplaziye bağlı primer bir hastalıktır; glukokortikoidler aldosteronu doğrudan artırmaz. Steroid hipertansiyonu sodyum tutulumu ve vasküler duyarlılık artışıyla ilişkilidir."
+    ],
+    "trapNote": "Uzun süreli glukokortikoid: iyatrojenik Cushing, hiperglisemi, hipertansiyon, osteoporoz, katarakt, immünsüpresyon, HPA süpresyonu. Aniden kesme → adrenal kriz; kademeli azalt, bifosfonat + Ca/D, kan şekeri-tansiyon kontrolü.",
+    "bridgeNote": "Glukokortikoidler romatoid artrit, astım, KOAH, otoimmün hastalıklar ve transplant rejeksiyonunda kullanılır. Sabah dozu fizyolojik ritmi taklit eder; uzun süreli tedavide aşılama, tüberküloz taraması ve enfeksiyon profilaksisi açısından değerlendirme yapılır. Streste doz artırımı (cerrahi, sepsis) gerekebilir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_029",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom, Kardiyovasküler ve Toksikoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "72 yaşında kadın hasta, kalp yetmezliği ve atriyal fibrilasyon nedeniyle digoksin 0,25 mg/gün ve furosemid kullanıyor. Son 1 haftadır iştahsızlık, bulantı, kusma, görmede sarı-yeşil renkli halkalar ve baş ağrısı yakınmalarıyla başvuruyor. Nabız 42/dk, tansiyon 95/60 mmHg, EKG'de atriyal fibrilasyon zemininde yavaş ventrikül yanıtı ve II. derece AV blok saptanıyor. Laboratuvarda potasyum 3,0 mEq/L, kreatinin 1,9 mg/dL, digoksin düzeyi 3,4 ng/mL bulunuyor.\n\nBu hastadaki tablonun nedeni ve tedavisi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Digoksin düşüklüğü — bradikardi ve AV blok teröpatik etkidir; tedavi digoksin dozunun artırılmasıdır",
+      "Beta-bloker aşırı dozu — digoksin etkisizdir; tedavi glukagon ve kalsiyumdur",
+      "Hiperkalemiye bağlı bradikardi — furosemid potasyum yükseltir; tedavi potasyum bağlayıcı reçinedir",
+      "Digoksin toksisitesi — hipokalemi ve böbrek yetmezliği toksisiteyi kolaylaştırır; semptomlar (bulantı, görme değişiklikleri, bradikardi, AV blok) ve düzey yüksekliği ile uyumludur; tedavi ilacın kesilmesi, potasyum replasmanı, atropin/geçici pacemaker ve ciddi vakada digoksin spesifik Fab antikor fragmenti (digibind)",
+      "Digoksin toksisitesi — tedavi kalsiyum klorür infüzyonu ve digoksin dozunun artırılmasıdır"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Digoksin terapötik aralığı dardır (0,5–0,9 ng/mL kalp yetmezliğinde; toksisite >2 ng/mL). Bradikardi, AV blok ve görme değişiklikleri toksisite bulgularıdır; doz artırımı hayatı tehdit eder.",
+      "Yanlış: Bu hastada beta-bloker kullanımı yoktur; digoksin düzeyi toksik aralıktadır. Glukagon beta-bloker toksisitesinde kullanılır; digoksin toksisitesinde spesifik tedavi Fab antikor fragmentidir.",
+      "Yanlış: Furosemid idrarla potasyum atılımını artırarak hipokalemiye neden olur (bu hastada K 3,0 mEq/L). Hipokalemi digoksinin Na/K-ATPaz üzerindeki bağlanmasını artırarak toksisiteyi tetikler; hiperkalemi değil.",
+      "Doğru: Digoksin Na/K-ATPaz pompasını inhibe eder; terapötik dozda vagal tonusu artırır ve AV düğüm iletimini yavaşlatır, pozitif inotropik etki yapar. Toksisitede artmış vagal etki ve hücre içi kalsiyum yüküyle bradikardi, AV blok, ventriküler ektopi, sarı-yeşil görme (ksantopsi), bulanık görme, bulantı-kusma, konfüzyon gelişir. Hipokalemi, hipomagnezemi, hiperkalsemi, böbrek yetmezliği, hipoksi ve amiodaron/kinidin/verapamil gibi ilaç etkileşimleri riski artırır. Yönetim: digoksin kesilir, EKG ve elektrolit izlenir; hipokalemi düzeltilir (potasyum replasmanı), bradikardi/AV blok için atropin ve geçici pacemaker düşünülür, ventriküler aritmide lidokain/fenitoin; ciddi veya hayatı tehdit eden toksisitede digoksin spesifik Fab antikor fragmenti (digoksin immün Fab) uygulanır. Kalsiyum infüzyonundan kaçınılır ('taşlaşmış kalp' riski).",
+      "Yanlış: Digoksin toksisitesinde kalsiyum infüzyonu ventriküler fibrilasyon riskini artırabilir ve önerilmez; doz artırımı da kontrendikedir. Tedavi ilacın kesilmesi, elektrolit düzeltilmesi ve gerekirse spesifik Fab antikor fragmentidir."
+    ],
+    "trapNote": "Digoksin toksisite tetikleyicileri: hipokalemi, hipomagnezemi, hiperkalsemi, böbrek yetmezliği, amiodaron/verapamil/kinidin etkileşimi. Bulgular: GI, görme (ksantopsi), bradikardi/AV blok, aritmi. Tedavi: kes, K replasmanı, atropin/pacemaker, digoksin Fab (digibind); kalsiyumdan kaçın.",
+    "bridgeNote": "Digoksin kalp yetmezliği ve atriyal fibrilasyonda semptom kontrolü sağlar ancak mortaliteyi azaltmaz. Düşük doz (0,125 mg/gün) genellikle tercih edilir; renal fonksiyon ve elektrolitler, digoksin düzeyi izlenir. Amiodaron ile birlikte kullanıldığında digoksin dozu %30–50 azaltılmalıdır.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_030",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Santral Sinir Sistemi Farmakolojisi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Antiepileptik ilaçların klinik farmakolojisiyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Fenitoin ve diğer hidantoinler karaciğerde CYP450 enzimlerini indükler; terapötik aralıkta doygunluk (sıfır derece) kinetiği gösterebilir ve doz küçük artışlarla serum düzeyinde orantısız yükselmeye yol açabilir",
+      "Lamotrijin cilt döküntüsü (Stevens-Johnson sendromu/toksik epidermal nekroliz) açısından risk taşır; tedaviye düşük dozda başlanıp yavaş titre edilir ve valproatla birlikte kullanıldığında lamotrijin dozu azaltılır",
+      "Karbamazepin HLA-B*1502 aleli taşıyan bireylerde (özellikle Asya kökenlilerde) ciddi cilt reaksiyonları açısından yüksek risk taşır; başlamadan önce tarama önerilir",
+      "Etosüksimid, jeneralize absans nöbetlerinin ilk basamak tedavisinde kullanılır ve T tipi kalsiyum kanallarını inhibe eder",
+      "Valproat gebelikte güvenle kullanılır; nöral tüp defekti ve hepatotoksisite ile ilişkisi yoktur"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Doğru ifade: Fenitoin CYP2C9/CYP2C19 ve CYP3A4'ü indükler; metabolizması terapötik aralıkta doygunluk kinetiği gösterebilir. Küçük doz artışları serum düzeyini orantısız yükseltir, toksisiteye (nistagmus, ataksi, sedasyon, hipotansiyon, kardiyak aritmi) yol açabilir; düzey izlemi gerekir.",
+      "Doğru ifade: Lamotrijin cilt döküntüsü ve SJS/TEN riski taşır; tedaviye düşük dozla başlanır ve 2–6 haftada yavaş yükseltilir. Valproat lamotrijin glukuronidasyonunu inhibe ettiği için birlikte kullanımda lamotrijin dozu yaklaşık yarıya azaltılır; karbamazepin/fenitoin gibi indükleyiciler lamotrijin düzeyini düşürür.",
+      "Doğru ifade: Karbamazepin HLA-B*1502 aleli taşıyanlarda Stevens-Johnson sendromu/toksik epidermal nekroliz riskini belirgin artırır; Asya kökenli hastalarda tedavi öncesi HLA-B*1502 taraması önerilir. Ayrıca hiponatremi (SIADH benzeri), aplastik anemi ve agranülositoz yapabilir.",
+      "Doğru ifade: Etosüksimid jeneralize absans nöbetlerin ilk basamak tedavisidir; talamik nöronlarda T tipi kalsiyum kanallarını inhibe eder. GI yan etkiler ve nadiren hematolojik bozukluklar görülebilir.",
+      "YANLIŞ İFADE (Doğru cevap): Valproat gebelikte teratojeniktir; nöral tüp defekti (spina bifida), kardiyovasküler ve kraniyofasiyal malformasyonlar, nörogelişimsel gerilik riskini artırır ve erkek çocuklarda otizm spektrum riskini yükseltir. Ayrıca doza bağlı olmayan idiyosinkratik hepatotoksisite, pankreatit, hiperamonyemi, kilo alımı, tremor ve trombositopeni yapabilir; fertil çağdaki kadınlarda kullanımından kaçınılır."
+    ],
+    "trapNote": "Antiepileptikler: fenitoin sıfır derece kinetik + enzim indüksiyonu; karbamazepin HLA-B*1502 SJS/TEN + hiponatremi; lamotrijin döküntü (yavaş titre) + valproat etkileşimi; valproat teratojenite (nöral tüp defekti), hepatotoksisite, pankreatit; etosüksimid absans.",
+    "bridgeNote": "Gebelikte epilepsi tedavisinde monoterapi, en düşük etkili doz ve folik asit takviyesi önerilir; lamotrijin ve levetirasetam sıklıkla tercih edilir. Tüm antiepileptikler cilt reaksiyonu açısından izlenmeli; döküntü gelişirse hemen değerlendirilmelidir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_031",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "İnsülin preparatlarıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "NPH (nötral protamin Hagedorn) insülin hızlı etkili bir preparattır ve yalnızca öğün öncesi kullanılır",
+      "Hızlı etkili analoglar (lispro, aspart, glulisin) aminoasit dizisi değiştirilerek subkutan enjeksiyondan sonra daha hızlı emilir ve öğün insülini olarak kullanılır; regüler kristal insülin ise intravenöz yolla da verilebilir ve diyabetik ketoasidozda tercih edilir",
+      "Glarjin ve detemir gibi bazal analoglar yemek sonrası pik hiperglisemisini düzeltmek için öğün öncesi verilir",
+      "Tüm insülin preparatları intravenöz uygulanabilir ve etki süreleri aynıdır",
+      "Regüler insülin subkutan verildiğinde etkisi 30 dakikada başlar ve 24 saat sürer; intravenöz uygulanmaz"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: NPH insan insülini protaminle çöktürülmüş orta etkili (bazal) bir preparattır; etkisi 1–3 saatte başlar, pik 4–10 saat, süre 12–18 saattir. Hızlı etkili öğün insülini değildir.",
+      "Doğru: Lispro (Lys-Pro değişimi), aspart (Pro-Asp) ve glulisin (Lys-Asn) gibi hızlı etkili analoglar insülin molekülünün kendiliğinden oligomerleşmesini azaltır; subkutan dokudan hızla emilir (15 dakikada başlar, 1–2 saatte pik yapar) ve öğün insülini olarak kullanılır. Regüler kristal insülin subkutan 30–60 dakikada etki eder, 2–4 saatte pik yapar, 6–8 saat sürer; intravenöz uygulandığında hızla etki eder ve yarı ömrü kısa olduğu için DKA ve hiperkalemi tedavisinde intravenöz infüzyonla tercih edilir.",
+      "Yanlış: Glarjin (U100/U300) ve detemir (U100) yavaş salınan bazal analoglardır; bazal insülin ihtiyacını karşılar, öğün öncesi pik etkisi yoktur. Öğün hiperglisemisi için hızlı etkili analoglar kullanılır.",
+      "Yanlış: İnsülin preparatlarının etki başlangıcı ve süresi farklıdır; bazal analoglar (glarjin, detemir, degludek) intravenöz kullanılmaz. İntravenöz kullanıma uygun ve DKA'da tercih edilen preparat regüler insülindir.",
+      "Yanlış: Regüler insülin subkutan verildiğinde 30–60 dakikada başlar ve 6–8 saat sürer (24 saat değil); intravenöz uygulanabilir ve DKA'da tercih edilir."
+    ],
+    "trapNote": "İnsülin: hızlı analoglar (lispro/aspart/glulisin) öğün; regüler subkutan öğün veya IV DKA/hiperkalemi; NPH orta etkili bazal; glarjin/detemir/degludek uzun etkili bazal. Hipoglisemi en sık yan etkidir.",
+    "bridgeNote": "İnsülin uygulama bölgesinde lipohipertrofi olmaması için bölgeler arası rotasyon yapılmalıdır. Böbrek yetmezliği, karaciğer yetmezliği, egzersiz ve ilaç etkileşimleri insülin ihtiyacını değiştirir; beta-blokerler hipoglisemi semptomlarını maskeleyebilir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_032",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Otonom, Kardiyovasküler ve Toksikoloji",
+    "difficulty": 1,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "62 yaşında erkek hasta, koroner arter hastalığı ve anjina pektoris nedeniyle düzenli olarak sublingual nitroglycerin kullanıyor. Ereksiyon disfonksiyonu için 1 saat önce sildenafil almış; ardından göğüs ağrısı olunca dilaltı nitrogliserin uygulamış. Birkaç dakika içinde baş dönmesi, soğuk terleme ve bayılma gelişiyor. Acilde tansiyon 62/38 mmHg, nabız 112/dk saptanıyor.\n\nBu tablonun mekanizması ve yönetimi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Nitratlar beta-2 reseptörlerini bloke ederek bronkospazm yapar; tedavi salbutamol inhalasyonudur",
+      "Nitratlar ve PDE5 inhibitörleri her ikisi de cGMP'yi artırır (nitrat NO salınımıyla guanilat siklazı aktive eder, sildenafil cGMP yıkımını inhibe eder); birlikte kullanımda ağır hipotansiyon, senkop ve miyokard iskemisi gelişebilir; tedavi Trendelenburg pozisyonu, intravenöz sıvı ve vazopressör desteği, gerekirse intraaortik balon pompasıdır",
+      "Sildenafil nitratların etkisini azaltır; hipotansiyon nitratın yetersizliğine bağlıdır ve ek nitrat dozu verilmelidir",
+      "Sildenafil doğrudan alfa-1 reseptörlerini bloke ederek refleks taşikardi yapar; tedavi fenilefrin ve digoksindir",
+      "Nitratlar miyokardda kalsiyum kanallarını bloke eder; sildenafil bu etkiyi antagonize eder; tedavi kalsiyum klorürdür"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Nitratlar beta-2 reseptörlerini bloke etmez; bronkospazm yapmazlar. Nitratlar NO donorü olarak vasküler düz kası gevşetir; bu hastadaki tablo ağır hipotansiyondur.",
+      "Doğru: Nitratlar (nitrogliserin, izosorbid dinitrat/mononitrat) endotel veya damar düz kasında NO salarak guanilat siklazı aktive eder ve cGMP üretimini artırır; cGMP damar düz kasında gevşemeye yol açar. PDE5 (fosfodiesteraz tip 5) inhibitörleri (sildenafil, tadalafil, vardenafil) cGMP yıkımını inhibe eder. Birlikte kullanıldığında cGMP aşırı birikir ve ağır, dirençli hipotansiyon, senkop, koroner hipoperfüzyon ve miyokard infarktüsü gelişebilir. Sildenafil/vardenafil sonrası 24 saat, tadalafil sonrası 48 saat nitrat kullanımı kontrendikedir. Yönetim: nitrat kesilir, Trendelenburg pozisyonu, intravenöz sıvı yüklemesi, hipotansiyon sürerse norepinefrin/fenilefrin gibi vazopressörler; refrakter vakada intraaortik balon pompası veya kardiyopulmoner destek düşünülür.",
+      "Yanlış: Sildenafil nitratın etkisini azaltmaz, aksine cGMP birikimini artırarak etkiyi güçlendirir. Ek nitrat dozu hipotansiyonu derinleştirir ve kontrendikedir.",
+      "Yanlış: Sildenafil alfa-1 reseptörlerini doğrudan bloke etmez; PDE5 inhibisyonu cGMP'yi artırır. Bu hastadaki hipotansiyon nitrat etkileşimiyle ilişkilidir; tedavi sıvı ve vazopressördür.",
+      "Yanlış: Nitratlar kalsiyum kanallarını bloke etmez; NO-cGMP yolunu aktive eder. Sildenafil bu yolu antagonize etmez, sinerjik etki gösterir; tedavi kalsiyum değildir."
+    ],
+    "trapNote": "Nitrat + PDE5 inhibitörü = cGMP aşırı yükü → ağır hipotansiyon. Sildenafil/vardenafil sonrası 24 saat, tadalafil sonrası 48 saat nitrat kontrendike. Tedavi: sıvı, Trendelenburg, vazopressör.",
+    "bridgeNote": "Nitrat toleransı sürekli kullanımda gelişir; 'nitrat tatili' (günde 8–12 saat ilaçsız dönem) önerilir. Nitratlar PDE5 dışında organik nitrat içeren rekreasyonel ilaçlarda (nitritler) da ölümcül hipotansiyona yol açabilir; kafa travması ve erektil disfonksiyon için kullanılan ilaçlarda bu etkileşim mutlaka sorgulanmalıdır.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_033",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Kemoterapötikler — Antibiyotikler",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Orta-Sık",
+    "stem": "Aminoglikozid antibiyotiklerle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Bakteriyel 30S ribozomal alt birime bağlanarak protein sentezini geri dönüşümsüz inhibe eder; bakterisidal, konsantrasyona bağımlı etki gösterir ve belirgin postantibiyotik etkisi vardır",
+      "Nefrotoksisite (proksimal tübül hasarı), ototoksisite (koklear ve vestibüler toksisite, VIII. kraniyal sinir) ve nöromusküler blokaj en önemli toksisiteleridir; magnezyum ve vekuronyum gibi nöromusküler blokerlerle risk artar",
+      "Karaciğerde yoğun metabolize edilir ve safra yoluyla atılır; böbrek yetmezliğinde doz ayarı gerekmez",
+      "Gentamisin ve tobramisin gibi aminoglikozidler tek günlük doz rejimiyle kullanılabilir; bu yaklaşım konsantrasyona bağımlı etkinliği korurken nefrotoksisiteyi azaltabilir",
+      "Streptomisin tüberküloz tedavisinde ikinci sıra ilaç olarak kullanılır; aminoglikozidler anaerob bakterilere ve hücre içi patojenlere karşı etkisizdir"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Doğru ifade: Aminoglikozidler 30S ribozomal alt birime (16S rRNA) bağlanır, protein sentezini başlatma ve uzama aşamasında bozar; etkileri geri dönüşümsüzdür ve bakterisidaldir. Konsantrasyona bağımlı öldürme ve postantibiyotik etki nedeniyle tek günlük doz rejimi uygulanabilir.",
+      "Doğru ifade: Aminoglikozidler proksimal tübülde birikir ve nefrotoksisite (akut tübüler nekroz, geri dönüşümlü ya da kısmen kalıcı), ototoksisite (koklear hasar işitme kaybı, vestibüler hasar vertigo/ataksi; geri dönüşümsüz) ve nöromusküler blokaj (asetilkolin salınımını azaltır; magnezyum, vekuronyum ve myastenia graviste risk artar) yapabilir. Yüksek doz ve uzun süreli kullanım riski artırır; düzey izlemi önerilir.",
+      "YANLIŞ İFADE (Doğru cevap): Aminoglikozidler karaciğerde metabolize edilmez; polar yapıları nedeniyle böbrekten glomerüler filtrasyonla değişmeden atılır. Bu nedenle böbrek yetmezliğinde birikerek ototoksisite ve nefrotoksisite riski artar; doz ve/veya aralık ayarlaması zorunludur. İlaç düzeyi (tepe ve çukur) izlenir.",
+      "Doğru ifade: Aminoglikozidlerin konsantrasyona bağımlı bakterisidal etkisi ve uzun postantibiyotik etkisi vardır; tek günlük (bir kez yüksek doz) rejim, klasik günde 3 kez rejime benzer etkinlik sağlar ve böbrek dokusunda birikimi azaltarak nefrotoksisiteyi düşürebilir. Aminoglikozidler kritik enfeksiyonlarda beta-laktamlarla sinerjik kullanılır.",
+      "Doğru ifade: Streptomisin, Mycobacterium tuberculosis tedavisinde dirençli olgularda ikinci sıra ilaç olarak kullanılır. Aminoglikozidler oksijen bağımlı taşıma ile hücre içine girer; anaerob bakterilerde ve hücre içi patojenlerde etkisizdir."
+    ],
+    "trapNote": "Aminoglikozidler: 30S ribozom, bakterisidal, konsantrasyon bağımlı, postantibiyotik etki; renal atılım (doz ayarı), nefrotoksisite, ototoksisite (VIII. sinir), nöromusküler blok; anaerob ve hücre içi etkisiz; beta-laktamlarla sinerjik.",
+    "bridgeNote": "Aminoglikozidler Gram-negatif aerobik basillerde (E. coli, Klebsiella, Pseudomonas) ve enterokok endokarditinde (sinerjik) kullanılır. Gebelikte fetotoksik (VIII. kraniyal sinir) olduğu için kontrendikedir; myastenia graviste dikkatle kullanılır.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_034",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "52 yaşında kadın hasta, hipotiroidi tanısıyla levotiroksin 100 mcg/gün kullanıyor. Son kontrolde yakınmaları (halsizlik, kabızlık, soğuk intoleransı, kilo alımı) geri dönmüş ve TSH 18 mIU/L (normal 0,4–4,0) saptanmış. Hastanın ilacını her sabah düzenli aldığı, ancak osteoporoz için kalsiyum karbonat ve demir preparatı kullandığı, ilacı kahvaltıdan hemen sonra ve bu takviyelerle birlikte içtiği öğreniliyor.\n\nBu hastada TSH yüksekliğinin en olası nedeni ve doğru yönetimi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Levotiroksin dozunun yetersizliği — tedavi dozu iki katına çıkarılmalıdır; emilim etkilenmez",
+      "Kalsiyum ve demir levotiroksin emilimini artırır; TSH yüksekliği doz aşımına bağlıdır ve doz azaltılmalıdır",
+      "Hasta levotiroksini kahvaltıyla birlikte almalıdır çünkü aç karnına alınması etkisizdir",
+      "Kalsiyum, demir ve gıdalar levotiroksin emilimini azaltır; ilaç aç karnına, bu takviyelerden en az 4 saat önce ve diğer ilaçlardan ayrı alınmalı, TSH 6–8 hafta sonra yeniden değerlendirilmelidir",
+      "Levotiroksin mide asidine ihtiyaç duymaz; proton pompası inhibitörleri ve H2 blokerleri emilimi etkilemez"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Levotiroksin emilimi aç karnına optimaldir; kalsiyum, demir, antasitler, kahve, lifli gıdalar ve proton pompası inhibitörleri emilimi azaltır. Doz artırımı yerine uygulama zamanı ve etkileşimler düzeltilmelidir.",
+      "Yanlış: Kalsiyum ve demir levotiroksinle şelat oluşturarak emilimini azaltır; TSH yüksekliği hipotiroidi (yetersiz tedavi) göstergesidir, doz aşımında TSH baskılanır.",
+      "Yanlış: Levotiroksin aç karnına, ılık suyla, kahvaltıdan en az 30–60 dakika önce alınmalıdır; gıdalarla birlikte alınması emilimi azaltır.",
+      "Doğru: Levotiroksin (T4) ince barsakta asidik ortamda emilir; kalsiyum karbonat, demir sülfat, alüminyum/magnezyum içeren antasitler, kolestiramin, sükralfat ve proton pompası inhibitörleri ile mide asidini azaltan durumlar (atrofik gastrit, H. pylori, bariatrik cerrahi) emilimi azaltır. Kahve, soya ürünleri, yüksek lifli gıdalar da emilimi etkiler. Doğru kullanım: sabah aç karnına, ılık suyla, kahvaltıdan en az 30–60 dakika önce; kalsiyum/demir/antasitlerden en az 4 saat önce veya sonra; TSH düzeyi 6–8 hafta sonra (yeni denge için) yeniden bakılır ve doz buna göre ayarlanır. Bu düzenlemeyle TSH yüksekliği düzelir; doz artırımı gerekmez (ve gereksiz doz artışı subklinik hipertiroidi/osteoporoz riski yaratır).",
+      "Yanlış: Levotiroksin emilimi için mide asidi gereklidir; proton pompası inhibitörleri ve H2 reseptör antagonistleri emilimi azaltır. Gastrik asit azlığı TSH yüksekliğine katkıda bulunabilir."
+    ],
+    "trapNote": "Levotiroksin emilimini azaltanlar: kalsiyum, demir, antasit, sükralfat, kolestiramin, PPI, kahve, lifli gıda, malabsorbsiyon (çölyak, bariatrik cerrahi). Kullanım: aç karnına, 30–60 dk önce; takviyelerden 4 saat ara; TSH 6–8 haftada değerlendir.",
+    "bridgeNote": "Levotiroksin hipotiroidide replasman, TSH baskılaması gereken diferansiye tiroid kanserinde supresyon amacıyla kullanılır. Aşırı dozda hipertiroidi bulguları, osteoporoz ve atriyal fibrilasyon gelişebilir; yaşlı ve kalp hastalarında düşük dozla (25–50 mcg) başlanıp yavaş yükseltilir. Gebelikte ihtiyaç %25–50 artar.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_035",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Antidepresanlar ve Anksiyolitikler",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Amitriptilin aşırı dozu alan 24 yaşında kadın hasta acile getiriliyor. Bilinci uyuklama ile stupor arasında, ağız kuruluğu, idrar retansiyonu ve midriyazis var. EKG'de QRS 120 ms üzeri genişleme, uzamış QT ve ventriküler taşikardi görülüyor; tansiyon 85/50 mmHg, nöbet öyküsü alınıyor.\n\nTrisiklik antidepresan (TSA) aşırı dozunun mekanizması ve tedavisi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "TSA'lar yalnızca serotonin geri alımını bloke eder; semptomlar hafiftir ve tedavi yalnızca benzodiazepindir",
+      "TSA'lar muskarinik reseptörleri güçlü bloke ederek bradikardi, miyozis ve diyare yapar; tedavi atropindir",
+      "TSA aşırı dozunda sodyum kanalı blokajına bağlı QRS genişlemesi beklenmez; EKG bulguları beta-bloker aşırı dozunu düşündürür",
+      "TSA'lar selektif olarak MAO enzimini inhibe eder; tedavi lökoverin ve kalsiyum folinattır",
+      "TSA'lar muskarinik reseptör blokajı (antikolinerjik), histamin ve alfa-1 adrenerjik blokaj, sodyum kanalı blokajı ve serotonin-norepinefrin geri alım inhibisyonu yapar; tedavide ABC, sodyum bikarbonat (QRS genişlemesi/ventriküler aritmi), benzodiazepin (nöbet), sıvı ve vazopressör desteği, ilerleyen vakada magnezyum ve geçici pacemaker düşünülür; fizostigmin ve flumazenil önerilmez"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: TSA'lar serotonin ve norepinefrin geri alımını bloke etmenin yanında muskarinik, histamin ve alfa-1 adrenerjik reseptör blokajı ve sodyum kanalı blokajı yapar; aşırı dozu hayatı tehdit edicidir (antikolinerjik+ kardiyotoksik sendrom) ve tedavi yalnızca benzodiazepin değildir.",
+      "Yanlış: TSA'lar muskarinik reseptörleri bloke eder; sonuç taşikardi, midriyazis, ağız kuruluğu, idrar retansiyonu, barsak seslerinde azalma ve hipertermidir (bradikardi, miyozis, diyare değil). Bu nedenle atropin tedavi değildir.",
+      "Yanlış: TSA aşırı dozunda hızlı sodyum kanalı blokajı QRS genişlemesi, Brugada benzeri patern ve ventriküler aritmilere yol açar; EKG bulguları TSA toksisitesinin kardinal göstergelerindendir.",
+      "Yanlış: MAO inhibitörleri MAO enzimini inhibe eder; TSA'ların aşırı dozu kardiyotoksik (sodyum kanalı) ve antikolinerjik etkilerle seyreder. Lökoverin/kalsiyum folinat metotreksat kurtarmasıdır.",
+      "Doğru: Trisiklik antidepresanlar (amitriptilin, nortriptilin, imipramin) serotonin ve norepinefrin geri alımını inhibe eder; ayrıca muskarinik reseptörleri bloke eder (antikolinerjik: ağız kuruluğu, midriyazis, idrar retansiyonu, taşikardi, barsak seslerinde azalma), histamin H1 ve alfa-1 adrenerjik reseptörleri bloke eder (sedasyon, ortostatik hipotansiyon). Yüksek dozda hızlı sodyum kanallarını bloke ederek QRS genişlemesi, PR/QT uzaması ve ventriküler aritmi yapar. Tedavi: hava yolu, solunum, dolaşım desteği (ABC); QRS >100 ms veya ventriküler aritmide intravenöz sodyum bikarbonat (serum pH 7,45–7,55 hedeflenir); nöbet için benzodiazepin; hipotansiyon için sıvı ve norepinefrin; refrakter aritmide magnezyum, lidokain ve geçici pacemaker; kardiyak arrestte uzamış resüsitasyon. Fizostigmin ve flumazenil TSA aşırı dozunda önerilmez (kardiyak arrest/nöbet riski). Beta-blokerler TSA aşırı dozundaki ventriküler aritmiyi kötüleştirebileceği için akut tedavide kullanılmaz."
+    ],
+    "trapNote": "TSA aşırı dozu: antikolinerjik + alfa-1 blokaj (hipotansiyon) + sodyum kanal blokajı (QRS genişlemesi, ventriküler aritmi) + nöbet + serotonin etkisi. Tedavi: ABC, NaHCO3 (QRS >100 ms), benzodiazepin, vazopressör; fizostigmin/flumazenil'den kaçın.",
+    "bridgeNote": "TSA'lar depresyon, nöropatik ağrı, migren profilaksisi ve obsesif kompulsif bozuklukta kullanılır. Aşırı dozda ölüm riski yüksektir; semptomlar genellikle ilk 6 saatte ortaya çıkar, kardiyak izlem en az 24 saat sürdürülür. Selektif serotonin geri alım inhibitörleri (SSRI) aşırı dozda daha güvenlidir ancak serotonin sendromu ve QT uzaması yapabilir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_036",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Opioidler ve Genel Anestezikler",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Opioid analjeziklerin etki mekanizması ve organ sistemleri üzerindeki etkileriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Mu opioid reseptörlerine bağlanarak G proteini aracılığıyla adenilat siklazı inhibe eder, presinaptik kalsiyum kanallarını kapatır ve postsinaptik potasyum kanallarını açar; analjezi, sedasyon, solunum depresyonu, miyozis ve kabızlık yapar",
+      "Nikotinik reseptörleri bloke ederek ağrı iletimini keser; solunum merkezini uyarır ve miyozis yapmaz",
+      "Siklooksijenaz enzimini inhibe ederek periferik prostoglandin sentezini azaltır; sedasyon ve bağımlılık yapmaz",
+      "GABA-A reseptörünü aktive ederek klorür akışını artırır; analjezi yerine antikonvülzan etki gösterir",
+      "Serotonin ve norepinefrin geri alımını inhibe ederek analjezi sağlar; solunum depresyonu yapmaz"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Opioidler mu (μ) reseptörlerine bağlanır; Gi/Go proteini aracılığıyla adenilat siklaz inhibisyonu, presinaptik N tipi kalsiyum kanallarının kapanması (nörotransmitter salınımının azalması) ve postsinaptik potasyum kanallarının açılması (hiperpolarizasyon) ile ağrı iletimini baskılar. Ayrıca beyin sapındaki solunum merkezini deprese eder, Edinger-Westphal çekirdeğini uyararak miyozis yapar, barsak hareketlerini azaltarak kabızlık oluşturur; bulantı-kusma, sedasyon, öksürük baskılanması, histamin salınımı (morfin) ve bağımlılık görülebilir.",
+      "Yanlış: Nikotinik reseptör blokajı nöromusküler blokerlerin etki mekanizmasıdır; opioidler miyozis yapar ve solunum merkezini uyarır değil deprese eder.",
+      "Yanlış: Siklooksijenaz inhibisyonu NSAID'lerin etki mekanizmasıdır; opioidler santral etkilidir, sedasyon ve bağımlılık yapabilir.",
+      "Yanlış: GABA-A reseptör aktivasyonu benzodiazepin ve barbitüratların mekanizmasıdır; opioidler GABA-A'yı doğrudan aktive etmez.",
+      "Yanlış: Serotonin-norepinefrin geri alım inhibisyonu tramadol, tapentadol ve antidepresanların etkisidir; opioidlerin klasik etkisi mu reseptörü aracılıdır ve solunum depresyonu yaparlar."
+    ],
+    "trapNote": "Opioid: μ reseptörü → Gi/Go, cAMP ↓, Ca kanalı kapanır, K kanalı açılır. Etkiler: analjezi, sedasyon, solunum depresyonu, miyozis, kabızlık, bulantı, öksürük baskılanması; antidot nalokson.",
+    "bridgeNote": "Opioidlerin etkilerine tolerans ve fiziksel bağımlılık gelişir; ancak miyozis ve kabızlığa tolerans gelişmez. Morfin histamin salarak hipotansiyon, kaşıntı ve bronkospazma yol açabilir; meperidinin normeperidin metaboliti nöbet yapabilir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_037",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Opioidler ve Genel Anestezikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "19 yaşında erkek hasta, sokakta bilinçsiz bulunarak acile getiriliyor. Solunum sayısı 6/dk, nabız 58/dk, tansiyon 90/60 mmHg; pupiller bilateral pinpoint (iğne başı) ve kol antekubital bölgede enjeksiyon izleri saptanıyor. Nalokson intravenöz uygulandıktan sonra birkaç dakika içinde bilinci ve solunumu düzeliyor. Acilde 2 saat sonra hasta tekrar uyuklamaya başlıyor ve solunum sayısı 8/dk'ya düşüyor.\n\nBu tablonun tanısı, mekanizması ve tekrarlayan depresyonun nedeni aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Benzodiazepin aşırı dozu — GABA-A aktivasyonu; flumazenil kısa etkili olduğu için sedasyon tekrarlar",
+      "Opioid aşırı dozu — mu reseptör aşırı aktivasyonuyla solunum depresyonu, miyozis ve SSS depresyonu; nalokson kompetitif opioid antagonistidir ve yarı ömrü kısa olduğu için uzun etkili opioidlerde veya yüksek dozda solunum depresyonu tekrarlayabilir, tekrarlayan doz veya infüzyon gerekir",
+      "Antikolinerjik toksisite — muskarinik blokaj; fizostigmin uygulanır",
+      "Organofosfat zehirlenmesi — asetilkolinesteraz inhibisyonu; atropin ve pralidoksim gerekir",
+      "Alkol intoksikasyonu — tiamin ve glukoz yeterlidir; nalokson yanıtı beklenmez"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Benzodiazepin aşırı dozunda solunum depresyonu genellikle hafiftir, pupiller etkilenmez ve nalokson yanıtı görülmez. Flumazenil benzodiazepin antagonistidir; bu hastada opioid öyküsü ve nalokson yanıtı opioid aşırı dozunu gösterir.",
+      "Doğru: Opioidler (eroin, morfin, metadon, fentanil) beyin sapındaki solunum merkezini deprese eder; klasik triad solunum depresyonu, miyozis ve SSS depresyonudur (koma), buna hipotansiyon ve bradikardi eşlik edebilir. Nalokson kompetitif opioid reseptör antagonistidir ve birkaç dakika içinde solunumu düzeltir; ancak yarı ömrü kısa (yaklaşık 30–90 dakika) olduğundan uzun etkili opioidlerde (metadon) veya yüksek dozda ilaç etkisi geri döner ve solunum depresyonu tekrar gelişebilir. Bu nedenle hastalar en az 4–6 saat (uzun etkili opioidde daha uzun) izlenir, nalokson tekrarlayan doz veya infüzyonla verilir. Hava yolu, solunum desteği ve izlem temel tedavidir.",
+      "Yanlış: Antikolinerjik toksisitede taşikardi, hipertansiyon, midriyazis, kuru sıcak cilt, idrar retansiyonu ve deliryum görülür; nalokson yanıtı beklenmez. Tedavide fizostigmin düşünülebilir.",
+      "Yanlış: Organofosfat zehirlenmesinde miyozis, aşırı salivasyon, bronkore, bradikardi ve kas fasikülasyonları görülür; atropin ve pralidoksim gerekir. Bu hastada opioid öyküsü ve nalokson yanıtı vardır.",
+      "Yanlış: Alkol intoksikasyonunda solunum depresyonu olabilir ancak pupiller genellikle orta genişlikte veya midriyazistir; nalokson yanıtı beklenmez. Tedavi destek, tiamin (Wernicke profilaksisi) ve glukozdur."
+    ],
+    "trapNote": "Opioid aşırı dozu triadı: solunum depresyonu + miyozis + SSS depresyonu. Nalokson kısa etkili antagonist; uzun etkili opioidde depresyon tekrarlar, tekrarlayan doz/infüzyon ve izlem gerekir.",
+    "bridgeNote": "Nalokson opioid bağımlı hastada akut yoksunluk sendromunu tetikleyebilir; doz klinik yanıta göre dikkatle titre edilir. Oral naltrekson uzun etkili antagonisttir ve idame/yoksunluk tedavisinde kullanılır; akut intoksikasyonda etkisi yavaştır.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_038",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Opioidler ve Genel Anestezikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "25 yaşında erkek hasta, 3 yıldır opioid bağımlılığı nedeniyle tedavi görüyor. Son eroin dozundan 14 saat sonra huzursuzluk, gözlerinde sulanma, burun akıntısı, esneme, terleme, piloereksiyon ('tavuk derisi'), karın krampları, ishal ve kas ağrıları gelişiyor. Muayenede pupiller midriyatik, nabız 118/dk, tansiyon 150/95 mmHg, ateş 37,8 °C ve yaygın kas seğirmeleri saptanıyor.\n\nBu tablonun tanısı ve yönetimi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Sedatif-hipnotik yoksunluğu — hayatı tehdit edici nöbet riski vardır; benzodiazepinle tedavi edilir",
+      "Antikolinerjik toksisite — kuru cilt, idrar retansiyonu ve ajitasyon vardır; fizostigmin uygulanır",
+      "Opioid yoksunluk sendromu — noradrenerjik hiperaktiviteye bağlı otonom belirtiler ve midriyazis; yaşamı tehdit edici değildir, klonidin (alfa-2 agonist) veya lofeksidin semptomları azaltır, idame tedavisinde metadon veya buprenorfin/naltrekson kullanılır",
+      "Serotonin sendromu — klonus, hiperrefleksi ve terleme; siproheptadin ve benzodiazepin verilir",
+      "Alkol yoksunluğu — tremor, halüsinasyon ve nöbet riski; tiamin ve benzodiazepin gerekir"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Sedatif-hipnotik (benzodiazepin/barbitürat/alkol) yoksunluğunda ajitasyon, tremor, halüsinasyon, otonom hiperaktivite ve nöbet riski vardır; bu tablo hayatı tehdit edebilir. Bu hastada opioid yoksunluğunun klasik belirtileri (rinore, lakrimasyon, piloereksiyon, midriyazis) vardır ve nöbet beklenmez.",
+      "Yanlış: Antikolinerjik toksisitede cilt kuru ve kızarık, pupiller midriyatik, barsak sesleri azalmış, idrar retansiyonu vardır; lakrimasyon, rinore ve ishal beklenmez. Bu hastada aşırı sekresyon ve GIS hipermotilitesi opioid yoksunluğunu gösterir.",
+      "Doğru: Opioid yoksunluğu, opioidlerin kronik süpresyonunun kalkmasıyla locus coeruleus'ta noradrenerjik hiperaktivite ve cAMP artışı sonucu gelişir. Belirtiler son dozdan 6–24 saat sonra (kısa etkili opioidlerde) başlar: huzursuzluk, anksiyete, lakrimasyon, rinore, esneme, terleme, piloereksiyon, midriyazis, taşikardi, hipertansiyon, ateş, bulantı, kramplar, ishal ve kas ağrıları. Yaşamı tehdit edici değildir; tedavi destek ve semptomatik olup klonidin (alfa-2 adrenerjik agonist) veya lofeksidin otonom belirtileri azaltır. İdame tedavisinde metadon (uzun etkili tam agonist) veya buprenorfin/naltrekson kullanılır; buprenorfin kısmi agonist olduğu için yoksunluğu tetikleyebilir. Nalokson/naltrekson verilmesi akut yoksunluğu hızlandırır.",
+      "Yanlış: Serotonin sendromunda ajitasyon, klonus, hiperrefleksi, hipertermi ve diyare görülür ancak piloereksiyon ve lakrimasyonla seyreden otonom fırtına opioid yoksunluğunun tipik bulgusudur; tedavi farklıdır.",
+      "Yanlış: Alkol yoksunluğunda tremor, terleme, ajitasyon, halüsinasyon ve nöbet gelişebilir; piloereksiyon, lakrimasyon, rinore ve esneme opioid yoksunluğuna özgüdür."
+    ],
+    "trapNote": "Opioid yoksunluğu: 6–24 saat sonra lakrimasyon, rinore, esneme, terleme, piloereksiyon, midriyazis, kramp, ishal, taşikardi. Tedavi: destek, klonidin/lofeksidin; idame metadon veya buprenorfin/naltrekson.",
+    "bridgeNote": "Opioid bağımlılığı tedavisinde buprenorfin-nalokson kombinasyonu dilaltı kullanılır; naloksonun biyoyararlanımı düşük olduğu için kötüye kullanımda yoksunluk geliştirir. Gebe kadınlarda idame tedavisinde metadon veya buprenorfin kullanılabilir; yenidoğanda neonatal opioid yoksunluk sendromu izlenmelidir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_039",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Opioidler ve Genel Anestezikler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Opioid analjeziklerle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Morfin histamin salınımı yaparak hipotansiyon, kaşıntı ve bronkospazma yol açabilir; biliyer kolik ve idrar retansiyonu da görülebilir",
+      "Meperidinin normeperidin metaboliti birikir ve nöbet/miyoklonus yapabilir; MAO inhibitörleriyle serotonin sendromu riski taşır",
+      "Kodein CYP2D6 ile morfine dönüşerek etki eder; hızlı metabolizecilerde daha güçlü analjezi ve toksisite görülebilir, çocuklarda morfine dönüşüm nedeniyle solunum depresyonu riski vardır",
+      "Opioidlerin analjezik etkisine tolerans gelişmez; buna karşılık kabızlık ve miyozis tolerans geliştiren etkilerdir",
+      "Metadon QT uzaması yapabilir; buprenorfin kısmi agonist olarak solunum depresyonunu sınırlar ve tam agonistlere göre yoksunluğu daha az tetikler"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Morfin (ve meperidin) mast hücrelerinden histamin salınımına yol açarak vazodilatasyon, hipotansiyon, kaşıntı, ciltte kızarıklık ve bronkospazma neden olabilir. Opioidler ayrıca Oddi sfinkterini kasarak biliyer kolik ve mesane sfinkterini etkileyerek idrar retansiyonuna yol açabilir.",
+      "Doğru ifade: Meperidin (petidin) karaciğerde normeperidine metabolize olur; normeperidin uzun yarı ömürlü olup santral eksitasyon, titreme, miyoklonus ve nöbete yol açabilir; renal yetmezlikte birikimi artar. Meperidin serotonin geri alımını inhibe ettiği için MAO inhibitörleri, SSRI ve triptanlarla serotonin sendromu riski taşır.",
+      "Doğru ifade: Kodein zayıf opioid agonisttir; CYP2D6 ile morfine dönüşerek analjezik etkisini gösterir. Ultrarapid metabolizecilerde morfin düzeyi yükselerek toksisite, çocuklarda (tonsillektomi sonrası) ölümcül solunum depresyonu bildirilmiştir; yavaş metabolizecilerde ise analjezi yetersizdir.",
+      "YANLIŞ İFADE (Doğru cevap): Opioidlerin analjezik etkisine, sedasyona ve öforiye tolerans gelişir; doz artırımı gerekir. Buna karşılık miyozis ve kabızlığa (barsak hareketlerinin azalması) tolerans gelişmez; bu nedenle opioidle ilişkili kabızlık tedavi süresince devam eder ve profilaktik laksatif gerekir.",
+      "Doğru ifade: Metadon uzun etkili opioid agonisttir ve QT uzaması, torsades de pointes yapabilir; EKG izlemi önerilir. Buprenorfin kısmi mu agonistidir; tavan etkisi nedeniyle solunum depresyonu sınırlıdır ve tam agonistlere göre yoksunluğu daha az ve daha hafif tetikler."
+    ],
+    "trapNote": "Opioide tolerans: analjezi, sedasyon, öfori, solunum depresyonuna gelişir; miyozis ve kabızlığa gelişmez. Meperidin → normeperidin (nöbet, serotonin sendromu); kodein CYP2D6 → morfin; metadon QT; buprenorfin kısmi agonist.",
+    "bridgeNote": "Opioid seçiminde karaciğer/böbrek yetmezliği, yaş ve eşlik eden ilaçlar dikkate alınır. Morfin ve hidromorfon böbrek yetmezliğinde biriken metabolitler (M6G) nedeniyle solunum depresyonu riskini artırır; fentanil ve metadon bu açıdan daha güvenli seçeneklerdir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_040",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Opioidler ve Genel Anestezikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "45 yaşında erkek hasta, kronik bel ağrısı nedeniyle yeni başlanan tramadol ve 1 yıldır kullandığı sertralin tedavisi altında. Son 2 gündür huzursuzluk, terleme, titreme, kas seğirmeleri, çarpıntı ve uykusuzluk gelişmesi üzerine acile başvuruyor. Muayenede ateş 38,2 °C, nabız 116/dk, kan basıncı 150/90 mmHg, derin tendon reflekslerinde artış, ayak bileğinde klonus ve midriyazis saptanıyor; kas rijiditesi 'kurşun boru' tarzında değil. Öyküsünde epilepsi tanısı olduğu öğreniliyor.\n\nBu tablonun mekanizması ve yönetimi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Nöroleptik malign sendrom — D2 reseptör blokajı; bromokriptin ve dantrolen başlanır",
+      "Opioid yoksunluk sendromu — tramadolun kesilmesiyle otonom hiperaktivite; klonidin yeterlidir",
+      "Tramadola bağlı malign hipertermi — ryanodin reseptörü mutasyonu; dantrolen ve soğutma gerekir",
+      "Antikolinerjik toksisite — muskarinik blokaj; fizostigmin uygulanır",
+      "Tramadol ilişkili serotonin sendromu — tramadol zayıf mu opioid agonisti olup serotonin ve norepinefrin geri alımını inhibe eder; sertralinle birlikte serotonerjik yükü artırır, ayrıca nöbet eşiğini düşürür; tedavi ilaçların kesilmesi, destek, benzodiazepin ve gerekirse siproheptadin"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: NMS antipsikotik (D2 antagonisti) kullanımıyla gelişir; 'kurşun boru' rijidite, belirgin CK yüksekliği ve bilinç değişikliği ön plandadır. Bu hastada klonus, hiperrefleksi, midriyazis ve tramadol-sertralin kombinasyonu serotonin sendromunu düşündürür.",
+      "Yanlış: Opioid yoksunluğunda lakrimasyon, rinore, esneme, piloereksiyon, kramp ve ishal görülür; klonus ve hiperrefleksi serotonin sendromunun bulgusudur. Bu hastada tramadol kesilmesi değil serotonerjik etki ön plandadır.",
+      "Yanlış: Malign hipertermi inhalasyon anestezikleri veya süksinilkolinle tetiklenen farmakogenetik bir hastalıktır; tramadol ve sertralinle ilişkili klonus-hiperrefleksi tablosu serotonin sendromunu gösterir.",
+      "Yanlış: Antikolinerjik toksisitede cilt kuru ve kızarık, barsak sesleri azalmış, idrar retansiyonu ve ajitasyon vardır; klonus ve hiperrefleksi beklenmez. Fizostigmin bu tabloda önerilmez.",
+      "Doğru: Tramadol zayıf mu opioid reseptör agonisti olup ayrıca serotonin ve norepinefrin geri alımını inhibe eder; CYP2D6 ile analjezik etkisi daha güçlü olan O-desmetiltramadole dönüşür. SSRI (sertralin), SNRI, MAO inhibitörü, triptan veya linezolidle birlikte kullanıldığında serotonin sendromu gelişebilir: ajitasyon, konfüzyon, otonom hiperaktivite (ateş, taşikardi, terleme, midriyazis), nöromusküler eksitasyon (tremor, klonus, hiperrefleksi, miyoklonus). Tramadol ayrıca nöbet eşiğini düşürür; epilepsi, kafa travması, alkol yoksunluğu ve diğer nöbet eşiğini düşüren ilaçlarla risk artar. Tedavi: serotonerjik ilaçların kesilmesi, soğutma ve destek tedavisi, benzodiazepin; şiddetli vakada siproheptadin (5-HT2A antagonisti), nöbet varsa antiepileptik düzenlemesi."
+    ],
+    "trapNote": "Tramadol: zayıf μ agonisti + serotonin/norepinefrin geri alım inhibisyonu; CYP2D6 ile aktif metabolite; SSRI/MAOI ile serotonin sendromu, nöbet eşiği ↓. Tedavi: ilaçları kes, destek, benzodiazepin, gerekirse siproheptadin.",
+    "bridgeNote": "Tramadol ve tapentadol'un klinik etkinliği opioid ve monoaminerjik mekanizmaların toplamına dayanır; solunum depresyonu tam opioidlere göre daha azdır. SSRI/SNRI kullanan hastalarda tramadol başlanmadan önce etkileşim değerlendirilmeli, mümkünse alternatif analjezik seçilmelidir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_041",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Parkinson ve Alzheimer İlaçları",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Parkinson hastalığında levodopa ve karbidopa kombinasyonuyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Levodopa kan-beyin bariyerini geçerek nigrostriatal nöronlarda dopamina dönüşür; karbidopa kan-beyin bariyerini geçmeyen periferik dopa dekarboksilaz inhibitörüdür ve levodopanın beyne geçişini artırıp periferik yan etkileri azaltır",
+      "Karbidopa kan-beyin bariyerini geçerek santral dopa dekarboksilazı inhibe eder ve levodopanın etkisini keser",
+      "Levodopa doğrudan dopamin reseptörlerini uyarır ve hastalığın nörodejeneratif seyrini değiştirir",
+      "Levodopa periferik dopa dekarboksilaz ile metabolize olmadığı için karbidopa ile birlikte kullanılmaz",
+      "Karbidopa COMT enzimini inhibe ederek levodopanın yarı ömrünü uzatır"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Levodopa, dopaminin kan-beyin bariyerini geçebilen öncüsüdür (aminoasit taşıyıcılarıyla taşınır) ve nigrostriatal nöronlarda aromatik L-aminoasit dekarboksilaz ile dopamina dönüşür. Karbidopa BBB'yi geçmeyen periferik dopa dekarboksilaz inhibitörüdür; periferik dopamin oluşumunu azaltarak bulantı, kusma, aritmi ve ortostatik hipotansiyonu azaltır, levodopanın beyne geçişini artırır.",
+      "Yanlış: Karbidopa kan-beyin bariyerini geçmez (polar yapıdadır); periferik dopa dekarboksilazı inhibe eder. Santral dopa dekarboksilazın inhibisyonu levodopanın etkisini azaltırdı ve tedavide kullanılmazdı.",
+      "Yanlış: Levodopa bir dopamin öncüsüdür, dopamin reseptörlerini doğrudan uyarmaz; dopamin agonistleri (pramipeksol, ropinirol) doğrudan reseptörleri uyarır. Levodopa motor semptomları düzeltir ancak nörodejeneratif seyri durdurmaz.",
+      "Yanlış: Levodopa periferde dopa dekarboksilazla yoğun olarak metabolize edilir; bu nedenle karbidopa ile birlikte verilmesi standarttır. Karbidopa levodopanın biyoyararlanımını artırır.",
+      "Yanlış: COMT inhibisyonu entakapon ve tolkaponun etki mekanizmasıdır; karbidopa dopa dekarboksilazı inhibe eder. Karbidopanın BBB'yi geçmemesi nedeniyle etkisi periferikle sınırlıdır."
+    ],
+    "trapNote": "Levodopa: dopamin öncüsü, BBB'yi geçer, en etkili antiparkinson ilaç. Karbidopa: periferik dopa dekarboksilaz inhibitörü, BBB'yi geçmez; levodopa dozunu ve periferik yan etkileri azaltır.",
+    "bridgeNote": "Levodopa + karbidopa tedavisine yavaş titrasyonla başlanır; yemeklerle birlikte alınması emilimi azaltabilir, yüksek proteinli gıdalar LNAA taşıyıcıları üzerinden levodopayla yarışır. Uzun süreli kullanımda diskinezi, motor dalgalanmalar (wearing-off, on-off) ve halüsinasyon gelişebilir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_042",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Parkinson ve Alzheimer İlaçları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "68 yaşında kadın hasta, 6 yıldır Parkinson hastalığı nedeniyle levodopa/karbidopa kullanıyor. Son 3 aydır her dozdan 2–3 saat sonra hareketlerinde belirgin yavaşlama ve titremenin geri döndüğünü ('wearing-off'), dozun etkili olduğu dönemlerde ise yüz ve kollarda istemsiz koreiform hareketler (diskinezi) geliştiğini belirtiyor. Nörolojik muayenede bradikinezi, rijidite ve istirahat tremoru saptanıyor.\n\nBu hastadaki motor komplikasyonların mekanizması ve tedavi yaklaşımı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Wearing-off, levodopanın etkisiz kaldığı ileri dönem hastalığıdır; levodopa kesilerek dopamin agonistine geçilmesi gerekir",
+      "Wearing-off, levodopanın plazma yarı ömrünün kısa olması ve striatal dopamin depolarının azalmasıyla ilişkilidir; COMT inhibitörü (entakapon/tolkapon) veya MAO-B inhibitörü (rasajilin/selegilin) eklenmesi, dopamin agonisti veya sürekli salınımlı formlarla 'on' süresi uzatılabilir; diskinezi için levodopa dozu azaltılır ve gerekirse amantadin eklenir",
+      "Wearing-off antikolinerjik ilaç eklenmesiyle düzelir; diskinezi dopamin agonistlerinin klasik yan etkisidir",
+      "Levodopa dozunun artırılması hem wearing-off hem de diskineziyi düzeltir; ek ilaç gerekmez",
+      "Bu bulgular levodopaya karşı alerjik reaksiyonu gösterir; ilaç kesilip antihistaminik ve steroid başlanır"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: İleri evrede levodopaya yanıt devam eder ancak yanıt süresi kısalır ve dalgalanır; levodopanın kesilmesi ciddi akinezi ve nadiren nöroleptik malign sendrom benzeri tabloya yol açabilir. Wearing-off yönetimi ilacı kesmek değil ekleme/yeniden düzenlemedir.",
+      "Doğru: Levodopanın plazma yarı ömrü kısa (yaklaşık 1–2 saat) olup striatal dopaminerjik nöron kaybı arttıkça dopamin depolama kapasitesi azalır; bu nedenle doz aralığının sonunda motor belirtiler geri döner (wearing-off) ve dozun etkili olduğu dönemde pik dopamin düzeyiyle ilişkili diskinezi gelişir. Tedavi: doz aralıklarını kısaltmak veya sürekli salınımlı form; COMT inhibitörü (entakapon; tolkapon hepatotoksik olduğu için ayda bir karaciğer enzimi izlemi gerektirir) ya da MAO-B inhibitörü (rasajilin, selegilin) eklemek; dopamin agonisti veya amantadin eklemek. Diskinezi için levodopa dozu azaltılır, amantadin veya klonazepam düşünülür; ileri vakalarda derin beyin stimülasyonu (DBS) ve duodopal/levodopa-karbidopa jel gibi sürekli uygulama yöntemleri kullanılır.",
+      "Yanlış: Antikolinerjik ilaçlar tremor dışındaki motor belirtilerde etkisizdir ve yaşlı hastada konfüzyon/halüsinasyon riski nedeniyle önerilmez; wearing-off'u düzeltmez. Diskinezi ise uzun süreli levodopa tedavisiyle ilişkilidir.",
+      "Yanlış: Levodopa dozunu artırmak diskineziyi kötüleştirir; wearing-off'u geçici olarak düzeltebilse de motor dalgalanmaları ve diskineziyi artırır. Doz ayarı ve ek ilaç stratejileri birlikte planlanmalıdır.",
+      "Yanlış: Wearing-off ve diskinezi ilaç alerjisi değil, striatal dopaminerjik denervasyon ilerlemesi ve pulsatif dopaminerjik uyarıyla ilişkili motor komplikasyonlardır; antihistaminik ve steroid fayda sağlamaz."
+    ],
+    "trapNote": "Motor dalgalanmalar: wearing-off (doz sonu yanıt kaybı — COMT/MAO-B inhibitörü, agonist, sürekli salınım) ve diskinezi (pik dopamin — levodopa dozu ↓, amantadin, DBS).",
+    "bridgeNote": "COMT inhibitörleri levodopa + karbidopa + entakapon/tolkapon kombinasyonunda kullanılır; entakapon demir, antasit ve magnezyumla emilimi bozulabilir. Tolkanon hepatotoksik olduğundan karaciğer enzimleri ilk 3 ayda düzenli izlenir. MAO-B inhibitörleri seçici olsa da yüksek dozda serotonin sendromu riski taşır.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_043",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Parkinson ve Alzheimer İlaçları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "78 yaşında erkek hasta, Parkinson hastalığı nedeniyle levodopa/karbidopa ve tremor için eklenen triheksifenidil kullanıyor. Son 1 haftadır uyku hali, kafa karışıklığı, görsel halüsinasyonlar, ağız kuruluğu, kabızlık ve idrar yapamama yakınmaları gelişiyor. Muayenede bilinç bulanık, cilt kuru, mesane distansiyonu saptanıyor; pupiller midriyatik.\n\nBu tablonun nedeni ve yaşlıda tercih edilmesi gereken yaklaşım aşağıdakilerden hangisidir?",
+    "options": [
+      "Levodopa doz aşımı — diskinezi ve hipotansiyon ön plandadır; levodopa dozu artırılarak yanıt değerlendirilir",
+      "Amantadine bağlı livedo retikülaris ve periferik ödem — antikolinerjik ilaç eklenir",
+      "Antikolinerjik ilaç (triheksifenidil) toksisitesi — yaşlıda kan-beyin bariyeri geçirgenliği ve muskarinik blokaj nedeniyle konfüzyon, halüsinasyon, idrar retansiyonu ve kabızlık gelişir; ilaç kesilmeli, gerektiğinde mesane kateterizasyonu yapılmalı; yaşlılarda antikolinerjik yük ve kognitif bozukluk riski nedeniyle bu ilaçlardan kaçınılmalıdır",
+      "Parkinson demansı — memantin ve kolinesteraz inhibitörü başlanmalıdır; antikolinerjik ilaca devam edilir",
+      "Atropin aşırı dozu — pilokarpin ve fizostigmin ile tedavi edilir"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Levodopa doz aşımında diskinezi (koreoatetoz), ortostatik hipotansiyon, bulantı, ajitasyon ve nadiren psikoz görülür; antikolinerjik belirtiler (idrar retansiyonu, kabızlık, ağız kuruluğu) geri plandadır. Bu hastada kuru cilt, mesane distansiyonu ve hiç idrar yapamama muskarinik blokajı düşündürür.",
+      "Yanlış: Amantadin konfüzyon, livedo retikülaris ve periferik ödem yapabilir ancak bu hastada antikolinerjik ilaç kullanımıyla uyumlu ağız kuruluğu, kabızlık, idrar retansiyonu ve midriyazis vardır; tedavi antikolinerjik eklemek değil kesmektir.",
+      "Doğru: Triheksifenidil gibi santral antikolinerjikler muskarinik reseptörleri bloke eder; yaşlı hastalarda kan-beyin bariyeri geçirgenliğinin artması ve kolinerjik rezervin azalması nedeniyle konfüzyon, halüsinasyon, ajitasyon, idrar retansiyonu, kabızlık, ağız kuruluğu, bulanık görme, taşikardi ve hipertermi görülür. Parkinson hastalığında etkili oldukları tek belirti tremordur; yaşlılarda demans ve düşme riski nedeniyle kullanımları sınırlıdır. Tedavi: ilacın kesilmesi, destek tedavisi, gerekirse mesane kateterizasyonu ve sıvı-elektrolit dengesi; şiddetli ajitasyonda fizostigmin nadiren ve kardiyak monitorizasyonla düşünülebilir. Yerine levodopa/dopamin agonistleri veya seçilmiş vakalarda amantadin tercih edilir.",
+      "Yanlış: Parkinson demansında kolinesteraz inhibitörleri (rivastigmin) ve memantin kullanılabilir ancak antikolinerjik ilaç kognitif bozukluğu kötüleştirdiği için kesilmelidir; bu tabloda ilacın kendisi toksisite nedenidir.",
+      "Yanlış: Atropin aşırı dozu da antikolinerjik tabloya yol açabilir ancak bu hastada triheksifenidil kullanımı öyküsü vardır; tedavi ilacı kesmek ve destek sağlamaktır. Pilokarpin kan-beyin bariyerini geçmediği için santral bulguları düzeltmez."
+    ],
+    "trapNote": "Antikolinerjikler (triheksifenidil, benztropin): yalnız tremor etkili; yaşlıda konfüzyon, halüsinasyon, idrar retansiyonu, kabızlık, ağız kuruluğu. Tedavi: ilacı kes, destek, gerekirse kateter; demans/yaşlıda kaçın.",
+    "bridgeNote": "Amantadin dopamin salınımını artırır ve NMDA reseptörlerini antagonize eder; hafif-orta parkinsonizmde ve levodopa ile diskinezi tedavisinde kullanılır. Yan etkileri: konfüzyon, halüsinasyon, livedo retikülaris, periferik ödem, uykusuzluk; renal yetmezlikte doz ayarı gerekir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_044",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Parkinson ve Alzheimer İlaçları",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Parkinson ve Alzheimer hastalığı tedavisiyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Levodopa parkinsonizmde motor semptomların tedavisinde en etkili ajandır; ancak hastalığın nörodejeneratif seyrini durdurmaz veya geri döndürmez",
+      "Dopamin agonistleri (pramipeksol, ropinirol) erken evrede kullanılabilir; impuls kontrol bozukluğu (kumar, hiperseksüalite), uyku atakları ve halüsinasyon yapabilir",
+      "Selegilin ve rasajilin MAO-B'yi seçici inhibe eder; selegilinin amfetamin benzeri metabolitleri nedeniyle yüksek dozda uykusuzluk, ajitasyon ve serotonin sendromu riski artar",
+      "Donepezil, rivastigmin ve galantamin asetilkolinesterazı inhibe eder ve hastalığı durdurur; bu nedenle hafif kognitif bozuklukta da küratif olarak kullanılır",
+      "Memantin NMDA reseptör antagonistidir ve orta-şiddetli Alzheimer hastalığında eklenebilir; baş dönmesi, konfüzyon ve kabızlık yapabilir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Levodopa, kan-beyin bariyerini geçen dopamin öncüsü olarak striatal dopamini artırır ve motor semptomları en etkili şekilde düzeltir; ancak nigrostriatal nöron kaybını durdurmaz, hastalığın seyrini değiştirmez ve uzun süreli kullanımda motor komplikasyonlar gelişir.",
+      "Doğru ifade: Non-ergot dopamin agonistleri (pramipeksol, ropinirol) ve ergot türevleri (bromokriptin) dopamin reseptörlerini doğrudan uyarır; erken evrede monoterapi veya levodopaya ek tedavi olarak kullanılır. Impuls kontrol bozuklukları (kumar, alışveriş, hiperseksüalite, aşırı yeme), ani uyku atakları, halüsinasyon, ortostatik hipotansiyon ve ödem yapabilir.",
+      "Doğru ifade: Selegilin ve rasajilin MAO-B'yi seçici inhibe ederek striatal dopamin yıkımını azaltır. Selegilin amfetamin ve metamfetamin benzeri metabolitlere dönüşür; yüksek dozda veya non-selektif etkiyle uykusuzluk, ajitasyon, kardiyak aritmi ve serotonerjik ilaçlarla serotonin sendromu riski taşır. Rasajilin daha seçici ve güvenli profiledir.",
+      "YANLIŞ İFADE (Doğru cevap): Donepezil, rivastigmin ve galantamin asetilkolinesterazı inhibe ederek sinaptik asetilkolini artırır ve Alzheimer hastalığında semptomatik fayda sağlar; hastalığı durdurmaz veya küratif etki göstermez. Hafif kognitif bozuklukta rutin kullanımı önerilmez; yan etkileri bulantı, ishal, bradikardi/senkop, kilo kaybı ve kas kramplarıdır. Hastalığı yavaşlatmaya yönelik anti-amyloid antikorlar (lekanemab, donanemab) erken evrede ve seçilmiş hastalarda düşünülür.",
+      "Doğru ifade: Memantin düşük-orta afiniteli, voltaj bağımlı NMDA reseptör antagonistidir; glutamat aracılı eksitotoksisiteyi azaltır ve orta-şiddetli Alzheimer hastalığında kolinesteraz inhibitörlerine eklenebilir. Baş dönmesi, baş ağrısı, konfüzyon ve kabızlık görülebilir; böbrek yetmezliğinde doz ayarı gerekir."
+    ],
+    "trapNote": "Parkinson: levodopa en etkili ama nöroprotektif değil; dopamin agonistleri (impuls kontrol bozukluğu, uyku atakları), MAO-B inhibitörleri, COMT inhibitörleri, amantadin, antikolinerjik. Alzheimer: kolinesteraz inhibitörleri semptomatik, memantin orta-şiddetli evrede; hiçbiri küratif değil.",
+    "bridgeNote": "Lewy cisimcikli demans ve Parkinson demansında antipsikotiklere aşırı duyarlılık vardır; haloperidol gibi güçlü D2 antagonistleri ağır parkinsonizm ve nöroleptik malign sendrom benzeri tabloya yol açabilir. Gerekirse klozapin veya ketiapin gibi düşük D2 afiniteli ajanlar tercih edilir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_045",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Parkinson ve Alzheimer İlaçları",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "74 yaşında kadın hasta, orta evre Alzheimer hastalığı nedeniyle 3 hafta önce donepezil başlanmış. Son 4 gündür bulantı, ishal, karın ağrısı, aşırı terleme ve bir kez bayılma yakınması gelişiyor. Acilde nabız 46/dk, tansiyon 105/60 mmHg; EKG'de sinüs bradikardisi ve ikinci derece Mobitz tip I AV blok saptanıyor. Hasta ayrıca hipertansiyon için metoprolol ve düzenli olarak atropin benzeri etkisi olan antikolinerjik bir ilaç kullanıyor.\n\nBu tablonun nedeni ve Alzheimer tedavisinde dikkat edilmesi gereken farmakolojik ilkeler aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Bulantı ve ishal donepezilin beklenen etkisidir; doz artırılarak tedaviye devam edilir, bradikardi ilaçla ilişkisizdir",
+      "Memantine bağlı bradikardi ve AV blok gelişmiştir; memantin kesilip donepezil dozu artırılmalıdır",
+      "Antikolinerjik ilaç donepezilin etkisini artırarak kolinerjik krize yol açmıştır; antikolinerjik dozu iki katına çıkarılmalıdır",
+      "Donepezil QT uzaması yaparak ventriküler aritmiye neden olmuştur; amiodaron başlanmalıdır",
+      "Donepezil kolinesteraz inhibisyonuyla vagal tonusu artırarak semptomatik bradikardi, AV blok ve senkop yapabilir; ilaç kesilir veya dozu azaltılır, EKG ve kalp hızı değerlendirilir, metoprolol gibi bradikardik ilaçlar ve antikolinerjikler gözden geçirilir; orta evrede memantin eklenebilir, anti-amyloid antikorlar (lekanemab/donanemab) erken evrede ve ARIA açısından MRG izlemiyle düşünülür"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Bulantı, ishal, karın ağrısı ve terleme kolinesteraz inhibitörlerinin doza bağlı kolinerjik yan etkileridir; doz artırımı tersine etkiyi kötüleştirir. Bradikardi ve AV blok da ilacın vagal etkisiyle ilişkilidir; hafife alınmamalıdır.",
+      "Yanlış: Memantin NMDA antagonistidir ve bradikardi/AV blok yapmaz; bu hastada donepezil kullanımı ve kolinerjik belirtiler (bulantı, ishal, terleme, bradikardi) tabloyu açıklar. Tedavi doz artırımı değil ilacın gözden geçirilmesidir.",
+      "Yanlış: Antikolinerjik ilaçlar kolinesteraz inhibitörlerinin etkisini antagonize eder (bilişsel faydayı azaltır); kolinerjik krizi artırmaz. Bu hastada bradikardi ve GIS belirtileri donepezilin kolinerjik etkisiyle ilişkilidir; antikolinerjik doz artırımı uygun değildir.",
+      "Yanlış: Donepezil ve diğer kolinesteraz inhibitörleri QT uzamasından çok bradikardi, AV blok, senkop ve nadiren torsades yapabilir; amiodaron bu tabloyu kötüleştirebilir. Öncelik ilacın kesilmesi veya dozunun azaltılması ve EKG değerlendirmesidir.",
+      "Doğru: Donepezil, rivastigmin ve galantamin asetilkolinesterazı inhibe ederek sinaptik asetilkolini artırır; vagal tonusu artırdıkları için semptomatik bradikardi, ikinci/üçüncü derece AV blok, senkop ve nadiren torsades de pointes yapabilir. Risk beta-bloker, digoksin, non-dihidropiridin kalsiyum kanal blokeri, amiodaron gibi bradikardik ilaçlarla ve yaşla artar. Yönetim: ilacın kesilmesi veya dozunun azaltılması, EKG ve kalp hızının değerlendirilmesi, eşlik eden bradikardik/antikolinerjik ilaçların gözden geçirilmesi (antikolinerjikler donepezilin etkisini antagonize eder). Orta-şiddetli evrede memantin (NMDA antagonisti) eklenebilir. Anti-amyloid monoklonal antikorlar (lekanemab, donanemab) yalnızca erken evrede (hafif kognitif bozukluk/hafif demans) ve amiloid pozitifliği kanıtlanmış hastalarda düşünülür; ARIA (amiloid ilişkili görüntüleme anormallikleri: ödem, mikrokanama) nedeniyle MRG ile izlem ve APOE ε4 genotipi değerlendirmesi gerekir."
+    ],
+    "trapNote": "Kolinesteraz inhibitörleri: bulantı, ishal, kilo kaybı, kas krampı, bradikardi/AV blok/senkop; kes veya dozu azalt, EKG, bradikardik ilaçları gözden geçir. Memantin orta-şiddetli evrede eklenir. Anti-amyloid antikorlar erken evre + ARIA MRG izlemi.",
+    "bridgeNote": "Alzheimer hastalığında antipsikotikler ajitasyon/psikoz için kısa süreli ve düşük dozda düşünülür; yaşlı demans hastalarında antipsikotik kullanımı artmış mortalite, inme ve düşme riski taşır. Nonfarmakolojik yaklaşımlar öncelikli olmalıdır.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_046",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Tiroid, Antitiroid ve Kemik Metabolizması İlaçları",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Tirotoksikoz tedavisinde kullanılan antitiroid ilaçlarla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Tiyonamidler (metimazol, karbimazol, propiltiyourasil) tiroid peroksidazı inhibe ederek iyodinasyon ve hormon sentezini azaltır; etkileri depolanmış hormonun tükenmesini beklediği için klinik yanıt genellikle 2–6 haftada görülür",
+      "Tiyonamidler tiroid bezindeki foliküler hücreleri kalıcı olarak yok eder ve hipotiroidi eşiği hızla gelişir",
+      "Propiltiyourasil yalnızca periferde T4'ün T3'e dönüşümünü inhibe eder; tiroidde hormon sentezine etkisi yoktur",
+      "Beta-blokerler tiroid peroksidazı inhibe ederek hormon sentezini doğrudan durdurur",
+      "İyot preparatları uzun süreli tedavide ilk basamak antitiroid ilaç olarak önerilir; etkileri sentezi artırmaktır"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Tiyonamidler tiroid peroksidaz (TPO) enzimini inhibe ederek iyodürün oksidasyonu, tirozin iyodinasyonu ve tirozil kalıntılarının eşleşmesini (MIT/DIT → T3/T4) engeller. Bu nedenle yeni hormon sentezi durur ancak bezde depolanmış hormon salınmaya devam ettiğinden tirotoksikoz klinik yanıtı 2–6 haftada ortaya çıkar. Metimazol (karbimazole dönüşür) genellikle tercih edilir; propiltiyourasil ek olarak periferik T4→T3 dönüşümünü inhibe eder ve tiroid fırtınasında veya gebeliğin ilk trimesterinde kullanılır.",
+      "Yanlış: Tiyonamidler hormon sentezini baskılar ancak foliküler hücreleri kalıcı olarak yok etmez; bu kalıcı ablasyon radyoaktif iyot (I-131) veya cerrahi ile sağlanır. Tiyonamidlerle hipotiroidi gelişebilir ancak hızlı ve kalıcı değildir.",
+      "Yanlış: Propiltiyourasil tiroidde TPO'yu inhibe ederek hormon sentezini de baskılar; ek olarak periferik 5'-deiyodinazı inhibe ederek T4→T3 dönüşümünü azaltır. Etkisi hem santral hem periferaldir.",
+      "Yanlış: Beta-blokerler (propranolol) titreme, taşikardi, çarpıntı, anksiyete gibi adrenerjik belirtileri hızla kontrol eder ve yüksek dozda periferik T4→T3 dönüşümünü kısmen azaltır; TPO inhibisyonu yapmaz, hormon sentezini doğrudan durdurmaz.",
+      "Yanlış: İyot preparatları (Lugol, potasyum iyodür) yüksek dozda akut olarak hormon salınımını ve sentezini geçici olarak baskılar (Wolff-Chaikoff etkisi); uzun süreli tedavide etkisi kaçar ve hipertiroidiyi kötüleştirebilir. Tirotoksikozda genellikle preoperatif hazırlık veya tiroid fırtınasında, tiyonamidden sonra kullanılır."
+    ],
+    "trapNote": "Tiyonamidler (metimazol, PTU): TPO inhibisyonu → hormon sentezi ↓; klinik yanıt 2–6 hafta. PTU ek olarak periferik T4→T3 dönüşümünü inhibe eder (tiroid fırtınası, 1. trimester). Beta-blokerler adrenerjik belirtileri hızla kontrol eder.",
+    "bridgeNote": "Tiyonamidlerin en önemli yan etkileri agranülositoz (ateş/boğaz ağrısında kan sayımı), hepatotoksisite (PTU daha çok), cilt döküntüsü, ürtiker, artralji ve ANCA pozitif vaskülittir. Gebelikte 1. trimesterde PTU, sonrasında metimazol tercih edilir; emzirmede düşük doz metimazol veya PTU kullanılabilir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_047",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Tiroid, Antitiroid ve Kemik Metabolizması İlaçları",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "32 yaşında kadın hasta, Graves hastalığı nedeniyle 2 aydır metimazol kullanıyor; son 2 haftadır ilacı kendi kararıyla bırakmış. Son 2 gündür yüksek ateş, çarpıntı, ajitasyon, bulantı-kusma ve bilinç bulanıklığı gelişmesi üzerine acile getiriliyor. Muayenede ateş 40,1 °C, nabız 152/dk ve düzensiz, tansiyon 160/70 mmHg, yaygın tiroidde diffüz guatr, ince tremor ve göz bulguları saptanıyor. EKG'de hızlı ventrikül yanıtlı atriyal fibrilasyon; laboratuvarda TSH baskılı, serbest T4 ve T3 belirgin yüksek.\n\nBu tablonun tanısı ve öncelikli tedavisi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Miksödem koması — hipotiroidiye bağlı hipotermi ve bradikardi; tedavi intravenöz levotiroksin ve steroiddir",
+      "Tiroid fırtınası — tedavide öncelikle propiltiyourasil (T4→T3 dönüşümünü de bloke eder) yükleme dozu, ardından en az 1 saat sonra iyot, beta-bloker (propranolol), steroid, agresif destek ve soğutma; aspirin/NSAID'lerden kaçınılır, defınitif tedavi (radyoaktif iyot/cerrahi) hasta ötiroid hale geldikten sonra planlanır",
+      "Feokromositoma krizi — alfa-bloker öncesi beta-bloker başlanır; tedavi fenoksibenzamin ve sıvıdır",
+      "Nöroleptik malign sendrom — antipsikotik kesilir, bromokriptin ve dantrolen verilir",
+      "Anksiyete atağı — benzodiazepin ve gözlem yeterlidir; antitiroid tedavi gerekmez"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Miksödem koması hipotiroidinin en ağır formudur; hipotermi, bradikardi, bilinç bulanıklığı, hiponatremi ve hipoventilasyon görülür. Bu hastada hipertermi, taşikardi/atriyal fibrilasyon ve serbest T4/T3 yüksekliği tiroid fırtınasını gösterir.",
+      "Doğru: Tiroid fırtınası, tirotoksikozun ateş (>38–40 °C), belirgin taşikardi/atriyal fibrilasyon, kalp yetmezliği, GIS bulguları (bulantı, kusma, ishal, karın ağrısı), ajitasyon/deliryum ve yorgunlukla seyreden hayatı tehdit eden alevlenmesidir; tetikleyiciler enfeksiyon, cerrahi, travma, miyokard infarktüsü, doğum ve antitiroid ilacın bırakılmasıdır. Burch-Wartofsky skoru tanıya yardımcıdır. Tedavi: öncelikle propiltiyourasil yüksek dozla başlanır (hormon sentezini bloke eder ve periferik T4→T3 dönüşümünü inhibe eder); en az 1 saat sonra iyot (Lugol/SSKI) verilir (iyot yüklemesi Wolff-Chaikoff etkisiyle salınımı ve sentezi baskılar; PTU'dan önce verilirse substrat sağlar); beta-bloker (propranolol) taşikardi ve adrenerjik belirtileri kontrol eder; glukokortikoid (stres dozunda hidrokortizon) adrenal yetersizliği önler ve T4→T3 dönüşümünü azaltır; agresif hidrasyon, beslenme, ateş için soğutma, elektrolit ve kalp yetmezliği desteği uygulanır. Aspirin/NSAID'lerden kaçınılır çünkü tiroksini albuminden ayırarak serbest hormonu artırır. Definitif tedavi (I-131 veya tiroidektomi) hasta ötiroid olduktan sonra planlanır.",
+      "Yanlış: Feokromositoma krizi baş ağrısı, terleme, çarpıntı ve ağır kan basıncı yükselmesiyle seyreder; tiroid fonksiyon testleri normaldir. Tedavide önce alfa-bloker (fenoksibenzamin) kullanılır; beta-bloker tek başına verilmez.",
+      "Yanlış: NMS dopamin D2 antagonisti kullanımıyla gelişir; 'kurşun boru' rijidite, CK yüksekliği ve bilinç değişikliği görülür. Bu hastada Graves öyküsü, guatr, yüksek tiroid hormonları ve atriyal fibrilasyon tiroid fırtınasını düşündürür.",
+      "Yanlış: Anksiyete atağında ateş 40 °C, atriyal fibrilasyon ve belirgin tiroid hormon yüksekliği beklenmez; bu hastada altta yatan tirotoksikoz hayatı tehdit edici boyuttadır ve acil antitiroid tedavi gerektirir."
+    ],
+    "trapNote": "Tiroid fırtınası: ateş + taşikardi/AF + SSS bulguları + GIS belirtileri. Tedavi sırası: PTU (veya metimazol) → 1 saat sonra iyot → beta-bloker → steroid + destek/soğutma; aspirin'ten kaçın. Definitif tedavi stabilizasyon sonrası.",
+    "bridgeNote": "Tiroid fırtınası mortalitesi yüksektir; yoğun bakım takibi gerekir. Tetikleyici enfeksiyon araştırılmalı ve tedavi edilmelidir. Beta-bloker olarak propranolol tercih edilir; kalp yetmezliği/astımda dikkatle kullanılır (esmolol veya kalsiyum kanal blokeri alternatif olabilir).",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_048",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Tiroid, Antitiroid ve Kemik Metabolizması İlaçları",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "68 yaşında postmenopozal kadın hasta, kemik dansitometresinde femur boynu T skoru −2,9 saptanması üzerine alendronat tedavisi başlanıyor. Hastanın 10 yıldır reflü yakınması var ve daha önce mide ülseri geçirmiş. Hekim hastaya ilacın nasıl kullanılacağını ve dikkat edilmesi gereken noktaları anlatıyor.\n\nAlendronat tedavisiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Bifosfonatlar osteoklastları uyararak kemik rezorpsiyonunu artırır; bu nedenle kalsiyumla birlikte ve yatar pozisyonda alınmalıdır",
+      "Oral bifosfonatlar yemekle birlikte alındığında emilimi artar; özofajit ve ülser riski yoktur",
+      "Bifosfonatlar osteoklastik kemik rezorpsiyonunu inhibe eder; oral alım sabah aç karnına bol suyla ve en az 30 dakika dik (oturur/ayakta) pozisyonda yapılmalı, sonrasında 30 dakika yatılmamalı ve kahvaltı ertelenmelidir; özofajit/ülser, çene osteonekrozu (diş işlemleri) ve nadiren atipik femur kırığı riski vardır; kalsiyum ve D vitamini yeterli alınmalıdır",
+      "Bifosfonatlar çene osteonekrozu yapmaz; bu nedenle diş çekimi ve implant tedavisi öncesinde ilaç kesilmesine gerek yoktur",
+      "Alendronat ciddi böbrek yetmezliğinde (kreatinin klirensi <30–35 mL/dk) güvenle kullanılır ve doz ayarı gerekmez"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Bifosfonatlar osteoklastların kemik yüzeyine tutunmasını ve rezorpsiyonunu inhibe eder; osteoklastları uyarmaz. Kalsiyumla birlikte alınması emilimi azaltır; dik pozisyon ve aç karnına alım özofajit riskini azaltmak içindir.",
+      "Yanlış: Oral bifosfonatların biyoyararlanımı zaten düşüktür (%0,5–1) ve yemek, kalsiyum, demir, kahve ve antasitler emilimi daha da azaltır. Özofajit ve ülser riski vardır; bu nedenle bol suyla ve dik pozisyonda alınır.",
+      "Doğru: Alendronat ve risedronat gibi oral bifosfonatlar osteoklastik rezorpsiyonu inhibe ederek kemik yoğunluğunu artırır ve kırık riskini azaltır. Kullanım: sabah aç karnına, bol suyla, en az 30 dakika oturur veya ayakta pozisyonda, yatakta değil; ilaçtan sonra 30 dakika yatılmamalı ve kahvaltı/başka ilaçlar beklenmelidir. Yan etkiler: dispepsi, özofajit, özofageal ülser/striktür (özofajit riski nedeniyle dikkat), hipokalsemi (D vitamini ve kalsiyum yeterli olmalı), çene osteonekrozu (invaziv diş işlemleri öncesi önlem), nadiren atipik femur kırığı, kas-iskelet ağrısı, üveit. Ciddi böbrek yetmezliği (CrCl <30–35 mL/dk) oral bifosfonatlarda kontrendikedir. Tedavi süresi genellikle 3–5 yıl olup kırık riskine göre yeniden değerlendirilir (ilaç tatili düşünülebilir).",
+      "Yanlış: Bifosfonatlar ve denosumab çene osteonekrozu riskini artırır; risk diş çekimi, implant ve oral cerrahiyle belirgin yükselir. Bu nedenle invaziv diş işlemleri öncesinde ilaç tedavisinin kesilmesi/ertelenmesi ve diş hekimiyle işbirliği önerilir.",
+      "Yanlış: Oral bifosfonatlar böbrekten atılır ve ciddi böbrek yetmezliğinde (CrCl <30–35 mL/dk) kontrendikedir. Zoledronik asit gibi intravenöz bifosfonatlar da böbrek yetmezliğinde doz/endikasyon açısından dikkatle değerlendirilir."
+    ],
+    "trapNote": "Bifosfonat: osteoklast rezorpsiyonu ↓; oral alım aç karnına + bol su + 30 dk dik; özofajit, çene osteonekrozu, atipik femur kırığı, hipokalsemi; kalsiyum/D yeterli; CrCl <30–35 kontrendike.",
+    "bridgeNote": "Bifosfonatlarda tedavi süresi (genellikle 3–5 yıl) ve ilaç tatili kırık riski, T skoru ve yeni kırık öyküsüne göre değerlendirilir. Çene osteonekrozu riski yüksek hastalarda invaziv diş işlemleri mümkünse tedavi başlanmadan veya ara verilerek yapılır; yara iyileşmesi tamamlanana kadar ilaç yeniden başlanmaz.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_049",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Tiroid, Antitiroid ve Kemik Metabolizması İlaçları",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Kemik metabolizması ve osteoporoz tedavisinde kullanılan ilaçlarla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Denosumab RANKL'ye karşı monoklonal antikordur; osteoklast oluşumunu ve işlevini inhibe eder. Böbrek yoluyla atılmadığı için böbrek yetmezliğinde doz ayarı gerektirmez ancak hipokalsemi riski nedeniyle kalsiyum ve D vitamini desteği ile izlem gerekir",
+      "Teriparatid (PTH 1-34) osteoblastik kemik yapımını uyarır; günde bir kez subkutan uygulanır, tedavi süresi genellikle 2 yılla sınırlıdır ve osteosarkom riski nedeniyle Paget hastalığı, radyasyon öyküsü veya kemik malignitesi olanlarda kontrendikedir",
+      "Bifosfonatlar osteoklastik rezorpsiyonu inhibe eder; hipokalsemiyi önlemek için kalsiyum ve D vitamini alımı yeterli olmalıdır ve oral formlar ciddi böbrek yetmezliğinde kontrendikedir",
+      "Denosumab böbrek yoluyla atıldığı için ciddi böbrek yetmezliğinde kontrendikedir ve doz ayarı gerektirir",
+      "Raloksifen meme kanseri riski yüksek postmenopozal kadınlarda omurga kırıklarını azaltabilir; venöz tromboemboli ve sıcak basması riski nedeniyle dikkat gerektirir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Denosumab RANKL'ye karşı tam insan monoklonal antikordur; osteoklastların farklılaşmasını, aktivasyonunu ve yaşamını engelleyerek kemik rezorpsiyonunu azaltır. Retiküloendotelyal sistemde yıkıldığı için renal atılımı yoktur ve böbrek yetmezliğinde doz ayarı gerekmez; ancak ciddi böbrek yetmezliğinde ve D vitamini eksikliğinde hipokalsemi riski artar, bu nedenle kalsiyum + D vitamini desteği ve izlem gerekir. 6 ayda bir subkutan uygulanır.",
+      "Doğru ifade: Teriparatid rekombinant insan PTH (1-34) parçasıdır; aralıklı uygulandığında osteoblastları uyararak kemik yapımını artırır (anabolik). Günde bir kez subkutan enjekte edilir; tedavi genellikle 2 yılla sınırlıdır (ömür boyu toplam 2 yıl) ve sıçanlarda osteosarkom görüldüğü için Paget hastalığı, açıklanamayan alkalen fosfataz yüksekliği, radyasyon öyküsü ve kemik malignitesi olan hastalarda kontrendikedir. Hiperkalsemi, bulantı, baş ağrısı ve ortostatik hipotansiyon yapabilir.",
+      "Doğru ifade: Bifosfonatlar osteoklastik rezorpsiyonu inhibe eder; etkinlik için kalsiyum ve D vitamini alımı yeterli olmalıdır, aksi halde hipokalsemi gelişebilir. Oral bifosfonatlar ciddi böbrek yetmezliğinde (CrCl <30–35 mL/dk) kontrendikedir; intravenöz zoledronik asit böbrek fonksiyonuna göre doz ve infüzyon süresi ayarlanarak kullanılır.",
+      "YANLIŞ İFADE (Doğru cevap): Denosumab bir monoklonal antikordur ve retiküloendotelyal sistemde yıkılır; böbreklerle atılmadığı için ciddi böbrek yetmezliğinde doz ayarı veya kontrendikasyon yoktur. Ancak böbrek yetmezliğinde hipokalsemi riski arttığından kalsiyum ve D vitamini desteği ve yakın elektrolit takibi gerekir. Tedavi kesildiğinde hızlı kemik rezorpsiyonu geri döndüğü için kırık riskini önlemek amacıyla bifosfonat tedavisine geçilmesi önerilir.",
+      "Doğru ifade: Raloksifen selektif östrojen reseptör modülatörüdür (SERM); kemikte östrojen agonisti olarak rezorpsiyonu azaltır, meme ve uterusta antagonist etki gösterir. Meme kanseri riski yüksek postmenopozal kadınlarda omurga kırıklarını azaltır; venöz tromboemboli, sıcak basması ve bacak krampları riski nedeniyle dikkatli kullanılır ve geçirilmiş VTE'de kontrendikedir."
+    ],
+    "trapNote": "Osteoporoz: bifosfonat (oral: dik pozisyon, özofajit; IV: zoledronik), denosumab (RANKL; renal atılım yok, hipokalsemi, rebound kırık → bifosfonata geçiş), teriparatid (anabolik, 2 yıl, osteosarkom riski), romosozumab (sklerostin; KV risk), raloksifen (SERM; VTE), kalsiyum + D vitamini.",
+    "bridgeNote": "Romosozumab sklerostine karşı monoklonal antikordur; kemik yapımını artırır ve rezorpsiyonu azaltır, ancak miyokard infarktüsü ve inme riskini artırabildiği için kardiyovasküler hastalığı olanlarda dikkatle kullanılır. Tedavi süresi 12 ay ile sınırlıdır ve sonrasında antirezorptif tedaviye geçilir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_050",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Tiroid, Antitiroid ve Kemik Metabolizması İlaçları",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Kalsiyum metabolizması bozukluklarının tedavisinde kullanılan ilaçlarla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Kalsitonin hiperkalsemide uzun süreli idame tedavisinde ilk seçenektir; etkisi haftalar boyunca kaybolmaz",
+      "Bifosfonatlar hiperkalsemi tedavisinde etkisizdir; yalnızca osteoporozda kullanılır",
+      "Glukokortikoidler granülomatöz hastalıklara (sarkoidoz) ve D vitamini intoksikasyonuna bağlı hiperkalsemide etkilidir; tüm hiperkalsemi vakalarında ilk basamak tedavidir",
+      "Hiperkalsemide loop diüretikler sıvı replasmanı yapılmadan tek başına ilk basamak tedavidir",
+      "Cinacalcet kalsiyum duyarlı reseptörü aktive ederek PTH salınımını azaltır; kronik böbrek yetmezliğine bağlı sekonder hiperparatiroidide ve cerrahi uygun olmayan primer hiperparatiroidide kullanılır ve hipokalsemi açısından izlenmelidir"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Kalsitonin osteoklastik rezorpsiyonu inhibe eder ve hiperkalsemide hızlı (saatler içinde) etki gösterir ancak hızlı taşiflaksi geliştiği için etkisi günler içinde azalır; bu nedenle uzun süreli idame tedavisinde ilk seçenek değildir. Ayrıca parenteral kullanımı ve maliyeti sınırlıdır.",
+      "Yanlış: İntravenöz bifosfonatlar (zoledronik asit, pamidronat) hiperkalsemi tedavisinin temel ilaçlarıdır; osteoklastik rezorpsiyonu güçlü şekilde inhibe ederek kalsiyumu düşürürler. Sıvı replasmanından sonra genellikle ilk tercih edilen ajandır.",
+      "Yanlış: Glukokortikoidler granülomatöz hastalıklar (sarkoidoz, tüberküloz), lenfoma ve D vitamini intoksikasyonu gibi 1,25-dihidroksi D vitamini aracılı hiperkalsemide etkilidir; tüm hiperkalsemide ilk basamak değildir. Hiperkalseminin ilk tedavisi agresif intravenöz salin ile volum replasmanıdır.",
+      "Yanlış: Loop diüretikler (furosemid) ancak sıvı replasmanıyla normovolemi sağlandıktan sonra idrar kalsiyum atılımını artırmak için düşünülebilir; tek başına ve volüm açığı olan hastada kullanımı kontrendikedir, ilk basamak değildir.",
+      "Doğru: Cinacalcet paratiroid hücrelerindeki kalsiyum duyarlı reseptöre (CaSR) allosterik olarak bağlanır ve reseptörün kalsiyuma duyarlılığını artırarak PTH salınımını azaltır. Kronik böbrek yetmezliğinde diyaliz hastalarında sekonder hiperparatiroidi, primer hiperparatiroidide cerrahi uygun olmayan hastalar ve paratiroid karsinomunda kullanılır. Hipokalsemi, bulantı, kusma, miyalji ve QT uzaması yapabilir; serum kalsiyum, fosfor ve PTH düzeyleri izlenir. Ayrıca yüksek doz D vitamini analogları ve fosfat bağlayıcılar (kalsiyum asetat, sevelamer, lantanum karbonat) sekonder hiperparatiroidi yönetiminde kullanılır."
+    ],
+    "trapNote": "Cinacalcet: CaSR aktivatörü → PTH ↓; sekonder hiperparatiroidi (diyaliz) ve cerrahi uygun olmayan primer HPT; hipokalsemi izlemi. Hiperkalsemi: önce IV salin, sonra bifosfonat (zoledronik) ± kalsitonin, denosumab; granülomatöz/D intoksikasyonunda steroid.",
+    "bridgeNote": "Hiperkalsemi tedavisinde önce volüm ve hidrasyon düzeltilir; ardından bifosfonat (zoledronik asit 4 mg IV, böbrek fonksiyonuna göre), inatçı veya bifosfonata dirençli vakada denosumab düşünülür. Kalsitonin hızlı etki için ilk 24–48 saatte eklenebilir ama taşiflaksi nedeniyle uzun süreli kullanılmaz. Şiddetli hiperkalsemide hemodiyaliz (özellikle kalp yetmezliği veya böbrek yetmezliği varsa) uygulanabilir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_051",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Sulfonilüre grubu oral antidiyabetiklerle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Pankreatik beta hücrelerindeki ATP'ye duyarlı potasyum kanalını kapatarak insülin salınımını uyarır; hipoglisemi (özellikle uzun etkili gliburid/klorpropamid, yaşlı ve böbrek yetmezliği olanlarda) ve kilo alımı başlıca yan etkileridir",
+      "Periferik dokularda insülin duyarlılığını artırarak etki gösterir; hipoglisemi yapmaz",
+      "Başlıca etkileri GLP-1 düzeyini artırarak kilo kaybı sağlamaktır",
+      "Böbrek yetmezliği olan yaşlı hastalarda güvenli oldukları için doz ayarı gerektirmez",
+      "K-ATP kanalını açarak beta hücresini hiperpolarize eder ve insülin salınımını baskılar"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Sulfonilüreler (gliburid, glipizid, glimepirid; klorpropamid) beta hücresi zarındaki ATP'ye duyarlı potasyum (K-ATP) kanalının sulfonilüre reseptörüne (SUR1) bağlanır, kanalı kapatır; hücre depolarize olur, voltaj kapılı kalsiyum kanalları açılır ve insülin salınır. Tetiklenen hipoglisemi özellikle uzun etkili ajanlarda, yaşlılarda, böbrek/karaciğer yetmezliğinde, yemek atlandığında veya alkolle risklidir; kilo alımı görülebilir. Glinidler (repaglinid, nateglinid) aynı kanalı daha kısa süreli kapatır ve öğün öncesi alınır.",
+      "Yanlış: İnsülin duyarlılığını artıran ilaçlar biguanidler (metformin) ve tiazolidindionlardır (pioglitazon); sulfonilüreler insülin salgısını uyarır ve hipoglisemi yapabilir.",
+      "Yanlış: GLP-1 reseptör agonistleri (semaglutid, liraglutid) ve DPP-4 inhibitörleri inkretin sistemini hedefler; sulfonilürelerin böyle bir etkisi yoktur.",
+      "Yanlış: Sulfonilüreler böbrekte biriken aktif metabolitler (özellikle gliburid) nedeniyle yaşlı ve böbrek yetmezliği olan hastalarda hipoglisemi riskini belirgin artırır; doz dikkatle ayarlanmalı veya başka ilaç tercih edilmelidir.",
+      "Yanlış: Sulfonilüreler K-ATP kanalını kapatır (açmaz); diazoksid K-ATP kanalını açarak insülin salınımını baskılar ve hipoglisemi tedavisinde kullanılır."
+    ],
+    "trapNote": "Sulfonilüreler: SUR1'e bağlanır → K-ATP kanalı kapanır → depolarizasyon → insülin salınır. Hipoglisemi (gliburid/klorpropamid uzun etkili) ve kilo alımı; yaşlı/böbrek yetmezliğinde dikkat.",
+    "bridgeNote": "Klorpropamid ayrıca nadiren SIADH benzeri hiponatremi yapabilir. Sulfonilüreye yanıtın kaybolması (sekonder yetmezlik) beta hücre fonksiyonunun ilerlemesiyle ilişkilidir ve tedaviye inkretin/insülin eklenmesi gerekir. SGLT2 inhibitörlerini sulfonilüre ile birlikte kullanırken hipoglisemi riski arttığından sulfonilüre dozu azaltılabilir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_052",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "55 yaşında erkek hasta, tip 2 diabetes mellitus (HbA1c %8,4), obezite (VKİ 34 kg/m²), koroner arter hastalığı (geçirilmiş miyokard infarktüsü) ve eGFR 62 mL/dk/1,73 m² ile takip ediliyor. Halen metformin kullanıyor; kan şekeri kontrolü yetersiz. Hekim kilo kaybı sağlayan ve kardiyovasküler riski azaltan bir tedavi eklemek istiyor.\n\nBu hastada metformine eklenmesi en uygun ilaç grubu ve gerekçesi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Sulfonilüre — insülin salınımını uyarır, kilo kaybı sağlar ve kardiyovasküler mortaliteyi azaltır",
+      "GLP-1 reseptör agonisti (semaglutid, liraglutid, dulaglutid) veya SGLT2 inhibitörü — her ikisi de kardiyovasküler olayları azaltır ve kilo kaybına yardımcı olur; GLP-1 agonistlerinin başlıca yan etkileri bulantı, kusma, ishal ve kabızlıktır, nadiren pankreatit ve safra kesesi hastalığı görülebilir ve tiroid C hücreli karsinomu (MEN2) öyküsünde kontrendikedir",
+      "Tiazolidindion (pioglitazon) — kardiyovasküler riski azaltır, kilo kaybı sağlar ve kalp yetmezliğinde güvenlidir",
+      "İnsülin tek başına ilk ek tedavi olmalıdır; kilo alımı ve hipoglisemi riski nedeniyle diğer ilaçlar tercih edilmez",
+      "DPP-4 inhibitörü — belirgin kilo kaybı sağlar ve kardiyovasküler mortaliteyi GLP-1 agonistlerinden daha fazla azaltır"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Sulfonilüreler kilo alımına ve hipoglisemiye yol açar; kardiyovasküler olayları azalttığına dair kanıt yoktur. Obez ve koroner arter hastası olan bu hastada tercih edilmez.",
+      "Doğru: GLP-1 reseptör agonistleri ve SGLT2 inhibitörleri, kardiyovasküler hastalığı olan tip 2 diyabetli hastalarda majör kardiyovasküler olayları azalttığı gösterilmiş ilaçlardır. GLP-1 agonistleri iştahı azaltır, kilo kaybı sağlar; başlıca yan etkileri GIS (bulantı, kusma, ishal, kabızlık), nadiren pankreatit ve safra taşı/kolesistit, enjeksiyon yeri reaksiyonlarıdır. Medüller tiroid karsinomu öyküsü/aile öyküsü (MEN2) ve akut pankreatit öyküsünde kontrendikedir; ciddi gastroparezide dikkatli kullanılır. SGLT2 inhibitörleri kilo kaybı yapar, kalp yetmezliği ve kronik böbrek hastalığında organ koruması sağlar; öglisemik diyabetik ketoasidoz, genital mikotik enfeksiyonlar ve volüm azalması yapabilir. Bu hastada iki gruptan biri seçilebilir; kan şekeri hedefine göre kombinasyon da düşünülebilir.",
+      "Yanlış: Pioglitazon insülin duyarlılığını artırır ancak sıvı retansiyonu, ödem, kilo alımı ve kalp yetmezliğini kötüleştirme riski taşır; kemik kırığı ve mesane kanseri riski tartışmalıdır. Obez ve kardiyovasküler hastalığı olan bu hastada kilo kaybı sağlamaz ve ilk tercih değildir.",
+      "Yanlış: İnsülin etkili bir tedavidir ancak kilo alımı ve hipoglisemi riski taşır; bu hastada kilo kaybı ve kardiyovasküler koruma hedeflendiğinden GLP-1 agonisti veya SGLT2 inhibitörü ile başlanması daha uygundur. İnsülin, ciddi hiperglisemi veya katabolik durumda tercih edilir.",
+      "Yanlış: DPP-4 inhibitörleri kilo açısından nötrdür (kilo kaybı yapmaz) ve kardiyovasküler faydaları GLP-1 reseptör agonistleri veya SGLT2 inhibitörlerinden daha azdır. Ayrıca GLP-1 reseptör agonistleriyle birlikte kullanılmamalıdır."
+    ],
+    "trapNote": "KV hastalığı olan T2DM: GLP-1 RA (kilo ↓, KV risk ↓; GIS yan etki, pankreatit, MTC/MEN2 kontrendike) veya SGLT2i (kilo ↓, HF/CKD koruma; öglisemik DKA, genital enfeksiyon). Pioglitazon: ödem, HF, kilo ↑.",
+    "bridgeNote": "Metformin sonrası ek tedavide hastanın komorbiditeleri belirleyicidir: aterosklerotik KV hastalık → GLP-1 RA veya SGLT2i; kalp yetmezliği/CKD → SGLT2i; obezite → GLP-1 RA (veya tirzepatid); hipoglisemi riski yüksek yaşlı → DPP-4i; maliyet/uyum sorunu → sulfonilüre. Bu karar 2026 ADA/EASD kılavuzlarının ortak önerileriyle uyumludur.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_053",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Antidepresanlar ve Anksiyolitikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "78 yaşında kadın hasta, depresyon nedeniyle 3 haftadır sertralin ve hipertansiyon için hidroklorotiyazid kullanıyor. Son 2 gündür halsizlik, bulantı, kafa karışıklığı ve bir kez nöbet geçirmesi üzerine acile getiriliyor. Laboratuvarda sodyum 118 mEq/L, idrar osmolaritesi yüksek, plazma osmolaritesi düşük, tiroid ve adrenal fonksiyon testleri normal saptanıyor; beyin görüntülemesi normal.\n\nBu tablonun en olası nedeni ve yönetimi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Sertralin dozunun yetersizliği — depresyonun ağırlaşması hiponatremiye yol açmıştır; doz artırılmalıdır",
+      "Serotonin sendromu — klonus ve hipertermi ön plandadır; sodyum düşüklüğü beklenen bir bulgudur",
+      "SSRI ve tiazid ilişkili hiponatremi/SIADH — ilaçların kesilmesi, semptomatik hiponatremide hipertonik salin ile dikkatli düzeltme ve sıvı kısıtlaması; yaşlılarda hiponatremi riski düşük olan bupropion veya mirtazapin gibi bir alternatife geçiş düşünülür ve sodyum izlenir",
+      "Hiponatremi yalnızca tiazide bağlıdır ve SSRI ile ilişkisizdir; tiazid kesilip sertralin aynı dozda sürdürülmelidir",
+      "SIADH'nin tek tedavisi hipertonik salindir; ilaçların kesilmesi gerekmez"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Sertralin yetersizliği depresif belirtileri artırır ancak ciddi hiponatremi ve nöbet yapmaz. Bu tablo SSRI'nin bilinen ciddi yan etkisi olan SIADH/hiponatremiyle uyumludur; doz artırımı tehlikelidir.",
+      "Yanlış: Serotonin sendromunda ajitasyon, klonus, hiperrefleksi, terleme ve hipertermi görülür; hiponatremi tipik değildir. Bu hastada ön planda olan bulgu ciddi hiponatremi ve nöbettir.",
+      "Doğru: SSRI'lar (özellikle yaşlılarda, kadınlarda, düşük vücut ağırlığı olanlarda ve tiazid diüretiği kullananlarda) antidiüretik hormon (ADH) salınımını artırarak uygunsuz ADH sendromu (SIADH) benzeri hiponatremi yapabilir. Bulgular halsizlik, bulantı, konfüzyon, baş ağrısı, nöbet ve komadır; şiddet hiponatremi (>48 saatte geliştiyse) hızlı düzeltilirse osmotik demiyelinizasyon sendromu riski taşır. Yönetim: sorumlu ilaçların (SSRI ve tiazid) kesilmesi, semptomatik/nöbetli hastada %3 NaCl ile sodyumun kontrollü yükseltilmesi (ilk 24 saatte <8–10 mEq/L artış), sıvı kısıtlaması; düzelme sonrası depresyon tedavisi için hiponatremi riski daha düşük olan bupropion veya mirtazapin gibi bir alternatif düşünülür ve sodyum izlenir.",
+      "Yanlış: Tiazid diüretikleri hiponatremiyi tetikleyebilir ancak SSRI'lar da SIADH yaparak katkıda bulunur; sertralinin aynı dozda sürdürülmesi hiponatremiyi tekrarlatabilir. Her iki ilacın gözden geçirilmesi ve alternatif antidepresan düşünülmesi gerekir.",
+      "Yanlış: SIADH tedavisinde öncelikle altta yatan nedenin (ilaç) kesilmesi ve sıvı kısıtlaması uygulanır; hipertonik salin yalnızca şiddetli semptomatik hiponatremide ve yavaş infüzyonla kullanılır. İlaçların kesilmemesi hiponatreminin tekrarlamasına yol açar."
+    ],
+    "trapNote": "SSRI hiponatremi/SIADH: yaşlı, kadın, düşük kilo, tiazid birlikte kullanımı; bulantı, konfüzyon, nöbet. Tedavi: ilaçları kes, semptomatikse %3 NaCl (ilk 24 saatte <8–10 mEq/L), sıvı kısıtlaması; bupropion/mirtazapin alternatif.",
+    "bridgeNote": "Hiponatremi düzeltme hızı kritik önemdedir: kronik hiponatremi (>48 saat) hızlı düzeltilirse osmotik demiyelinizasyon sendromu (kilitli kalma sendromu) gelişebilir. Bu nedenle nörolojik semptom yoksa düzeltme saatte 0,5 mEq/L'yi geçmemelidir. Yaşlı hastada antidepresan başlanırken sodyum düzeyi başlangıçta ve tedavi sırasında izlenmelidir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_054",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Antidepresanlar ve Anksiyolitikler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Antidepresanlar ve anksiyolitiklerle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "SSRI'ların en sık yan etkileri bulantı, ishal, baş ağrısı ve cinsel işlev bozukluğudur; tedaviye yanıt genellikle 2–4 haftada alınır",
+      "Bupropion nöbet riski nedeniyle epilepsi, bulimiya nervoza ve yeme bozukluğu olan hastalarda kontrendikedir; cinsel yan etki yapmaz ve kilo alımına neden olmaz",
+      "Flumazenil benzodiazepin reseptör antagonistidir; trisiklik antidepresan aşırı dozunda nöbet riski nedeniyle kullanılmaz ve TSA aşırı dozunun tedavisinde sodyum bikarbonat kullanılır",
+      "Trisiklik antidepresan aşırı dozunun klasik EKG bulgusu QT kısalmasıdır; tedavide ilk basamak intravenöz kalsiyum ve fizostigmindir",
+      "MAO inhibitörleri tiramin içeren gıdalarla hipertansif kriz (peynir reaksiyonu) yapabilir ve serotonerjik ilaçlarla serotonin sendromu riski taşır"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: SSRI'ların en sık yan etkileri bulantı, ishal, karın ağrısı, baş ağrısı, uykusuzluk veya sedasyon, terleme ve cinsel işlev bozukluğudur (gecikmiş ejakülasyon, libido azalması, anorgazmi). Klinik yanıt sinaptik adaptasyon nedeniyle genellikle 2–4 haftada ortaya çıkar.",
+      "Doğru ifade: Bupropion norepinefrin-dopamin geri alım inhibitörüdür; epilepsi, yeme bozukluğu (bulimiya, anoreksiya), kafa travması öyküsü, alkol/sedatif yoksunluğu ve yüksek dozda nöbet riski nedeniyle kontrendikedir. Cinsel yan etki yapmaz, kilo aldırmaz ve sigara bırakmada kullanılır.",
+      "Doğru ifade: Flumazenil benzodiazepin bağlanma bölgesinin kompetitif antagonistidir; benzodiazepin doz aşımında solunum depresyonunu düzeltir ancak bağımlı hastada kesilme nöbeti, TSA aşırı dozunda veya miks intoksikasyonda nöbet riskini artırdığı için önerilmez. TSA aşırı dozunda QRS genişlemesi ve ventriküler aritmide intravenöz sodyum bikarbonat kullanılır.",
+      "YANLIŞ İFADE (Doğru cevap): Trisiklik antidepresan aşırı dozunun klasik EKG bulguları QRS genişlemesi, PR ve QT uzamasıdır (QT kısalması değil). Tedavide hava yolu-solunum-dolaşım desteği, QRS >100 ms veya ventriküler aritmide intravenöz sodyum bikarbonat, nöbet için benzodiazepin ve hipotansiyonda sıvı/vazopressör kullanılır; kalsiyum infüzyonu ve fizostigmin TSA aşırı dozunda önerilmez.",
+      "Doğru ifade: MAO inhibitörleri gastrointestinal MAO-A'yı da inhibe ettiğinden tiramin içeren gıdalar (olgun peynir, fermente sosis, soya sosu, bira, bakla) ile hipertansif kriz (peynir reaksiyonu) gelişebilir. Serotonerjik ilaçlarla (SSRI, SNRI, TSA, tramadol, meperidin, triptan, linezolid) birlikte kullanımı serotonin sendromuna yol açar."
+    ],
+    "trapNote": "TSA aşırı dozu: QRS genişlemesi + QT uzaması + aritmi + nöbet; tedavi NaHCO3, benzodiazepin, vazopressör. Fizostigmin ve flumazenil önerilmez. Bupropion: nöbet riski, cinsel yan etki yok. MAOI + tiramin = hipertansif kriz.",
+    "bridgeNote": "Antidepresanların hepsi başlangıç döneminde anksiyete, ajitasyon ve intihar düşüncesini geçici olarak artırabilir; 25 yaş altı hastalarda ilk haftalarda yakın izlem gerekir. Antidepresan kombinasyonları (SSRI + SNRI, SSRI + bupropion gibi) kontrollü yapılmalı ve serotonerjik yük açısından değerlendirilmelidir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_055",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Antidepresanlar ve Anksiyolitikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "28 yaşında kadın hasta, doğumdan 2 hafta sonra ortaya çıkan ağlama nöbetleri, umutsuzluk, bebeğine karşı ilgisizlik, uykusuzluk ve değersizlik duygularıyla başvuruyor; kendine zarar verme düşüncesi yok, psikotik bulgusu yok. Emzirmekte olduğunu ve ilaç kullanmaktan çekindiğini belirtiyor.\n\nBu hastada farmakolojik tedavi seçimiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Emzirme döneminde tüm antidepresanlar kesin kontrendikedir; ilaç düşünülüyorsa emzirme hemen sonlandırılmalıdır",
+      "Postpartum depresyonda antidepresanların etkinliği kanıtlanmadığı için yalnızca psikoterapi verilmelidir",
+      "Lityum emzirme döneminde bebeğe hiç geçmediği için ilk tercih edilmesi gereken ajandır",
+      "Floksetin anne sütüne en az geçen antidepresandır ve bebekte hiçbir yan etki yapmaz",
+      "Sertralin gibi anne sütüne düşük miktarda geçen SSRI'lar tercih edilebilir; ilaç konakta yarar-zarar değerlendirmesiyle başlanır, bebek uyku, huzursuzluk, beslenme ve büyüme açısından izlenir; psikoterapi ile birlikte kullanılabilir ve emzirme genellikle sürdürülür"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Emzirme döneminde antidepresan kullanımı mutlak kontrendikasyon değildir; çoğu SSRI anne sütüne düşük miktarda geçer ve tedavi edilmeyen postpartum depresyonun anne ve bebek için riskleri daha büyüktür. Emzirmenin sürdürülmesi genellikle önerilir.",
+      "Yanlış: Psikoterapi (bilişsel davranışçı terapi, kişilerarası terapi) etkilidir ancak orta-şiddetli postpartum depresyonda antidepresan tedavi sıklıkla gerekir; farmakolojik tedavinin etkinliği çalışmalarla gösterilmiştir. Hafif vakalarda psikoterapi tek başına denenebilir.",
+      "Yanlış: Lityum anne sütüne geçer ve bebekte toksisite (hipotoni, letarji, dehidratasyon) yapabilir; emzirme döneminde tercih edilmez. Lityum daha çok postpartum psikozda ve bipolar bozuklukta düşünülür; bu hastada psikoz yoktur.",
+      "Yanlış: Floksetin uzun yarı ömrü ve aktif metaboliti nedeniyle anne sütüne görece fazla geçer ve bebekte irritabilite, uyku bozukluğu ve gastrointestinal belirtiler yapabilir; en düşük geçişli ilaç değildir. Sertralin ve paroksetin genellikle anne sütüne düşük miktarda geçer.",
+      "Doğru: Postpartum depresyon tedavisinde sertralin (ve paroksetin) anne sütüne düşük miktarda geçtiği ve veri birikimi geniş olduğu için tercih edilen SSRI'lardır. Emziren annede antidepresan başlanırken bebeğin gestasyon yaşı, doğum ağırlığı ve eşlik eden durumlar değerlendirilir; bebekte irritabilite, uyku hali, beslenme güçlüğü, kilo alımı ve büyüme izlenir. İlaç genellikle emzirmeden hemen sonra alınarak bebeğin maruziyeti azaltılabilir. Hafif vakalarda psikoterapi tek başına yeterli olabilir; orta-şiddetli, psikotik veya intihar riski olan vakalarda acil psikiyatrik değerlendirme ve hastaneye yatış gerekir; hormonal (östrojen) tedavi ve yeni ajanlar (breksanolon) seçilmiş vakalarda düşünülür."
+    ],
+    "trapNote": "Postpartum depresyon + emzirme: sertralin/paroksetin (anne sütüne düşük geçiş) tercih edilir; psikoterapi eklenir; bebekte sedasyon, irritabilite, beslenme ve kilo izlenir. Psikoz/intihar riski → acil psikiyatri.",
+    "bridgeNote": "Postpartum depresyon taramasında Edinburgh Doğum Sonrası Depresyon Ölçeği kullanılır; tedavisiz bırakılan depresyon anne-bebek bağlanmasını, bebeğin bilişsel ve duygusal gelişimini olumsuz etkiler. Breksanolon FDA onaylı ilk postpartum depresyona özgü ilaçtır (GABA-A reseptöründe nörosteroid pozitif allosterik modülatör); emzirme sırasında kullanımı ve sedasyon riski açısından değerlendirme gerekir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_056",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Tiroid, Antitiroid ve Kemik Metabolizması İlaçları",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "48 yaşında kadın hasta, Graves hastalığı nedeniyle antitiroid ilaç kullanıyor; ilaç yan etkisi gelişmesi üzerine definitif tedavi planlanıyor. Son adeti 2 hafta gecikmiş ve gebelik testi pozitif saptanıyor. Hekim radyoaktif iyot (I-131) tedavisini düşünüyor.\n\nBu hastada I-131 tedavisi ve Graves hastalığının yönetimiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Gebelik ve emzirme I-131 tedavisi için kesin kontrendikasyonlar arasındadır; I-131 plasentayı geçerek fetal tiroid ablasyonu ve hipotiroidiye yol açabilir. Bu hastada tiroid fonksiyonları tiyonamid ile kontrol altına alınır (ilk trimesterde propiltiyourasil, sonrasında metimazol), definitif tedavi doğum ve emzirme dönemi sonrasına ertelenir; I-131 sonrası en sık görülen geç yan etki kalıcı hipotiroididir ve tiroid hormon replasmanı gerekir",
+      "I-131 gebelikte güvenlidir; fetusta tiroid dokusuna yerleşmediği için bu hastada hemen uygulanabilir ve hipotiroidi yapmaz",
+      "I-131 tedavisi yalnızca bezdeki hormon depolarını boşaltır, hormon sentezini etkilemez ve kalıcı hipotiroidiye neden olmaz; tiroid fonksiyon testlerinin izlenmesi gerekmez",
+      "I-131 tedavisi sonrası hipertiroidi kalıcı olarak düzelmez; hastaların çoğunda antitiroid ilaçlara ömür boyu devam edilmesi gerekir",
+      "I-131 tedavisi sonrası hipertiroidi belirtileri saatler içinde kaybolur, kalıcı hipotiroidi gelişmez ve izlem gerekmez"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Radyoaktif iyot (I-131) oral alınır ve tiroid foliküler hücreleri tarafından tutularak beta ışıması ile bezde ablasyon yapar. Gebelikte fetal tiroid 10–12. haftalardan sonra iyot tutmaya başladığı için I-131 fetal tiroid ablasyonu ve ağır hipotiroidiye (kretinizm) neden olabilir; emzirme döneminde de süte geçer. Bu nedenle gebelik ve emzirme kesin kontrendikasyonlardır; tedavi doğum ve emzirme sonrasına ertelenir, gebelikte tiroid fonksiyonları tiyonamidlerle (ilk trimesterde PTU, ikinci trimesterden itibaren metimazol) kontrol edilir ve anne tiroid hormonları fetüsü aşırı baskılamayacak şekilde en düşük etkili dozda tutulur. I-131 sonrası görülen geç ve sık yan etki kalıcı hipotiroididir (10 yılda %50–80); hastalar levotiroksin replasmanı için izlenir. Tedavi sonrası ilk günlerde radyasyon tiroiditi nedeniyle geçici tirotoksikoz alevlenmesi olabilir ve oftalmopati riski nedeniyle aktif Graves oftalmopatisi olanlarda dikkat gerekir.",
+      "Yanlış: I-131 plasentayı geçer ve fetal tiroid dokusunda tutularak ablasyon ve kalıcı hipotiroidiye yol açar; bu nedenle gebelikte kesin kontrendikedir. Ayrıca I-131 geç dönemde kalıcı hipotiroidiye neden olur.",
+      "Yanlış: I-131 beta ışımasıyla foliküler hücreleri hasarlar ve bezin hormon sentezleme yeteneğini kalıcı olarak ortadan kaldırır; sonuçta hastaların büyük kısmında kalıcı hipotiroidi gelişir ve tiroid fonksiyonları düzenli izlenir.",
+      "Yanlış: I-131 tedavisi Graves hastalığında kalıcı hipotiroidi oranı yüksek, etkin bir definitif tedavidir; hastaların çoğunda antitiroid ilaçlara ömür boyu devam edilmesi gerekmez, aksine levotiroksin replasmanı gerekebilir.",
+      "Yanlış: I-131 sonrası hipertiroidi belirtileri haftalar içinde geriler, ilk günlerde radyasyon tiroiditi nedeniyle geçici alevlenme olabilir; kalıcı hipotiroidi sık görüldüğü için tiroid fonksiyonlarının düzenli izlenmesi zorunludur."
+    ],
+    "trapNote": "I-131: gebelik/emzirmede kesin kontrendike (fetal tiroid ablasyonu); tedavi sonrası geç ve sık yan etki kalıcı hipotiroidi; geçici radyasyon tiroiditi; aktif oftalmopatide dikkat. Gebede PTU (1. trimester) → metimazol.",
+    "bridgeNote": "Graves hastalığında definitif tedavi seçenekleri (tiroidektomi, I-131) hakkında hasta tercihi ve klinik durum (guatr boyutu, oftalmopati, gebelik planı) belirleyicidir. Tiroidektomi öncesi antitiroid + beta-bloker + Lugol solüsyonu ile hazırlık yapılır ve postoperatif hipokalsemi (paratiroid hasarı) ile reküren larengeal sinir yaralanması açısından izlem gerekir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_057",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Tiroid, Antitiroid ve Kemik Metabolizması İlaçları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "29 yaşında kadın hasta, 8 haftalık gebeliği sırasında çarpıntı, terleme, tremor ve kilo kaybı yakınmalarıyla başvuruyor. TSH baskılı, serbest T4 yüksek ve TRAb pozitif saptanarak Graves hastalığı tanısı konuyor. Hastaya antitiroid tedavi başlanması planlanıyor.\n\nGebeliğin ilk trimesterinde bu hastanın tedavisiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Gebeliğin ilk trimesterinde metimazol ilk tercih olmalıdır; propiltiyourasil hepatotoksisite riski nedeniyle ilk trimesterde kontrendikedir",
+      "İlk trimesterde propiltiyourasil tercih edilir (metimazolün aplasia cutis ve özofagus atrezisi gibi malformasyonlarla ilişkisi nedeniyle), ikinci trimesterden itibaren metimazole geçilir; en düşük etkili doz kullanılır, anne tiroid fonksiyonları ve fetal gelişim izlenir ve radyoaktif iyot kesinlikle kontrendikedir",
+      "Gebelikte antitiroid ilaçların hiçbiri plasentayı geçmediği için fetüs etkilenmez; doz sınırlaması ve fetal izlem gerekmez",
+      "Gebelikte tirotoksikoz tedavisinde ilk seçenek radyoaktif iyot ablasyonudur; antitiroid ilaçların tümü teratojenik olduğu için kullanılmaz",
+      "İlk trimesterde propiltiyourasil yerine beta-bloker tek başına yeterlidir; beta-blokerler tiroid hormon sentezini kalıcı olarak durdurur ve fetüs üzerinde yan etkisi yoktur"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: İlk trimesterde metimazol tercih edilmez; metimazolün nadir görülen aplasia cutis konjenita, özofagus/anal atrezi ve koanal atrezi gibi malformasyonlarla ilişkisi vardır. Bu nedenle 1. trimesterde propiltiyourasil tercih edilir; sık hepatotoksisite riski ilk tercihi değiştirmez.",
+      "Doğru: Gebelikte Graves hastalığı tedavisinde antitiroid seçimi trimesterlere göre yapılır: organogenez dönemi olan ilk trimesterde propiltiyourasil (PTU) tercih edilir çünkü metimazolün konjenital malformasyonlarla (aplasia cutis, özofagus/anal atrezi) ilişkili olduğu bildirilmiştir; ikinci trimesterden itibaren, PTU'nun nadir ama şiddetli hepatotoksisite riskini önlemek için metimazole geçilir ve doğuma kadar metimazol kullanılır. Her iki ilaç da plasentayı geçer; anne serum serbest T4 değeri normalin üst sınırına yakın tutulmaya çalışılır, en düşük etkili doz seçilir, fetal büyüme ve guatr ultrasonografiyle izlenir. Radyoaktif iyot fetustaki tiroidi ablate ederek ağır hipotiroidiye yol açacağından kesinlikle kontrendikedir. Beta-blokerler (propranolol) semptom kontrolünde yardımcıdır ama hormon sentezini durdurmaz ve uzun süreli kullanımı fetal büyüme geriliği riski taşır; TRAb plasentayı geçtiği için fetal/neonatal tirotoksikoz açısından izlem gerekir.",
+      "Yanlış: Tiyonamidler placentayı geçer ve fetal tiroidi baskılayarak fetal guatr ve hipotiroidiye yol açabilir; bu nedenle doz mümkün olan en düşük düzeyde tutulur ve fetal gelişim izlenir. Plasentayı geçmedikleri bilgisi yanlıştır.",
+      "Yanlış: Radyoaktif iyot gebelikte kesin kontrendikedir; fetal tiroid ablasyonu ve ağır hipotiroidiye yol açar. Antitiroid ilaçlar gebelikte uygun seçildiğinde ve doğru izlendiğinde güvenle kullanılır.",
+      "Yanlış: Beta-blokerler yalnızca adrenerjik semptomları kontrol eder, tiroid hormon sentezini durdurmaz ve tiroid fırtınası dahil kalıcı kontrol sağlamaz. Uzun süreli kullanımda fetal büyüme geriliği, bradikardi ve neonatal hipoglisemi riski vardır."
+    ],
+    "trapNote": "Gebelikte Graves: 1. trimester PTU (metimazol malformasyonu), 2. trimesterden sonra metimazol (PTU hepatotoksisitesi); en düşük etkili doz, anne fT4 izlemi, fetal USG; I-131 kontrendike; TRAb → fetal/neonatal tirotoksikoz izlemi.",
+    "bridgeNote": "Gebede antitiroid dozu anne serbest T4 değerini normal referans aralığının üst sınırına yakın tutacak şekilde ayarlanır; aşırı baskılama fetal hipotiroidiye yol açar. Doğum sonrası tiroid fonksiyonları değişebileceğinden postpartum tiroidit ve Graves alevlenmesi açısından takip gerekir; emzirmede düşük doz metimazol veya PTU güvenli kabul edilir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_058",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Tiroid, Antitiroid ve Kemik Metabolizması İlaçları",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Hipokalsemi ve D vitamini metabolizması bozukluklarının tedavisiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Semptomatik hipokalsemide (tetani, nöbet, laringospazm) ilk tedavi oral kalsiyum karbonat ve D vitamini preparatlarıdır; intravenöz tedavi gerekmez",
+      "Aktif D vitamini analogları (kalsitriol, alfasidol) kronik böbrek yetmezliğinde 1-alfa hidroksilasyon bozulduğu için etkisizdir",
+      "Akut semptomatik hipokalsemide intravenöz kalsiyum glukonat yavaş infüzyonla verilir, EKG izlenir ve eşlik eden hipomagnezemi düzeltilir; kronik hipokalsemide oral kalsiyum ile birlikte kalsitriol veya D vitamini analoğu kullanılır ve böbrek yetmezliğinde aktif D vitamini analoğu tercih edilir",
+      "Hipokalsemi tedavisinde magnezyum düzeyinin önemi yoktur; hipomagnezemi kalsiyum yanıtını etkilemez ve magnezyum replasmanı gerekmez",
+      "Kalsiyum tuzları tiamin, tetrasiklin ve florokinolonların emilimini artırır; bu ilaçlarla birlikte verilmesi tedaviyi kolaylaştırır"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Akut semptomatik hipokalsemide (tetani, nöbet, laringospazm, QT uzaması) tedavi intravenöz kalsiyum glukonattır; oral tedavi yavaş etkilidir ve acil durumu düzeltmez. İnfüzyon sırasında EKG izlenir ve kalsiyumun doku dışına kaçmasını (nekroz, ekstravazasyon) önlemek için dikkatli uygulanır.",
+      "Yanlış: Aktif D vitamini analogları (kalsitriol, alfasidol) 25-hidroksivitamin D'nin böbrekteki 1-alfa hidroksilasyon basamağını baypas eder, doğrudan etki gösterir ve kronik böbrek yetmezliğinde (sekonder hiperparatiroidi ve hipokalsemi tedavisinde) tercih edilir.",
+      "Doğru: Akut semptomatik hipokalsemide intravenöz kalsiyum glukonat (%10, 10–20 mL) yavaş infüzyonla verilir ve gerekirse sürekli infüzyonla sürdürülür; kardiyak izlem ve QT takibi yapılır. Hipomagnezemi varsa, kalsiyum tesirini sağlamak için magnezyum sülfat replasmanı gerekir; hipoparatiroidi, D vitamini eksikliği, kronik böbrek hastalığı ve hipomagnezemi hipokalseminin sık nedenleridir. Kronik tedavide oral kalsiyum karbonat/sitrat ile birlikte D vitamini (D2/D3) veya aktif analoğu (kalsitriol) kullanılır; kronik böbrek yetmezliği ve hipoparatiroidide kalsitriol, alfasidol veya paratiroid hormon analoğu (teriparatid) tercih edilir. D vitamini analogları hiperkalsemi ve hiperfosfatemi yapabildiği için kalsiyum, fosfor ve kreatinin izlenir. Oral kalsiyum ile tiyazid kullanımında hiperkalsemi riski artar; loop diüretikler kalsiyum düzeyini düşürür.",
+      "Yanlış: Hipomagnezemi paratiroid hormon salınımını azaltır ve periferik PTH etkisine direnç yaratır; magnezyum düzeltilmeden hipokalsemi tedaviye yanıt vermez. Bu nedenle hipokalsemide magnezyum düzeyi ölçülmeli ve eksikse replasman yapılmalıdır.",
+      "Yanlış: Kalsiyum tuzları barsakta tetrasiklinler, florokinolonlar, demir ve bifosfonatların emilimini azaltır (şelasyon); bu nedenle kalsiyum bu ilaçlardan 2–4 saat ara verilerek kullanılmalıdır."
+    ],
+    "trapNote": "Hipokalsemi: akut semptomatik → IV kalsiyum glukonat + EKG + Mg düzelt; kronik → oral kalsiyum + D vitamini / kalsitriol (böbrek yetmezliği ve hipoparatiroidide aktif analoğu). Kalsiyum, tetrasiklin/florokinolon/demir emilimini azaltır.",
+    "bridgeNote": "Kalsiyum-fosfor metabolizması yakından ilişkilidir: D vitamini fazlalığında (intoksikasyon, granülomatöz hastalık) hiperkalsemi ve hiperfosfatemi; hipoparatiroidide hipokalsemi ve hiperfosfatemi görülür. Kalsiyum karbonat ve sevelamer gibi fosfat bağlayıcılar kronik böbrek hastalığında hiperfosfatemi yönetiminde kullanılır; kalsiyum içeren bağlayıcıların yüksek dozda damar kalsifikasyonu ve adinamik kemik hastalığı riski nedeniyle doz ve kalsiyum düzeyi izlenir.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
+  },
+  {
+    "id": "mcq_farm_059",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": true,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "64 yaşında kadın hasta, düşük ejeksiyon fraksiyonlu kalp yetmezliği (EF %30), tip 2 diabetes mellitus ve kronik böbrek hastalığı (eGFR 45 mL/dk/1,73 m²) nedeniyle metformin ve empagliflozin kullanıyor. Son 1 haftadır ishal geçirdiği ve sıvı alımının azaldığı öğreniliyor. Bulantı, kusma, karın ağrısı, derin solunum ve konfüzyon yakınmalarıyla acile getiriliyor; kan şekeri 210 mg/dL, pH 7,18, anyon açığı yüksek ve keton pozitif saptanıyor.\n\nBu hastanın tablosu ve tedavisiyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Aldığı ilaç öglisemik diyabetik ketoasidozu tetiklemiş olabilir; SGLT2 inhibitörleri metabolik stres, ishal, cerrahi veya açlık gibi durumlarda ketozisi başlatabilir",
+      "Tedavide empagliflozin ve metformin geçici olarak kesilir, intravenöz sıvı, insülin infüzyonu, potasyum ve kan şekeri normal veya yakın-normal seyrederken bile glukoz desteği uygulanır",
+      "Öglisemik DKA'da kan şekeri belirgin yükselmeyebilir; tanı pH düşüklüğü, anyon açığı yüksekliği ve keton pozitifliğiyle konur, beta-hidroksibütirat ölçümü yol gösterici olabilir",
+      "SGLT2 inhibitörleri pankreatik beta hücrelerinden insülin salınımını artırarak etki gösterir ve hipoglisemi riskini belirgin şekilde yükseltir; bu nedenle ketozis veya DKA yapmaz",
+      "Empagliflozin düşük ejeksiyon fraksiyonlu kalp yetmezliğinde ve kronik böbrek hastalığında kardiyovasküler ölüm ve hastane yatışlarını azaltır; genital mikotik enfeksiyonlar, volüm azalması ve nadiren Fournier gangreni yan etkileri arasındadır"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: SGLT2 inhibitörleri (empagliflozin, dapagliflozin, kanagliflozin) proksimal tübülde sodyum-glukoz kotransporter 2'yi inhibe ederek glukozüri ve natriürez yapar; açlık, ishal, kusma, cerrahi, sepsis ve yoğun egzersiz gibi metabolik stres durumlarında insülin azalması/glukagon artışı ile ketozis gelişebilir. Bu tablo öglisemik DKA olarak adlandırılır ve kan şekeri normal veya orta düzeyde yüksek olabilir. İlaç akut hastalık, cerrahi öncesi dönemde geçici olarak kesilmelidir.",
+      "Doğru ifade: Öglisemik DKA tedavisi klasik DKA ile benzerdir: SGLT2 inhibitörü ve metformin kesilir, intravenöz sıvı ile volüm açığı düzeltilir, insülin infüzyonu başlanır (ketozisi baskılamak içindir; kan şekeri düşük veya yakın-normal olduğundan yeterli glukoz infüzyonu eklenir), potasyum düzeyi izlenip yerine konur, tetikleyici neden araştırılır. Bikarbonat yalnızca ciddi asidozda (pH <6,9) düşünülür.",
+      "Doğru ifade: SGLT2 inhibitörü ilişkili DKA'da kan şekeri genellikle 250 mg/dL'nin altında olabilir; tanı pH <7,3, bikarbonat düşüklüğü, anyon açığı artışı ve ketonemi/ketonüriye dayanır. Kan ketonu ölçümünde beta-hidroksibütirat değeri idrar ketonundan daha güvenilir bilgi verir; klinik şüpheyle birlikte değerlendirilmelidir.",
+      "YANLIŞ İFADE (Doğru cevap): SGLT2 inhibitörleri pankreatik beta hücrelerinden insülin salınımını artırmaz; etkileri böbrekte glukoz atılımını artırmaya dayanır, insülinden bağımsızdır ve tek başına hipoglisemiye yol açmaz. Tam tersine metabolik stres durumlarında ketozis ve öglisemik DKA riskini artırabilir. Bu nedenle büyük cerrahi, akut hastalık veya uzun süreli açlık öncesinde ilaç geçici olarak kesilir ve ketoasidoz belirtileri açısından hasta bilgilendirilir.",
+      "Doğru ifade: SGLT2 inhibitörleri EMPA-REG, DAPA-HF, EMPEROR gibi çalışmalarda kalp yetmezliği yatışlarını ve kardiyovasküler mortaliteyi azaltmıştır; kronik böbrek hastalığında da progresyonu yavaşlatır. Yan etkileri: poliüri, volüm azalması/hipotansiyon, genital mikotik enfeksiyonlar, nadiren Fournier gangreni, öglisemik DKA, üriner enfeksiyon riskinde hafif artış. Ciddi böbrek yetmezliğinde (başlangıçta eGFR <20) glisemik kontrol için kullanılmaz ancak kalp yetmezliği/böbrek koruması için düşük dozda sürdürülebilir."
+    ],
+    "trapNote": "SGLT2i: glukozüri + natriürez; HFrEF ve KBH'da organ koruma. Yan etki: öglisemik DKA (açlık, ishal, cerrahi, sepsis), genital mikotik enfeksiyon, volüm azalması, nadiren Fournier. DKA'da ilaç kesilir, IV sıvı + insülin + glukoz + potasyum.",
+    "bridgeNote": "SGLT2 inhibitörleri öglisemik DKA açısından postoperatif dönemde de risklidir; elektif cerrahide ilaç genellikle 3–4 gün önce (empagliflozin/dapagliflozin) kesilir ve euglisemik ketoasidoz belirtileri (bulantı, kusma, karın ağrısı, halsizlik, solunum güçlüğü) hasta ve yakınlarına öğretilir. SGLT1/2 inhibitörü olan kanaglifozin barsakta glukoz emilimini de azaltır ve daha fazla osmolal diyare yapabilir.",
+    "reference": "Katzung Temel ve Klinik Farmakoloji (16. baskı)"
+  },
+  {
+    "id": "mcq_farm_060",
+    "session": "TTBT",
+    "branch": "Farmakoloji",
+    "subtopic": "Endokrin ve Metabolik Farmakoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "72 yaşında erkek hasta, tip 2 diabetes mellitus nedeniyle metformin ve gliburid kullanıyor. Kronik böbrek hastalığı (eGFR 28 mL/dk/1,73 m²) mevcut. Son 1 aydır iki kez sabah açlıkta terleme, titreme, çarpıntı ve bilinç bulanıklığıyla acile başvurmuş; acilde kan şekeri 42 mg/dL saptanmış ve intravenöz glukozla düzelmiş.\n\nBu hastada tekrarlayan hipogliseminin en olası nedeni ve tedavi yaklaşımı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Metformine bağlı hipoglisemi ve laktik asidoz; metformin kesilir ve intravenöz bikarbonat başlanır",
+      "Hipogliseminin nedeni açlık ve ileri yaştır; gliburid dozu artırılarak kan şekeri hedefi sıkılaştırılmalıdır",
+      "Sulfonilüre dozu artırılmalı ve HbA1c hedefi %6,0'ya düşürülmelidir; böbrek yetmezliği hipoglisemi riskini azaltır",
+      "Tekrarlayan hipoglisemi insülin tedavisinin başlanmasını gerektirir; insülin böbrek yetmezliğinde hipoglisemi yapmaz",
+      "Uzun etkili sulfonilüre gliburidin böbrek yetmezliğinde biriken aktif metabolitleri hipoglisemiye yol açmıştır; gliburid kesilir, metformin uygun dozda sürdürülür ve renal atılım gerektirmeyen linagliptin (veya doz ayarlı başka bir DPP-4 inhibitörü) gibi hipoglisemi riski düşük bir ajan başlanır; HbA1c hedefi yaş ve komorbiditeye göre bireyselleştirilir"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Metformin tek başına hipoglisemi yapmaz; etkisi glukoneogenez azalması ve insülin duyarlılığının artmasına dayanır. Laktik asidoz nadir bir yan etkidir ve bu hastada klinik tablo hipoglisemiyi göstermektedir, bikarbonat tedavisi gerekmez.",
+      "Yanlış: Açlık ve ileri yaş hipoglisemi riskini artıran etkenlerdir ancak asıl neden gliburidin uzun etkili olması ve böbrek yetmezliğinde biriken aktif metabolitleridir. Gliburid dozunu artırmak hipoglisemiyi daha da ağırlaştırır; yaşlı ve komorbiditesi olan hastada sıkı HbA1c hedefi önerilmez.",
+      "Yanlış: Kronik böbrek hastalığı sulfonilürelerin (özellikle gliburid) birikimini artırarak hipoglisemi riskini yükseltir, azaltmaz. Bu hastada sulfonilüre dozunu artırmak ve %6,0 HbA1c hedefi tehlikelidir; hedef yaş, komorbidite ve hipoglisemi öyküsüne göre bireyselleştirilir (örneğin %7,5–8,0).",
+      "Yanlış: İnsülin tedavisi hipoglisemi yapabilir; özellikle kronik böbrek hastalığında insülin klirensi azaldığı için hipoglisemi riski artar ve düşük dozla başlanması gerekir. Bu hastada öncelikle hipoglisemiye neden olan gliburid kesilmelidir.",
+      "Doğru: Gliburid (glibenklamid) pankreatik beta hücrelerindeki K-ATP kanalını kapatarak insülin salınımını uyarır; kısmen böbrekten atılan aktif metabolitleri renal fonksiyon azaldığında birikir ve uzun süreli, tekrarlayan hipoglisemiye (özellikle yaşlı, aç kalan, böbrek/karaciğer yetmezliği olan hastalarda) yol açar. Yönetim: gliburid kesilir; metformin eGFR 30'un altında dikkatle (düşük dozda ve kontrast/akut hastalıkta geçici kesilerek) kullanılmaya devam edilebilir veya dozu azaltılır. Renal atılım gerektirmeyen linagliptin (>90% safra yoluyla atılır) hipoglisemi riski düşük bir seçenektir; diğer DPP-4 inhibitörleri (sitagliptin, saksagliptin) renal doz ayarı gerektirir. GLP-1 reseptör agonistleri veya SGLT2 inhibitörleri de komorbiditeye göre düşünülebilir. Yaşlı ve kırılgan hastada HbA1c hedefi bireyselleştirilir ve glisemik hedef gevşetilir; hipoglisemi eğitimi ve glukoz izlemi yapılır."
+    ],
+    "trapNote": "Gliburid: uzun etkili sulfonilüre, aktif metabolitler böbrekte birikir → yaşlı/KBH'da tekrarlayan hipoglisemi. Tedavi: gliburid kes; linagliptin (safra atılımı, doz ayarı yok) veya SGLT2i/GLP-1 RA; HbA1c hedefini bireyselleştir.",
+    "bridgeNote": "Sulfonilüreler içinde glipizid daha kısa etkili ve inaktif metabolitleri nedeniyle yaşlılarda nispeten daha güvenlidir; glimepirid ise uzun etkilidir ve doz bir kez/gün verilir. DPP-4 inhibitörleri arasında linagliptin renal atılım gerektirmezken sitagliptin, saksagliptin, vildagliptin (karaciğer) ve alogliptin böbrek fonksiyonuna göre ayarlanır.",
+    "reference": "Goodman & Gilman Farmakolojik Tedavinin Temelleri (14. baskı)"
   }
 ]

@@ -98,5 +98,155 @@
     "isTrue": false,
     "explanation": "YANLIŞ: Epifizde 'sabun köpüğü' dev hücreli kemik tümörüne aittir; Ewing sarkomu diyafizde 'soğan zarı' periost reaksiyonu yapar.",
     "reference": "Robbins Basic Pathology (11. baskı)"
+  },
+  {
+    "id": "tf_pat_011",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — Hücre Hasarı ve Nekroz",
+    "statement": "Granülasyon dokusu anjiyogenez, fibroblast proliferasyonu ve gevşek tip III kollajen içerir; olgun skarda ise tip I kollajen baskındır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Granülasyon dokusu yara iyileşmesinin proliferatif evresinde oluşur; yeni kapillerler, fibroblastlar ve tip III kollajen içerir. Remodelasyonda tip III kollajen MMP'lerle yıkılıp tip I kollajene dönüşür ve olgun skar oluşur.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_012",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — Hücre Hasarı ve Nekroz",
+    "statement": "Keloidler yara sınırları içinde kalır ve zamanla geriler; hipertrofik skarlar ise yara sınırını aşar ve nüks eder.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Tam tersi doğrudur. Keloid yara sınırını aşar, gerilemez ve eksizyondan sonra sık nüks eder; hipertrofik skar yara sınırı içinde kalır ve genellikle zamanla geriler.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_013",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — Hücre Hasarı ve Nekroz",
+    "statement": "Tüm amiloid tipleri beta-kıvrımlı tabaka yapısına sahiptir ve Kongo kırmızısıyla polarize ışıkta elma yeşili çift kırılma verir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Amiloidin ortak yapısal özelliği antiparalel beta-kıvrımlı tabakadır; Kongo kırmızısı bu yapıya bağlanır ve polarize ışıkta elma yeşili çift kırılma gösterir. Tip ayrımı immünhistokimya veya kütle spektrometrisiyle yapılır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_014",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — Hücre Hasarı ve Nekroz",
+    "statement": "AL amiloidozunda fibril proteini serum amiloid A'dır ve kronik inflamatuvar hastalıklara ikincildir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: AL amiloidozunda fibril proteini immünoglobulin hafif zinciridir (sıklıkla lambda) ve plazma hücre diskrazisiyle ilişkilidir. Serum amiloid A kaynaklı olan tip AA amiloidozudur ve kronik inflamatuvar hastalıklara ikincildir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_015",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "statement": "Tip IV hipersensitivite T hücre aracılıdır, 48–72 saatte gelişir ve T hücreleriyle pasif transfer edilebilir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Tip IV gecikmiş hipersensitivite CD4+ Th1/Th17 ve CD8+ sitotoksik T hücreleri aracılığıyla gelişir; IFN-γ, TNF-α ve IL-17 salınımı makrofaj ve nötrofilleri aktive eder. Reaksiyon 48–72 saatte belirginleşir ve canlı T hücreleriyle pasif olarak transfer edilebilir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_016",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "statement": "Anafilakside ilk basamak tedavi intravenöz kortikosteroiddir; adrenalin yalnızca dirençli vakalarda kullanılır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Anafilakside ilk ve hayat kurtarıcı tedavi intramüsküler adrenalin (uyluk ön-dış kasına) olup geciktirilmemelidir. Kortikosteroid ve antihistaminik yardımcı tedavidir; etkileri gecikmiş olduğundan tek başına adrenalinin yerini tutmaz.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_017",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — Hücre Hasarı ve Nekroz",
+    "statement": "Karaciğer fibrozisinde hepatik stellat hücreler TGF-β ve PDGF ile aktive olur, myofibroblastlara dönüşür ve kollajen biriktirir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Disse aralığındaki hepatik stellat (Ito) hücreleri TGF-β ve PDGF etkisiyle myofibroblastlara dönüşür, vitamin A depolarını kaybeder ve tip I/III kollajen sentezler. Sinüzoid kapillerizasyonu eşlik eder; bu süreç siroza ilerleyebilir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_018",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "statement": "Rh hemolitik hastalığında anne IgG anti-D antikorları plasentadan geçmez; hastalık T hücre aracılı tip IV mekanizmayla gelişir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Rh hemolitik hastalığı tip II hipersensitivite örneğidir. Rh negatif annede oluşan anti-D IgG antikorları plasentadan fetüse geçer, Rh pozitif fetal eritrositlere bağlanır ve dalak makrofajlarında ekstravasküler hemoliz yapar. T hücre aracılı mekanizma değildir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_019",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "statement": "RB1 germ hattı mutasyonu taşıyan bireylerde retinoblastom erken yaşta, sıklıkla bilateral ve multifokal gelişir; osteosarkom riski de artar.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Kalıtsal retinoblastomda RB1 mutasyonu tüm hücrelerde bulunur; retinada ikinci somatik hit gelişince tümör oluşur. Bu nedenle tümör erken yaşta, sıklıkla bilateral ve multifokaldir; osteosarkom gibi ikincil tümör riski de artmıştır.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_020",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "statement": "Onkogenler genellikle işlev kaybı mutasyonlarıyla ortaya çıkar ve tümör gelişimi için her iki allelin inaktivasyonu gerekir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Onkogenler proto-onkogenlerin kazanım işlevli mutasyonlarıyla oluşur ve tek allel değişikliğiyle baskın etki gösterir. İşlev kaybı ve iki allelin inaktivasyonu tümör baskılayıcı genler (RB1, TP53, APC gibi) için geçerlidir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_021",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "statement": "Foliküler lenfomada t(14;18) translokasyonu BCL2 genini IGH promotörüne yaklaştırarak anti-apoptotik BCL2 aşırı ekspresyonuna yol açar.",
+    "isTrue": true,
+    "explanation": "DOĞRU: t(14;18)(q32;q21) translokasyonunda BCL2 geni immünoglobulin ağır zincir (IGH) promotörünün kontrolüne girer; BCL2 anti-apoptotik proteini aşırı eksprese edilir ve germinal merkez B hücreleri apoptozdan kaçar. Foliküler lenfoma CD20+, CD10+, BCL2+ immünfenotip gösterir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_022",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "statement": "Granülomatöz polianjiitis p-ANCA/anti-MPO ile ilişkilidir ve granülomatöz inflamasyon içermez.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Granülomatöz polianjiitis (GPA) sıklıkla c-ANCA/anti-PR3 pozitiftir ve nekrotizan granülomatöz inflamasyon içerir. p-ANCA/anti-MPO daha çok mikroskobik polianjiitis ve eozinofilik granülomatöz polianjiitis ile ilişkilidir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_023",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Genel Patoloji — İnflamasyon ve Neoplazi",
+    "statement": "Poliarteritis nodoza küçük damarları tutar, ANCA pozitiftir ve kresentli glomerülonefritle seyreder.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Poliarteritis nodoza orta boy kas arterlerini tutan nekrotizan bir vaskülittir; ANCA negatiftir ve glomerülonefrit tipik değildir. Renal arter tutulumu hipertansiyona yol açar; anjiyografide mikroanevrizmalar görülür.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_024",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Jinekolojik Patoloji",
+    "statement": "Servikal skuamöz hücreli karsinomda yüksek riskli HPV E6 proteini p53'ü, E7 proteini pRb'yi inaktive eder.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Yüksek riskli HPV (özellikle 16 ve 18) E6 proteini p53'ün ubikütin aracılı degradasyonunu hızlandırır; E7 proteini pRb'yi inaktive ederek E2F'yi serbest bırakır. Sonuçta G1/S kontrol noktası bozulur, p16 aşırı eksprese edilir ve koilositoz-CIN-invaziv karsinom dizisi gelişir.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
+  },
+  {
+    "id": "tf_pat_025",
+    "session": "TTBT",
+    "branch": "Patoloji",
+    "subtopic": "Jinekolojik Patoloji",
+    "statement": "Tam hidatidiform mol triploid karyotipe sahiptir ve fetal doku içerir; parsiyel mol ise diploid olup persistans riski komplet mole göre daha yüksektir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Tam (komplet) hidatidiform mol diploid (46,XX veya 46,XY) karyotipe sahiptir, tüm kromozomlar paternal kaynaklıdır ve fetal doku içermez; persistans riski daha yüksektir. Parsiyel mol ise genellikle triploiddir (69,XXY), fetal doku içerebilir ve persistans riski düşüktür.",
+    "reference": "Robbins & Cotran Patolojinin Temel İlkeleri (10. baskı)"
   }
 ]
