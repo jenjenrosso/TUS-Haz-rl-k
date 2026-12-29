@@ -33,21 +33,21 @@ void main() {
     openDbs.clear();
   });
 
-  test('1. Tohumlama: boş DB -> initialize() -> 348/380/168/91 ve content_version = 8',
+  test('1. Tohumlama: boş DB -> initialize() -> 373/410/176/96 ve content_version = 9',
       () async {
     final db = createMemoryDb();
     final store = StudyStore(database: db);
     await store.initialize();
 
-    expect(await db.select(db.mcqQuestions).get(), hasLength(348));
-    expect(await db.select(db.flashcards).get(), hasLength(380));
-    expect(await db.select(db.trueFalseItems).get(), hasLength(168));
-    expect(await db.select(db.studyNotes).get(), hasLength(91));
+    expect(await db.select(db.mcqQuestions).get(), hasLength(373));
+    expect(await db.select(db.flashcards).get(), hasLength(410));
+    expect(await db.select(db.trueFalseItems).get(), hasLength(176));
+    expect(await db.select(db.studyNotes).get(), hasLength(96));
 
     final versionRow = await (db.select(db.contentMeta)
           ..where((t) => t.key.equals(ContentSeeder.metaContentVersionKey)))
         .getSingle();
-    expect(versionRow.value, '8');
+    expect(versionRow.value, '9');
 
     final seededAtRow = await (db.select(db.contentMeta)
           ..where((t) => t.key.equals(ContentSeeder.metaSeededAtKey)))
@@ -69,10 +69,10 @@ void main() {
     final store2 = StudyStore(database: db);
     await store2.initialize();
 
-    expect(store2.mcqs, hasLength(348));
-    expect(store2.flashcards, hasLength(380));
-    expect(store2.trueFalses, hasLength(168));
-    expect(store2.studyNotes, hasLength(91));
+    expect(store2.mcqs, hasLength(373));
+    expect(store2.flashcards, hasLength(410));
+    expect(store2.trueFalses, hasLength(176));
+    expect(store2.studyNotes, hasLength(96));
 
     store1.dispose();
     store2.dispose();
@@ -138,13 +138,13 @@ void main() {
     expect(reseeded, isTrue);
 
     final mcqsAfter = await db.select(db.mcqQuestions).get();
-    expect(mcqsAfter, hasLength(348));
+    expect(mcqsAfter, hasLength(373));
     expect(mcqsAfter.any((r) => r.id == 'mcq_obsolete_999'), isFalse);
 
     final versionRow = await (db.select(db.contentMeta)
           ..where((t) => t.key.equals(ContentSeeder.metaContentVersionKey)))
         .getSingle();
-    expect(versionRow.value, '8');
+    expect(versionRow.value, '9');
 
     // İlerleme tabloları eksiksiz korunmalı
     expect(await db.select(db.mcqAttempts).get(), hasLength(1));
@@ -379,10 +379,10 @@ void main() {
     expect(await db.select(db.tfResults).get(), isEmpty);
     expect(await db.select(db.readNotes).get(), isEmpty);
 
-    expect(await db.select(db.mcqQuestions).get(), hasLength(348));
-    expect(await db.select(db.flashcards).get(), hasLength(380));
-    expect(await db.select(db.trueFalseItems).get(), hasLength(168));
-    expect(await db.select(db.studyNotes).get(), hasLength(91));
+    expect(await db.select(db.mcqQuestions).get(), hasLength(373));
+    expect(await db.select(db.flashcards).get(), hasLength(410));
+    expect(await db.select(db.trueFalseItems).get(), hasLength(176));
+    expect(await db.select(db.studyNotes).get(), hasLength(96));
     expect(store.branchPerformances, isEmpty);
 
     store.dispose();
@@ -441,7 +441,7 @@ void main() {
     final db = createMemoryDb();
     final store = StudyStore(database: db);
     await store.initialize();
-    expect(await db.select(db.mcqQuestions).get(), hasLength(348));
+    expect(await db.select(db.mcqQuestions).get(), hasLength(373));
 
     // Sürümü düşür ve bozuk JSON döndüren loader ile tekrar dene
     await db.into(db.contentMeta).insertOnConflictUpdate(
@@ -470,7 +470,7 @@ void main() {
     ).seedIfNeeded();
 
     expect(seeded, isFalse);
-    expect(await db.select(db.mcqQuestions).get(), hasLength(348));
+    expect(await db.select(db.mcqQuestions).get(), hasLength(373));
     final versionRow = await (db.select(db.contentMeta)
           ..where((t) => t.key.equals(ContentSeeder.metaContentVersionKey)))
         .getSingle();

@@ -438,5 +438,195 @@
     "trapNote": "I-131 gebelik ve emzirmede kesin kontrendikedir; sütten kesilme sonrası ve 6 ay gebelik erteleme gerekir. Bifosfonatlar primer hiperparatiroidi adenomunu iyileştirmez. Düzeltilmiş kalsiyum = ölçülen Ca + 0,8 × (4,0 − albümin); magnezyum düşükse hipokalsemi düzelmez.",
     "bridgeNote": "Ailevi hipokalsiürik hiperkalsemi idrar kalsiyumu düşük, benign seyirlidir ve cerrahi gerektirmez; litiyum ve tiyazidler hiperkalsemiyi tetikleyebilir. Kalsiyum, fosfor ve PTH birlikte değerlendirilmelidir.",
     "reference": "Endocrine Society Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_016",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji — Glomerüler Hastalıklar ve Kronik Böbrek Hastalığı",
+    "title": "Glomerüler Hastalıklar ve Kronik Böbrek Hastalığı: Nefritik–Nefrotik Ayrım, Biyopsi ve Renal Replasman",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Glomerüler hastalıklar aktif idrar sedimenti, proteinüri düzeyi ve kompleman tüketimiyle sınıflandırılır; CKD ise evre, albuminüri ve komplikasyon yönetimiyle ele alınır. Bu föy nefritik-nefrotik ayrımından kresentik GN aciline ve diyaliz endikasyonlarına kadar pratik çerçeveyi özetler.",
+    "keyPoints": [
+      "Nefritik sendrom: dismorfik eritrosit, eritrosit silindiri, hipertansiyon, oligüri, hafif-orta proteinüri; nedenler postinfeksiyöz GN, IgA nefropatisi, lupus nefriti, kresentik GN. Nefrotik sendrom: proteinüri >3,5 g/gün, hipoalbüminemi, ödem, hiperlipidemi, lipidüri",
+      "Kompleman C3 düşük: poststreptokokal GN, MPGN/C3 glomerülopati, lupus nefriti, kriyoglobulinemi. IgA nefropatisi: ÜSYE'yi izleyen 1–3 gün içinde gros hematüri, C3 normal; poststreptokokal GN'de latent dönem 1–3 hafta, C3 8 haftada düzelir",
+      "Nefrotik sendrom nedenleri: çocukta minimal değişiklik (%90 steroid yanıtlı), erişkinde FSGS ve membranöz nefropati; membranözde anti-PLA2R, diken-diken görünüm ve en yüksek tromboemboli riski; tedavi destek + rituksimab veya siklofosfamid+steroid",
+      "Kresentik GN renal acildir: anti-GBM (lineer IgG, Goodpasture = akciğer kanaması + GN), immün kompleks (lupus, poststreptokokal) ve pauci-immün (ANCA) tipleri; tanı C3/C4, ANCA, anti-GBM, ANA ve hızlı biyopsiyle; tedavi pulse steroid + siklofosfamid/rituksimab ± plazmaferez",
+      "CKD evreleri eGFR (G1–G5) ve albuminüri (A1–A3) ile; komplikasyonlar anemi, CKD-MBD, normal anyon açıklı metabolik asidoz, hiperkalemi ve kardiyovasküler hastalıktır. Diyaliz endikasyonları AEIOU: Asidoz, Elektrolit (refrakter hiperkalemi), İntoksikasyon, Overload, Üremi",
+      "ADPKD: PKD1/PKD2, bilateral kistler, hipertansiyon, karaciğer kistleri, intrakraniyal anevrizma; tolvaptan hastalık ilerlemesini yavaşlatır. CKD'de metformin eGFR <30'da kesilir; NSAİİ, aminoglikozid ve nefrotoksik kontrasttan kaçınılır"
+    ],
+    "confusions": [
+      {
+        "title": "Nefritik mi nefrotik sendrom mu?",
+        "left": "Nefritik: aktif idrar sedimenti (dismorfik eritrosit, eritrosit silindiri), hipertansiyon, oligüri, hafif-orta proteinüri; glomerüler inflamasyon",
+        "right": "Nefrotik: proteinüri >3,5 g/gün, hipoalbüminemi, ödem, hiperlipidemi, yağ cisimcikleri/lipidüri; podosit hasarı"
+      },
+      {
+        "title": "IgA nefropatisi mi poststreptokokal GN mi?",
+        "left": "IgA nefropatisi: ÜSYE sonrası 1–3 gün içinde gros hematüri, C3 normal, serum IgA yüksek olabilir",
+        "right": "Poststreptokokal GN: enfeksiyondan 1–3 hafta sonra nefritik sendrom, C3 düşük (8 haftada düzelir), ASO pozitif"
+      },
+      {
+        "title": "Minimal değişiklik mi FSGS mi?",
+        "left": "Minimal değişiklik: ışık mikroskobisi normal, EM'de ayak süreci silinmesi; steroid tedavisine %90 yanıt",
+        "right": "FSGS: fokal segmental sklerozan lezyonlar; erişkinde daha dirençli proteinüri, steroid direnci sık, kalsinörin inhibitörü gerekebilir"
+      }
+    ],
+    "trapNote": "Nefrotik sendromda tromboemboli ve enfeksiyon (kapsüllü bakteri) riski artar; nefritik sendromda ise sıvı yükü, hipertansiyon ve hiperkalemi hızla yönetilmelidir. Kresentik GN'de biyopsi ve seroloji tedaviyi geciktirmeden alınmalıdır.",
+    "bridgeNote": "Glomerülonefrit tablosunda ilk üç soru: aktif idrar sedimenti var mı, C3 düşük mü, proteinüri miktarı ne? CKD'de ise eGFR + albuminüri ile evrele, anemiyi (EPO + demir) ve CKD-MBD'yi (fosfor, PTH, kalsitriol) birlikte değerlendir.",
+    "reference": "KDIGO Glomerular Diseases Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_017",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları — HIV/AIDS ve Fırsatçı Enfeksiyonlar",
+    "title": "HIV/AIDS ve Fırsatçı Enfeksiyonlar: CD4 Basamakları, ART ve Profilaksi",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "HIV yönetimi üç sacayağı üzerine kuruludur: erken ve etkili ART, CD4 sayısına göre fırsatçı enfeksiyon tanısı-tedavisi ve profilaksi. Bu föy PCP, kriptokokal menenjit, toksoplazmoz, MAC/CMV basamaklarını ve temas profilaksisini özetler.",
+    "keyPoints": [
+      "Tanı: 4. nesil antijen/antikor tarama testi → reaktifse HIV-1/2 antikor ayrım testi → gerekiyorsa HIV RNA. Akut HIV'de ve yenidoğanda antikor negatif olabilir, RNA yüksektir. CD4 <200 AIDS tanımı; CD4 yüzdesi <14% ciddi immünsüpresyon",
+      "ART tüm hastalara CD4'ten bağımsız başlanır: 2 NRTI (tenofovir/emtrisitabin veya abakavir/lamivudin) + integraz inhibitörü (dolutegravir/biktegravir) ya da dolutegravir/lamivudin. Abakavir öncesi HLA-B*5701 testi; viral yük 4–8 haftada izlenir",
+      "CD4 basamakları: <200 PCP; <100 toksoplazmoz ve kriptokokal menenjit; <50 MAC ve CMV. PCP: subakut dispne, kuru öksürük, bilateral perihilar infiltrasyon, LDH yüksek; TMP-SMX 21 gün, PaO2 <70 veya A-a >35 ise prednizon eklenir",
+      "Kriptokokal menenjit: L-amfoterisin B + flusitosin 2 hafta → flukonazol 8 hafta konsolidasyon → idame; artmış ICP için seri lomber drenaj ve ART'ın 4–6 hafta ertelenmesi. Toksoplazmoz: halka tarzı kitleler, pirimetamin + sülfadiazin + folinik asit",
+      "Profilaksi: PCP CD4 <200 → TMP-SMX; toksoplazmoz IgG(+) ve CD4 <100 → TMP-SMX; MAC CD4 <50 → azitromisin/klaritromisin (ART ile viral baskılanmada gerekmez). Kesme CD4 >200 (en az 3 ay) sonrası değerlendirilir",
+      "PEP: en geç 72 saat içinde (ideal ilk 2 saat) 28 gün tenofovir/emtrisitabin + dolutegravir/raltegravir; bazal HIV testi, 4–6. hafta ve 3. ayda tekrar. IRIS: ART sonrası 1–3 ayda ateş/alevlenme; ağır vakada steroid, öncelik fırsatçı enfeksiyon tedavisi ve uygun ART zamanlaması"
+    ],
+    "confusions": [
+      {
+        "title": "IRIS riski hangi durumda ART'ı erteler?",
+        "left": "Kriptokokal menenjit ve tüberküloz menenjiti: antifungal/antitüberküloz tedavi başladıktan 4–6 (TB'de 2–8) hafta sonra ART",
+        "right": "PCP ve diğer çoğu fırsatçı enfeksiyonda ART erken (1–2 hafta içinde) başlanır; gecikme mortaliteyi artırır"
+      },
+      {
+        "title": "Toksoplazmoz mu primer SSS lenfomu mu?",
+        "left": "Toksoplazmoz: çok sayıda halka tarzı kontrastlanan kitle, fokal defisit, CD4 <100; pirimetamin + sülfadiazin + folinik asit",
+        "right": "Primer SSS lenfomu (EBV): homojen kontrastlanan periventriküler kitle, hızlı seyir, kitle etkisi; tedaviye yanıt yoksa biyopsi gerekir"
+      },
+      {
+        "title": "MAC mı CMV mi?",
+        "left": "MAC (CD4 <50): ateş, gece terlemesi, kilo kaybı, lenfadenopati, hepatosplenomegali, anemi; kan kültürü/BOS PCR; klaritromisin + etambutol ± rifabutin",
+        "right": "CMV (CD4 <50): retinit (görme bulanıklığı, sinek uçuşmaları), özofajit, kolit; gansiklovir/valgansiklovir"
+      }
+    ],
+    "trapNote": "HIV hastasında ateş + hipoksemi + yüksek LDH = PCP; subakut baş ağrısı + ICP yüksekliği = kriptokokal menenjit; fokal nörolojik defisit + halka tarzı kitle = toksoplazmoz. Kortikosteroid yalnızca uygun endikasyonda (PCP hipoksemisi, ağır IRIS) verilir.",
+    "bridgeNote": "Fırsatçı enfeksiyon sorularında CD4 sayısını, semptom süresini ve görüntüleme paternini birlikte oku. ART'ın ne zaman başlanacağı ve ne zaman erteleneceği IRIS riskiyle doğrudan ilişkilidir.",
+    "reference": "NIH HIV/AIDS Opportunistic Infections Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_018",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hematoloji — Anemi, Hemoglobinopati ve Koagülasyon",
+    "title": "Anemi, Hemoglobinopati ve Koagülasyon: Mikrositer–Makrositer Ayrım, Hemoliz ve Hemostaz",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Anemi soruları MCV etrafında dallanır: mikrositer nedenlerde ferritin/TDBK, makrositer nedenlerde B12/folat ve MMA, normositer nedenlerde hemoliz testleri (Coombs, periferik yayma) belirleyicidir. Bu föy hemoglobinopatiler ve koagülasyon bozukluklarını da aynı mantıkla özetler.",
+    "keyPoints": [
+      "Mikrositer anemi: demir eksikliği (RDW yüksek, ferritin/TDBK düşük, transferrin satürasyonu düşük), talasemi taşıyıcılığı (RDW normal, hedef hücre, HbA2 yüksek, ferritin normal), kronik hastalık (ferritin normal/yüksek, TDBK düşük) ve sideroblastik anemi (halka sideroblastlar)",
+      "Makrositer anemi: B12 eksikliği (MMA ve homosistein yüksek, nörolojik bulgular, atrofik glossit; parenteral replasman, potasyum düşüşüne dikkat) ve folat eksikliği (MMA normal, nörolojik bulgu yok). MDS'te displazi/sitogenetik; hipotiroidide TSH yüksek",
+      "Hemoliz: retikülositoz, LDH ve indirekt bilirubin yüksekliği, haptoglobin düşüklüğü. Coombs (+) → otoimmün hemolitik anemi (sıcak: steroid); Coombs (−) + şistosit → TTP/HUS/DIC (TTP'de ADAMTS13 düşük, plazmaferez); Coombs (−) + sferosit → herediter sferositoz; Coombs (−) + bite hücre/Heinz → G6PD eksikliği (rasburikaz/metilen mavisi kontrendike)",
+      "Orak hücre anemisi: HbS (beta zincirinde Glu→Val). Akut göğüs sendromu = ateş + göğüs ağrısı + yeni infiltrasyon + hipoksemi; tedavi oksijen, hidrasyon, analjezi, sefalosporin + makrolid, gerekirse exchange transfüzyon. Hidroksiküre HbF'i artırır; pnömokok/meningokok aşıları önerilir",
+      "Talasemiler: beta talasemide majör form transfüzyon bağımlı ağır anemi + demir yükü + ekstramedüller hematopoez; alfa talasemide 4 gen delesyonu Hb Bart's hidrops fetalis. Tedavi düzenli transfüzyon + demir şelasyonu",
+      "Koagülasyon: Hemofili A/B X'e bağlı resesif, izole aPTT uzaması, hemartroz; vWH en sık kalıtsal kanama, mukokutanöz kanama, desmopresin (tip 1). DIC: trombositopeni, hipofibrinojenemi, D-dimer yüksekliği, PT/aPTT uzaması. Warfarin izlemi PT/INR; UFH izlemi aPTT"
+    ],
+    "confusions": [
+      {
+        "title": "Mikrositer anemide ferritin neden ayırt eder?",
+        "left": "Demir eksikliği: ferritin düşük, TDBK yüksek, transferrin satürasyonu düşük, RDW yüksek; trombositoz eşlik edebilir",
+        "right": "Kronik hastalık anemisi: ferritin normal/yüksek, TDBK düşük/normal, hepsidin artışı; talasemi taşıyıcılığında ferritin ve satürasyon normal"
+      },
+      {
+        "title": "B12 eksikliği mi folat eksikliği mi?",
+        "left": "B12: nörolojik bulgular (vibrasyon/pozisyon duyusu, ataksi), hipersegmente nötrofiller, MMA yüksek; parenteral tedavi",
+        "right": "Folat: nörolojik bulgu yok, MMA normal, homosistein yüksek; oral folik asit. B12 dışlanmadan yüksek doz folat verilmez"
+      },
+      {
+        "title": "Warfarin mi heparin mi?",
+        "left": "Warfarin (vitamin K antagonisti): ekzojen + ortak yol (faktör VII, X, II, IX, protein C/S) → protrombin zamanı/INR ile izlenir",
+        "right": "Fraksinasyonsuz heparin: endojen + ortak yol → aPTT ile izlenir; LMWH'de genellikle anti-Xa düzeyi gerekir, rutin aPTT kullanılmaz"
+      }
+    ],
+    "trapNote": "Hemolitik anemide Coombs testi ve periferik yayma ilk ayrım basamaklarıdır. TTP'de trombositopeni + şistosit varken PT/aPTT normaldir; DIC'te ise PT/aPTT uzar ve fibrinojen düşer. G6PD eksikliğinde tetikleyici ilaç kesilir, rasburikaz ve metilen mavisi kullanılmaz.",
+    "bridgeNote": "Anemi sorusunda önce MCV, sonra RDW ve retikülosit sayısına bak: retikülosit düşükse üretim kusuru (demir, B12/folat, MDS), yüksekse hemoliz veya kan kaybı düşün. Kanama sorusunda PT ve aPTT ikilisini ekzojen/endojen yol mantığıyla yorumla.",
+    "reference": "ASH Hematology Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_019",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hepatoloji — Viral Hepatitler ve Otoimmün Karaciğer Hastalıkları",
+    "title": "Viral Hepatitler ve Otoimmün Karaciğer Hastalıkları: Seroloji, DAA ve Kolestatik Patern",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Hepatit sorularının çoğu seroloji matrisi ve enzim paterninden çözülür: hepatosellüler (ALT/AST belirgin) mi kolestatik (ALP/GGT belirgin) mi? Bu föy HBV/HCV serolojisi, tedavi endikasyonları, otoimmün hepatit ve PBC/PSC ayrımını özetler.",
+    "keyPoints": [
+      "HBV serolojisi: HBsAg (+) + anti-HBc IgM (+) → akut; HBsAg 6 aydan uzun (+) + anti-HBc IgG (+) → kronik; HBsAg (−) + anti-HBs (−) + anti-HBc IgM (+) → pencere dönemi; anti-HBs (+) + anti-HBc IgG (+) → geçirilmiş doğal enfeksiyon; yalnızca anti-HBs (+) → aşı bağışıklığı",
+      "Kronik HBV tedavisi: ALT yüksek + HBV DNA >2.000 IU/mL (HBeAg negatif) veya >20.000 IU/mL (HBeAg pozitif) ya da fibrozis/siroz varsa tenofovir (TDF/TAF) veya entekavir. Sirozda HCC taraması 6 ayda bir USG (± AFP)",
+      "Kronik hepatit C: anti-HCV tarama → HCV RNA; pan-genotipik DAA (sofosbuvir/velpatasvir, glekaprevir/pibrentasvir) 8–12 hafta, %95 üzeri SVR (tedavi bitiminden 12 hafta sonra HCV RNA negatifliği). İlaç etkileşimleri (amiodaron, statin, antiepileptik) ve HBV koenfeksiyonu değerlendirilir",
+      "Otoimmün hepatit: genç-orta yaş kadın, hepatosellüler enzim yüksekliği, poliklonal IgG artışı, ANA/anti-SMA (tip 1) veya anti-LKM1 (tip 2); biyopside arayüz hepatiti + plazma hücreleri. Tedavi prednizon ± azatiyoprin; viral hepatitler, ilaçlar, hemokromatoz, Wilson ve AAT eksikliği dışlanır",
+      "PBC: orta yaş kadın, kaşıntı, ksantelazma, ALP/GGT yüksek, AMA-M2 pozitif, IgM yüksek; MRCP'de safra yolları normal; tedavi ursodeoksikolik asit 13–15 mg/kg/gün (obetikolik asit/fibratlar ikinci basamak). PSC: genç erkek, p-ANCA, MRCP'de çoklu darlık (boncuk dizisi), İBH (%70), kolanjiyokarsinom riski; ERCP dilatasyonu ve nakil",
+      "Herediter metabolik hastalıklar: hemokromatoz (HFE C282Y, transferrin satürasyonu >%45, ferritin yüksek; flebotomi), Wilson (ATP7B, Kayser-Fleischer halkası, düşük seruloplazmin, yüksek idrar bakırı; penisilamin/trientin/çinko), alfa-1 antitripsin eksikliği (PiZZ, alt lob amfizemi + karaciğer hastalığı)"
+    ],
+    "confusions": [
+      {
+        "title": "PBC mi PSC mi?",
+        "left": "PBC: kadın, kaşıntı ön planda, AMA-M2 pozitif, MRCP normal, UDSA ile tedavi",
+        "right": "PSC: erkek, İBH birlikteliği, p-ANCA sıklıkla pozitif, MRCP'de çoklu darlık; kolanjiyokarsinom taraması gerekir"
+      },
+      {
+        "title": "Akut HBV mi kronik HBV alevlenmesi mi?",
+        "left": "Akut HBV: HBsAg (+) + anti-HBc IgM (+), ALT çok yüksek; çoğu destek tedaviyle kendini sınırlar",
+        "right": "Kronik HBV: HBsAg 6 aydan uzun (+), anti-HBc IgM (−), anti-HBc IgG (+); alevlenmede HBV DNA yüksekliği ve fibrozis değerlendirilir"
+      },
+      {
+        "title": "Otoimmün hepatit mi ilaç ilişkili hasar mı?",
+        "left": "AIH: otoantikor (ANA/anti-SMA) pozitifliği, yüksek IgG, arayüz hepatiti + plazma hücreleri; steroid yanıtı belirgin",
+        "right": "DILI: yeni başlanan ilaç öyküsü (amoksisilin-klavulanat, izoniazid, parasetamol), eozinofili/döküntü; ilacın kesilmesiyle düzelme"
+      }
+    ],
+    "trapNote": "Kolestatik patern (ALP/GGT baskın) gördüğünde önce AMA-M2, p-ANCA, MRCP ve ilaç öyküsünü düşün; hepatosellüler paternde viral seroloji, otoantikor, demir/bakır profili ve ilaçları tara. PBC'de ilk basamak tedavi UDSA'dır; PSC'de medikal tedavi hastalık seyrini değiştirmez.",
+    "bridgeNote": "HBV'de hangi serolojik testin pozitif olduğu (anti-HBc IgM vs IgG) akut-kronik ayrımını belirler. HCV'de tedavi öncesi HCV RNA ve ilaç etkileşimleri kontrol edilir; SVR sonrası sirozlu hastada HCC taraması sürdürülür.",
+    "reference": "EASL Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "note_dah_020",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji — Kalp Yetmezliği, Kapak ve Perikard Hastalıkları",
+    "title": "Kalp Yetmezliği, Kapak ve Perikard Hastalıkları: HFpEF, Mitral Darlık, Endokardit ve Perikardit",
+    "readingMinutes": 3,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Kalp yetmezliği tedavisi ejeksiyon fraksiyonuna göre değişir; kapak hastalıklarında fizik muayene ve ekokardiyografik ciddiyet kriterleri girişim kararını belirler. Bu föy HFpEF, mitral darlık, infektif endokardit ve perikardit/miyokardit akışını özetler.",
+    "keyPoints": [
+      "HFrEF (LVEF ≤%40) 4 temel direk: ARNI/ACEi, beta-bloker, MRA, SGLT2 inhibitörü; konjesyon için loop diüretik. ICD: LVEF ≤%35 + NYHA II–III; CRT: LVEF ≤%35, sinüs ritmi, QRS ≥150 ms (LBBB)",
+      "HFpEF (LVEF ≥%50): dispne/ödem + diyastolik disfonksiyon (E/e' yüksek, LA genişlemesi) + NT-proBNP yüksekliği; SGLT2 inhibitörü hastaneye yatışı azaltır, diüretik konjesyonu giderir, hipertansiyon/AF/obezite tedavi edilir. HFmrEF: LVEF %41–49, SGLT2 inhibitörü ve diğer kanıta dayalı tedaviler",
+      "Mitral darlık: en sık neden romatizmal ateş; S1 sert, opening snap, apikal middiyastolik rumble; kapak alanı <1,5 cm² ciddi. AF'de hız kontrolü (beta-bloker) + antikoagülasyon; semptomatik ciddi darlıkta uygun morfolojide balon mitral valvotomi, değilse cerrahi",
+      "Aort darlığı triadı: eforla angina, senkop, dispne; yavaş yükselen nabız, sistolik ejeksiyon üfürümü. Semptomatik ciddi AS'de AVR (TAVR/cerrahi); akut aort yetersizliği (endokardit, diseksiyon) acil cerrahi",
+      "İnfektif endokardit: protez kapak, IV ilaç kullanımı risk; ateş + yeni üfürüm; Janeway lezyonu, splinter hemoraji, Osler nodülü. Duke kriterleri; antibiyotik öncesi 3 set kan kültürü + TTE/TEE; IV antibiyotik 4–6 hafta. Cerrahi: kalp yetmezliği, apse/fistül, inatçı sepsis, >10 mm vejetasyon, tekrarlayan emboli",
+      "Akut perikardit: plöretik göğüs ağrısı, frotman, yaygın konkav ST elevasyonu + PR depresyonu; NSAİİ + kolşisin (kortikosteroid ilk basamak değil, nüks riskini artırır). Tamponad: Beck triadı, pulsus paradoksus, elektriksel alternans, diyastolik sağ kalp kollapsı → acil perikardiyosentez. HCM: genç efor senkopu, LVOT gradyanı; beta-bloker, yanıtsızda septal miyektomi/alkol ablasyonu"
+    ],
+    "confusions": [
+      {
+        "title": "HFpEF mi HFrEF mi?",
+        "left": "HFrEF (EF ≤%40): nörohormonal blokajın 4 direği (ARNI/ACEi, beta-bloker, MRA, SGLT2 inhibitörü) mortaliteyi azaltır",
+        "right": "HFpEF (EF ≥%50): diyastolik disfonksiyon + LA genişlemesi + yüksek BNP; SGLT2 inhibitörü + diüretik + komorbidite yönetimi"
+      },
+      {
+        "title": "Perikardit mi miyokardit mi?",
+        "left": "Perikardit: göğüs ağrısı öne eğilmekle hafifler, frotman duyulur, yaygın konkav ST elevasyonu + PR depresyonu, troponin normal/hafif yüksek",
+        "right": "Miyokardit: viral öykü, troponin belirgin yüksek, frotman genellikle yok, bölgesel duvar hareket bozukluğu; destek tedavi ve düşük EF'de cihaz/nakil değerlendirmesi"
+      },
+      {
+        "title": "Perikarditte steroid ne zaman?",
+        "left": "İlk basamak: NSAİİ (aspirin/ibuprofen) + kolşisin; kolşisin nüks riskini azaltır",
+        "right": "Kortikosteroid: NSAİİ/kolşisin kontrendike veya yetersizse seçili hastalarda düşünülür; yüksek doz/uzun süreli kullanım nüks riskini artırır"
+      }
+    ],
+    "trapNote": "Kapak hastalığında semptom + ekokardiyografik ciddiyet kriteri girişim endikasyonunun anahtarıdır. Endokarditte kan kültürleri antibiyotikten önce alınır; perikarditte ilk basamak NSAİİ + kolşisindir. HCM'de vazodilatör, nitrat, digoksin ve yüksek doz diüretik obstrüksiyonu ağırlaştırır.",
+    "bridgeNote": "Kalp yetmezliği sorusunda önce EF'yi belirle: ≤%40 ise 4 direk, ≥%50 ise SGLT2 inhibitörü + diüretik + komorbidite. Kapak sorusunda üfürüm zamanı ve yayılımına (aort darlığı karotise, mitral darlık apikale) bak; endokardit ve perikardit bulgularını Duke kriterleri ve EKG paterniyle ayır.",
+    "reference": "ESC Heart Failure Guidelines / Harrison's (21. baskı)"
   }
 ]

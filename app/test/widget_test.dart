@@ -53,15 +53,15 @@ void main() {
   });
 
   test(
-      'StudyStore loads 348 MCQs, 380 FSRS cards, 168 True/False items, and 91 study notes (incl. Dahiliye Batch 3 + Faz 1 TTBT 4 Büyük + Hematoloji) with valid schema',
+      'StudyStore loads 373 MCQs, 410 FSRS cards, 176 True/False items, and 96 study notes (incl. Dahiliye Batch 4 + Faz 1 TTBT 4 Büyük + Hematoloji) with valid schema',
       () async {
     final store = createTestStore();
     await store.initialize();
 
-    expect(store.mcqs.length, 348);
-    expect(store.flashcards.length, 380);
-    expect(store.trueFalses.length, 168);
-    expect(store.studyNotes.length, 91);
+    expect(store.mcqs.length, 373);
+    expect(store.flashcards.length, 410);
+    expect(store.trueFalses.length, 176);
+    expect(store.studyNotes.length, 96);
     expect(store.mcqs.where((q) => q.branch == 'Hematoloji').length, 33);
     expect(store.flashcards.where((c) => c.branch == 'Hematoloji').length, 20);
     expect(store.trueFalses.where((t) => t.branch == 'Hematoloji').length, 20);
@@ -211,7 +211,7 @@ void main() {
     await tester.tap(find.text('Sorular'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.text('Soru 1 / 348'), findsOneWidget);
+    expect(find.text('Soru 1 / 373'), findsOneWidget);
 
     // Navigate to Kartlar tab
     await tester.tap(find.text('Kartlar'));

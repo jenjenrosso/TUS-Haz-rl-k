@@ -278,5 +278,85 @@
     "isTrue": false,
     "explanation": "YANLIŞ: Bifosfonatlar osteoklastik rezorpsiyonu azaltarak kemik kaybını yavaşlatır ancak paratiroid adenomunu iyileştirmez ve hastalığı kalıcı olarak düzeltmez. Cerrahi endikasyonu olmayan asemptomatik hastalarda izlem, yeterli hidrasyon ve D vitamini dengesinin korunması esastır; kesin tedavi endikasyon varsa paratiroidektomidir.",
     "reference": "Endocrine Society Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_029",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "statement": "Korunmuş ejeksiyon fraksiyonlu kalp yetmezliğinde (HFpEF) SGLT2 inhibitörleri kalp yetmezliği nedeniyle hastaneye yatışı azaltır; akut perikarditte ise ilk basamak tedavi NSAİİ ve kolşisindir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: HFpEF'te dapagliflozin/empagliflozin gibi SGLT2 inhibitörleri kalp yetmezliği nedeniyle hastaneye yatış ve kardiyovasküler ölümü azaltır; konjesyon için diüretik ve komorbidite yönetimi eklenir. Akut perikarditte ilk basamak tedavi NSAİİ (aspirin/ibuprofen) + kolşisindir; kolşisin nüks riskini azaltır, kortikosteroidler nüks riskini artırdığı için ilk basamak değildir.",
+    "reference": "ESC Pericardial Disease Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_030",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji",
+    "statement": "İnfektif endokardit şüphesi olan hemodinamik stabil bir hastada antibiyotik başlandıktan sonra tek bir kan kültürü alınması yeterlidir; protez kapaklı hastalarda transtorasik ekokardiyografi transözofageal ekokardiyografiden daha duyarlıdır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: İnfektif endokardit tanısı modifiye Duke kriterlerine dayanır; etkenin izolasyonu ve duyarlılık testi için antibiyotik başlanmadan önce en az 3 set (farklı bölgelerden) kan kültürü alınır. Protez kapak, perivalvüler apse veya yüksek klinik şüphe varlığında TTE yetersiz kalabilir; transözofageal ekokardiyografi (TEE) daha yüksek duyarlılık sağlar.",
+    "reference": "ESC Infective Endocarditis Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_031",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları",
+    "statement": "CD4 sayısı <200/µL olan HIV hastalarında Pneumocystis jirovecii pnömonisine karşı trimetoprim-sülfametoksazol ile primer profilaksi başlanması önerilir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: PCP riski CD4 <200/µL olduğunda belirgin artar; primer profilaksi TMP-SMX ile yapılır. TMP-SMX alerjisinde dapson, atovaquone veya aerosolize pentamidin alternatifleri kullanılabilir. Profilaksi ART ile CD4 >200/µL (en az 3 ay) sağlanana kadar sürdürülür.",
+    "reference": "NIH HIV/AIDS Opportunistic Infections Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_032",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları",
+    "statement": "HIV ilişkili kriptokokal menenjitte immün rekonstitüsyon inflamatuvar sendromunu (IRIS) önlemek için antiretroviral tedavi tanı konulduğu anda antifungal tedaviyle eş zamanlı başlanmalıdır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Kriptokokal menenjitte antifungal tedaviye (lipozomal amfoterisin B + flusitosin) başlandıktan sonra ART genellikle 4–6 hafta ertelenir; erken başlanması IRIS riskini ve mortaliteyi artırabilir. Ayrıca artmış intrakraniyal basınç seri lomber drenajla yönetilmelidir. PCP gibi bazı fırsatçı enfeksiyonlarda ise ART erken dönemde başlanır.",
+    "reference": "NIH HIV/AIDS Opportunistic Infections Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_033",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji ve Elektrolit",
+    "statement": "Üst solunum yolu enfeksiyonunu izleyen gros hematüri ile başvuran, C3 düzeyi normal ve anti-PLA2R negatif olan genç hastada en olası tanı IgA nefropatisidir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Üst solunum yolu enfeksiyonundan kısa süre (1–3 gün) sonra ortaya çıkan gros hematüri, normal C3 düzeyi ve aktif idrar sedimenti IgA nefropatisi için tipiktir. Poststreptokokal glomerülonefrit ise 1–3 hafta latent dönem sonrası başlar ve C3 düşüklüğüyle seyreder. Tedavide kan basıncı kontrolü (ACEi/ARB), destekleyici bakım ve risk değerlendirmesine göre immünsüpresyon düşünülür.",
+    "reference": "KDIGO Glomerular Diseases Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_034",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji ve Elektrolit",
+    "statement": "Nefrotik sendromun tanısal özelliği idrar sedimentinde dismorfik eritrositler ve eritrosit silendirlerinin görülmesidir; hipertansiyon ve oligüri tabloya sıklıkla eşlik eder.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Nefrotik sendrom masif proteinüri (>3,5 g/gün), hipoalbüminemi, ödem ve hiperlipidemi ile karakterizedir; idrar sedimenti genellikle sadedir veya oval yağ cisimcikleri/lipidüri içerir. Dismorfik eritrositler, eritrosit silindirleri, hipertansiyon ve oligüri nefritik sendromun göstergeleridir. Nefrotik sendromda ayrıca tromboembolik ve enfeksiyöz komplikasyonlara dikkat edilir.",
+    "reference": "KDIGO Glomerular Diseases Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_035",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "GİS, Hepatoloji ve Geriatri",
+    "statement": "Kronik hepatit C tedavisinde günümüzde ilk basamak pegile interferon alfa + ribavirindir; bu rejimle 8–12 haftalık tedavide %95'in üzerinde kalıcı virolojik yanıt elde edilir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Kronik hepatit C tedavisinde günümüzde ilk basamak, interferon içermeyen pan-genotipik direkt etkili antiviral (DAA) rejimlerdir (sofosbuvir/velpatasvir, glekaprevir/pibrentasvir); bu rejimlerle 8–12 haftalık tedavide %95 üzeri kalıcı virolojik yanıt (SVR) sağlanır. Pegile interferon + ribavirin eski tedavi rejimidir ve artık ilk basamakta kullanılmaz. Tedavi öncesi ilaç etkileşimleri (amiodaron, statin, antiepileptik) ve HBV koenfeksiyonu değerlendirilir.",
+    "reference": "AASLD Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "tf_dah_036",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hepatoloji — Siroz ve Otoimmün",
+    "statement": "Genç yaşta kadın hastada hepatosellüler enzim yüksekliği, poliklonal IgG artışı, ANA/anti-SMA pozitifliği ve biyopside arayüz hepatiti ile plazma hücreleri saptanıyorsa otoimmün hepatit düşünülür; tedavinin temeli sistemik glukokortikoiddir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Otoimmün hepatit kadınlarda daha sık görülür; hepatosellüler enzim yüksekliği, poliklonal IgG artışı, ANA/anti-SMA (tip 1) veya anti-LKM1 (tip 2) pozitifliği ve arayüz hepatiti + plazma hücre infiltrasyonu ile karakterizedir. Tanıdan önce viral hepatitler, ilaçlar, hemokromatoz, Wilson hastalığı ve alfa-1 antitripsin eksikliği dışlanır. Tedavinin temeli prednizon olup nüks eğilimli veya dirençli hastalarda azatiyoprin eklenir; remisyon sonrası tedavi kademeli kesilir.",
+    "reference": "AASLD Guidelines / Harrison's (21. baskı)"
   }
 ]

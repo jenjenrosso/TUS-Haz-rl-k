@@ -1593,5 +1593,730 @@
     "trapNote": "Hipokalsemide EKG'de QT uzaması görülebilir; akut semptomatik (tetani, nöbet, laringospazm) durumda intravenöz kalsiyum glukonat yavaş infüzyonla verilir. Magnezyum eksikliği hipokalsemiyi dirençli kılar, mutlaka düzeltilmelidir.",
     "bridgeNote": "Hipoparatiroidi nedenleri: postoperatif (en sık), otoimmün (APS tip 1), infiltratif hastalıklar, ağır hipomagnezemi ve DiGeorge sendromu. Replasman sırasında hedef normal alt sınıra yakın serum kalsiyumu ve uygun kalsiyum-fosfor çarpımıdır.",
     "reference": "Endocrine Society Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_056",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji — Glomerüler Hastalıklar ve Kronik Böbrek Hastalığı",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "24 yaşında erkek hasta üst solunum yolu enfeksiyonundan 2 gün sonra gelişen idrarda çay rengi koyulaşma, periorbital ödem ve baş ağrısıyla başvuruyor. TA 148/92 mmHg; idrar tetkikinde bol dismorfik eritrosit, eritrosit silendirleri ve 1,2 g/gün proteinüri saptanıyor. Serum kreatinini 1,1 mg/dL, C3 ve C4 düzeyleri normal, ASO negatif.\n\nBu hastada en olası tanı ve uygun yönetim aşağıdakilerden hangisidir?",
+    "options": [
+      "IgA nefropatisi — Kan basıncı kontrolü için ACE inhibitörü/ARB ve destekleyici izlem",
+      "Akut poststreptokokal glomerülonefrit — Penisilin ve destek tedavisi",
+      "Minimal değişiklik hastalığı — Yüksek doz kortikosteroid",
+      "Membranöz nefropati — Anti-PLA2R ve antitrombotik tedavi",
+      "Alport sendromu — Genetik danışma ve hemodiyaliz"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Üst solunum yolu enfeksiyonunu izleyen gros hematüri, dismorfik eritrosit, eritrosit silendiri ve normal kompleman düzeyleri IgA nefropatisi için tipiktir. Prognoz riskine göre destekleyici tedavi, kan basıncı kontrolü (ACEi/ARB) ve proteinüriyi azaltma esastır; hızlı ilerleyen vakalarda biyopsi ve immünsüpresyon düşünülür.",
+      "Yanlış: Poststreptokokal glomerülonefrit genellikle 1–3 haftalık latent dönemden sonra ortaya çıkar ve C3 düşüklüğüyle seyreder; bu hastada C3 normal ve infeksiyon sonrası 2. günde başlamıştır.",
+      "Yanlış: Minimal değişiklik hastalığı nefrotik sendrom (yoğun proteinüri, hipoalbüminem) ile seyreder; hematüri ve eritrosit silendiri beklenmez.",
+      "Yanlış: Membranöz nefropati erişkinlerde nefrotik sendromun sık nedenidir; anti-PLA2R pozitiftir ve hematürinin ön planda olduğu nefritik tablo değildir.",
+      "Yanlış: Alport sendromu X'e bağlı kalıtılan, işitme kaybı ve göz bulgularının eşlik ettiği kalıtsal nefrittir; bu hastada aile öyküsü ve ek bulgular yoktur."
+    ],
+    "trapNote": "İgA nefropatisi dışında üst solunum yolu enfeksiyonu sonrası gros hematüri ayırıcı tanısında postinfeksiyöz GN (C3 düşük, latent 1–3 hafta) düşünülür. Nefrotik sendromda masif proteinüri >3,5 g/gün ve hipoalbüminemi ön plandadır; hematüri silindirleri nefritik tabloyu gösterir.",
+    "bridgeNote": "Glomerülopati [1] hematüri/silindir/HTN (nefritik) düzeyindeyse IgA ve postinfeksiyöz GN; [2] nefrotik (proteinüri >3,5 g, ödem, hipoalbüminem) düzeyindeyse minimal değişiklik (çocuk), FSGS, membranöz (erişkin) düşünülür. Kompleman normal ise IgA/FSGS/membranöz; C3 düşük ise postinfeksiyöz, MPGN ve lupus nefriti akla gelmelidir.",
+    "reference": "KDIGO Glomerular Diseases Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_057",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji — Glomerüler Hastalıklar ve Kronik Böbrek Hastalığı",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "46 yaşında kadın hasta 2 aydır artan bacak ödemi, sabah yüzde şişlik ve idrar miktarında azalma ile başvuruyor. TA 132/80 mmHg; 24 saatlik idrarda 6,4 g protein, serum albümini 2,0 g/dL, total kolesterol 310 mg/dL. C3, C4 normal, idrarda eritrosit silendiri yok; anti-PLA2R antikoru pozitif. Böbrek biyopsisi glomerül kapiller duvarında subepitelyal immün birikimler ve diken-diken görünümünü gösteriyor.\n\nBu hastada en olası tanı ve ilk basamak tedavi yaklaşımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Minimal değişiklik hastalığı — Prednizon monoterapisi",
+      "Membranöz nefropati — Destekleyici tedavi ve rituksimab veya siklofosfamid + glukokortikoid; VTE riski açısından değerlendirme",
+      "FSGS — ACE inhibitörü ve düşük doz prednizon",
+      "Kresentik glomerülonefrit — Pulse metilprednizolon ve plazmaferez",
+      "Amiloidoz — Kolşisin ve eritrosit transfüzyonu"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Minimal değişiklik hastalığında ışık mikroskobisi genellikle normaldir, elektron mikroskobisinde ayak süreci silinmesi görülür; anti-PLA2R pozitifliği ve subepitelyal birikimler membranöz nefropatiyi gösterir.",
+      "Doğru: Nefrotik sendrom, anti-PLA2R pozitifliği ve subepitelyal immün birikimler membranöz nefropati ile uyumludur. Tedavi destekleyici bakım (ACEi/ARB, diüretik, tuz kısıtlaması) ve immünsüpresyondur; orta-yüksek riskli hastalarda rituksimab veya siklofosfamid+glukokortikoid seçilir. Nefrotik sendromda renal ven trombozu riski arttığı için tromboembolik olay ve profilaksi değerlendirilir; yaşlı hastalarda altta yatan solid tümör taranır.",
+      "Yanlış: FSGS fokal segmental sklerozan lezyonlarla seyreder, anti-PLA2R pozitifliği membranöz nefropatiye özgüdür; tedavi de farklıdır.",
+      "Yanlış: Kresentik glomerülonefrit hızlı böbrek yetmezliği, aktif idrar sedimenti ve kresent oluşumu ile gider; bu hastada izole nefrotik tablo vardır.",
+      "Yanlış: Amiloidozda biyopside kongofilik amiloid birikimi görülür; izole anti-PLA2R pozitifliği ve subepitelyal birikimler beklenmez."
+    ],
+    "trapNote": "Membranöz nefropati erişkinlerde primer nefrotik sendromun sık nedenidir. Anti-PLA2R (veya PLA2R immünofloresansı) primer hastalığa özgüdür; tedaviye yanıt takibinde antikor titresi kullanılır. Nefrotik sendromda trombotik risk en yüksek membranöz nefropatide ve albümin <2,5 g/dL iken görülür.",
+    "bridgeNote": "İmmünsüpresyon kararı anti-PLA2R titresi, proteinüri ve GFR düşüş hızına göre verilir: düşük riskli (normal GFR, proteinüri <3,5 g/gün) hastalar destekleyici tedavi ile izlenebilir; orta-yüksek riskte immünsüpresyon başlanır.",
+    "reference": "KDIGO Glomerular Diseases Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_058",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji — Glomerüler Hastalıklar ve Kronik Böbrek Hastalığı",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "68 yaşında erkek hasta; kronik böbrek hastalığı evre 4 (eGFR 22 mL/dk/1,73 m²) nedeniyle izleniyor. Hb 9,2 g/dL (normositik normokrom), ferritin 120 ng/mL, transferrin satürasyonu %18; Ca 8,6 mg/dL, fosfor 5,4 mg/dL, PTH 320 pg/mL, 25-OH D vitamini 16 ng/mL saptanıyor. Halsizlik dışında semptomu yok; hastanın kanaması yok.\n\nBu hastada CKD'ye bağlı anemi ve mineral-kemik metabolizma bozukluğu için en uygun başlangıç yaklaşımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Hemen 2 ünite eritrosit transfüzyonu ve kalsiyum yüklemesi",
+      "Oral demir preparatına devam edip eritropoez uyarıcı ajanı hiç başlamamak",
+      "Demir depolarını IV demir ile desteklemek ve gerekiyorsa eritropoez uyarıcı ajan; fosfat bağlayıcı, aktif D analoğu ve D vitamini replasmanı ile PTH kontrolü",
+      "Alüminyum hidroksit ve yüksek doz kalsitriol ile PTH'yi tamamen baskılamak",
+      "Yüksek doz bifosfonat ile birlikte rutin kan transfüzyonu"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Transfüzyon yalnızca semptomatik veya dirençli anemide düşünülür; hastaya gereksiz transfüzyon yapmak alloantikor oluşumu ve demir yükü riskini artırır. Kalsiyum yüklemesi de fosfor dengesizliği olan hastada uygun değildir.",
+      "Yanlış: CKD'de eritropoez uyarıcı ajan kullanılacaksa demir depoları (TSAT ≥%20–30, ferritin ≥100–200 ng/mL) doldurulmalıdır; oral demir emilimi CKD'de yetersiz kalabilir ve IV demir tercih edilir. Ajan hiç başlamamak da Hb'yi hedefte tutmaz.",
+      "Doğru: CKD'de anemi normositik normokromdur ve sıklıkla eritropoietin yetersizliği + demir eksikliği birliktedir. Hedef Hb ≥10 g/dL ise TSAT >%20–30 ve ferritin >100–200 ng/mL sağlanır (IV demir yolu); gerekirse eritropoez uyarıcı ajan (ESA) eklenir. Mineral-kemik bozukluğunda fosfor düşürmek için fosfat bağlayıcı, 25-OH D eksikliğini düzeltmek, kalsiyum dengesizliğinde aktif D analoğu (kalsitriol) ve gerekiyorsa kalsimimetik düşünülür.",
+      "Yanlış: Alüminyum hidroksit uzun süre kullanılmaz (nörotoksisite); PTH'nin tamamen baskılanması adinamik kemik hastalığına ve vasküler kalsifikasyona yol açar, hedef PTH normalin 2–9 katı aralığıdır.",
+      "Yanlış: Bifosfonatlar eGFR <30 mL/dk'da önerilmez ve CKD'de mineral-kemik bozukluğunun ilk tedavisi değildir."
+    ],
+    "trapNote": "CKD'de anemi tedavisinde önce demir eksikliği dışlanır ve düzeltilir; ESA başlanacaksa IV demir tercih edilir. Mineral-kemik bozukluğunda fosfor ve PTH kontrolü, kalsiyum dengesi ve 25-OH D eksikliğinin giderilmesi esastır; kalsimimetikler cerrahi uygun olmayan sekonder hiperparatiroidide kullanılır.",
+    "bridgeNote": "CKD ayrıca [1] renal osteodistrodi (yüksek dönüşümlü/hipertrofik, adinamik, osteomalazi, Al birikimi), [2] hiperkalemi/metabolik asidoz (hidrojen iyon atılımı azalır, anyon açığı normal), [3] ilaç doz ayarı gerektirir (düşük molekül ağırlıklı düşük ve protein bağlamayan ilaçlar diyalize olur).",
+    "reference": "KDIGO CKD 2024 Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_059",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji — Glomerüler Hastalıklar ve Kronik Böbrek Hastalığı",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Nefrotik sendromun klinik özellikleri ve komplikasyonları ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Hipoalbüminemi, hiperlipidemi ve ödem tablonun temel bileşenleridir",
+      "Trombotik risk artmıştır; özellikle membranöz nefropatide renal ven trombozu görülebilir",
+      "Albümin kaybına bağlı olarak enfeksiyonlara (ör. pnömokok) yatkınlık artar",
+      "İdrar sedimentinde dismorfik eritrositler ve eritrosit silendirleri nefrotik sendromun tanısal özelliğidir",
+      "Proteinüri genellikle erişkinlerde >3,5 g/gün düzeyindedir ve albümin düşüklüğü ödemin nedenidir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Nefrotik sendromda glomerül geçirgenliğinin artması hipoalbüminemi, ödem, hiperlipidemi ve masif proteinüriye yol açar.",
+      "Doğru ifade: Kaybedilen antikoagülan proteinler ve artmış platelet agregasyonu tromboembolik riski artırır; renal ven trombozu özellikle membranöz nefropatide sıktır.",
+      "Doğru ifade: Nefrotik sendromda humoral immünite ve kompleman/opsonin kaybı nedeniyle kapsüllü bakteri enfeksiyonlarına yatkınlık artar.",
+      "YANLIŞ İFADE (Doğru cevap): Dismorfik eritrositler ve eritrosit silendirleri nefritik (inflamatuvar glomerüler hasar) tablonun göstergesidir; nefrotik sendromda idrar sedimenti genellikle sade veya yağlı/oval yağ cisimcikleri (lipoidüri) içerir. Bu nedenle ifade yanlıştır.",
+      "Doğru ifade: Yetişkinlerde nefrotik sendrom tanısı için proteinüri eşiği >3,5 g/gün (veya 3,5 g/1,73 m²/gün) ve hipoalbüminemi ile ilişkilidir."
+    ],
+    "trapNote": "Nefrotik sendromda en sık görülen komplikasyonlar: tromboembolizm (renal ven trombozu, DVT, PE), enfeksiyonlar (pnömokok peritoniti), ateroskleroz hızlanması, protein katabolizmasına bağlı malnütrisyon ve akut böbrek yetmezliği (hipovolemi veya renal ven trombozu) sayılabilir.",
+    "bridgeNote": "Nefrotik sendromun yetişkin nedenleri arasında minimal değişiklik, FSGS, membranöz nefropati, diyabetik nefropati ve amiloidoz bulunur; hematüri, hipertansiyon ve RBC silindirleri varlığı nefritik tabloya (IgA, postinfeksiyöz, lupus, kresentik GN) kaydırır.",
+    "reference": "KDIGO Glomerular Diseases Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_060",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Nefroloji — Glomerüler Hastalıklar ve Kronik Böbrek Hastalığı",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Akut nefritik sendrom (glomerülonefrit) tablosunun en tipik özelliklerini yansıtan seçenek aşağıdakilerden hangisidir?",
+    "options": [
+      "Masif proteinüri (>3,5 g/gün), hipoalbüminemi ve belirgin hiperlipidemi",
+      "İdrarda oval yağ cisimcikleri ve lipidüri ile birlikte normal kan basıncı",
+      "Yalnızca izole ağrısız hematüri ve tamamen normal serum kreatinini",
+      "Maya hücreleri, lökosit esteraz pozitifliği ve dizüri ile seyreden piyelonefrit tablosu",
+      "İdrar sedimentinde bol dismorfik eritrosit/eritrosit silendiri, hipertansiyon, oligüri ve hafif-orta proteinüri"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Bu bulgular nefrotik sendrom tanımına aittir; nefritik sendromda proteinüri genellikle hafif-orta derecededir.",
+      "Yanlış: Oval yağ cisimcikleri ve lipidüri nefrotik sendromda görülür; burada kan basıncı genellikle yüksektir.",
+      "Yanlış: İzole ağrısız hematüri IgA nefropatisi gibi hastalıklar için başlangıç bulgusu olabilir ancak tam nefritik sendromda hipertansiyon, oligüri ve sediment bulguları birliktedir.",
+      "Yanlış: Maya hücreleri, lökosit esteraz ve dizüri alt üriner sistem enfeksiyonunu (piyelonefrit/sistit) düşündürür; glomerülonefrit ayırıcı tanısında bu bulgular beklenmez.",
+      "Doğru: Nefritik sendrom; glomerüler inflamatuvar hasar sonucu aktif idrar sedimenti (dismorfik eritrositler, eritrosit silindirleri, lökositler), hipertansiyon, oligüri, hafif-orta proteinüri ve değişen derecede azotemi ile karakterizedir. Sık nedenler postinfeksiyöz GN, IgA nefropatisi, lupus nefriti ve kresentik GN'dir."
+    ],
+    "trapNote": "Nefritik sendromda glomerüler inflamasyon ve hücre proliferasyonu kapiller duvarı hasarlar; eritrositler glomerüler bazal membrandan geçerken deforme olur (dismorfik) ve tubuluslarda silindir oluşturur. Ödeme, tuz-su tutulumu ve azotemiden kaynaklanan hacim yükü aracılığıyla gelişir.",
+    "bridgeNote": "Nefritik sendrom ayırıcı tanısında [1] düşük C3: poststreptokokal, MPGN, lupus nefriti; [2] normal C3: IgA nefropatisi, ANCA vasküliti, anti-GBM hastalığı; [3] hızlı GFR kaybı + kresent: RPGN acil immünsüpresyon gerektirir.",
+    "reference": "KDIGO Glomerular Diseases Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_061",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları — HIV/AIDS ve Fırsatçı Enfeksiyonlar",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "34 yaşında erkek hasta 2 aydır süren ateş, 8 kg kilo kaybı, eforla artan nefes darlığı ve kuru öksürük yakınmasıyla başvuruyor. Muayenede oral kandidiyaz ve yaygın lenfadenopati saptanıyor; SpO2 %88 (oda havası). Akciğer grafisinde bilateral perihilar retikülonodüler gölgelenmeler, LDH yüksekliği mevcut. HIV testi pozitif, CD4 sayısı 38/µL.\n\nBu hastada en olası fırsatçı enfeksiyon ve uygun tedavi aşağıdakilerden hangisidir?",
+    "options": [
+      "Pneumocystis jirovecii pnömonisi — Trimetoprim-sülfametoksazol; hipoksemi varsa adjuvan prednizon eklenmesi",
+      "Akciğer tüberkülozu — 2 ay HRZE ardından 4 ay HR",
+      "CMV pnömonisi — Yüksek doz gansiklovir",
+      "Kriptokokal pnömoni — Oral flukonazol monoterapisi",
+      "Kaposi sarkomu — Doksorubisin ve bleomisin kemoterapisi"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: CD4 sayısı <200/µL olan HIV hastasında subakut dispne, kuru öksürük, hipoksemi, bilateral perihilar buzlu cam/retiküler infiltrasyon ve yüksek LDH PCP'yi düşündürür. Tedavi yüksek doz TMP-SMX'dir; PaO2 <70 mmHg, A-a gradiyenti >35 mmHg veya SpO2 <%92 ise adjuvan prednizon eklenir. Kesin tanı BAL'da etkenin gösterilmesiyle konur.",
+      "Yanlış: Akciğer tüberkülozu genellikle üst loblarda kaviter infiltrasyon ve subfebril seyirle başlar; CD4 <200 olan hastalarda atipik yaygın tutulum görülebilir ancak bu tablo PCP için tipiktir ve empirik TMP-SMX ile tedavi edilir.",
+      "Yanlış: CMV genellikle CD4 <50/µL'de retinit, kolit veya özofajit yapar; pnömoni nadirdir ve tanı doku/örnek incelemesiyle konur.",
+      "Yanlış: Kriptokokal hastalık en sık menenjit olarak ortaya çıkar; pnömoni tablosunda tanı doku/balgam kültürü veya antijenle konur ve tedavi flukonazol monoterapisi değildir.",
+      "Yanlış: Kaposi sarkomu cilt, mukoza ve GİS tutulumuyla mor-mavi papüller/nodüller yapar; akciğer tutulumu olsa bile bu tablo tipik PCP kliniğidir."
+    ],
+    "trapNote": "PCP tanısı için indüklenmiş balgam veya bronkoalveolar lavaj örneğinde Gomori metenamin gümüş boyası, immünofloresans veya PCR kullanılır. Kortikosteroid endikasyonu hipoksemiye (PaO2 <70 veya A-a >35) göre verilir; TMP-SMX alerjisinde alternatifler (primetamin/sulfadoksin, atovaquone, pentamidin) ve desensitizasyon düşünülür.",
+    "bridgeNote": "PCP tedavisinden sonra sekonder profilaksi CD4 >200 olana kadar ve en az 3 ay süreyle TMP-SMX ile sürdürülür; ART erken dönemde başlanır (PCP'de 2 hafta içinde). Kriptokokal menenjitte ise ART 4–6 hafta ertelenir (IRIS riski).",
+    "reference": "NIH HIV/AIDS Opportunistic Infections Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_062",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları — HIV/AIDS ve Fırsatçı Enfeksiyonlar",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "41 yaşında erkek hasta 2 haftadır süren şiddetli baş ağrısı, ateş, bulantı ve son 2 gündür artan uyuklama ile getiriliyor. Nörolojik muayenede ense sertliği ve papilödem saptanıyor; belirgin fokal defisit yok. HIV testi pozitif, CD4 sayısı 42/µL. Beyin omurilik sıvısında lenfosit hâkimiyeti, protein 120 mg/dL, glukoz 32 mg/dL ve kriptokokal antijen testi pozitif; açılış basıncı 320 mm H2O. Kranial BT'de kitle lezyonu yok.\n\nBu HIV ilişkili kriptokokal menenjit tablosunda uygun başlangıç tedavisi ve yönetim aşağıdakilerden hangisidir?",
+    "options": [
+      "Lipozomal amfoterisin B + flusitosin ile 2 haftalık indüksiyon, ardından flukonazol; artmış ICP için terapötik lomber drenaj ve ART'ın 4–6 hafta ertelenmesi",
+      "Yalnızca oral flukonazol ile 14 günlük tedavi",
+      "Pirimetamin + sülfadiazin + folinik asit kombinasyonu",
+      "Gansiklovir + foskarnet ile 21 günlük indüksiyon",
+      "Dörtlü antitüberküloz tedavi ve deksametazon"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Lipozomal amfoterisin B ve flusitosin indüksiyonun bir parçasıdır ancak tek başına yetersizdir; flukonazol monoterapisi ise yalnızca hafif-orta hastalıkta veya konsolidasyon/idame fazında kullanılır.",
+      "Doğru: Kriptokokal menenjitin indüksiyon tedavisi 2 hafta lipozomal amfoterisin B (veya kombinasyon) + flusitosin, ardından 8 hafta flukonazol konsolidasyon, sonra idame flukonazoldür. Artmış ICP mortalitenin en önemli nedenidir; günlük lomber drenaj gerekebilir. ART, immün rekonstitüsyon inflamatuvar sendromu (IRIS) riskini azaltmak için tanıdan 4–6 hafta sonra başlanır.",
+      "Yanlış: Pirimetamin + sülfadiazin + folinik asit cerebral toksoplazmoz tedavisidir; halka tarzı kontrastlanan kitle lezyonları ve fokal defisit ile seyreder.",
+      "Yanlış: Gansiklovir + foskarnet CMV retiniti tedavisinde kullanılır; baş ağrısı, ense sertliği ve BOS bulguları CMV menenjitiyle uyumlu değildir.",
+      "Yanlış: Tüberküloz menenjiti subakut seyirli, BOS'ta belirgin lenfositoz ve düşük glukozla gider; kriptokokal antijen pozitifliği tanıyı doğrudan kriptokokkoza yönlendirir."
+    ],
+    "trapNote": "Kriptokokal menenjitte antifungal tedavi öncesi mutlaka ICP değerlendirilir; semptomatik yüksek basınçta seri lomber ponksiyon/lomber drenaj yapılır. Alternatif indüksiyon rejimleri arasında 1 hafta lipozomal amfoterisin B + deksametazon + flusitosin veya amfoterisin B deoksikolat + flusitosin sayılabilir. Serum kriptokokal antijen titresi yanıtı izlemede kullanılır.",
+    "bridgeNote": "Fırsatçı enfeksiyon ayırımı CD4 sayısıyla yapılır: <200 PCP ve toksoplazmoz; <100 kriptokok, toksoplazmoz; <50 MAC ve CMV. Toksoplazmozda tedavi sonrası görüntüleme düzelene kadar izlem yapılır, profilaksi TMP-SMX ile sürdürülür.",
+    "reference": "NIH HIV/AIDS Opportunistic Infections Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_063",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları — HIV/AIDS ve Fırsatçı Enfeksiyonlar",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "29 yaşında erkek hasta yeni tanı HIV enfeksiyonuyla değerlendiriliyor. Öyküde fırsatçı enfeksiyon yok; CD4 sayısı 310/µL, HIV RNA 48.000 kopya/mL, böbrek ve karaciğer fonksiyonları normal, HBsAg negatif, anti-HCV negatif. Tüberküloz taraması (IGRA ve akciğer grafisi) negatif; hasta günlük ilaç kullanımını basit tutmak istiyor.\n\nBu hastada antiretroviral tedavi başlangıcı için en uygun ilk basamak rejim aşağıdakilerden hangisidir?",
+    "options": [
+      "Yalnızca zidovudin monoterapisi",
+      "Efavirenz + lamivudin ikili rejimi",
+      "Dolutegravir + tenofovir/emtrisitabin (veya tenofovir alafenamid/emtrisitabin) içeren integraz inhibitörü bazlı rejim",
+      "Ritonavir ile güçlendirilmiş darunavir + ribavirin",
+      "Tedaviyi CD4 sayısı <200 olana kadar ertelemek"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Tek ilaçlı monoterapi viral replikasyonu tamamen baskılamaz ve hızla direnç geliştirir; HIV tedavisi en az 2–3 etkili ilacın kombinasyonuyla yapılır.",
+      "Yanlış: Güncel kılavuzlarda ilk basamak rejimler arasında integraz inhibitörü bazlı iki ilaçlı (dolutegravir + lamivudin) veya üçlü rejimler bulunur; efavirenz + lamivudin kombinasyonu yetersiz ve artık önerilmemektedir.",
+      "Doğru: Tedaviye duyarlılığı bilinen veya düşük direnç riski taşıyan hastalarda ilk basamak rejim, integraz inhibitörü (dolutegravir veya biktegravir) + iki nükleozid revers transkriptaz inhibitörü (tenofovir/emtrisitabin ikili olarak) şeklindedir. Günlük tek tablet, hızlı viral baskılama ve az yan etki avantajları vardır; tedavi tanıdan bağımsız olarak CD4 düzeyine bakılmaksızın tüm hastalara önerilir.",
+      "Yanlış: Ribavirin hepatit C tedavisinde kullanılır; HIV rejiminde yeri yoktur. Güçlendirilmiş darunavir de artık ilk basamakta tercih edilmez.",
+      "Yanlış: Antiretroviral tedavi CD4 sayısından bağımsız olarak tanı konar konmaz başlanır; erteleme fırsatçı enfeksiyon, malignite ve bulaştırıcılık riskini artırır."
+    ],
+    "trapNote": "ART başlamadan önce direnç testi gönderilir (viral yük >500 ise), HBV ve HCV serolojisi, latent TB taraması, böbrek/karaciğer fonksiyonları ve gebelik istenir. Abakavir planlanacaksa HLA-B*5701, tenofovir için böbrek fonksiyonu değerlendirilir. Tedaviye uyum ve viral yük (genellikle 4–8 hafta sonra) ile yanıt izlenir.",
+    "bridgeNote": "Antiretroviral ilaç seçimini komorbidite ve etkileşim yönlendirir: dolutegravir metformin dozunu artırabilir (kreatin atılımını inhibe eder) ve katyon içeren antiasitlerle emilimi azalır; tenofovir disoproksil böbrek/osteoporoz riski taşır, TAF daha güvenli seçenektir.",
+    "reference": "NIH HIV/AIDS Opportunistic Infections Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_064",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları — HIV/AIDS ve Fırsatçı Enfeksiyonlar",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "HIV enfeksiyonunda CD4 sayısına göre fırsatçı enfeksiyon profilaksisi ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "CD4 sayısı <200/µL olan hastalarda Pneumocystis jirovecii pnömonisi için trimetoprim-sülfametoksazol profilaksisi başlanır",
+      "CD4 sayısı <50/µL olan hastalarda atovaquone veya azitromisin ile Mycobacterium avium kompleksi profilaksisi düşünülür",
+      "Toksoplazma IgG pozitif ve CD4 <100/µL olan hastada toksoplazmoz profilaksisi (TMP-SMX) endikedir",
+      "CD4 sayısı 350/µL'nin üzerinde olan tüm HIV hastalarında rütin PCP profilaksisi önerilir",
+      "CD4 sayısı >200/µL olduktan sonra profilaksi kesilebilir; kesilme ve yeniden başlama kararı güncel kılavuz ölçütlerine göre değerlendirilir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: CD4 <200/µL veya orofaringeal kandidiyaz öyküsü olanlarda PCP primer profilaksisi TMP-SMX ile başlanır.",
+      "Doğru ifade: MAC profilaksisi CD4 <50/µL olan hastalarda atovaquone veya azitromisin (veya klaritromisin) ile düşünülür; ART başlanan ve viral yükü hızla baskılanan hastalarda genellikle gerekmez.",
+      "Doğru ifade: Toksoplazma seropozitif ve CD4 <100/µL olan hastalarda TMP-SMX profilaksisi hem PCP hem toksoplazmoza karşı etkilidir.",
+      "YANLIŞ İFADE (Doğru cevap): PCP profilaksisi CD4 sayısı <200/µL olduğunda veya orofaringeal kandidiyaz gibi ek risk faktörü bulunduğunda endikedir; CD4 >350/µL olan hastalarda rutin profilaksi gereksizdir. Bu nedenle ifade yanlıştır.",
+      "Doğru ifade: PCP profilaksisi başlanan hastalarda ART ile CD4 >200/µL (en az 3 ay) veya virüs baskılanması sağlandığında kesilebilir; kesilmiş ve sonradan CD4 düşmüşse yeniden başlanır."
+    ],
+    "trapNote": "Profilaksi başlamadan önce varsa aktif enfeksiyon dışlanır (serolojik testler, akciğer grafisi). TMP-SMX alerjisinde PCP için alternatifler (dapson, atovaquone, aerosolize pentamidin) kullanılır; G6PD eksikliğinde dapson/prilocain riski nedeniyle dikkat edilir.",
+    "bridgeNote": "Fırsatçı enfeksiyonlar en sık CD4 sayısı aralıklarıyla hatırlanır: <200 PCP, <100 toksoplazmoz/kriptokok, <50 MAC ve CMV. ART başlandıktan sonra IRIS (ateş, yeni/artan lezyonlar, semptom alevlenmesi) görülebilir; ağır IRIS'te kortikosteroid düşünülür.",
+    "reference": "NIH HIV/AIDS Opportunistic Infections Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_065",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Enfeksiyon Hastalıkları — HIV/AIDS ve Fırsatçı Enfeksiyonlar",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Acil servise başvuran sağlık çalışanı, HIV pozitif kaynak hastanın kanına iğne batması nedeniyle mesleki maruziyet yaşamıştır. Kaynak hastanın HIV RNA'sı yüksek; yaralanma yakın zamanda olmuş ve sağlık çalışanının bilinen bir hastalığı yoktur.\n\nMesleki maruziyet sonrası HIV profilaksisi (PEP) için en uygun yaklaşım aşağıdakilerden hangisidir?",
+    "options": [
+      "Yalnızca 7 günlük tek ilaç (zidovudin) profilaksisi yeterlidir",
+      "Profilaksi yalnızca maruziyetten 1 hafta sonra başlanabilir",
+      "Profilaksi yalnızca kaynak hastanın CD4 sayısı <200 ise endikedir",
+      "Kaynak hastaya 3 aylık tedavi verilmeli, maruz kalan kişiye profilaksi gerekmez",
+      "En geç 72 saat içinde başlanmalı; mümkünse ilk 2 saat içinde tenofovir/emtrisitabin + dolutegravir (veya raltegravir) rejimi 28 gün sürdürülmelidir"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Tek ilaçlı zidovudin rejimi günümüzde önerilmemektedir; PEP 3 etkili ilaçla ve 28 gün yapılır.",
+      "Yanlış: Maruziyetten 1 hafta sonra başlanan profilaksi etkinliği kaybedilir; PEP en geç 72 saat içinde başlanmalıdır.",
+      "Yanlış: PEP endikasyonu kaynak hastanın CD4 sayısına değil, kaynağın HIV durumu, viral yükü ve maruziyet tipi/riskine göre belirlenir.",
+      "Yanlış: Kaynak hastanın tedavisi maruziyet sonrası koruyuculuğu garanti etmez; maruz kalan kişiye PEP başlanması gerekir, kaynak tedavisi bu kararın yerini tutmaz.",
+      "Doğru: HIV maruziyet sonrası profilaksi (PEP) maruziyetten sonra mümkün olan en erken zamanda (ideal olarak ilk 2 saat içinde, en geç 72 saatte) başlanır ve 3 ilaçlı rejimle 28 gün sürdürülür. Standart rejim tenofovir/emtrisitabin + dolutegravir (veya raltegravir) veya güçlendirilmiş proteaz inhibitörüdür; kaynak hastanın viral yükü ve maruziyet riski değerlendirilir."
+    ],
+    "trapNote": "PEP başlamadan önce maruz kalan kişiden HIV testi (bazal) alınır; ilaç toksisitesi açısından böbrek/karaciğer fonksiyonları ve gerekiyorsa gebelik testi değerlendirilir. PEP sırasında HIV testi (4–6. hafta ve 3. ay) tekrarlanır. Kaynak hastanın HIV durumu bilinmiyorsa hızlı test yapılır.",
+    "bridgeNote": "Mesleki maruziyette korunma önlemleri (eldiven, gözlük, iğne güvenliği) ve HBV/HCV açısından değerlendirme de yapılır; HBV'ye duyarlı sağlık çalışanına immünglobulin ± aşı, HCV'ye maruz kalana erken DAA değerlendirmesi planlanır.",
+    "reference": "NIH HIV/AIDS Opportunistic Infections Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_066",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hematoloji — Anemi, Hemoglobinopati ve Koagülasyon",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "62 yaşında kadın hasta 4 aydır süren halsizlik, el ve ayaklarda karıncalanma, son 2 ayda giderek belirginleşen dengesizlik ve unutkanlık yakınmalarıyla başvuruyor. Fizik muayenede soluk cilt, atrofik glossit ve alt ekstremitede vibrasyon duyusu kaybı saptanıyor. Laboratuvarda Hb 8,4 g/dL, MCV 118 fL, WBC 3.200/µL; periferik yaymada hipersegmente nötrofiller izleniyor. LDH ve indirekt bilirubin hafif yüksek, homosistein ve metilmalonik asit belirgin yüksek. Diyet öyküsünde uzun yıllardır hayvansal gıda tüketmediği öğreniliyor.\n\nBu hastada en olası tanı ve uygun tedavi aşağıdakilerden hangisidir?",
+    "options": [
+      "B12 vitamini eksikliği (pernisiyöz anemi/malabsorpsiyon) — Parenteral siyanokobalamin/hidroksikobalamin replasmanı",
+      "Folat eksikliği — Yalnızca oral folik asit replasmanı",
+      "Miyelodisplastik sendrom — Destek transfüzyonu ve hipometile edici ajan",
+      "Hipotiroidi — Levotiroksin replasmanı",
+      "Bakır eksikliği — Oral bakır replasmanı"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Makrositer anemi, nörolojik bulgular (posterior kolon: vibrasyon/pozisyon duyusu kaybı, ataksi), atrofik glossit, hipersegmente nötrofiller ve yüksek metilmalonik asit/homosistein B12 eksikliği için tipiktir. Tedavi parenteral B12 replasmanıdır; pernisiyöz anemide ömür boyu idame gerekir ve tedavi başlangıcında potasyum düşüşü izlenir.",
+      "Yanlış: Folat eksikliğinde de homosistein yükselir ancak metilmalonik asit normaldir ve nörolojik bulgular (özellikle posterior kolon tutulumu) beklenmez; yalnızca folat vermek B12 ile ilişkili nörolojik hasarı ağırlaştırabilir.",
+      "Yanlış: Miyelodisplastik sendromda sitopeni sıktır ancak B12/folat düzeyleri normaldir, displastik hücreler ve sitogenetik anormallik görülür; nörolojik tablo açıklanmaz.",
+      "Yanlış: Hipotiroidi makrositoz yapabilir ancak metilmalonik asit yükselmez, nörolojik bulgular farklıdır ve TSH yüksek bulunur.",
+      "Yanlış: Bakır eksikliği miyelonöropati ve sitopeni yapabilir; serum bakır ve seruloplazmin düşüklüğü ile ayırt edilir."
+    ],
+    "trapNote": "B12 eksikliğinin nedenleri arasında pernisiyöz anemi (anti-intrinsik faktör/anti-parietal hücre antikorları), ileus rezeksiyonu, Crohn hastalığı, tam vegan beslenme ve metformin/PPI uzun kullanımı sayılabilir. Nörolojik semptomlar tedavi ile gerilemede hematolojik yanıttan daha yavaştır.",
+    "bridgeNote": "Makrositer anemi ayırıcı tanısında kullanılan vitrini: B12 eksikliği → MMA yüksek + nörolojik bulgu; folat eksikliği → MMA normal + nörolojik bulgu yok; MDS → displazi/sitogenetik; hipotiroidi → TSH yüksek; alkol/karaciğer hastalığı → karaciğer testleri ve alkol öyküsü.",
+    "reference": "ASH Hematology Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_067",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hematoloji — Anemi, Hemoglobinopati ve Koagülasyon",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "24 yaşında erkek hasta gribal enfeksiyon sonrası trimethoprim-sülfametoksazol kullanırken gelişen sarılık, koyu renkli idrar, halsizlik ve sırt ağrısı ile acil servise getiriliyor. Fizik muayenede sklera ikterik, splenomegali yok. Laboratuvarda Hb 7,0 g/dL, retikülosit %6, LDH 1.100 U/L, indirekt bilirubin 4,2 mg/dL, haptoglobin düşük; periferik yaymada bite hücreleri (ısırılmış hücreler) ve Heinz cisimcikleri görülüyor. Direkt Coombs negatif. Ailede benzer sarılık öyküsü mevcut.\n\nBu hastada en olası tanı ve tedavi yaklaşımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Otoimmün hemolitik anemi — Yüksek doz prednizon",
+      "Glukoz-6-fosfat dehidrogenaz (G6PD) eksikliği — Tetikleyici ilacın kesilmesi, hidrasyon ve hemoliz gerileyene kadar izlem",
+      "Herediter sferositoz — Splenektomi planlaması",
+      "Paroksismal noktürnal hemoglobinüri — Eculizumab",
+      "Trombositopenik trombotik purpura — Plazmaferez"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Otoimmün hemolitik anemide direkt Coombs testi pozitiftir ve periferik yaymada sferositler görülür; bite hücreleri ve Heinz cisimcikleri G6PD eksikliğini düşündürür.",
+      "Doğru: Oksidan ilaç (TMP-SMX, sülfonamid, dapson, nitrofurantoin, primakin) veya fava fasulyesi sonrası ani hemolitik anemi, bite hücreleri, Heinz cisimcikleri ve negatif Coombs G6PD eksikliği için tipiktir. Tedavi tetikleyicinin kesilmesi ve destekleyici bakımdır; rasburikaz ve metilen mavisi G6PD eksikliğinde kontrendikedir, kan transfüzyonu gerekirse çapraz uygun eritrosit verilir.",
+      "Yanlış: Herediter sferositozda yaymada sferositler görülür, sporadik olmayan kronik hemoliz ve aile öyküsü vardır; ilaçla tetiklenen akut hemoliz ve bite hücreleri beklenmez.",
+      "Yanlış: PNH kronik intravasküler hemoliz, tromboz ve kemik iliği yetmezliği ile seyreder; akut ilaç tetikli hemolizde beklenen tablo değildir.",
+      "Yanlış: TTP'de trombositopeni, mikroanjiyopatik hemolitik anemi (şistositler), nörolojik/böbrek tutulumu ve ADAMTS13 düşüklüğü vardır; bu hastada trombositopeni ve şistosit yoktur."
+    ],
+    "trapNote": "G6PD eksikliği X'e bağlı kalıtılır, erkeklerde daha belirgindir; Afrika, Akdeniz ve Orta Doğu toplumlarında sıktır. Tanı hemolitik atak sırasında enzim aktivitesi düşükken veya atak sonrası tekrarlanarak konur (retikülositoz sırasında yalancı normal olabilir).",
+    "bridgeNote": "Hemolitik anemi ayırımı: Coombs pozitif → otoimmün hemolitik anemi; Coombs negatif + şistosit → TTP/HUS/DIC; Coombs negatif + sferosit → herediter sferositoz; Coombs negatif + bite hücre/Heinz → G6PD; Coombs negatif + Hb elektroforezi → hemoglobinopati.",
+    "reference": "ASH Hematology Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_068",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hematoloji — Anemi, Hemoglobinopati ve Koagülasyon",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "19 yaşında erkek hasta, orak hücre anemisi tanısıyla izleniyor. Son 2 gündür ateş (38,7 °C), göğüs ağrısı, eforla nefes darlığı ve sol kolda, bacakta şiddetli ağrı şikâyetleriyle getiriliyor. Solunum sayısı 26/dk, SpO2 %89 (oda havası); akciğer grafisinde sol alt lobda yeni infiltrasyon saptanıyor. Hb 7,2 g/dL, retikülosit %0,8, LDH yüksek.\n\nBu hastada gelişen komplikasyon ve uygun başlangıç yönetimi aşağıdakilerden hangisidir?",
+    "options": [
+      "Basit ağrı krizi — Yalnızca oral analjezik ve sıvı kısıtlaması",
+      "Akut splenik sekestrasyon krizi — Acil splenektomi",
+      "Akut göğüs sendromu — Oksijen, hidrasyon, yeterli analjezi, ampirik antibiyotik (sefalosporin + makrolid) ve gerekirse transfüzyon/eritrosit değişimi",
+      "Aplastik kriz — Yalnızca folik asit başlanıp taburcu",
+      "Priapizm — Yalnızca psikolojik danışmanlık"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Ağrı krizi sık görülür ancak ateş, yeni akciğer infiltrasyonu, hipoksemi ve düşük retikülosit tablonun akut göğüs sendromuna ilerlediğini gösterir; oral analjezi ve sıvı kısıtlaması yetersizdir.",
+      "Yanlış: Splenik sekestrasyon krizi daha çok küçük çocuklarda ani splenomegali, Hb düşüşü ve şok ile görülür; erişkinde otosplenektomi nedeniyle beklenmez.",
+      "Doğru: Orak hücre anemili hastada ateş, göğüs ağrısı, yeni akciğer infiltrasyonu ve hipoksemi akut göğüs sendromunu (ACS) gösterir. Tedavi oksijen, dikkatli hidrasyon, yeterli analjezi, ampirik antibiyotik (sefalosporin + makrolid), teşvik edici spirometri ve hipoksemi/ilerleyici infiltrasyonda transfüzyon veya eritrosit değişimi (exchange) içerir.",
+      "Yanlış: Aplastik krizi genellikle parvovirüs B19 enfeksiyonu sonrası retikülositin belirgin düşmesi ve şiddetli anemiyle seyreder; yeni akciğer infiltrasyonu ve göğüs ağrısı ACS'yi gösterir. Folik asit tek başına yeterli değildir.",
+      "Yanlış: Priapizm orak hücre hastalığının acil komplikasyonudur ancak bu hastada bulunmuyor; ayrıca ciddi priapizm yalnızca psikolojik danışmanlıkla tedavi edilmez."
+    ],
+    "trapNote": "ACS tanısı yeni segmenter akciğer infiltrasyonu + ateş/göğüs ağrısı/hipoksemi birlikteliğiyle konur; etiyolojide enfeksiyon (Chlamydia, Mycoplasma, S. pneumoniae), yağ embolisi ve kemik iliği infarktı rol oynar. Tedaviye rağmen hipokseminin ilerlemesi, çoklu lob tutulumu veya Hb düşüşü varsa eritrosit değişimi düşünülür.",
+    "bridgeNote": "Orak hücre krizinde opioid analjezi korkusuzca yapılmalıdır; hidrasyon dikkatli verilir (aşırı sıvı akciğer ödemine yol açabilir). Uzun dönemde hidroksiküre HbF'i artırarak kriz ve ACS sıklığını azaltır; pnömokok/H. influenzae ve meningokok aşıları önerilir.",
+    "reference": "ASH Hematology Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_069",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hematoloji — Anemi, Hemoglobinopati ve Koagülasyon",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Hemostaz tarama testleri ve kalıtsal koagülasyon bozuklukları ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Hemofili A (faktör VIII eksikliği) ve hemofili B (faktör IX eksikliği) X'e bağlı resesif kalıtılır ve izole aPTT uzaması ile seyreder",
+      "Von Willebrand hastalığı en sık kalıtsal kanama bozukluğudur; mukokutanöz kanama ve aPTT'de değişken uzama görülür",
+      "DIC'te trombositopeni, hipofibrinojenemi, D-dimer yüksekliği ve PT/aPTT uzaması birlikte görülür",
+      "Warfarin tedavisinin izlenmesinde aktivasyonlu protrombin zamanı (aPTT), düşük molekül ağırlıklı heparin izleminde ise INR kullanılır",
+      "Trombositopenide kanama zamanı uzar; trombosit sayısı <50.000/µL olduğunda spontan kanama riski belirginleşir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Hemofili A ve B, X kromozomuna bağlı resesif kalıtılır; faktör VIII veya IX eksikliği nedeniyle izole aPTT uzar, PT/INR normaldir.",
+      "Doğru ifade: Von Willebrand hastalığı en sık kalıtsal kanama bozukluğudur; vWF eksikliği trombosit adezyon kusuru ve faktör VIII taşıyıcılığında azalma yaptığı için mukokutanöz kanama ve değişik derecede aPTT uzaması görülür.",
+      "Doğru ifade: DIC'te trombin ile yaygın fibrin oluşumu fibrin yıkımına, trombosit tüketimine ve koagülasyon faktörü tüketimine yol açar; D-dimer, PT ve aPTT uzar, fibrinogen düşer.",
+      "YANLIŞ İFADE (Doğru cevap): Warfarin (vitamin K antagonisti) izlemi protrombin zamanı/INR ile yapılır; aPTT ise başta fraksinasyonsuz (UFH) veya düşük molekül ağırlıklı heparin etkisinin izlenmesinde kullanılır (LMWH'de genellikle anti-Xa gerekir). İfadedeki eşleştirme ters olduğu için yanlıştır.",
+      "Doğru ifade: Trombositopenide primer hemostaz bozulur ve kanama zamanı uzar; trombosit <50.000/µL'de travma sonrası kanama, <10.000–20.000/µL'de spontan kanama riski artar."
+    ],
+    "trapNote": "Hemostaz tarama turu: PT/INR ekzojen (faktör VII) ve ortak yolu; aPTT endojen (VIII, IX, XI, XII) ve ortak yolu değerlendirir. İzole aPTT uzaması hemofili/ vWH veya lupus antikoagülanı/h heparin kullanımında görülebilir; karışım testi ayırıma yardımcı olur.",
+    "bridgeNote": "DIC tedavisinin temeli altta yatan nedeni (sepsis, travma, obstetrik komplikasyon, malignite) tedavi etmektir; kanama varsa trombosit ve plazma/fibrinojen replasmanı yapılır. Tromboz ön plandaysa (purpura fulminans, kanama olmadan) heparin düşünülebilir.",
+    "reference": "ASH Hematology Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_070",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hematoloji — Anemi, Hemoglobinopati ve Koagülasyon",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Dissemine intravasküler koagülasyon (DIC) tanısında en tipik laboratuvar kombinasyonu aşağıdakilerden hangisidir?",
+    "options": [
+      "Trombositoz, hiperfibrinojenemi ve D-dimer düşüklüğü",
+      "İzole aPTT uzaması, normal PT/INR ve normal trombosit sayısı",
+      "İzole trombositopeni, normal fibrin yıkım ürünleri ve normal fibrinogen",
+      "PT'nin kısalması, D-dimer düşüklüğü ve normal fibrinojen",
+      "Trombositopeni, hipofibrinojenemi, D-dimer/fibrin yıkım ürünleri yüksekliği ve PT/aPTT uzaması"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: DIC'te trombosit tüketimi nedeniyle trombositopeni, fibrinojen tüketimi nedeniyle hipofibrinojenemi görülür; D-dimer fibrin yıkımı arttığı için yükselir.",
+      "Yanlış: İzole aPTT uzaması hemofili A/B gibi tek faktör eksikliklerinde görülür; DIC'te ortak yol tutulduğundan PT ve aPTT birlikte uzar.",
+      "Yanlış: DIC'te fibrinoliz aktif olduğu için fibrin yıkım ürünleri/D-dimer yüksektir ve fibrinogen genellikle düşüktür.",
+      "Yanlış: DIC'te koagülasyon faktörleri tükendiği için PT uzar, kısalmaz; D-dimer yüksektir.",
+      "Doğru: DIC; yaygın trombin oluşumu, fibrin birikimi ve sekonder fibrinoliz ile karakterizedir. Laboratuvarda trombositopeni, düşük fibrinojen, yüksek D-dimer/fibrin yıkım ürünleri, uzamış PT ve aPTT saptanır; klinik tabloya mikroanjiyopatik hemolitik anemi (şistositler) eşlik edebilir."
+    ],
+    "trapNote": "DIC skorlama sistemleri (ISTH) trombosit, D-dimer/fibrin yıkım ürünü, PT uzaması ve fibrinogen düzeyini kullanır. Trombosit ve fibrinogen düşüşü tüketim sürecinin göstergesidir; D-dimer yüksekliği tek başına özgül değildir, klinikle birlikte değerlendirilir.",
+    "bridgeNote": "DIC ayırıcı tanısında TTP (trombositopeni + şistosit, PT/aPTT normal), HUS (böbrek yetmezliği, diyare), trombotik mikroanjiyopati ve ciddi karaciğer hastalığı (faktör düşüklüğü + fibrinojen) düşünülür. Yaygın nedeni sepsis olup tedavi altta yatan hastalığa yöneliktir.",
+    "reference": "ASH Hematology Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_071",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hepatoloji — Viral Hepatitler ve Otoimmün Karaciğer Hastalıkları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "32 yaşında kadın hasta 10 gündür süren halsizlik, iştahsızlık, bulantı, eklem ağrıları ve 4 gündür fark edilen sarılık ile başvuruyor. Fizik muayenede skleralar ikterik, karaciğer hassas ve 2 cm palpabl; ensefalopati yok. ALT 1.480 U/L, AST 920 U/L, total bilirubin 5,2 mg/dL, INR 1,1, albümin normal. HBsAg pozitif, anti-HBc IgM pozitif, anti-HBs negatif, HBeAg pozitif, HBV DNA 2×10⁶ IU/mL; anti-HAV IgM, anti-HCV ve anti-HEV IgM negatif. Hasta hamile değil ve ilaç kullanmıyor.\n\nBu hastada en olası tanı ve uygun başlangıç yönetimi aşağıdakilerden hangisidir?",
+    "options": [
+      "Akut hepatit B — Destekleyici tedavi (antiviral zorunlu değil), yakın takip ve temaslıların değerlendirilmesi",
+      "Kronik hepatit B alevlenmesi — Acil tenofovir başlanması",
+      "Akut hepatit C — Pangenotipik direkt etkili antiviral rejim",
+      "Otoimmün hepatit — Yüksek doz prednizon",
+      "Akut hepatit A — Yalnızca izlem ve barışık temaslı aşısı"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: HBsAg ve anti-HBc IgM pozitifliği, yüksek ALT ve akut hepatit kliniği akut hepatit B tanısını gösterir. Özgül antiviral tedavi gerekmeyen vakaların çoğu 4–8 haftada kendiliğinden iyileşir; destekleyici tedavi, hepatit A/E süperenfeksiyonu açısından değerlendirme, INR ve bilirubin takibi ile fulminan yetmezlik izlenir. Cinsel partner ve kan temaslılarının değerlendirilmesi, aşı ve gerekiyorsa immünoprofilaksi planlanır.",
+      "Yanlış: Kronik hepatit B tanısı HBsAg'nin 6 aydan uzun süre pozitifliğiyle konur; anti-HBc IgM pozitifliği akut enfeksiyonu gösterir. Akut hepatit B'de antiviral tedavi yalnızca fulminan seyir veya persistan ağır hastalıkta düşünülür.",
+      "Yanlış: Anti-HCV negatif saptanmıştır; klinik ve seroloji akut hepatit B ile uyumludur.",
+      "Yanlış: Otoimmün hepatit kadınlarda sık görülen kronik aktif hepatittir; ANA/anti-SMA pozitifliği, yüksek IgG ve biyopside plazma hücreli arayüz hepatiti ile seyreder, akut HBV serolojisi ile açıklanmaz.",
+      "Yanlış: Anti-HAV IgM negatiftir; ayrıca akut hepatit A tanısı sarılık ve ALT yüksekliğiyle birlikte anti-HAV IgM pozitifliğine dayanır."
+    ],
+    "trapNote": "Akut HBV'de fulminan hepatit gelişim belirtileri: INR ≥1,5 ve/veya ensefalopati, bilirubin hızla yükselirken ALT düşmesi. Anti-HBc IgM genellikle 6 ayda kaybolur; kronikleşme riski yenidoğan ve bağışıklık yetmezliklilerde daha yüksektir.",
+    "bridgeNote": "Hepatit B seroloji penceresi: HBsAg kaybolup anti-HBs görülmeden önce anti-HBc IgM pozitifliği tek belirteç kalabilir. İyileşen enfeksiyonda anti-HBs + anti-HBc IgG pozitiftir; aşılanmış sağlam kişide yalnızca anti-HBs pozitiftir, anti-HBc negatiftir.",
+    "reference": "AASLD Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_072",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hepatoloji — Viral Hepatitler ve Otoimmün Karaciğer Hastalıkları",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "28 yaşında kadın hasta 6 haftadır süren halsizlik, eklem ağrıları, bulantı ve sarılıkla başvuruyor. Fizik muayenede ikterus ve sağ üst kadranda hassasiyet var; ensefalopati yok. Laboratuvarda ALT 940 U/L, AST 680 U/L, total bilirubin 4,8 mg/dL, IgG 2.200 mg/dL (poliklonal artış), ANA 1/320 pozitif, anti-smooth muscle antikor (anti-SMA) pozitif. HBsAg, anti-HBc IgM, anti-HCV ve anti-HEV IgM negatif; ilaç/toksik maruziyet öyküsü yok. Karaciğer biyopsisi arayüz hepatiti ve plazma hücreli infiltrasyonu gösteriyor; kazeöz olmayan granülom ve safra kanal hasarı yok.\n\nBu hastada en olası tanı ve ilk basamak tedavi aşağıdakilerden hangisidir?",
+    "options": [
+      "Primer biliyer kolanjit — Ursodeoksikolik asit",
+      "Otoimmün hepatit — Sistemik glukokortikoid (gerekiyorsa azatiyoprin ile) tedavisi",
+      "Primer sklerozan kolanjit — ERCP ile darlık dilatasyonu",
+      "Wilson hastalığı — Penisilamin",
+      "Akut hepatit B — Antiviral tedavi"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Primer biliyer kolanjitte ALP/GGT belirgin yüksek, AMA pozitif ve biyopside safra kanal hasarı görülür; hepatosellüler enzim ağırlıklı tablo ve arayüz hepatiti otoimmün hepatiti gösterir.",
+      "Doğru: Genç yaşta kadın hastada akut başlangıçlı hepatit, çok yüksek ALT/AST, poliklonal IgG artışı, ANA/anti-SMA pozitifliği ve biyopside arayüz hepatiti + plazma hücreleri otoimmün hepatit için tipiktir. Tedavinin temeli sistemik glukokortikoide (prednizon) yanıttır; ağır veya nüks eğilimli hastalarda azatiyoprin eklenir ve tedavi kademeli azaltılarak kesilmezden önce biyokimyasal ve immünolojik remisyon doğrulanır.",
+      "Yanlış: Primer sklerozan kolanjit erkeklerde daha sık, kolestatik enzim yüksekliği ve MRCP'de kolanjiyografik darlıklar ile seyreder, sıklıkla İBH eşlik eder; biyopside periduktal fibroz (soğan kabuğu) görülür.",
+      "Yanlış: Wilson hastalığı gençlerde karaciğer hastalığı + nörolojik bulgular, düşük seruloplazmin ve yüksek idrar bakır atılımı ile seyreder; otoantikor pozitifliği beklenmez.",
+      "Yanlış: Viral hepatit belirteçleri negatiftir; ayrıca akut hepatit B tedavisi antiviral değil destekleyicidir."
+    ],
+    "trapNote": "Otoimmün hepatit tanısında yüksek IgG, otoantikorlar (ANA/anti-SMA tip 1; anti-LKM1 tip 2), biyopsi ve viral/ilaç nedenlerinin dışlanması birlikte kullanılır. Tedavi başlamadan veya steroid sırasında latent tüberküloz ve HBV reaktivasyonu açısından değerlendirme yapılır; osteoporoz ve enfeksiyon riski izlenir.",
+    "bridgeNote": "Otoimmün hepatit ayırıcı tanısında AMA pozitifliği PBC'yi, p-ANCA ve İBH varlığı PSC'yi düşündürür. Tedaviye yanıtsız ağır vakalarda ikinci basamak ajanlar (mikofenolat mofetil, kalsinörin inhibitörleri) veya karaciğer nakli değerlendirilir.",
+    "reference": "AASLD Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_073",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hepatoloji — Viral Hepatitler ve Otoimmün Karaciğer Hastalıkları",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "56 yaşında kadın hasta 6 aydır süren şiddetli kaşıntı, halsizlik, yorgunluk ve son 3 haftada gelişen sarılık ile başvuruyor. Fizik muayenede sklera ikterik, göz çevresinde ksantelazma, sağ üst kadranda hafif hassasiyet var; batında organomegali yok. Laboratuvarda ALP 640 U/L, GGT 310 U/L, ALT 62 U/L, AST 58 U/L, total bilirubin 3,1 mg/dL, IgM yüksek. Anti-mitokondriyal antikor (AMA-M2) güçlü pozitif; USG'de safra yolları normal, MRCP'de belirgin darlık veya taş yok. HBsAg ve anti-HCV negatif.\n\nBu hastada en olası tanı ve hastalık ilerlemesini yavaşlatan ilk basamak tedavi aşağıdakilerden hangisidir?",
+    "options": [
+      "Primer sklerozan kolanjit — Endoskopik biliyer stentleme",
+      "Otoimmün hepatit — Prednizon + azatiyoprin",
+      "Primer biliyer kolanjit — Ursodeoksikolik asit (13–15 mg/kg/gün)",
+      "Ekstrahepatik safra yolu obstrüksiyonu — Cerrahi bilioenterik anastomoz",
+      "Kronik hepatit C — Direkt etkili antiviraller"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Primer sklerozan kolanjit genç-orta yaş erkeklerde daha sık olup kolanjiyografide çok sayıda darlık, İBH (özellikle ülseratif kolit) ve p-ANCA pozitifliği ile seyreder; AMA tipik değildir.",
+      "Yanlış: Otoimmün hepatitte ALT/AST belirgin yüksek, IgG poliklonal artışı, ANA/anti-SMA pozitifliği ve arayüz hepatiti görülür; bu hastada kolestatik enzim ağırlıklı tablo ve AMA pozitifliği var.",
+      "Doğru: Orta yaşlı kadın hastada kronik kaşıntı, halsizlik, ksantelazma, ALP/GGT belirgin yüksekliği, AMA-M2 pozitifliği ve normal safra yolu görüntülemesi primer biliyer kolanjit için tipiktir. İlk basamak tedavi ursodeoksikolik asit (13–15 mg/kg/gün) olup biyokimyasal yanıtı iyileştirir ve hastalık ilerlemesini yavaşlatır; yetersiz yanıtta obetikolik asit, fibratlar veya seladelpar gibi ikinci basamak seçenekler değerlendirilir. Kaşıntı, osteopeni ve yağda erişen vitamin eksiklikleri yönetilir.",
+      "Yanlış: Ekstrahepatik obstrüksiyonda USG/MRCP'de safra yolu genişlemesi ve neden olan taş/kitle görülür; bu hastada safra yolları normaldir ve AMA pozitiftir.",
+      "Yanlış: Anti-HCV negatif olup kolestatik enzim paterni ve AMA pozitifliği kronik hepatit C ile uyumlu değildir."
+    ],
+    "trapNote": "PBC'de tedavi yanıtı 12. ayda ALP ve bilirubin düzeyiyle değerlendirilir (Paris-2, Toronto vb. kriterler); yanıtsız hastalarda nakil değerlendirmesi gerekebilir. Birlikte görülebilen otoimmün hastalıklar (Sjögren, tiroidit, sistemik skleroz) taranır. AML-M2/AMA pozitifliği PBC'ye %95 özgüldür.",
+    "bridgeNote": "Kolestatik karaciğer hastalıklarında ayırım: AMA(+) → PBC; p-ANCA(+), MRCP'de çoklu darlık → PSC; kolanjiyografide tek/dominant darlık → koledok tümörü veya benign striktür; MASH/alkol → ALP hafif yüksek, AST/ALT oranı ve öykü dikkate alınır.",
+    "reference": "EASL Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_074",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hepatoloji — Viral Hepatitler ve Otoimmün Karaciğer Hastalıkları",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Kronik hepatit C enfeksiyonunun tedavisi ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Günümüzde pan-genotipik direkt etkili antiviral (DAA) rejimlerle 8–12 haftalık tedaviyle %95'in üzerinde kalıcı virolojik yanıt sağlanabilir",
+      "DAA rejimleri interferon içermez ve genellikle iyi tolere edilir; ilaç etkileşimleri açısından özellikle amiodaron, statinler ve antiepileptikler dikkatle değerlendirilir",
+      "Tedavi öncesi HCV RNA, genotip, karaciğer fonksiyonları, böbrek fonksiyonları, HBV/HIV koenfeksiyonu ve gebelik değerlendirilmesi yapılır",
+      "Kronik hepatit C'nin ilk basamak tedavisi günümüzde pegile interferon alfa + ribavirindir",
+      "Kalıcı virolojik yanıt (SVR) tedavi bitiminden 12 hafta sonra HCV RNA'nın saptanamaması olarak tanımlanır ve viral iyileşmeyi gösterir"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Pan-genotipik DAA kombinasyonları (ör. sofosbuvir/velpatasvir, glekaprevir/pibrentasvir) kronik hepatit C'de 8–12 haftalık tedaviyle %95 üzeri kalıcı virolojik yanıt sağlar.",
+      "Doğru ifade: DAA rejimleri interferon içermez; ilaç etkileşimleri (amiodaron ile ciddi bradikardi, statin, antiepileptik, P-glikoprotein/CYP inhibitörleri) tedavi öncesi gözden geçirilir.",
+      "Doğru ifade: Tedavi öncesi HCV RNA, genotip, karaciğer/böbrek fonksiyonları, HBV ve HIV koenfeksiyonu ve çocuk doğurma potansiyeli değerlendirilir; ilerlemiş fibrozis/sirozda HCC taraması sürdürülür.",
+      "YANLIŞ İFADE (Doğru cevap): Kronik hepatit C'nin güncel tedavisi interferon içermeyen direkt etkili antiviral rejimlerdir; pegile interferon + ribavirin eski tedavi rejimidir ve artık ilk basamakta kullanılmaz. Bu nedenle ifade yanlıştır.",
+      "Doğru ifade: SVR, tedavinin bitiminden 12 hafta (veya daha sonra) HCV RNA'nın saptanmamasıdır; persistan viral replikasyonun sonlanması anlamına gelir ve karaciğer hastalığı ilerlemesini azaltır."
+    ],
+    "trapNote": "Kronik hepatit C'de tedavi kararı fibrozis evresi, eGFR, ilaç etkileşimleri ve önceki tedavi öyküsüne göre verilir; dekompanse sirozda DAA tedavisi öncesi nakil değerlendirmesi ve ribavirin kullanımından kaçınılır. DAA sonrası SVR elde edilse bile sirozlu hastada HCC taraması devam eder.",
+    "bridgeNote": "Viral hepatitlerde tedavi özeti: HBV'de endikasyon (ALT yüksekliği, HBV DNA, fibrozis) varsa tenofovir/entekavir; HCV'de pan-genotipik DAA; HDV'de (HBV'ye bağımlı) bunkeravir monoterapisi; HAV/HEV akut ve kendini sınırlar, ağır vakada destek tedavisi.",
+    "reference": "AASLD Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_075",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Hepatoloji — Viral Hepatitler ve Otoimmün Karaciğer Hastalıkları",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Asemptomatik bir hastanın rutin taramasında HBsAg negatif, anti-HBc IgG pozitif, anti-HBs pozitif ve anti-HBc IgM negatif saptanıyor. ALT/AST normal, HBV DNA saptanamıyor; hastada immün yetmezlik veya immünsüpresif tedavi öyküsü yok ve hepatit B aşısı olduğuna dair kayıt bulunmuyor.\n\nBu serolojik patern için en doğru yorum aşağıdakilerden hangisidir?",
+    "options": [
+      "Akut hepatit B enfeksiyonu (kuluçka dönemi)",
+      "Kronik hepatit B enfeksiyonu",
+      "Yalnızca hepatit B aşısına bağlı bağışıklık",
+      "İzole anti-HBc pozitifliği (pencere dönemi)",
+      "Geçirilmiş hepatit B enfeksiyonu ve doğal bağışıklık"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Akut hepatit B'de HBsAg ve anti-HBc IgM pozitiftir; bu hastada HBsAg negatif ve anti-HBc IgM negatiftir.",
+      "Yanlış: Kronik hepatit B tanısı için HBsAg'nin 6 aydan uzun süre pozitif olması gerekir; burada HBsAg negatiftir.",
+      "Yanlış: Hepatit B aşısı sonrası yalnızca anti-HBs pozitiftir; anti-HBc negatiftir. Bu hastada anti-HBc IgG pozitif olduğu için aşı kaynaklı bağışıklık değildir.",
+      "Yanlış: Pencere döneminde HBsAg ve anti-HBs birlikte negatif, anti-HBc IgM pozitiftir; burada anti-HBs ve anti-HBc IgG pozitiftir.",
+      "Doğru: HBsAg negatif, anti-HBs pozitif ve anti-HBc IgG pozitif paterni doğal geçirilmiş hepatit B enfeksiyonunu ve iyileşmeyi gösterir. Bu hastalarda genellikle HBV DNA saptanmaz; immünsüpresyon (kemoterapi, biyolojik tedavi, steroid) sırasında HBV reaktivasyonu riski taşıdıkları için tarama ve gerekiyorsa antiviral profilaksi planlanmalıdır."
+    ],
+    "trapNote": "Anti-HBc IgG pozitifliği doğal enfeksiyonun tek göstergesi olabilir; izole anti-HBc pozitifliğinde (HBsAg neg, anti-HBs neg) geçirilmiş enfeksiyon, yalancı pozitiflik veya bağışıklık yetmezlikli bir hastada okült HBV enfeksiyonu düşünülür ve HBV DNA ile ayırt edilir.",
+    "bridgeNote": "Hepatit B seroloji matrisi: HBsAg(+) anti-HBc IgM(+) → akut; HBsAg(+) anti-HBc IgG(+) → kronik; HBsAg(-) anti-HBc IgM(+) → pencere; HBsAg(-) anti-HBs(+) anti-HBc IgG(+) → geçirilmiş doğal enfeksiyon; yalnızca anti-HBs(+) → aşı bağışıklığı.",
+    "reference": "AASLD Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_076",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji — Kalp Yetmezliği, Kapak ve Perikard Hastalıkları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "78 yaşında kadın hasta 3 haftadır artan efor dispnesi, ortopne ve iki ayaktadır belirginleşen alt ekstremite ödemiyle başvuruyor. TA 146/86 mmHg, nabız 88/dk, JVD belirgin, akciğer bazallerinde ral ve pretibial gode bırakan ödem mevcut. Ekokardiyografide LVEF %62, belirgin sol ventrikül hipertrofisi, sol atriyum genişlemesi ve diyastolik disfonksiyon (E/e' yüksek) saptanıyor; NT-proBNP 3.400 pg/mL, Hb 11,8 g/dL, eGFR 54 mL/dk/1,73 m².\n\nBu hastada kalp yetmezliği tipi ve kanıta dayalı başlangıç tedavisi aşağıdakilerden hangisidir?",
+    "options": [
+      "Korunmuş ejeksiyon fraksiyonlu kalp yetmezliği (HFpEF) — SGLT2 inhibitörü + konjesyon için diüretik ve komorbiditelerin kontrolü",
+      "Azalmış ejeksiyon fraksiyonlu kalp yetmezliği (HFrEF) — ARNI + beta-bloker + MRA + SGLT2 inhibitörü",
+      "Orta aralıklı ejeksiyon fraksiyonlu kalp yetmezliği (HFmrEF) — Yalnızca digoksin",
+      "Primer pulmoner hipertansiyon — Yüksek doz kalsiyum kanal blokörü",
+      "Nefrotik sendrom — Yüksek doz kortikosteroid ve albümin infüzyonu"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: LVEF %62, hipertrofili hafif-orta diyastolik disfonksiyon, sol atriyum genişlemesi ve yüksek NT-proBNP korunmuş ejeksiyon fraksiyonlu kalp yetmezliğini (HFpEF) gösterir. Tedavide SGLT2 inhibitörü (dapagliflozin/empagliflozin) morbiditeyi azaltır; konjesyon için diüretik, hipertansiyon/diyabet/atrial fibrilasyon gibi komorbiditelerin tedavisi ve yaşam tarzı düzenlemeleri esastır.",
+      "Yanlış: HFrEF tanımı LVEF ≤%40 ile konur; 4 temel direk ilaç grubu bu düşük EF'li hastalarda endikedir, bu hastada EF korunmuştur.",
+      "Yanlış: HFmrEF LVEF %41–49 aralığıdır; bu hastada EF %62'dir ve tedavide digoksin yalnızca atriyal fibrilasyon hız kontrolü veya semptom kontrolü için seçili hastalarda düşünülür.",
+      "Yanlış: Pulmoner hipertansiyonda sağ kalp yetmezliği bulguları ve pulmoner arter basıncı yüksekliği ön plandadır; sol kalp dilatasyonu ve diyastolik disfonksiyon bu tabloyu açıklar. Kalsiyum kanal blokörleri yalnızca vazoreaktif idiyopatik pulmoner arteriyel hipertansiyonda kullanılır.",
+      "Yanlış: Nefrotik sendromda masif proteinüri (>3,5 g/gün), hipoalbüminemi ve hiperlipidemi bulunur; bu hastada ödem kalp yetmezliği bulguları (JVD, ral, yükselmiş NT-proBNP, diyastolik disfonksiyon) ile birliktedir."
+    ],
+    "trapNote": "HFpEF tanısı için semptom/bulgu + korunmuş EF + diyastolik fonksiyon bozukluğu kanıtı (E/e', LA genişlemesi, BNP) ve natriüretik peptit yüksekliği gerekir. HFpEF'te yararlılığı kanıtlanan ilaç grubu başta SGLT2 inhibitörleridir; diüretik semptom kontrolü için kullanılır, mortalite üzerine etkisi sınırlıdır.",
+    "bridgeNote": "HF tipleri: HFrEF (EF ≤%40) → ARNI/ACEi, beta-bloker, MRA, SGLT2 inhibitörü; HFmrEF (%41–49) → SGLT2 inhibitörü ve diğer direkler; HFpEF (≥%50) → SGLT2 inhibitörü + diüretik + komorbidite yönetimi. Atriyal fibrilasyon HFpEF'te sık eşlik eder ve prognozu kötüleştirir.",
+    "reference": "ESC Heart Failure Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_077",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji — Kalp Yetmezliği, Kapak ve Perikard Hastalıkları",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "52 yaşında kadın hasta 2 aydır artan nefes darlığı, ortopne, eforla yorgunluk ve son 3 gündür çarpıntı şikâyetiyle başvuruyor. Öyküsünde çocuklukta geçirilmiş romatizmal ateş olduğu öğreniliyor. TA 118/72 mmHg, nabız 110/dk düzensiz; apikal kayma yok, S1 sert ve açılış sesi (opening snap) duyuluyor, apikal bölgede middiyastolik rumble mevcut. EKG'de atriyal fibrilasyon, ekokardiyografide mitral kapak alanı 1,1 cm², valf kalınlaşmış ve birleşmiş, sol atriyum genişlemiş; LA trombüs şüphesi yok.\n\nBu hastada mitral darlığına uygun yaklaşım aşağıdakilerden hangisidir?",
+    "options": [
+      "ACE inhibitörü ile valvüler basıncı düşürmek ve hasta ötiroid ise antikoagülasyonu ertelemek",
+      "Beta-bloker ile hız kontrolü, diüretik ile konjesyon tedavisi, atriyal fibrilasyon için antikoagülasyon ve semptomatik ciddi darlıkta balon mitral valvotomi değerlendirmesi",
+      "Acil mitral kapak replasmanı, tüm hastalara warfarin başlanması zorunludur",
+      "Yüksek doz nitrat ve hidralazin ile afterload azaltma",
+      "Yalnızca digoksin ile uzun süreli izlem, cerrahi veya girişim değerlendirmemek"
+    ],
+    "correctIndex": 1,
+    "optionExplanations": [
+      "Yanlış: Mitral darlıkta sabit obstrüksiyon nedeniyle ACE inhibitörlerinin yeri sınırlıdır ve atriyal fibrilasyon varlığında inme riski yüksek olduğundan antikoagülasyon ertelenmez.",
+      "Doğru: Ciddi mitral darlığında (kapak alanı <1,5 cm²) atriyal fibrilasyon ve hızlı ventrikül yanıtı transvalvüler basınç artışına ve pulmoner konjesyona yol açar; beta-bloker ile hız kontrolü, diüretik ile konjesyonun tedavisi yapılır. AF'de antikoagülasyon (VKA veya uygun hastada DOAC) inme riskini azaltır. Semptomatik ciddi darlık ve uygun valf morfolojisi varsa perkütan balon mitral valvotomi endikedir; uygun olmayanlarda cerrahi kapak replasmanı düşünülür.",
+      "Yanlış: Mitral valv replasmanı tüm hastalara acil yapılmaz; önce morfoloji, komissür füzyonu ve klinik tedavi planlanır. Warfarin atriyal fibrilasyon veya mekanik kapakta endikedir; yalnızca sinüs ritmindeki her hastada zorunlu değildir.",
+      "Yanlış: Afterload azaltıcı ilaçlar ciddi mitral darlıkta fayda sağlamaz ve hipotansiyon/taşikardi riskini artırabilir; nitratlar pulmoner konjesyonu azaltabilir ancak ön yükü düşürürken dikkatli kullanılır.",
+      "Yanlış: Digoksin atriyal fibrilasyonda hız kontrolüne yardımcı olabilir ancak sık sık etkinliği yetersiz kalır ve kalıcı çözüm balon valvotomi/cerrahidir."
+    ],
+    "trapNote": "Mitral darlığın en sık nedeni dünyada romatizmal ateş iken gelişmiş ülkelerde dejeneratif kalsifikasyon ve mitral annüler kalsifikasyon daha sıktır. Fizik muayenede S1'in sertliği, opening snap ve apikal middiyastolik rumble tipiktir; pulmoner hipertansiyon ve sağ kalp yetmezliği geç bulgulardır.",
+    "bridgeNote": "Mitral darlıkta AF + hızlı ventrikül yanıtı pulmoner ödem kliniğini ağırlaştırır; tedavi hız kontrolü ve diüretiktir. Balon valvotomi endikasyonları: semptomatik ciddi darlık + uygun valf morfolojisi (Wilkins skoru düşük) ve LA trombüsü olmaması.",
+    "reference": "ESC Valvular Heart Disease Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_078",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji — Kalp Yetmezliği, Kapak ve Perikard Hastalıkları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "66 yaşında erkek hasta 3 haftadır süren subfebril ateş, halsizlik, kilo kaybı ve son günlerde eforla nefes darlığı ile başvuruyor. Öyküsünde 5 yıl önce mitral kapak replasmanı (biyoprotez) olduğu öğreniliyor. Muayenede ateş 38,2 °C, apikal bölgede yeni duyulan pansistolik üfürüm, tırnak yataklarında splinter hemoraji ve avuç içinde ağrısız kırmızı maküller (Janeway lezyonları) saptanıyor. Laboratuvarda lökosit 12.800/µL, CRP yüksek, Hb 10,2 g/dL; üç ayrı kan kültürü alındı. Transtorasik ekokardiyografide protez kapak üzerinde değişen ekokardiyografi bulguları izleniyor.\n\nBu hastada en olası tanı ve uygun yönetim aşağıdakilerden hangisidir?",
+    "options": [
+      "Romatizmal ateş — Penisilin ve aspirin",
+      "Kardiyak miksoma — Acil eksizyon",
+      "İnfektif endokardit — Kan kültürleri ve ekokardiyografi (Duke kriterleri); uygun IV antibiyotik 4–6 hafta ve gerektiğinde cerrahi",
+      "Perikardit — Kolşisin ve NSAİİ",
+      "Akut miyokard infarktüsü — Primer PCI"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Romatizmal ateş daha çok çocuk ve genç erişkinlerde geçirilmiş streptokokal farenjitten 2–4 hafta sonra migratuvar poliartrit, kardit, kore ve deri bulgularıyla görülür; protez kapak ve pozitif kan kültürü endokarditi düşündürür.",
+      "Yanlış: Kardiyak miksomalar solid kitle ve embolik olaylarla seyreder; ateş, yeni üfürüm, periferik embolik bulgular ve pozitif kan kültürleri infektif endokardit kanıtıdır.",
+      "Doğru: Protez kapak öyküsü, subfebril ateş, yeni üfürüm, splinter hemoraji/Janeway lezyonları ve hemoglobin düşüklüğü infektif endokarditi düşündürür. Tanı modifiye Duke kriterleriyle konur: 3 set kan kültürü, ekokardiyografi (TTE ± TEE). Tedavi uygun IV antibiyotikle 4–6 haftadır; kapak disfonksiyonu, apse, inatçı sepsis veya embolik olay varlığında cerrahi endikasyon değerlendirilir.",
+      "Yanlış: Perikarditte göğüs ağrısı, frotman ve EKG'de yaygın ST elevasyonu olur; Janeway lezyonları ve pozitif kan kültürü endokardit için tipiktir.",
+      "Yanlış: Akut miyokard infarktüsü göğüs ağrısı, iskemik EKG değişiklikleri ve troponin yüksekliğiyle seyreder; bu tabloda ateş ve sepsis kliniği ön plandadır."
+    ],
+    "trapNote": "İnfektif endokardit kan kültürü tanıdan önce 3 farklı bölgeden alınmalı; antibiyotik başlanmadan önce kültür alınır. Stafilokok aureus, viridans streptokoklar, enterokoklar ve protez kapaklarda koagülaz-negatif stafilokok sık etkenlerdir. TEE duyarlılığı TTE'den yüksektir, özellikle protez kapakta.",
+    "bridgeNote": "Endokardit cerrahi endikasyonları: kapak yetmezliği ile kalp yetmezliği, perivalvüler apse/fistül, inatçı sepsis, büyük vejetasyon (>10 mm) ve tekrarlayan embolik olaylar. Duke kriterleri: majör (tipik etkenle pozitif kan kültürü, eko vejetasyon/apse) ve minör (risk faktörü, ateş, vasküler, immünolojik, mikrobiyolojik bulgular).",
+    "reference": "ESC Infective Endocarditis Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_079",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji — Kalp Yetmezliği, Kapak ve Perikard Hastalıkları",
+    "difficulty": 1,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Sık",
+    "stem": "Akut perikardit tanısı ve tedavisi ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "options": [
+      "Tipik klinik plöretik göğüs ağrısı, perikardiyal frotman ve EKG'de yaygın konkav ST segment elevasyonu ile PR depresyonudur",
+      "Ekokardiyografi efüzyonu ve tamponad açısından değerlendirmede kullanılır; tamponad varlığında acil drenaj gerekir",
+      "İlk basamak tedavi NSAİİ (yüksek doz aspirin/ibuprofen) + kolşisindir; kolşisin nüks riskini azaltır",
+      "Yüksek doz intravenöz kortikosteroid her hastaya ilk basamak tedavi olarak verilir ve nüks riskini azaltır",
+      "Kontrendikasyon yoksa egzersiz kısıtlaması ve tedaviye yanıt kontrolü (CRP/ESR, semptomlar) planlanır"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Doğru ifade: Akut perikarditin tipik EKG bulguları yaygın konkav ST elevasyonu ve PR depresyonu olup göğüs ağrısı öne eğilmekle hafifler, frotman duyulur.",
+      "Doğru ifade: Ekokardiyografi efüzyon, tamponad ve sisternal yapıları değerlendirir; hemodinamik tamponadda acil perikardiyosentez hayat kurtarıcıdır.",
+      "Doğru ifade: Akut perikarditte ilk basamak NSAİİ (aspirin/ibuprofen) + kolşisindir; kolşisin 3 aya kadar nüks riskini azaltır.",
+      "YANLIŞ İFADE (Doğru cevap): Kortikosteroidler akut perikardit tedavisinde ilk basamak değildir; NSAİİ + kolşisin kullanılır. Yüksek doz veya uzun süreli kortikosteroid tedavisi nüks riskini artırabilir; sistemik steroid yalnızca NSAİİ/kolşisin kontrendike veya yetersiz olduğunda, geçici ya da self-responsive olmayan seçili hastalarda düşünülür. Bu nedenle ifade yanlıştır.",
+      "Doğru ifade: Kontrendikasyon yoksa 2–4 hafta ağır egzersizden kaçınılır; semptomlar, CRP/ESR ve ekokardiyografi ile yanıt izlenir."
+    ],
+    "trapNote": "Perikardit EKG'sinde yaygın ST elevasyonu ve PR depresyonu görülür; bu bulguların aVR'de tersi (ST depresyonu, PR elevasyonu) izlenir. Perikardit etyolojileri: viral/idyopatik (en sık),üremi, otoimmün (SLE, RA), infeksiyon (TB), malignite, MI sonrası (Dressler), travma ve ilaçlar (hidralazin, prokainamid).",
+    "bridgeNote": "Perikardit, miyokardit ve STEMI ayrımı: perikarditte göğüs ağrısı ve frotman ön plandadır, troponin normal/hafif yüksek ve ST elevasyonu yaygındır; miyokarditte troponin belirgin yüksektir, frotman genellikle yoktur ve bölgesel ST değişiklikleri görülebilir; STEMI'de ST elevasyonu bölgesel ve konveks olup resiprokal depresyon eşlik eder.",
+    "reference": "ESC Pericardial Disease Guidelines / Harrison's (21. baskı)"
+  },
+  {
+    "id": "mcq_dah_080",
+    "session": "KTBT",
+    "branch": "Dahiliye",
+    "subtopic": "Kardiyoloji — Kalp Yetmezliği, Kapak ve Perikard Hastalıkları",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Sık",
+    "stem": "Hipertrofik kardiyomiyopati tanısıyla izlenen 26 yaşındaki hastada egzersiz sonrası tekrarlayan senkop öyküsü vardır. Ekokardiyografide septum 22 mm, dinamik sol ventrikül çıkış yolu (LVOT) obstrüksiyonu ve azalmış kaviteye rağmen sistolik milimetre düzeyinde değişen gradyan saptanıyor; EKG'de sol ventrikül hipertrofisi ve derin septal Q dalgaları, Holter'de kısa süreli ventriküler taşikardi atakları izleniyor; aile öyküsünde ani ölüm yok, genetik testten önce tedavi planlanıyor.\n\nBu semptomatik obstrüktif hipertrofik kardiyomiyopati (HCM) hastasında ilk basamak tedavi aşağıdakilerden hangisidir?",
+    "options": [
+      "Yüksek doz ACE inhibitörü + nitrat",
+      "Digoksin + yüksek doz diüretik",
+      "Dihidropiridin kalsiyum kanal blokörü (amlodipin) ile afterload azaltma",
+      "Vazodilatör ve diüretikle agresif debidratasyon",
+      "Beta-bloker (semptomatik LVOT obstrüksiyonunda) veya nondihidropiridin kalsiyum kanal blokörü; hedeflenmeye yönelik tedavi"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: ACE inhibitörleri ve nitratlar venodilatasyon/afterload düşüşü ile kaviteyi küçültüp LVOT gradyanını artırabilir; semptomları kötüleştirebilir.",
+      "Yanlış: Digoksin inotropik etkisiyle obstrüksiyonu ağırlaştırabilir; yüksek doz diüretik kavite hacmini azaltıp LVOT gradyanını artırır. Bu ilaçlardan kaçınılır.",
+      "Yanlış: Dihidropiridin (amlodipin) kalsiyum kanal blokörleri vazodilatasyon yaparak obstrüksiyonu kötüleştirir; HCM'de nondihidropiridin (verapamil/diltiazem) tercih edilir.",
+      "Yanlış: Agresif debidratasyon ve vazodilatörler LVOT obstrüksiyonunu ağırlaştırır ve hipotansiyona yol açar.",
+      "Doğru: Obstrüktif HCM'de beta-blokerler negatif inotropik ve kronotropik etkileriyle LVOT gradyanını azaltır ve semptomları düzeltir; beta-bloker kontrendike/yanıtsızsa verapamil gibi nondihidropiridin kalsiyum kanal blokörü düşünülür (ağır konjesyon/hipotansiyonda dikkat). İlaç tedavisine yanıtsız ciddi semptomatik LVOT obstrüksiyonunda septal miyektomi veya alkol septal ablasyonu; ani ölüm risk skoru yüksekse ICD planlanır."
+    ],
+    "trapNote": "HCM'de ani ölüm riski aile öyküsü, açıklanamayan senkop, masif hipertrof, apikal anevrizma, LVOT gradyanı, non-süstained VT ve genetik mutasyon varlığıyla değerlendirilir. HCM'de vazodilatör, nitrat, diüretik ve digoksin obstrüksiyonu artırabileceği için dikkatle kullanılır; dehidratasyon ve yüksek efor semptomları uyarır.",
+    "bridgeNote": "Kapak hastalıklarında ayırıcı: Aort darlığı yaşlılarda efor senkopu, angina, sistolik ejeksiyon üfürümü ve yavaş yükselen nabız; HCM genç hastada efor senkopu, LVOT gradyanı ve ilaçlarla artan üfürüm; mitral darlıkta S1 sert, opening snap ve middiyastolik rumble görülür.",
+    "reference": "ESC Heart Failure Guidelines / Harrison's (21. baskı)"
   }
 ]
