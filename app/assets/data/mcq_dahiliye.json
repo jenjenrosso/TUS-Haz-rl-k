@@ -1025,7 +1025,7 @@
     "frequencyTag": "Çok Sık (2018–2026)",
     "stem": "24 yaşında kadın hasta, son 4 saattir artan nefes darlığı, göğüste sıkışma ve öksürükle acil servise getiriliyor. Öyküsünde 6 aydır inhaler salbutamol kullandığı, son 3 gündür üst solunum yolu enfeksiyonu geçirdiği öğreniliyor. Muayenede yardımcı solunum kasları kullanılıyor, yaygın ekspiratuvar hışıltı mevcut; nabız 122/dk, solunum sayısı 32/dk, SpO2 %90 (oda havası). Hasta konuşurken cümlelerini tamamlayamıyor.\n\nBu ağır astım atağında acil serviste ilk uygulanması gereken tedavi paketi aşağıdakilerden hangisidir?",
     "options": [
-      "Kontrollü oksijen + tekrarlayan nebülize salbutamol ve ipratropium + sistemik kortikosteroid; yanıtsızsa IV magnezyum sülfat",
+      "Kontrollü oksijen + tekrarlayan nebülize salbutamol ve ipratropium + sistemik kortikosteroid",
       "Rutin IV geniş spektrumlu antibiyotik ve sedasyon",
       "Uzun etkili beta-bloker ve oral düşük doz teofilin ile ayaktan izlem",
       "Yalnızca oral antihistaminik ve nefes egzersizi",
@@ -1315,7 +1315,7 @@
     "frequencyTag": "Çok Sık (2018–2026)",
     "stem": "50 yaşında erkek hasta gece aniden başlayan sol birinci metatarsofalangeal eklemde şiddetli ağrı, şişlik, kızarıklık ve ısı artışıyla acil servise başvuruyor. Son 2 gündür alkol aldığı ve yüksek proteinli beslendiği öğreniliyor. Eklem aspirasyonunda polarize ışık mikroskobunda iğne şeklinde, negatif çift kırılmalı ürat kristalleri görülüyor; ateş yok, lökosit sayısı ve böbrek fonksiyonları normal.\n\nBu akut gut artriti atağında uygun ilk tedavi yaklaşımı aşağıdakilerden hangisidir?",
     "options": [
-      "Yüksek doz NSAİİ, oral kolşisin veya intraartiküler/sistemik glukokortikoid; varsa mevcut ürat düşürücü tedavi kesilmeden sürdürülür",
+      "Yüksek doz NSAİİ, oral kolşisin veya intraartiküler/sistemik glukokortikoid",
       "Atağın hemen başında ilk kez yüksek doz allopurinol başlanması",
       "Yalnızca oral loperamid ve sıvı kısıtlaması",
       "Acil cerrahi eklem debridmanı ve geniş spektrumlu antibiyotik",
@@ -1345,7 +1345,7 @@
     "stem": "45 yaşında kadın hasta 4 aydır el bilekleri, metakarpofalangeal ve proksimal interfalangeal eklemlerde simetrik ağrı ve şişlik, 1 saatten uzun süren sabah tutukluğu ve halsizlik şikâyetleriyle başvuruyor. Romatoid faktör ve anti-siklik sitrüline protein (anti-CCP) antikorları pozitif; eritrosit sedimantasyon hızı ve C-reaktif protein yüksek. El grafisinde yumuşak doku şişliği ve erken marjinal erozyonlar izleniyor.\n\nBu romatoid artrit hastasında ilk seçenek hastalık modifiye edici tedavi ve uygun izlem yaklaşımı aşağıdakilerden hangisidir?",
     "options": [
       "Yalnızca gerektiğinde NSAİİ; DMARD tedavisi eklem hasarı gelişene kadar ertelenir",
-      "Haftalık metotreksat (folik asit desteğiyle) — erken, hedefe yönelik (treat-to-target) yaklaşımla 3 ayda yanıt değerlendirilir",
+      "Haftalık metotreksat (folik asit desteğiyle)",
       "Aylık yüksek doz sistemik kortikosteroid monoterapisi",
       "Kolşisin ile ömür boyu monoterapi",
       "Yalnızca fizyoterapi ve C vitamini desteği"
@@ -1460,7 +1460,7 @@
     "frequencyTag": "Çok Sık (2018–2026)",
     "stem": "32 yaşında kadın hasta çarpıntı, kilo kaybı, terleme, irritabilite ve son 3 ayda adet düzensizliği ile başvuruyor. Muayenede diffüz, lastik kıvamda büyümüş tiroid, bilateral hafif proptozis (ekzoftalmi) ve ellerde ince tremor saptanıyor. TSH <0,01 mIU/L, serbest T4 yüksek, TSH reseptör antikorları (TRAb) pozitif; radyoaktif iyot tutulumu artmış. Gebelik ve laktasyon yok.\n\nBu Graves hastalığı olgusunda tercih edilecek ilk basamak tıbbi tedavi aşağıdakilerden hangisidir?",
     "options": [
-      "Metimazol (veya karbimazol) ile antitiroid tedavi başlanması; semptomatik kontrol için beta-bloker eklenmesi",
+      "Metimazol (veya karbimazol) ile antitiroid tedavi başlanması",
       "İlk 8 haftada rutin yüksek doz radyoaktif iyot (I-131) uygulaması",
       "Gebelik olmadığı için öncelikle propiltiyourasil (PTU) monoterapisiyle 12–18 ay tedavi",
       "Acil tiroidektomi",
@@ -1635,7 +1635,7 @@
     "stem": "46 yaşında kadın hasta 2 aydır artan bacak ödemi, sabah yüzde şişlik ve idrar miktarında azalma ile başvuruyor. TA 132/80 mmHg; 24 saatlik idrarda 6,4 g protein, serum albümini 2,0 g/dL, total kolesterol 310 mg/dL. C3, C4 normal, idrarda eritrosit silendiri yok; anti-PLA2R antikoru pozitif. Böbrek biyopsisi glomerül kapiller duvarında subepitelyal immün birikimler ve diken-diken görünümünü gösteriyor.\n\nBu hastada en olası tanı ve ilk basamak tedavi yaklaşımı aşağıdakilerden hangisidir?",
     "options": [
       "Minimal değişiklik hastalığı — Prednizon monoterapisi",
-      "Membranöz nefropati — Destekleyici tedavi ve rituksimab veya siklofosfamid + glukokortikoid; VTE riski açısından değerlendirme",
+      "Membranöz nefropati — Destekleyici tedavi ve rituksimab veya siklofosfamid + glukokortikoid",
       "FSGS — ACE inhibitörü ve düşük doz prednizon",
       "Kresentik glomerülonefrit — Pulse metilprednizolon ve plazmaferez",
       "Amiloidoz — Kolşisin ve eritrosit transfüzyonu"
@@ -1665,7 +1665,7 @@
     "options": [
       "Hemen 2 ünite eritrosit transfüzyonu ve kalsiyum yüklemesi",
       "Oral demir preparatına devam edip eritropoez uyarıcı ajanı hiç başlamamak",
-      "Demir depolarını IV demir ile desteklemek ve gerekiyorsa eritropoez uyarıcı ajan; fosfat bağlayıcı, aktif D analoğu ve D vitamini replasmanı ile PTH kontrolü",
+      "Demir depolarını IV demir ile desteklemek ve gerekiyorsa eritropoez uyarıcı ajan",
       "Alüminyum hidroksit ve yüksek doz kalsitriol ile PTH'yi tamamen baskılamak",
       "Yüksek doz bifosfonat ile birlikte rutin kan transfüzyonu"
     ],
@@ -1750,7 +1750,7 @@
     "frequencyTag": "Çok Sık (2018–2026)",
     "stem": "34 yaşında erkek hasta 2 aydır süren ateş, 8 kg kilo kaybı, eforla artan nefes darlığı ve kuru öksürük yakınmasıyla başvuruyor. Muayenede oral kandidiyaz ve yaygın lenfadenopati saptanıyor; SpO2 %88 (oda havası). Akciğer grafisinde bilateral perihilar retikülonodüler gölgelenmeler, LDH yüksekliği mevcut. HIV testi pozitif, CD4 sayısı 38/µL.\n\nBu hastada en olası fırsatçı enfeksiyon ve uygun tedavi aşağıdakilerden hangisidir?",
     "options": [
-      "Pneumocystis jirovecii pnömonisi — Trimetoprim-sülfametoksazol; hipoksemi varsa adjuvan prednizon eklenmesi",
+      "Pneumocystis jirovecii pnömonisi — Trimetoprim-sülfametoksazol",
       "Akciğer tüberkülozu — 2 ay HRZE ardından 4 ay HR",
       "CMV pnömonisi — Yüksek doz gansiklovir",
       "Kriptokokal pnömoni — Oral flukonazol monoterapisi",
@@ -1870,7 +1870,7 @@
       "Profilaksi yalnızca maruziyetten 1 hafta sonra başlanabilir",
       "Profilaksi yalnızca kaynak hastanın CD4 sayısı <200 ise endikedir",
       "Kaynak hastaya 3 aylık tedavi verilmeli, maruz kalan kişiye profilaksi gerekmez",
-      "En geç 72 saat içinde başlanmalı; mümkünse ilk 2 saat içinde tenofovir/emtrisitabin + dolutegravir (veya raltegravir) rejimi 28 gün sürdürülmelidir"
+      "En geç 72 saat içinde başlanmalı"
     ],
     "correctIndex": 4,
     "optionExplanations": [
@@ -1925,7 +1925,7 @@
     "stem": "24 yaşında erkek hasta gribal enfeksiyon sonrası trimethoprim-sülfametoksazol kullanırken gelişen sarılık, koyu renkli idrar, halsizlik ve sırt ağrısı ile acil servise getiriliyor. Fizik muayenede sklera ikterik, splenomegali yok. Laboratuvarda Hb 7,0 g/dL, retikülosit %6, LDH 1.100 U/L, indirekt bilirubin 4,2 mg/dL, haptoglobin düşük; periferik yaymada bite hücreleri (ısırılmış hücreler) ve Heinz cisimcikleri görülüyor. Direkt Coombs negatif. Ailede benzer sarılık öyküsü mevcut.\n\nBu hastada en olası tanı ve tedavi yaklaşımı aşağıdakilerden hangisidir?",
     "options": [
       "Otoimmün hemolitik anemi — Yüksek doz prednizon",
-      "Glukoz-6-fosfat dehidrogenaz (G6PD) eksikliği — Tetikleyici ilacın kesilmesi, hidrasyon ve hemoliz gerileyene kadar izlem",
+      "Glukoz-6-fosfat dehidrogenaz (G6PD) eksikliği — Tetikleyici ilacın kesilmesi",
       "Herediter sferositoz — Splenektomi planlaması",
       "Paroksismal noktürnal hemoglobinüri — Eculizumab",
       "Trombositopenik trombotik purpura — Plazmaferez"
@@ -1955,7 +1955,7 @@
     "options": [
       "Basit ağrı krizi — Yalnızca oral analjezik ve sıvı kısıtlaması",
       "Akut splenik sekestrasyon krizi — Acil splenektomi",
-      "Akut göğüs sendromu — Oksijen, hidrasyon, yeterli analjezi, ampirik antibiyotik (sefalosporin + makrolid) ve gerekirse transfüzyon/eritrosit değişimi",
+      "Akut göğüs sendromu — Oksijen",
       "Aplastik kriz — Yalnızca folik asit başlanıp taburcu",
       "Priapizm — Yalnızca psikolojik danışmanlık"
     ],
@@ -2245,7 +2245,7 @@
     "options": [
       "Romatizmal ateş — Penisilin ve aspirin",
       "Kardiyak miksoma — Acil eksizyon",
-      "İnfektif endokardit — Kan kültürleri ve ekokardiyografi (Duke kriterleri); uygun IV antibiyotik 4–6 hafta ve gerektiğinde cerrahi",
+      "İnfektif endokardit — Kan kültürleri ve ekokardiyografi (Duke kriterleri)",
       "Perikardit — Kolşisin ve NSAİİ",
       "Akut miyokard infarktüsü — Primer PCI"
     ],
@@ -2299,23 +2299,23 @@
     "isVignette": false,
     "hasNegativeStem": false,
     "frequencyTag": "Sık",
-    "stem": "Hipertrofik kardiyomiyopati tanısıyla izlenen 26 yaşındaki hastada egzersiz sonrası tekrarlayan senkop öyküsü vardır. Ekokardiyografide septum 22 mm, dinamik sol ventrikül çıkış yolu (LVOT) obstrüksiyonu ve azalmış kaviteye rağmen sistolik milimetre düzeyinde değişen gradyan saptanıyor; EKG'de sol ventrikül hipertrofisi ve derin septal Q dalgaları, Holter'de kısa süreli ventriküler taşikardi atakları izleniyor; aile öyküsünde ani ölüm yok, genetik testten önce tedavi planlanıyor.\n\nBu semptomatik obstrüktif hipertrofik kardiyomiyopati (HCM) hastasında ilk basamak tedavi aşağıdakilerden hangisidir?",
+    "stem": "Hipertrofik kardiyomiyopati tanısıyla izlenen 26 yaşındaki hastada egzersiz sonrası tekrarlayan senkop öyküsü vardır. Ekokardiyografide septum 22 mm, dinamik sol ventrikül çıkış yolu (LVOT) obstrüksiyonu ve azalmış kaviteye rağmen dinamik sistolik gradyan saptanıyor; EKG'de sol ventrikül hipertrofisi ve derin septal Q dalgaları, Holter'de kısa süreli ventriküler taşikardi atakları izleniyor; aile öyküsünde ani ölüm yok, genetik testten önce tedavi planlanıyor.\n\nBu semptomatik obstrüktif hipertrofik kardiyomiyopati (HCM) hastasında ilk basamak tedavi aşağıdakilerden hangisidir?",
     "options": [
       "Yüksek doz ACE inhibitörü + nitrat",
       "Digoksin + yüksek doz diüretik",
       "Dihidropiridin kalsiyum kanal blokörü (amlodipin) ile afterload azaltma",
-      "Vazodilatör ve diüretikle agresif debidratasyon",
-      "Beta-bloker (semptomatik LVOT obstrüksiyonunda) veya nondihidropiridin kalsiyum kanal blokörü; hedeflenmeye yönelik tedavi"
+      "Vazodilatör ve diüretikle agresif dehidratasyon",
+      "Beta-bloker (semptomatik LVOT obstrüksiyonunda) veya nondihidropiridin kalsiyum kanal blokörü"
     ],
     "correctIndex": 4,
     "optionExplanations": [
       "Yanlış: ACE inhibitörleri ve nitratlar venodilatasyon/afterload düşüşü ile kaviteyi küçültüp LVOT gradyanını artırabilir; semptomları kötüleştirebilir.",
       "Yanlış: Digoksin inotropik etkisiyle obstrüksiyonu ağırlaştırabilir; yüksek doz diüretik kavite hacmini azaltıp LVOT gradyanını artırır. Bu ilaçlardan kaçınılır.",
       "Yanlış: Dihidropiridin (amlodipin) kalsiyum kanal blokörleri vazodilatasyon yaparak obstrüksiyonu kötüleştirir; HCM'de nondihidropiridin (verapamil/diltiazem) tercih edilir.",
-      "Yanlış: Agresif debidratasyon ve vazodilatörler LVOT obstrüksiyonunu ağırlaştırır ve hipotansiyona yol açar.",
+      "Yanlış: Agresif dehidratasyon ve vazodilatörler LVOT obstrüksiyonunu ağırlaştırır ve hipotansiyona yol açar.",
       "Doğru: Obstrüktif HCM'de beta-blokerler negatif inotropik ve kronotropik etkileriyle LVOT gradyanını azaltır ve semptomları düzeltir; beta-bloker kontrendike/yanıtsızsa verapamil gibi nondihidropiridin kalsiyum kanal blokörü düşünülür (ağır konjesyon/hipotansiyonda dikkat). İlaç tedavisine yanıtsız ciddi semptomatik LVOT obstrüksiyonunda septal miyektomi veya alkol septal ablasyonu; ani ölüm risk skoru yüksekse ICD planlanır."
     ],
-    "trapNote": "HCM'de ani ölüm riski aile öyküsü, açıklanamayan senkop, masif hipertrof, apikal anevrizma, LVOT gradyanı, non-süstained VT ve genetik mutasyon varlığıyla değerlendirilir. HCM'de vazodilatör, nitrat, diüretik ve digoksin obstrüksiyonu artırabileceği için dikkatle kullanılır; dehidratasyon ve yüksek efor semptomları uyarır.",
+    "trapNote": "HCM'de ani ölüm riski aile öyküsü, açıklanamayan senkop, masif hipertrofi, apikal anevrizma, LVOT gradyanı, non-sustained VT ve genetik mutasyon varlığıyla değerlendirilir. HCM'de vazodilatör, nitrat, diüretik ve digoksin obstrüksiyonu artırabileceği için dikkatle kullanılır; dehidratasyon ve yüksek efor semptomları uyarır.",
     "bridgeNote": "Kapak hastalıklarında ayırıcı: Aort darlığı yaşlılarda efor senkopu, angina, sistolik ejeksiyon üfürümü ve yavaş yükselen nabız; HCM genç hastada efor senkopu, LVOT gradyanı ve ilaçlarla artan üfürüm; mitral darlıkta S1 sert, opening snap ve middiyastolik rumble görülür.",
     "reference": "ESC Heart Failure Guidelines / Harrison's (21. baskı)"
   }

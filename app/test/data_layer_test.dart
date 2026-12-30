@@ -33,7 +33,7 @@ void main() {
     openDbs.clear();
   });
 
-  test('1. Tohumlama: boş DB -> initialize() -> 373/410/176/96 ve content_version = 9',
+  test('1. Tohumlama: boş DB -> initialize() -> 373/410/176/96 ve content_version = 10',
       () async {
     final db = createMemoryDb();
     final store = StudyStore(database: db);
@@ -47,7 +47,7 @@ void main() {
     final versionRow = await (db.select(db.contentMeta)
           ..where((t) => t.key.equals(ContentSeeder.metaContentVersionKey)))
         .getSingle();
-    expect(versionRow.value, '9');
+    expect(versionRow.value, '10');
 
     final seededAtRow = await (db.select(db.contentMeta)
           ..where((t) => t.key.equals(ContentSeeder.metaSeededAtKey)))
@@ -144,7 +144,7 @@ void main() {
     final versionRow = await (db.select(db.contentMeta)
           ..where((t) => t.key.equals(ContentSeeder.metaContentVersionKey)))
         .getSingle();
-    expect(versionRow.value, '9');
+    expect(versionRow.value, '10');
 
     // İlerleme tabloları eksiksiz korunmalı
     expect(await db.select(db.mcqAttempts).get(), hasLength(1));

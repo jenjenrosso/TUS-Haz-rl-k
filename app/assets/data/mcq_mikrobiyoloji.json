@@ -650,7 +650,7 @@
     "options": [
       "HBV DNA'nın hepatosit kromozomuna entegrasyonu sonucu otoimmün reaksiyon",
       "HDV'nin HBsAg kılıfı aracılığıyla lenfositleri doğrudan enfekte etmesi",
-      "HCV'nin kronik lenfosit uyarımı yaparak romatoid faktör aktiviteli monoklonal IgM ve poliklonal IgG içeren immün kompleksler oluşturması; bu komplekslerin küçük damarlarda birikmesi",
+      "HCV'nin kronik lenfosit uyarımı yaparak romatoid faktör aktiviteli monoklonal IgM ve poliklonal IgG içeren immün kompleksler oluşturması",
       "HEV replikasyonunun glomerüler bazal membrana çökelmesi",
       "Sitomegalovirüsün endotel hücrelerinde latent kalması"
     ],
@@ -855,7 +855,7 @@
       "KPC bir ESBL türevidir; karbapenemler yüksek dozda her zaman etkilidir",
       "Direnç yalnızca porin kaybına bağlıdır; beta-laktamaz inhibitörü gerekmez",
       "KPC bir AmpC beta-laktamazdır; sefalosporinlerle tedavi edilir",
-      "KPC plazmid aracılı bir serin karbapenemazdır; karbapenemler ve çoğu beta-laktamı hidrolize eder, seftazidim-avibaktan gibi yeni beta-laktam/beta-laktamaz inhibitörü kombinasyonları etkili olabilir"
+      "KPC plazmid aracılı bir serin karbapenemazdır"
     ],
     "correctIndex": 4,
     "optionExplanations": [
@@ -970,7 +970,7 @@
       "Coxiella burnetii — çiftlik hayvanları; Q ateşi ve hepatit; tedavi doksisiklin",
       "Chlamydia trachomatis — insan; trahom, üretrit ve yenidoğan konjonktiviti; tedavi azitromisin",
       "Mycoplasma pneumoniae — insan; soğuk aglütininlerle atipik pnömoni; tedavi azitromisin",
-      "Chlamydia psittaci — evcil kuşlar ve kanatlı hayvanlar; ateş, baş ağrısı, atipik pnömoni ve hepatosplenomegali; tedavi doksisiklin",
+      "Chlamydia psittaci — evcil kuşlar ve kanatlı hayvanlar",
       "Chlamydia pneumoniae — insan; toplum kaynaklı pnömoni; tedavi doksisiklin"
     ],
     "correctIndex": 3,
@@ -1000,7 +1000,7 @@
       "Candida albicans — pseudohifler; flukonazol",
       "Cryptococcus neoformans — kapsüllü maya; flusitozin",
       "Pneumocystis jirovecii — kist formları; trimetoprim-sulfametoksazol",
-      "Rhizopus ve Mucor gibi Mucorales — geniş, septasız hifler; lipozomal amfoterisin B + acil cerrahi debridman ve ketoasidozun düzeltilmesi"
+      "Rhizopus ve Mucor gibi Mucorales — geniş, septasız hifler"
     ],
     "correctIndex": 4,
     "optionExplanations": [
@@ -1116,7 +1116,7 @@
       "Yalnızca izoniazid ve rifampin dozları artırılarak 9 aya uzatılması",
       "Yalnızca florokinolon monoterapisi",
       "Etambutol ve pirazinamid ile 6 aylık ikili tedavi",
-      "İzoniazid ve rifampine direnç olduğu için çok ilaca dirençli TB (MDR-TB) kabul edilir; bedakilin içeren tümüyle oral rejim (örneğin BPaLM) veya en az 4–5 etkili ilaçtan oluşan uzun rejim planlanır"
+      "İzoniazid ve rifampine direnç olduğu için çok ilaca dirençli TB (MDR-TB) kabul edilir"
     ],
     "correctIndex": 4,
     "optionExplanations": [
@@ -1145,7 +1145,7 @@
       "Borderline tüberküloit lepra — Th1 ve Th2 dengeli, orta basil yükü; iki ilaçlı tedavi",
       "Borderline lepra — immün yanıt dalgalı, orta basil yükü; cerrahi debridman yeterli",
       "Histoid lepra — yalnızca kemik tutulumu, basil yok; sadece destek tedavisi",
-      "Lepromatöz lepra — Th2 baskın yanıt (IL-4/IL-10), çok sayıda basil, lepromin negatif; dapson, rifampin ve klofaziminden oluşan çok ilaçlı tedavi"
+      "Lepromatöz lepra — Th2 baskın yanıt (IL-4/IL-10), çok sayıda basil, lepromin negatif"
     ],
     "correctIndex": 4,
     "optionExplanations": [
@@ -1200,7 +1200,7 @@
     "stem": "26 yaşında kadın hasta, evde kendi konservediği yeşil fasulyeyi yedikten 20 saat sonra bulanık görme, çift görme, göz kapağı düşüklüğü, ağız kuruluğu, yutma güçlüğü ve kollarda simetrik güçsüzlük geliştiriyor. Ateş yok, bilinç açık; derin tendon refleksleri azalmış. Solunum sayısı giderek düşüyor ve CO2 retansiyonu gelişiyor.\n\nBu tablonun etkeni ve toksinin moleküler mekanizması aşağıdakilerden hangisidir?",
     "options": [
       "Clostridium tetani — tetanospasmin inhibitör nörotransmitter salınımını engeller",
-      "Clostridium botulinum — botulinum toksini presinaptik SNARE proteinlerini (SNAP-25, sintaksin, sinaptobrevin) parçalayarak asetilkolin salınımını engeller",
+      "Clostridium botulinum — botulinum toksini presinaptik SNARE proteinlerini (SNAP-25",
       "Corynebacterium diphtheriae — difteri toksini elongasyon faktör-2'yi ADP-riboziller",
       "Clostridium perfringens — alfa-toksin lesitinazla miyelin hasarı yapar",
       "Staphylococcus aureus — TSST-1 süperantijen olarak T hücrelerini poliklonal aktive eder"
@@ -1260,7 +1260,7 @@
       "Kansroid — Haemophilus ducreyi; RPR negatifliği beklenir; azitromisin",
       "Genital herpes — HSV-2; Tzanck yaymasında multinükleer dev hücreler; asiklovir",
       "Lenfogranüloma venereum — Chlamydia trachomatis L1-L3; şankr yok; doksisiklin",
-      "Primer sifiliz — Treponema pallidum; erken dönemde RPR/VDRL negatif olabilir, karanlık alan mikroskobisi ve PCR tanısal; benzatin penisilin G tek doz",
+      "Primer sifiliz — Treponema pallidum; erken dönemde RPR/VDRL negatif olabilir, karanlık alan mikroskobisi ve PCR tanısal",
       "Granüloma inguinale — Klebsiella granulomatis; Donovan cisimcikleri; azitromisin"
     ],
     "correctIndex": 3,
@@ -1287,7 +1287,7 @@
     "stem": "41 yaşında erkek hasta, ABD'nin kuzeydoğusunda ormanda yürüyüşten 10 gün sonra sağ uylukta hızla genişleyen, ortası soluklaşan halka şeklinde kırmızı döküntü (eritema migrans), baş ağrısı, kas ağrısı ve hafif ateşle başvuruyor. Döküntü hafif kaşıntılı ve ağrısız. Kene ısırığı hatırlamıyor.\n\nBu hastadaki en olası etken, vektör ve tedavi aşağıdakilerin hangisinde doğru verilmiştir?",
     "options": [
       "Rickettsia rickettsii — Dermacentor kene; doksisiklin",
-      "Borrelia burgdorferi — Ixodes kene; erken dönemde iki basamaklı seroloji (ELISA + Western blot) kullanılır, tedavi doksisiklin",
+      "Borrelia burgdorferi — Ixodes kene; erken dönemde iki basamaklı seroloji (ELISA + Western blot) kullanılır",
       "Leptospira interrogans — kemirgen idrarıyla kirlenmiş su; penisilin G",
       "Treponema pallidum — cinsel temas; benzatin penisilin G",
       "Francisella tularensis — kene veya av hayvanı teması; streptomisin"
@@ -1375,7 +1375,7 @@
     "options": [
       "Suçiçeği geçiren bireyde latent VZV yalnızca trigeminal ganglionda kalır; reaktivasyonu her zaman oftalmik zoster yapar",
       "Zoster lezyonları dermatom sınırlarını aşmaz ve ağrısızdır; antiviral tedavi endikasyonu yoktur",
-      "Latent VZV dorsal kök ve kranial sinir ganglionlarında kalır; reaktivasyonu dermatom boyunca ağrılı veziküler döküntü (zoster) yapar; asiklovir/valasiklovir ve analjeziklerle tedavi edilir",
+      "Latent VZV dorsal kök ve kranial sinir ganglionlarında kalır; reaktivasyonu dermatom boyunca ağrılı veziküler döküntü (zoster) yapar",
       "VZV yalnızca erişkinlerde primer enfeksiyon yapar; çocuklarda asemptomatiktir",
       "Zoster aşısı canlı virüs içerdiği için immünsüpresif hastalarda kontrendikesiz güvenle uygulanır"
     ],
@@ -1435,7 +1435,7 @@
       "Etken rubella virüsüdür; katarakt ve patent duktus arteriozus beklenir",
       "Etken HSV-2'dir; veziküler döküntü ve temporal lobda hemorajik nekroz görülür",
       "Etken Zika virüsüdür; kalsifikasyonlar yalnızca bazal ganglialardadır ve işitme kaybı beklenmez",
-      "Etken CMV'dir; periventriküler kalsifikasyonlar ve sensorinöral işitme kaybı tipiktir; virüs monositler ve miyeloid progenitörlerde latent kalır, tedavide valgansiklovir kullanılır"
+      "Etken CMV'dir; periventriküler kalsifikasyonlar ve sensorinöral işitme kaybı tipiktir"
     ],
     "correctIndex": 4,
     "optionExplanations": [
@@ -1550,7 +1550,7 @@
       "Chikungunya virüsü — Culex sivrisineği; kronik artralji beklenir",
       "Sarı humma virüsü — Haemagogus sivrisineği; karaciğer yetmezliği ve sarılık ön planda",
       "Sıtma — Anopheles sivrisineği; parazitemi ve hemolitik anemi",
-      "Dengue virüsü — Aedes aegypti (gündüz ısıran sivrisinek); uyarı işaretleri (inatçı kusma, şiddetli karın ağrısı, mukozal kanama, plazma sızıntısı) şiddetli dengue açısından acil izlem gerektirir",
+      "Dengue virüsü — Aedes aegypti (gündüz ısıran sivrisinek)",
       "Zika virüsü — Aedes aegypti; konjenital mikrosefali ve Guillain-Barré sendromu"
     ],
     "correctIndex": 3,
@@ -1580,7 +1580,7 @@
       "Etken bir bunyavirüstür; kemirgen rezervuarı vardır ve ribavirinle tedavi edilir",
       "Etken bir flavivirüstür; Anopheles sivrisinekleriyle bulaşır ve karaciğerde koryoretinit yapar",
       "Hastalığın spesifik antiviral tedavisi vardır; aşı yalnızca immünsüpresif hastalara uygulanır",
-      "Etken bir flavovirüstür; Aedes ve Haemagogus sivrisinekleriyle bulaşır, karaciğerde nekroz ve hemoraji yapar; 17D canlı atenüe aşıyla korunulur"
+      "Etken bir flavovirüstür; Aedes ve Haemagogus sivrisinekleriyle bulaşır, karaciğerde nekroz ve hemoraji yapar"
     ],
     "correctIndex": 4,
     "optionExplanations": [
@@ -1605,7 +1605,7 @@
     "frequencyTag": "Sık",
     "stem": "26 yaşında kadın hasta, Brezilya'ya seyahatten döndükten 4 gün sonra hafif ateş, gövdede yaygın makülopapüler döküntü, gözlerde kızarıklık (konjunktivit) ve eklem ağrılarıyla başvuruyor. Belirtiler 5 gün içinde hafifleyerek geriliyor. 28. gebelik haftasında yapılan fetal ultrasonografide ciddi mikrosefali ve intrakranial kalsifikasyonlar saptanıyor. Laboratuvarda Zika virüsü RT-PCR pozitif bulunuyor.\n\nBu hastadaki etken, vektör ve klinik önemi aşağıdakilerin hangisinde doğru verilmiştir?",
     "options": [
-      "Zika virüsü — Aedes sivrisinekleri; maternal-fetal bulaşla konjenital Zika sendromu (mikrosefali, kalsifikasyonlar) ve Guillain-Barré sendromu ilişkisi; tedavi destekleyici, koruyucu aşı yoktur",
+      "Zika virüsü — Aedes sivrisinekleri",
       "Dengue virüsü — Aedes sivrisinekleri; mikrosefali yapmaz, trombositopeni ve plazma sızıntısı ön plandadır",
       "Sitomegalovirüs — Aedes vektörü yoktur; periventriküler kalsifikasyon ve işitme kaybı yapar",
       "Toxoplasma gondii — kedi dışkısı ve çiğ et; hidrosefali ve koryoretinit yapar",
@@ -1665,7 +1665,7 @@
     "options": [
       "Arenavirüs (Lassa) — kemirgen rezervuarı; ribavirin tedavide etkilidir",
       "Flavivirüs (sarı humma) — Aedes sivrisineği; destek tedavi ve karaciğer nakli",
-      "Filovirüs (Ebola) — meyve yarasası rezervuarı; enfekte kişinin vücut sıvılarıyla bulaşır; RT-PCR ile tanı konur, tedavi destekleyici bakım ve Zaire ebolavirüsüne yönelik monoklonal antikorlardan (Inmazeb, Ebanga) oluşur",
+      "Filovirüs (Ebola) — meyve yarasası rezervuarı; enfekte kişinin vücut sıvılarıyla bulaşır",
       "Bunyavirüs (Kırım-Kongo) — kene vektörü; ribavirin ve taze donmuş plazma",
       "Alfavirüs (Chikungunya) — Aedes sivrisineği; kronik artrit ve NSAİİ tedavisi"
     ],
@@ -1723,7 +1723,7 @@
     "options": [
       "HSV-1 — temporal lobda hemorajik nekroz; asiklovir",
       "Polio virüsü — ön boynuz motor nöron hasarı; aşı ile korunma",
-      "Kuduz virüsü — zarflı, negatif polariteli tek sarmallı RNA (rhabdovirüs); Purkinje hücreleri ve hipokampusta Negri cisimleri; temas sonrası yara bakımı + kuduz aşısı + immünoglobulin",
+      "Kuduz virüsü — zarflı, negatif polariteli tek sarmallı RNA (rhabdovirüs)",
       "Nipah virüsü — beyin sapı ensefaliti; ribavirin",
       "Treponema pallidum — meningovasküler sifiliz; penisilin G"
     ],

@@ -420,7 +420,7 @@
       "Fosfolipaz A2'yi inhibe ederek araşidonik asit salınımını engellemesi",
       "Lökotrien sentezini artırarak trombosit agregasyonunu doğrudan baskılaması",
       "Trombosit GP IIb/IIIa reseptörünü geri dönüşümlü olarak bloke etmesi",
-      "COX-1'i serin kalıntısını asetillemek suretiyle geri dönüşümsüz inaktive etmesi; çekirdeksiz trombosit yeni enzim sentezleyemez"
+      "COX-1'i serin kalıntısını asetillemek suretiyle geri dönüşümsüz inaktive etmesi"
     ],
     "correctIndex": 4,
     "optionExplanations": [
@@ -735,7 +735,7 @@
     "frequencyTag": "Sık",
     "stem": "4 yaşında çocuk, sabahları zor uyanma, açlıkta titreme ve terleme atakları, belirgin karaciğer büyümesi ve büyüme geriliği ile değerlendiriliyor. Serum laktat, ürik asit ve lipid düzeyleri normal sınırlarda; kreatin kinaz hafif yüksek. Enzim analizinde amilo-1,6-glukozidaz aktivitesi düşük bulunuyor.\n\nBu hastalıkla ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
     "options": [
-      "Glikojen dallanma enzimi (debranching) eksikliği — Cori/Forbes hastalığı; açlık hipoglisemisi ve hepatomegali vardır, laktik asidoz beklenmez",
+      "Glikojen dallanma enzimi (debranching) eksikliği — Cori/Forbes hastalığı",
       "Glukoz-6-fosfataz eksikliği — Von Gierke hastalığı; laktik asidoz ve hiperürisemi belirgindir",
       "Asit alfa-glukozidaz eksikliği — Pompe hastalığı; kardiyomegali ve hipotoni ön plandadır",
       "Miyofosforilaz eksikliği — McArdle hastalığı; egzersiz intoleransı ve myoglobinüri görülür",
@@ -1230,7 +1230,7 @@
     "options": [
       "İki alfa ve iki delta zincirinden oluşur",
       "Erişkin HbA'dan daha düşük oksijen afinitesine sahiptir ve dokulara oksijeni daha kolay bırakır",
-      "2,3-bisfosfoglikerata daha az bağlandığı için oksijene daha yüksek afiniteye sahiptir; plasentadan fetal oksijen alımını kolaylaştırır",
+      "2,3-bisfosfoglikerata daha az bağlandığı için oksijene daha yüksek afiniteye sahiptir",
       "Orak hücre hastalığında HbF düzeyinin artması hemolitik krizi ağırlaştırır",
       "Sağlıklı erişkinde total hemoglobinin yaklaşık %95'ini oluşturur"
     ],
@@ -1345,7 +1345,7 @@
     "stem": "15 yaşında tip 1 diabetes mellituslu erkek hasta, 2 gündür kusma, karın ağrısı ve hızlı derin solunumla getiriliyor. Kan glukozu 480 mg/dL, pH 7.18, HCO3 8 mEq/L, idrarda keton 3+ saptanıyor; solukta meyvemsi koku alınıyor. Anyon gap yüksek bulunuyor.\n\nBu hastada keton cisimlerinin aşırı üretilmesinin temel mekanizması aşağıdakilerden hangisidir?",
     "options": [
       "İnsülin fazlalığı asetil-CoA karboksilazı inhibe ederek yağ asidi sentezini azaltır",
-      "İnsülin yokluğunda hormon duyarlı lipaz aktive olur, hepatik serbest yağ asidi akışı artar; asetil-CoA karboksilaz inhibe olduğundan fazla asetil-CoA ketogeneze kayar",
+      "İnsülin yokluğunda hormon duyarlı lipaz aktive olur, hepatik serbest yağ asidi akışı artar",
       "Karaciğerde beta-oksidasyon baskılanır ve yağ asitleri doğrudan glukoza çevrilir",
       "Glukagon düzeyi düşer, CPT-I inhibe olur ve yağ asidi mitokondriye girişi azalır",
       "Kas dokusunda laktat birikimi karaciğerde keton sentezini doğrudan başlatır"
@@ -1435,7 +1435,7 @@
       "Valproat CPT-I enzimini aktive ederek beta-oksidasyonu hızlandırır",
       "Valproat tiamin eksikliği yaparak piruvat dehidrogenazı inhibe eder",
       "Valproat beta-oksidasyonu hızlandırarak keton cisimlerinin aşırı üretimine yol açar",
-      "Valproat, valproil-CoA oluşturarak karnitin havuzunu tüketir; karnitin desteği hipoketotik hipoglisemiyi ve hiperamonyemiyi düzeltebilir"
+      "Valproat, valproil-CoA oluşturarak karnitin havuzunu tüketir"
     ],
     "correctIndex": 4,
     "optionExplanations": [
@@ -1490,7 +1490,7 @@
     "stem": "62 yaşında erkek hasta, son 6 aydır halsizlik, kilo kaybı, yürümede dengesizlik, el ve ayaklarda karıncalanma ve unutkanlık tarif ediyor. Fizik muayenede soluk cilt, ataksik yürüyüş ve vibrasyon duyusunda azalma var. Hemoglobin 8,8 g/dL, MCV 118 fL; periferik yaymada hipersegmentli nötrofiller görülüyor. Tedaviye folik asit başlanmasına rağmen nörolojik bulguları ilerliyor. Endoskopide kronik atrofik gastrit saptanıyor.\n\nBu hastadaki hematolojik ve nörolojik tabloyu açıklayan en iyi mekanizma aşağıdakilerden hangisidir?",
     "options": [
       "Folat eksikliğinde olduğu gibi yalnızca homosistein yükselir; metilmalonik asit normaldir",
-      "Kobalamin eksikliği metiyonin sentazı ve metilmalonil-CoA mutazı bozar; homosistein ve metilmalonik asit yükselir, metil-tetrahidrofolat tuzağı gelişir",
+      "Kobalamin eksikliği metiyonin sentazı ve metilmalonil-CoA mutazı bozar",
       "B12 eksikliğinde homosistein düşer, metilmalonik asit yükselir ve idrarda orotik asit atılır",
       "Piridoksin eksikliği metiyonin sentazı aktive ederek nörotoksik metabolitleri artırır",
       "Demir eksikliği megaloblastik anemi yaparak subakut kombine dejenerasyona yol açar"
