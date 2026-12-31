@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fc_kd_001",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "category": "Obstetrik Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Plasenta Previa vs Ablasyo (Dekolman) Plasenta ayrımı?",
+    "back": "• Previa: Ağrısız, parlak kırmızı kanama, uterus yumuşak, vajinal tuşe KONTRENDİKE\n• Dekolman: Ağrılı, koyu kanama, tahta gibi sert/tetanik uterus, fetal distres, DIC riski",
+    "comparisonTip": "Dekolmanın en sık nedeni hipertansiyon; previanın en önemli risk faktörü geçirilmiş sezaryendir.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "fc_kd_002",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "category": "Obstetrik Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Magnezyum sülfat toksisitesi bulgu sırası ve antidotu nedir?",
+    "back": "• 1. Derin tendon reflekslerinde (DTR) kayıp\n• 2. Solunum depresyonu\n• 3. Kardiyak arrest\n• Antidot: IV %10 Kalsiyum glukonat",
+    "comparisonTip": "İdrar çıkışı <30 mL/saat ise MgSO4 birikir; böbrekten atılır.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "fc_kd_003",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "category": "Obstetrik Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Postpartum kanama 4T'si ve uterotonik kontrendikasyonları?",
+    "back": "• 4T: Tone (en sık), Trauma, Tissue, Thrombin\n• Oksitosin: İlk basamak\n• Metilergonovin: Hipertansiyonda kontrendike\n• Karboprost (PGF2α): Astımda kontrendike",
+    "comparisonTip": "Atonide ilk hareket bimanuel uterus masajı + IV oksitosindir.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "fc_kd_004",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "category": "Jinekolojik Onkoloji",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Over tümör belirteçleri ve patognomonik histolojik bulgular?",
+    "back": "• Disgerminom: LDH ↑ (seminom karşılığı)\n• Yolk sak: AFP ↑, Schiller-Duval cisimciği\n• Granüloza: İnhibin ↑, Call-Exner cisimciği\n• Seröz kistadenokarsinom: CA-125 ↑, Psammoma cisimciği",
+    "comparisonTip": "En sık malign over tümörü yüksek dereceli seröz karsinomdur (BRCA1/2 ilişkili).",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "fc_kd_005",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "category": "Endokrinoloji",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Primer amenorede MRKH vs Komplet Androjen Duyarsızlık (CAIS)?",
+    "back": "• MRKH: 46,XX, uterus yok, overler normal, pubik kıllanma NORMAL\n• CAIS: 46,XY, uterus yok, testisler var, testosteron yüksek, pubik/aksiller kıllanma YOK",
+    "comparisonTip": "Her ikisinde de meme gelişimi normal ve uterus yoktur; ayrım karyotip ve kıllanma ile yapılır.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "fc_kd_006",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "category": "Jinekolojik Onkoloji",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "HPV E6 ve E7 onkoproteinlerinin hedefleri nelerdir?",
+    "back": "• E6 → p53 tümör baskılayıcı yıkımı\n• E7 → Rb proteini inaktivasyonu → E2F serbestleşmesi\n• L1 → Kapsid proteini (HPV aşısının hedefi)",
+    "comparisonTip": "HPV 16 en sık skuamöz hücreli serviks kanseri, HPV 18 adenokarsinom ile ilişkilidir.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "fc_kd_007",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "category": "Obstetrik Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Fetal kalp hızı (NST/CTG) deselerasyon tipleri ve anlamları?",
+    "back": "• Erken deselerasyon: Baş basısı (vagal, benign)\n• Değişken (variable) deselerasyon: Kordon basısı\n• Geç (late) deselerasyon: Uteroplasental yetmezlik (hipoksi!)",
+    "comparisonTip": "VEAL CHOP: Variable=Cord, Early=Head, Accel=Okay, Late=Placental insufficiency.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "fc_kd_008",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "category": "Endokrinoloji",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "PKOS'ta gebelik istemine göre ilk basamak tedaviler nelerdir?",
+    "back": "• Gebelik istemi YOK: Kombine oral kontraseptif (endometriyum koruması + antiandrojen)\n• Gebelik istemi VAR: Letrozol (aromataz inhibitörü, ilk basamak ovulasyon indüksiyonu)",
+    "comparisonTip": "Kilo kaybı (%5–10) her iki grupta da ovulasyonu ve insülin duyarlılığını iyileştirir.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  }
+]

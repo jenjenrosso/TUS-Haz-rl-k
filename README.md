@@ -10,20 +10,21 @@
 - `docs/TUS_ARASTIRMA_VE_STRATEJI.md` — 2018–2026 yılları TUS soru/konu dağılımı, aday hata analizi, ÖSYM istatistikleri ve Google Play Store ürün stratejisi (6 fazlı rapor).
 - `docs/UYGULAMA_PLANI.md` — Teknik mimari, pilot APK kapsamı ve v1.0 Google Play yayın yol haritası.
 - `app/` — Flutter 3.50 Android uygulama kaynak kodları.
-  - `app/assets/data/content_manifest.json` — Sürümlü içerik manifesti (`contentVersion: 9` → **373 MCQ, 410 FSRS kart, 176 D/Y, 96 Hap Föy = 1055 özgün öğe**; Faz 1 TTBT 4 Büyük + Dahiliye Batch 4 tamamlandı).
-  - `app/assets/data/mcq_questions.json` + `mcq_*.json` — Pilot + Katman 1 + **Hematoloji Özel** branş bazlı 5 şık açıklamalı çoktan seçmeli sorular.
+  - `app/assets/data/content_manifest.json` — Sürümlü içerik manifesti (`contentVersion: 11` → **453 MCQ, 470 FSRS kart, 236 D/Y, 126 Hap Föy = 1285 özgün öğe**; 13 TUS branşının tamamı kapsandı).
+  - `app/assets/data/mcq_questions.json` + `mcq_*.json` — Pilot + Katman 1 + **Hematoloji Özel** + Pediatri, Genel Cerrahi, Kadın Doğum, Küçük Stajlar, Anatomi, Fizyoloji, Histoloji-Embriyoloji branş paketleri.
   - `app/assets/data/flashcards.json` + `fc_*.json` — FSRS akıllı hazırlık kartları (skorlamalar, yeni ilaçlar, hematoloji & klinik spotlar).
   - `app/assets/data/true_false.json` + `tf_*.json` — Hızlı Doğru/Yanlış "Nöbet Sprinti" tuzak ifadeleri.
   - `app/assets/data/study_notes.json` + `notes_*.json` — 13 branşı (Hematoloji dahil) kapsayan kısa özet çalışma notları ("Hap Föyler").
   - `app/lib/data/` — Drift (SQLite) şeması, sürümlü `ContentSeeder`, tek seferlik `LegacyPrefsMigrator` ve SQL `GROUP BY` analitikli `StudyRepository`.
-- `tools/validate_content.py` — İçerik manifesti ve JSON dosyaları için şema, benzersizlik, hijyen ve branş özeti doğrulama betiği.
+- `tools/validate_content.py` — İçerik manifesti ve JSON dosyaları için şema, benzersizlik, denge raporu, hijyen ve branş özeti doğrulama betiği.
 
 ## Hazır APK İndirme
 
-### v1.2.6 (Yayınlanan APK — 1055 Öğe, Faz 1 TTBT 4 Büyük + Dahiliye Batch 3/4; manifest v9)
-- **[TUS-Pro-2027-v1.2.6-arm64-v8a.apk (~20.2 MB — Modern Android telefonlar için önerilen)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.6-arm64-v8a.apk)**
+### v1.3.0 (Yayınlanan APK — 1285 Öğe, 13/13 TUS Branşı, Çözülmemiş Filtresi & UI/Kalite İyileştirmeleri; manifest v11)
+- **[TUS-Pro-2027-v1.3.0-arm64-v8a.apk (~20.3 MB — Modern Android telefonlar için önerilen)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.3.0-arm64-v8a.apk)**
 
 ### Arşiv
+- **[TUS-Pro-2027-v1.2.6-arm64-v8a.apk (20.2 MB — 1055 Öğe, Faz 1 TTBT 4 Büyük + Dahiliye Batch 3/4)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.6-arm64-v8a.apk)**
 - **[TUS-Pro-2027-v1.2.3-arm64-v8a.apk (19.9 MB — 395 Öğe, Hematoloji Batch 2)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.3-arm64-v8a.apk)**
 - **[TUS-Pro-2027-v1.2.2-arm64-v8a.apk (19.8 MB — 361 Öğe, Hematoloji Özel Paketi)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.2-arm64-v8a.apk)**
 - **[TUS-Pro-2027-v1.2.1-arm64-v8a.apk (19.8 MB — 311 Öğe, Katman 1 Batch 1–2)](https://github.com/jenjenrosso/TUS-Haz-rl-k/raw/main/releases/TUS-Pro-2027-v1.2.1-arm64-v8a.apk)**

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tf_his_001",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Faringeal Arkuslar, Cepler & Baş-Boyun Embriyolojisi",
+    "statement": "Üçüncü faringeal cepten timus ve üst paratiroid bezleri gelişir.",
+    "isTrue": false,
+    "explanation": "Yanlış: 3. cepten timus ve ALT paratiroidler; 4. cepten ÜST paratiroidler gelişir.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "tf_his_002",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Faringeal Arkuslar, Cepler & Baş-Boyun Embriyolojisi",
+    "statement": "Merkezi sinir sistemindeki mikroglia hücreleri nöral tüp değil mezoderm (monosit) kökenlidir.",
+    "isTrue": true,
+    "explanation": "Doğru: Mikroglia SSS'nin yerleşik makrofajlarıdır ve yolk sak/mezoderm kökenlidir.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "tf_his_003",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Kardiyovasküler & Ürogenital Embriyoloji",
+    "statement": "Aortikopulmoner septumun oluşumunda kardiyak nöral krest hücreleri kritik rol oynar.",
+    "isTrue": true,
+    "explanation": "Doğru: Nöral krest göç kusuru persistan trunkus arteriyozus ve Fallot tetralojisine yol açar.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "tf_his_004",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Kardiyovasküler & Ürogenital Embriyoloji",
+    "statement": "Böbrekte glomerül ve proksimal tübüller üreter tomurcuğundan gelişir.",
+    "isTrue": false,
+    "explanation": "Yanlış: Glomerül ve tübüller metanefrik mezenkimden; üreter, pelvis, kaliks ve toplayıcı kanallar üreter tomurcuğundan gelişir.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "tf_his_005",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Epitel, Bağ Dokusu & Kas Histolojisi",
+    "statement": "Gap junction (neksus) bağlantıları konneksin proteinlerinden oluşarak hücreler arası iyon geçişini sağlar.",
+    "isTrue": true,
+    "explanation": "Doğru: Kalp kası interkalar disklerindeki gap junctionlar elektriksel senkronizasyonu sağlar.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "tf_his_006",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Epitel, Bağ Dokusu & Kas Histolojisi",
+    "statement": "Kartagener sendromunun temel moleküler kusuru kinezin motor proteininin eksikliğidir.",
+    "isTrue": false,
+    "explanation": "Yanlış: Kartagener sendromunda (primer siliyer diskinezi) eksik olan aksonemal DİNEİN kollarıdır.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "tf_his_007",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Organ Histolojisi & Plasenta",
+    "statement": "Karaciğer Disse aralığındaki İto (stellat) hücreleri normalde A vitamini depolar ve hasarda fibrozise yol açar.",
+    "isTrue": true,
+    "explanation": "Doğru: Kronik hasarda miyofibroblasta dönüşerek Tip I/III kollajen sentezlerler.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "tf_his_008",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Organ Histolojisi & Plasenta",
+    "statement": "Plasentada insan koryonik gonadotropini (hCG) esas olarak sitotrofoblast tabakasından sentezlenir.",
+    "isTrue": false,
+    "explanation": "Yanlış: hCG, hPL ve plasental steroidler dış tabaka olan SİNSİTYOTROFOBLAST tarafından sentezlenir.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  }
+]

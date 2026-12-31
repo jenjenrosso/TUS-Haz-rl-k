@@ -1,0 +1,126 @@
+[
+  {
+    "id": "note_ana_001",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Üst & Alt Ekstremite Sinir Yaralanmaları",
+    "title": "Ekstremite Sinir Yaralanmaları Haritası",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Kırık lokalizasyonu ve tipik deformite/yürüyüş eşleştirmeleri TUS anatomisinin en garantili soru grubudur.",
+    "keyPoints": [
+      "Humerus: Cerrahi boyun → N. axillaris; Şaft → N. radialis (düşük el); Medial epikondil → N. ulnaris (pençe el); Suprakondiler → N. medianus.",
+      "Kanat skapula: N. thoracicus longus (C5–C7) → M. serratus anterior.",
+      "Erb-Duchenne (C5–C6): Bahşiş bekleyen garson; Klumpke (C8–T1): Pençe el + Horner.",
+      "Alt ekstremite: Fibula boynu → N. fibularis communis (düşük ayak); Gluteus medius → N. gluteus superior (Trendelenburg)."
+    ],
+    "confusions": [
+      {
+        "title": "Radial vs Ulnar vs Median",
+        "left": "Radial: Düşük el; Ulnar: Pençe el",
+        "right": "Median: Maymun eli / Karpal tünel"
+      },
+      {
+        "title": "Peroneal vs Tibial",
+        "left": "Peroneal: Dorsifleksiyon + Eversiyon",
+        "right": "Tibial: Plantar fleksiyon + İnversiyon"
+      }
+    ],
+    "trapNote": "Karpal tünel sendromunda tenar kaslar atrofiye uğrar ancak avuç içi tenar deri duyusu (palmar kutanöz dal tünel üstünden geçtiği için) KORUNUR!",
+    "bridgeNote": "Anatomi ↔ Ortopedi: Anterior omuz çıkığında n. axillaris, kalça posterior çıkığında ise n. ischiadicus en sık yaralanan sinirlerdir.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "note_ana_002",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Kraniyal Sinirler & Kafatası Delikleri",
+    "title": "Kraniyal Sinirler, Kafatası Delikleri ve Kavernöz Sinüs",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Foramenler, göz kasları ve kavernöz sinüs içeriği hemen her TUS'ta doğrudan veya vaka içinde sorgulanır.",
+    "keyPoints": [
+      "Göz kasları (LR6 SO4): M. rectus lateralis → CN VI; M. obliquus superior → CN IV; diğerleri → CN III.",
+      "Trigeminal çıkışları: V1 → Fissura orbitalis superior; V2 → Foramen rotundum; V3 → Foramen ovale.",
+      "Foramen jugulare: CN IX, X, XI + V. jugularis interna; CN XII → Canalis nervi hypoglossi.",
+      "Kavernöz sinüs: İçinde ACI + CN VI; lateral duvarında CN III, IV, V1, V2 (V3 YOK)."
+    ],
+    "confusions": [
+      {
+        "title": "Santral vs Periferik CN VII Felci",
+        "left": "Santral: Alın KORUNUR (bilateral innervasyon)",
+        "right": "Periferik (Bell): Alın dahil yarım yüz felci"
+      },
+      {
+        "title": "CN III: Cerrahi vs Medikal",
+        "left": "Anevrizma (PCom): Pupil DİLATE (dış lifler)",
+        "right": "Diyabetik iskemi: Pupil KORUNUR"
+      }
+    ],
+    "trapNote": "A. meningea media foramen spinosum'dan geçer; pterion travmasında yırtılarak lens şeklinde epidural hematom yapar!",
+    "bridgeNote": "Anatomi ↔ Nöroloji: Kafa içi basınç artışında (KİBAS) en uzun intrakraniyal seyri nedeniyle ilk etkilenen kraniyal sinir CN VI'dır.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "note_ana_003",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Toraks, Abdomen Damarları & Lenfatikler",
+    "title": "Diyafram, Aorta Dalları ve Lenfatik Drenaj",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Torakoabdominal geçiş seviyeleri ve venöz/lenfatik drenaj asimetrileri cerrahi ve dahiliye vakalarının temelidir.",
+    "keyPoints": [
+      "Diyafram (T8-T10-T12): T8 → VCI; T10 → Özofagus + Vagus; T12 → Aorta + Ductus thoracicus + V. azygos.",
+      "Truncus coeliacus (T12): A. gastrica sinistra, A. splenica, A. hepatica communis.",
+      "Sol v. testicularis/ovarica → sol v. renalise 90° dik dökülür (sol varikosel sık); sağ → doğrudan VCI.",
+      "Testis/over lenfatikleri → paraaortik nodlar; skrotum/vulva/alt vajina → yüzeyel inguinal nodlar."
+    ],
+    "confusions": [
+      {
+        "title": "Ductus Thoracicus vs Sağ Lenfatik",
+        "left": "Thoracicus: Sol venöz açı, tüm alt vücut + sol üst",
+        "right": "Sağ: Sağ baş-boyun, sağ kol, sağ toraks"
+      },
+      {
+        "title": "Testis vs Skrotum Lenfi",
+        "left": "Testis: Paraaortik lenf nodları",
+        "right": "Skrotum: Yüzeyel inguinal nodlar"
+      }
+    ],
+    "trapNote": "Sol renal ven aorta ile SMA arasında sıkışırsa (Nutcracker sendromu) hematüri, sol yan ağrısı ve sol varikosel gelişir.",
+    "bridgeNote": "Anatomi ↔ Genel Cerrahi: Peptik ülser kanamasında duodenum arka duvarı a. gastroduodenalis'i, mide küçük kurvaturu a. gastrica sinistra'yı aşındırır.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "note_ana_004",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Nöroanatomi & Beyin Sapı",
+    "title": "Beyin Sapı Sendromları ve BOS Dolaşımı",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "PICA/AICA/ASA beyin sapı sendromları ve ventriküler bağlantılar nöroanatomi sorularının bel kemiğidir.",
+    "keyPoints": [
+      "BOS yolu: Lateral ventrikül → Monro → 3. ventrikül → Sylvius → 4. ventrikül → Luschka/Magendie → Subaraknoid aralık.",
+      "Wallenberg (PICA): İpsilateral Horner + yüzde ağrı-ısı kaybı + disfaji/disfoni (nükleus ambiguus) + kontralateral gövde ağrı-ısı kaybı.",
+      "AICA (Lateral pontin): İpsilateral yüz felci + işitme kaybı (CN VII/VIII) + ataksi.",
+      "ASA (Medial medüller): İpsilateral dil deviasyonu (CN XII) + kontralateral hemiparezi + vibrasyon/pozisyon kaybı."
+    ],
+    "confusions": [
+      {
+        "title": "PICA vs AICA",
+        "left": "PICA: Disfaji + Ses kısıklığı (CN IX/X)",
+        "right": "AICA: Yüz felci + İşitme kaybı (CN VII/VIII)"
+      },
+      {
+        "title": "Monro vs Sylvius",
+        "left": "Monro: Lateral → 3. ventrikül",
+        "right": "Sylvius: 3. → 4. ventrikül"
+      }
+    ],
+    "trapNote": "Dil dışarı çıkarıldığında lezyon tarafına (ipsilateral) sapar (CN XII: 'licks the lesion'); uvula ise sağlam tarafa sapar!",
+    "bridgeNote": "Anatomi ↔ Nöroloji: Arka kordon (vibrasyon/propriyosepsiyon) medullada çaprazlaşır; spinotalamik yol (ağrı/ısı) medulla spinaliste 1–2 segment yukarıda çaprazlaşır.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  }
+]

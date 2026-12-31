@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tf_cer_001",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Temel Cerrahi — Şok, Travma, Yanık ve Nütrisyon",
+    "statement": "Yanık sıvı resüsitasyonunda Parkland formülüne göre hesaplanan ilk 24 saatlik sıvının yarısı hastanın acil servise başvurduğu andan itibaren ilk 8 saatte verilir ve hesaplamaya birinci derece (eritematöz) yanıklar da dahil edilir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: İlk 8 saatlik dilim acile başvuru anından değil YANIK SAATİNDEN itibaren hesaplanır; ayrıca toplam yanık yüzey alanına (%TBSA) yalnızca 2. ve 3. derece yanıklar dahil edilir, 1. derece eritem eklenmez.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı)"
+  },
+  {
+    "id": "tf_cer_002",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Temel Cerrahi — Şok, Travma, Yanık ve Nütrisyon",
+    "statement": "Ağır malnütrisyonlu bir hastada hızlı ve yüksek kalorili parenteral beslenme başlandığında gelişen refeeding sendromunun en karakteristik laboratuvar bulgusu hipofosfatemidir ve beslenme öncesinde tiamin replasmanı zorunludur.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Karbonhidrat yükünün tetiklediği insülin artışı fosfor, potasyum ve magnezyumu hızla hücre içine sokar; ağır hipofosfatemi kardiyopulmoner yetmezliğe yol açabilir ve tiamin eksikliği Wernicke ensefalopatisini tetikler.",
+    "reference": "Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "tf_cer_003",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Hepatobiliyer, Pankreas ve Dalak Cerrahisi",
+    "statement": "Kontrastlı BT'de pankreas parankiminin %40'ında steril nekroz saptanan ancak enfeksiyon bulgusu bulunmayan akut pankreatit hastasında, enfeksiyon gelişimini önlemek için rutin profilaktik geniş spektrumlu antibiyotik başlanmalıdır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Steril pankreatik nekrozda rutin profilaktik antibiyotik mortaliteyi azaltmaz ve dirençli bakteri/fungal süperenfeksiyon riskini artırdığı için önerilmez; antibiyotik yalnızca enfekte nekroz veya ekstrapankreatik enfeksiyon varlığında başlanır.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı)"
+  },
+  {
+    "id": "tf_cer_004",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Hepatobiliyer, Pankreas ve Dalak Cerrahisi",
+    "statement": "Hemodinamik olarak stabil olan ve peritonit bulgusu bulunmayan künt dalak travmalı hastalarda, BT'de yüksek dereceli parankimal laserasyon saptansa dahi acil laparotomi yerine non-operatif takip (gerektiğinde splenik arter anjiyoembolizasyonu ile) ilk tercih yaklaşımdır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Künt dalak travmasında ameliyat kararını belirleyen temel ölçüt yaralanma derecesinden ziyade hemodinamik instabilite veya eşlik eden peritonittir; stabil hastada aktif kontrast ekstravazasyonu varsa anjiyoembolizasyonla dalak korunabilir.",
+    "reference": "Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "tf_cer_005",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Gastrointestinal — Özofagus, Mide ve Kolorektal Cerrahi",
+    "statement": "Lynch sendromunda (HNPCC) kolorektal kanserler tipik olarak sağ (proksimal) kolonda yerleşim eğilimi gösterir ve yüksek mikrosatellit instabilitesi (MSI-H) ile karakterizedir.",
+    "isTrue": true,
+    "explanation": "DOĞRU: DNA yanlış eşleşme onarımı (MMR: MLH1, MSH2, MSH6, PMS2) gen mutasyonlarına bağlı gelişen Lynch sendromunda tümörler genç yaşta, sağ kolonda baskın, polipozis olmaksızın ve MSI-H profiliyle ortaya çıkar.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı)"
+  },
+  {
+    "id": "tf_cer_006",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Gastrointestinal — Özofagus, Mide ve Kolorektal Cerrahi",
+    "statement": "Duodenumun birinci parçası arka duvarına yerleşen peptik ülserlerin en sık hayatı tehdit eden komplikasyonu serbest intraperitoneal perforasyon ve diafragma altı serbest hava görülmesidir.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Serbest perforasyon duodenum 1. parça ÖN duvar ülserlerinde görülür; ARKA duvar ülserleri ise pankreas başına penetrasyon ve gastroduodenal arter erozyonuna bağlı masif üst GİS kanamasına yol açar.",
+    "reference": "Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "tf_cer_007",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Meme ve Endokrin Cerrahisi",
+    "statement": "Tiroidektomi sırasında süperior laringeal sinirin eksternal dalının yaralanması krikotiroid kasta denervasyona yol açarak hastada yüksek (tiz) perdeli ses çıkaramama ve ses yorgunluğuna neden olur.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Eksternal süperior laringeal sinir yalnızca krikotiroid kası innerve eder ve üst tiroid arterinin yüksek ligasyonu sırasında risk altındadır; hava yolu obstrüksiyonu yapmaz.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı)"
+  },
+  {
+    "id": "tf_cer_008",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Meme ve Endokrin Cerrahisi",
+    "statement": "Feokromositoma nedeniyle adrenalektomi planlanan bir hastada ameliyat öncesi taşikardiyi kontrol etmek için alfa-adrenerjik blokajdan önce tek başına beta-bloker başlanmalıdır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Alfa blokaj yapılmadan başlanan beta-bloker, beta-2 aracılı vazodilatasyonu ortadan kaldırarak karşılanmamış alfa-1 vazokonstriksiyonu ve ölümcül hipertansif krize yol açar; her zaman ÖNCE alfa-bloker, SONRA gerekirse beta-bloker eklenir.",
+    "reference": "Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "tf_cer_009",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Akut Karın, Fıtıklar ve Perianal Cerrahi",
+    "statement": "Kadınlarda anatomik pelvis yapısı nedeniyle tüm kasık fıtıkları içinde en sık görülen fıtık tipi femoral fıtıktır.",
+    "isTrue": false,
+    "explanation": "YANLIŞ: Femoral fıtık kadınlarda erkeklere göre daha sık görülse ve en yüksek strangülasyon riskini taşısa da, hem erkeklerde hem kadınlarda en sık görülen kasık fıtığı İNDİREKT inguinal fıtıktır.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı)"
+  },
+  {
+    "id": "tf_cer_010",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "subtopic": "Akut Karın, Fıtıklar ve Perianal Cerrahi",
+    "statement": "Perianal fistüllerde uygulanan Goodsall kuralına göre, transvers anal çizginin posteriorundaki dış fistül ağızları genellikle kavisli bir trakt izleyerek posterior orta hatta açılır.",
+    "isTrue": true,
+    "explanation": "DOĞRU: Transvers çizginin önündeki dış ağızlar (anal kenara <3 cm ise) genellikle düz/radyal yol izlerken, posterior yarımküredeki dış ağızlar kavis yaparak saat 6 hizasındaki posterior orta hat kriptasına bağlanır.",
+    "reference": "Schwartz's Principles of Surgery (11. baskı)"
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "id": "note_his_001",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Faringeal Arkuslar, Cepler & Baş-Boyun Embriyolojisi",
+    "title": "Faringeal Arkuslar, Cepler ve Nöral Krest Türevleri",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Faringeal aygıt türevleri ve nöral krest kökenli dokular TUS embriyolojisinin en yüksek getirili ezber alanıdır.",
+    "keyPoints": [
+      "Arkuslar: 1 (V) → çiğneme, malleus/incus; 2 (VII) → mimik, stapes; 3 (IX) → m. stylopharyngeus; 4 & 6 (X) → farinks/larinks.",
+      "Cepler: 1 → orta kulak/Östaki; 2 → palatin tonsil; 3 → timus + ALT paratiroid; 4 → ÜST paratiroid + C hücreleri.",
+      "DiGeorge (22q11): 3. ve 4. cep hipoplazisi (timus yok, hipokalsemi, konotrunkal kalp defekti).",
+      "Nöral krest: Schwann, melanosit, adrenal medulla, enterik gangliyon; Oligodendrosit=nöral tüp; Mikroglia=mezoderm."
+    ],
+    "confusions": [
+      {
+        "title": "3. Cep vs 4. Cep",
+        "left": "3. Cep: Timus + ALT paratiroid",
+        "right": "4. Cep: ÜST paratiroid + C hücreleri"
+      },
+      {
+        "title": "Schwann vs Oligodendrosit",
+        "left": "Schwann: PNS, Nöral krest",
+        "right": "Oligodendrosit: SSS, Nöral tüp"
+      }
+    ],
+    "trapNote": "Tiroid bezi dil kökündeki foramen cecum'dan aşağı iner; yol boyunca kalıntı kalırsa orta hatta yutkunmakla hareket eden tiroglossal kanal kisti oluşur!",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Pediatri: Brankiyal yarık kisti boynun LATERALİNDE (SCM önünde), tiroglossal kanal kisti ise ORTA HATTA yerleşir.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "note_his_002",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Kardiyovasküler & Ürogenital Embriyoloji",
+    "title": "Kardiyovasküler ve Ürogenital Embriyoloji",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Kardiyak septum defektleri ve metanefrozun ikili kökeni hem embriyoloji hem pediatri sorularında sık gelir.",
+    "keyPoints": [
+      "Aortikopulmoner septum (nöral krest): Yoksa → Trunkus arteriyozus; spiral dönmezse → TGA; kayarsa → Fallot.",
+      "Endokardiyal yastık: AV kapaklar ve membranöz septum (Down sendromunda AVSD).",
+      "Üreter tomurcuğu → üreter, pelvis, kaliks, toplayıcı kanallar; Metanefrik mezenkim → glomerülden distal tübüle nefron.",
+      "At nalı böbrek yükselirken IMA köküne takılır."
+    ],
+    "confusions": [
+      {
+        "title": "Üreter Tomurcuğu vs Mezenkim",
+        "left": "Tomurcuk: Toplayıcı sistem (Üreter→Kanal)",
+        "right": "Mezenkim: Nefron (Glomerül→Distal tübül)"
+      },
+      {
+        "title": "Fetal Şant Kalıntıları",
+        "left": "Duktus arteriozus → Lig. arteriosum",
+        "right": "Umblikal ven → Lig. teres hepatis"
+      }
+    ],
+    "trapNote": "Oligohidramnios (bilateral renal agenezi veya posterior üretral valv) → Potter sekansı: pulmoner hipoplazi, basık yüz, ekstremite deformiteleri!",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Kadın Doğum: Paramezonefrik (Müller) kanal → tuba, uterus, üst 1/3 vajina; Mezonefrik (Wolff) kanal → epididim, vas deferens, veziküla seminalis.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "note_his_003",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Epitel, Bağ Dokusu & Kas Histolojisi",
+    "title": "Epitel Tipleri, Hücre Bağlantıları ve Hücre İskeleti",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Bağlantı proteinleri, ara filaman tümör belirteçleri ve dinein/kinezin ayrımı temel histolojinin vazgeçilmezidir.",
+    "keyPoints": [
+      "Ürotelyum (değişici epitel): İdrar yolları; şemsiye hücreleri + üroplakin plakları.",
+      "Bağlantılar: Sıkı (klaudin/okludin), Adherens (E-kaderin), Desmozom (desmoglein), Hemidezmozom (integrin), Gap (konneksin).",
+      "Dinein (retrograd + silya/flagella → Kartagener) vs Kinezin (anterograd).",
+      "Ara filamanlar: Sitokeratin (epitel), Vimentin (mezenkim), Desmin (kas), GFAP (glia), Nörofilaman (nöron)."
+    ],
+    "confusions": [
+      {
+        "title": "Dinein vs Kinezin",
+        "left": "Dinein: Retrograd, silya hareketi (Kartagener)",
+        "right": "Kinezin: Anterograd taşıma"
+      },
+      {
+        "title": "Silya vs Stereosilya",
+        "left": "Silya: Hareketli, 9+2 mikrotübül (solunum)",
+        "right": "Stereosilya: Hareketsiz uzun aktin (epididim, iç kulak)"
+      }
+    ],
+    "trapNote": "Stereosilya adına rağmen silya (mikrotübül) DEĞİL, uzun aktin yapılı mikrovilluslardır (epididim ve iç kulak tüy hücreleri)!",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Patoloji: Kartagener sendromunda situs inversus embryonik nodal silyaların hareketsizliği nedeniyle sol-sağ asimetrinin bozulmasından kaynaklanır.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "note_his_004",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Organ Histolojisi & Plasenta",
+    "title": "Karaciğer, Akciğer ve Plasenta Histolojisi",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "İto-Kupffer ayrımı, pnömosit görevleri ve trofoblast tabakaları klinik sorularla doğrudan köprü kurar.",
+    "keyPoints": [
+      "Karaciğer: İto (Disse aralığı, A vit., fibrozis/siroz) vs Kupffer (sinüzoid makrofajı).",
+      "Akciğer: Tip I pnömosit (%95 yüzey, gaz değişimi); Tip II pnömosit (sürfaktan + rejenerasyon kök hücresi); Clara/Club hücresi (bronşiyol detoks/kök hücre).",
+      "Plasenta: Sinsityotrofoblast (dış, hCG/hPL, MHC yok) vs Sitotrofoblast (iç, bölünür).",
+      "Kan-testis bariyeri: Sertoli hücreleri arası sıkı bağlantılar (spermatogonyum bazalde, spermatosit/spermatid adluminalde)."
+    ],
+    "confusions": [
+      {
+        "title": "Tip I vs Tip II Pnömosit",
+        "left": "Tip I: Yassı, %95 alan, gaz değişimi",
+        "right": "Tip II: Kübik, lamellar cisim, sürfaktan + kök hücre"
+      },
+      {
+        "title": "Sinsityo vs Sitotrofoblast",
+        "left": "Sinsityo: Dış, çok çekirdekli, hCG üretir",
+        "right": "Sito: İç, mitotik yenilenme"
+      }
+    ],
+    "trapNote": "Sertoli hücreleri FSH ile uyarılır (androjen bağlayıcı protein, inhibin B, AMH); Leydig hücreleri LH ile uyarılır (testosteron)!",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Fizyoloji: Kan-hava bariyeri (en ince): Tip I pnömosit + kaynaşmış bazal lamina + kapiller endotel.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  }
+]

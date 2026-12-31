@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fc_fiz_001",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "category": "Kardiyovasküler",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Ventrikül vs SA Düğümü aksiyon potansiyeli iyon farkları?",
+    "back": "• Ventrikül: Faz 0=Hızlı Na+ girişi, Faz 2=L-tipi Ca2+ girişi ↔ K+ çıkışı (plato), Faz 3=K+ çıkışı\n• SA Düğümü: Faz 4=If (Na+) kanalı (pacemaker), Faz 0=Ca2+ girişi (hızlı Na+ YOK!), plato YOK",
+    "comparisonTip": "İvabradin SA düğümünde If (funny) kanalını selektif bloke ederek kalp hızını düşürür.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "fc_fiz_002",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "category": "Solunum",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "O2-Hb disosiasyon eğrisini SAĞA ve SOLA kaydıranlar?",
+    "back": "• SAĞA (CADET: dokuya O2 bırakır): CO2 ↑, Asidoz (pH ↓), 2,3-BPG ↑, Egzersiz, Sıcaklık ↑\n• SOLA (O2'yi sıkı tutar): Alkaloz, Hipotermi, 2,3-BPG ↓, HbF, CO, MetHb",
+    "comparisonTip": "Bohr etkisi: Aktif metabolik dokuda CO2/H+ artışı eğriyi sağa kaydırarak O2 bırakımını artırır.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "fc_fiz_003",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "category": "Renal & Asit-Baz",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Metabolik asidozda Winter Formülü ve Anyon Açığı?",
+    "back": "• Anyon Açığı = Na+ − (Cl− + HCO3−) [Normal: 8–12 mEq/L]\n• Winter Formülü: Beklenen PaCO2 = (1,5 × HCO3−) + 8 ± 2\n• Albümin her 1 g/dL düştüğünde beklenen AG 2,5 azalır",
+    "comparisonTip": "Ölçülen PaCO2 > beklenen ise ek respiratuar asidoz; < beklenen ise ek respiratuar alkaloz vardır.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "fc_fiz_004",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "category": "Renal & Asit-Baz",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Nefron segmentleri ve diüretik hedefleri?",
+    "back": "• Proksimal tübül: Glukoz/AA/HCO3− emilimi; Karbonik anhidraz inh. (asetazolamid)\n• Kalın çıkan Henle: NKCC2; Loop diüretikleri (furosemid)\n• Distal tübül: NCC; Tiazidler\n• Toplayıcı kanal: ENaC (amilorid), Aldosteron (spironolakton), ADH (AQP2)",
+    "comparisonTip": "Loop diüretikleri kalsiyum atılımını ARTIRIR; tiazidler kalsiyum geri emilimini ARTIRIR (hiperkalsemi!).",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "fc_fiz_005",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "category": "Kas Fizyolojisi",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "İskelet/Kalp kası vs Düz kas kasılma mekanizması?",
+    "back": "• İskelet & Kalp: Ca2+ → Troponin C → Tropomiyozin kayar → Aktin-miyozin\n• Düz kas: Troponin YOK! Ca2+ → Kalmodulin → MLCK → Miyozin hafif zincir fosforilasyonu",
+    "comparisonTip": "Nitrik oksit (NO) → cGMP ↑ → MLCP aktivasyonu → düz kas gevşemesi (vazodilatasyon).",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "fc_fiz_006",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "category": "Endokrin",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Hormon reseptör sinyal yolları özeti?",
+    "back": "• cAMP (Gs): PTH, TSH, ACTH, LH/FSH, Glukagon, ADH (V2), Kalsitonin\n• IP3/DAG (Gq): GnRH, TRH, Oksitosin, ADH (V1), Anjiyotensin II\n• Tirozin kinaz: İnsülin, IGF-1, Büyüme faktörleri\n• JAK-STAT: GH, Prolaktin, EPO, Sitokinler\n• Nükleer: Steroidler, T3/T4, Vit D",
+    "comparisonTip": "ADH böbrekte V2 (cAMP → AQP2), damarda V1 (IP3/Ca2+ → vazokonstriksiyon) kullanır.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "fc_fiz_007",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "category": "GİS Fizyolojisi",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Mide asit sekresyonunu uyaranlar ve inhibe edenler?",
+    "back": "• Uyaranlar: Asetilkolin (M3), Gastrin (CCK-B), Histamin (H2)\n• İnhibe edenler: Somatostatin (D hücresi), Sekretin, PGE2, GIP",
+    "comparisonTip": "Somatostatin GİS'teki neredeyse tüm hormonları (gastrin, insülin, glukagon, CCK, sekretin) inhibe eder.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "fc_fiz_008",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "category": "Solunum",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Akciğerde V/Q oranı ve hipoksemi mekanizmaları?",
+    "back": "• Apeks: V/Q ≈ 3 (en yüksek, PaO2 en yüksek)\n• Bazal: V/Q ≈ 0,6 (perfüzyon artışı daha baskın)\n• Ölü boşluk: V/Q = ∞ (PE)\n• Şant: V/Q = 0 (%100 O2 ile düzelmez)",
+    "comparisonTip": "Alveoler-arteriyel (A–a) gradient normal ise hipoksemi hipoventilasyon veya düşük FiO2 kaynaklıdır.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  }
+]

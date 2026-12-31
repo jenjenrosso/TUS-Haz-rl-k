@@ -1,0 +1,292 @@
+[
+  {
+    "id": "mcq_ks_001",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Nöroloji — İnme, Baş Ağrısı & Nöromüsküler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "66 yaşında erkek hasta, 90 dakika önce ani başlayan sağ kolda ve yüzde güçsüzlük ile konuşma bozukluğu nedeniyle acile getiriliyor. TA 160/92 mmHg, kan şekeri 118 mg/dL, kontrastsız beyin BT'de kanama saptanmıyor.\n\nKontrendikasyonu olmayan bu hastada ilk basamak reperfüzyon tedavisi hangisidir?",
+    "options": [
+      "Oral klopidogrel yüklemesi",
+      "Oral yüksek doz statin",
+      "Subkutan enoksaparin",
+      "İntravenöz mannitol",
+      "İntravenöz alteplaz (tPA)"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Antiagregan tedavi tPA öncesi değil, trombolizden 24 saat sonra (kontrol BT'de kanama yoksa) başlanır.",
+      "Yanlış: Statin sekonder korunmada önemlidir ancak akut reperfüzyon sağlamaz.",
+      "Yanlış: Akut fazda tam doz antikoagülasyon hemorajik dönüşüm riskini artırır.",
+      "Yanlış: Mannitol yalnızca ciddi beyin ödemi ve herniasyon bulgularında düşünülür.",
+      "Doğru: Akut iskemik inmede ilk 4,5 saat içinde kanama dışlandıysa ve TA <185/110 mmHg ise ilk basamak tedavi IV alteplaz (veya tenekteplaz) trombolizidir."
+    ],
+    "trapNote": "tPA için kan basıncı eşiği <185/110 mmHg'dir! Kontrastsız BT'nin amacı iskemiyi değil, HEMORAJİYİ dışlamaktır.",
+    "bridgeNote": "Küçük Stajlar ↔ Farmakoloji: Alteplaz plazminojeni plazmine çevirerek fibrini yıkar; büyük damar oklüzyonunda mekanik trombektomi eklenir.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "mcq_ks_002",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Nöroloji — İnme, Baş Ağrısı & Nöromüsküler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "32 yaşında kadın, özellikle akşam saatlerinde belirginleşen çift görme, göz kapağında düşme ve çiğneme güçlüğü ile başvuruyor. Derin tendon refleksleri normal, duyu kaybı yok. Tekrarlayan sinir uyarımında dekremental yanıt saptanıyor.\n\nBu hastalıkla en sık birliktelik gösteren mediastinal patoloji hangisidir?",
+    "options": [
+      "Timik hiperplazi veya timoma",
+      "Bronkojenik kist",
+      "Nörofibrom",
+      "Tiroid adenomu",
+      "Özofagus duplikasyon kisti"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Myastenia gravis (postsinaptik nikotinik ACh reseptör antikoru) olgularının %65'inde timik hiperplazi, %10–15'inde timoma saptanır; toraks BT şarttır.",
+      "Yanlış: Bronkojenik kist orta mediastendedir ve myastenia gravis ile ilişkili değildir.",
+      "Yanlış: Nörofibrom arka mediasten tümörüdür.",
+      "Yanlış: Tiroid adenomu myastenia gravisin tipik eşlikçisi değildir.",
+      "Yanlış: Özofagus kisti myastenia ile ilişkili değildir."
+    ],
+    "trapNote": "Myastenia gravis (akşam artar, DTR normal, dekremental yanıt) vs Lambert-Eaton (kullanımla DÜZELİR, DTR azalmış, küçük hücreli akciğer Ca, inkremental yanıt).",
+    "bridgeNote": "Küçük Stajlar ↔ Farmakoloji: Semptomatik ilk basamak tedavi asetilkolinesteraz inhibitörü piridostigmindir; aminoglikozidler ve magnezyum krizi tetikler.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "mcq_ks_003",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Psikiyatri — Duygudurum, Psikoz & Aciller",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "26 yaşında erkek hasta, şizofreni nedeniyle haloperidol başlandıktan 4 gün sonra 39,8 °C ateş, yaygın kurşun boru rijiditesi, konfüzyon, taşikardi ve kan basıncı dalgalanmalarıyla acile getiriliyor. Serum kreatin kinaz (CK) 18.000 U/L saptanıyor.\n\nBu tabloda antipsikotiğin kesilmesi ve destek tedavisine ek olarak en uygun özgül farmakolojik ajan hangisidir?",
+    "options": [
+      "Siproheptadin",
+      "Fizostigmin",
+      "Flumazenil",
+      "Nalokson",
+      "Dantrolen veya bromokriptin"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Siproheptadin serotonin sendromunda (klonus, hiperrefleksi) kullanılır.",
+      "Yanlış: Fizostigmin antikolinerjik toksisitede kullanılır.",
+      "Yanlış: Flumazenil benzodiazepin antidotudur.",
+      "Yanlış: Nalokson opioid toksisitesi antidotudur.",
+      "Doğru: Nöroleptik malign sendromda (NMS: ateş + kurşun boru rijiditesi + otonom instabilite + CK ↑↑) özgül tedavi olarak kas gevşetici dantrolen veya dopamin agonisti bromokriptin kullanılır."
+    ],
+    "trapNote": "NMS (kurşun boru rijiditesi, hiporefleksi, günler içinde) vs Serotonin Sendromu (klonus, hiperrefleksi, saatler içinde, siproheptadin).",
+    "bridgeNote": "Küçük Stajlar ↔ Farmakoloji: Dantrolen sarkoplazmik retikulumda riyanodin reseptörünü (RyR1) bloke ederek kalsiyum salınımını azaltır.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "mcq_ks_004",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Psikiyatri — Duygudurum, Psikoz & Aciller",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "35 yaşında bipolar bozukluk tanılı kadın, 6 aydır lityum kullanıyor. Son 2 haftadır aşırı susama, günde 5 litre idrar çıkarma ve gece sık idrara kalkma yakınmaları gelişiyor. Açlık kan şekeri ve kalsiyumu normal.\n\nLityumun bu yan etkisinin temel mekanizması aşağıdakilerden hangisidir?",
+    "options": [
+      "Santral ADH salınımının baskılanması",
+      "Aldosteron reseptörlerinin uyarılması",
+      "Proksimal tübülde glukoz emiliminin inhibisyonu",
+      "Toplayıcı kanalda ADH'ye (V2) direnç gelişimi",
+      "Henle kulpunda Na-K-2Cl blokajı"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Santral diyabetes insipitusta hipofizden ADH salınımı azalır; lityum renal yanıtı bozar.",
+      "Yanlış: Aldosteron artışı poliüri değil, sodyum tutulumu ve hipokalemi yapar.",
+      "Yanlış: Glukozüri SGLT2 inhibitörleri ve Fanconi sendromunda görülür.",
+      "Doğru: Lityum ENaC kanallarından toplayıcı kanal esas hücrelerine girer, aquaporin-2 ekspresyonunu azaltarak nefrojenik diyabetes insipitusa yol açar.",
+      "Yanlış: Na-K-2Cl blokajı loop diüretiklerinin (furosemid) etki mekanizmasıdır."
+    ],
+    "trapNote": "Lityuma bağlı nefrojenik Dİ tedavisinde ENaC blokörü AMİLORİD tercih edilir! Ayrıca tiazidler ve NSAİİ'ler lityum düzeyini yükseltip toksisite yapar.",
+    "bridgeNote": "Küçük Stajlar ↔ Dahiliye: Lityum ayrıca hipotiroidi, lökositoz ve gebelikte Ebstein anomalisi (triküspit kapak) yapabilir.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "mcq_ks_005",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Dermatoloji — Büllöz & Papüloskuamöz",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "58 yaşında erkek hasta, ağız içinde ağrılı erozyonlar ve gövdede kolay patlayan gevşek büller ile başvuruyor. Sağlam deriye yan basınç uygulandığında epidermisin soyulduğu (Nikolsky pozitif) görülüyor. Biyopside suprabazal akantoliz ve direkt immünfloresanda interselüler ağsı IgG birikimi saptanıyor.\n\nBu hastalıkta otoantikorların hedef aldığı temel yapı hangisidir?",
+    "options": [
+      "Hemidezmozom (BP180/BP230)",
+      "Bazal membran laminin-332",
+      "Tip VII kollajen",
+      "Epidermal transglutaminaz",
+      "Desmoglein 3 ve 1 (desmozom)"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Hemidezmozom (BP180/BP230) büllöz pemfigoidin hedefidir (gergin bül, Nikolsky negatif, oral tutulum nadir).",
+      "Yanlış: Laminin-332 mukozal pemfigoidin nadir alt tipinde hedeflenir.",
+      "Yanlış: Tip VII kollajen epidermolizis bülloza akizitanın hedefidir.",
+      "Yanlış: Epidermal transglutaminaz dermatitis herpetiformis (çölyak ilişkili, IgA) hedefidir.",
+      "Doğru: Pemfigus vulgariste otoantikorlar keratinositler arası desmozomal adezyon proteinleri olan desmoglein 3 (mukoza) ve desmoglein 1'e (deri) karşıdır."
+    ],
+    "trapNote": "Pemfigus Vulgaris: Gevşek bül, oral tutulum SIK, Nikolsky (+), ağsı IgG, desmoglein. Büllöz Pemfigoid: Gergin bül, oral NADİR, Nikolsky (−), lineer IgG, hemidezmozom.",
+    "bridgeNote": "Küçük Stajlar ↔ Patoloji: Pemfigus vulgariste bazal tabaka altta kalıp üst tabakalar ayrıldığı için 'mezar taşı' (tombstone) görünümü izlenir.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "mcq_ks_006",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Dermatoloji — Büllöz & Papüloskuamöz",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "38 yaşında erkek hasta, diz ve dirsek ekstansör yüzlerinde gümüşi skuamlı keskin sınırlı eritemli plaklar ve tırnaklarda yüksük şeklinde çukurcuklar (pitting) ile başvuruyor. Skuamlar kazındığında noktasal kanama odakları (Auspitz bulgusu) izleniyor.\n\nBu hastada en olası tanı ve tırnak tutulumuyla sık ilişkili eklem patolojisi hangisidir?",
+    "options": [
+      "Liken planus — Romatoid artrit",
+      "Seboreik dermatit — Gut artriti",
+      "Pitriyazis rozea — Reaktif artrit",
+      "Psoriazis vulgaris — Psoriatik artrit",
+      "Atopik dermatit — Osteoartrit"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Liken planus fleksör yüzlerde mor, kaşıntılı poligonal papüller (Wickham çizgileri) yapar.",
+      "Yanlış: Seboreik dermatit yağlı sarı skuamlarla saçlı deri ve nazolabial oluğu tutar.",
+      "Yanlış: Pitriyazis rozea gövdede madalyon plak ve çam ağacı dağılımı gösterir.",
+      "Doğru: Ekstansör gümüşi plaklar, Auspitz bulgusu, Köbner fenomeni ve tırnak pittingi psoriazis vulgaris için tipiktir; tırnak tutulumu psoriatik artrit (DİF tutulumu, kalem-hokka deformitesi) riskini artırır.",
+      "Yanlış: Atopik dermatit fleksör yüzlerde kaşıntılı egzamatöz lezyonlar yapar."
+    ],
+    "trapNote": "Psoriaziste sistemik steroid kesilmesi püstüler psoriazis alevlenmesi yapabilir! Lityum ve beta-blokerler psoriazisi alevlendirir.",
+    "bridgeNote": "Küçük Stajlar ↔ Patoloji: Psoriazis histolojisinde parakeratoz, Munro mikroabseleri (stratum korneumda nötrofil) ve rete çıkıntılarında düzenli uzama görülür.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "mcq_ks_007",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Göz, KBB, Ortopedi & Üroloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "68 yaşında hipermetrop kadın, karanlık bir sinema salonundan çıktıktan sonra sağ gözde ani başlayan şiddetli ağrı, baş ağrısı, bulantı ve ışıkların etrafında haleler görme şikâyetiyle başvuruyor. Muayenede kornea ödemli, pupil orta derecede dilate ve ışığa yanıtsız, göz içi basıncı 54 mmHg ölçülüyor.\n\nBu acil tabloda ilk aşamada göz içi basıncını hızla düşürmek için en uygun yaklaşım hangisidir?",
+    "options": [
+      "IV/oral asetazolamid + topikal timolol ve pilokarpin",
+      "Topikal atropin damlası",
+      "Yalnızca yapay gözyaşı damlası",
+      "Topikal siklopentolat damlası",
+      "Gözün sıkı kapama bandajı"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Akut açı kapanması glokomunda aköz yapımını azaltmak için asetazolamid + timolol/apraklonidin, göz içi basıncı düşmeye başlayınca pupili daraltmak için pilokarpin verilir; kesin tedavi lazer periferik iridotomi yapılır.",
+      "Yanlış: Atropin midriyazis yaparak iridokorneal açıyı daha da kapatır; kesin kontrendikedir!",
+      "Yanlış: Yapay gözyaşı göz içi basıncını düşürmez; optik sinir hasarı kalıcı olur.",
+      "Yanlış: Siklopentolat midriyatiktir ve akut açı kapanmasını ağırlaştırır.",
+      "Yanlış: Kapama bandajı göz içi basıncı tedavisinde yeri yoktur."
+    ],
+    "trapNote": "Akut açı kapanması glokomunda midriyatik/antikolinerjik damlalar (atropin, tropikamid) KESİN KONTRENDİKEDİR!",
+    "bridgeNote": "Küçük Stajlar ↔ Farmakoloji: Asetazolamid karbonik anhidrazı inhibe ederek siliyer cisimden aköz hümör üretimini hızla azaltır.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "mcq_ks_008",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Göz, KBB, Ortopedi & Üroloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "14 yaşında erkek çocuk, 3 saat önce ani başlayan şiddetli sol skrotal ağrı, bulantı ve kusma ile acile getiriliyor. Muayenede sol testis yüksek yerleşimli ve transvers eksende, kremaster refleksi alınamıyor, skrotumun elevasyonu ağrıyı azaltmıyor (Prehn bulgusu negatif).\n\nBu hastada en uygun acil yönetim aşağıdakilerden hangisidir?",
+    "options": [
+      "Oral doksisiklin ve istirahat",
+      "İdrar kültürü sonucuna göre antibiyotik",
+      "24 saat sonra kontrol renkli Doppler USG",
+      "Yalnızca IV analjezik ve soğuk uygulama",
+      "Acil cerrahi eksplorasyon, detorsiyon ve bilateral orşiopeksi"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Antibiyotik epididimoorşit tedavisidir; torsiyonda testisin kaybına yol açar.",
+      "Yanlış: Kültür beklemek organ kaybına neden olur.",
+      "Yanlış: 24 saat beklemek testiste geri dönüşsüz iskemik nekroza yol açar.",
+      "Yanlış: Analjezik torsiyonu çözmez.",
+      "Doğru: Testis torsiyonunda ilk 6 saat içinde acil cerrahi detorsiyon ve karşı tarafa da profilaktik orşiopeksi testis kurtarma oranını >%90 tutar; klinik güçlü ise görüntüleme cerrahiyi geciktirmemelidir."
+    ],
+    "trapNote": "Testis torsiyonu: Kremaster refleksi YOK, Prehn (−), ani başlangıç, ilk 6 saat altın pencere. Epididimit: Kremaster VAR, Prehn (+), yavaş başlangıç, piyüri.",
+    "bridgeNote": "Küçük Stajlar ↔ Anatomi: 'Bell-clapper' (çan tokmağı) deformitesi tunika vajinalisin testisi yüksekten sarmasıyla torsiyona zemin hazırlar.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "mcq_ks_009",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Göz, KBB, Ortopedi & Üroloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "34 yaşında erkek hasta, motosiklet kazası sonrası tibia şaft kırığı nedeniyle alçıya alınıyor. 6 saat sonra alçı içinde analjeziklere yanıtsız, giderek artan şiddetli bacak ağrısı ve ayak parmaklarının pasif ekstansiyonuyla dayanılmaz ağrı gelişiyor. Distal nabızlar hâlâ palpe edilebiliyor.\n\nBu hastada en olası tanı ve acil tedavi hangisidir?",
+    "options": [
+      "Derin ven trombozu — DMAH başlanması",
+      "Yağ embolisi — Yüksek doz steroid",
+      "Akut kompartman sendromu — Alçının açılması ve acil fasyotomi",
+      "Peroneal sinir nöropraksisi — Fizik tedavi",
+      "Selülit — IV sefazolin"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: DVT'de pasif germeyle orantısız şiddetli ağrı ve kompartman gerginliği beklenmez.",
+      "Yanlış: Yağ embolisi kırık sonrası 24–72 saatte hipoksemi, nörolojik bulgu ve peteşi üçlüsüyle gelir.",
+      "Doğru: Akut kompartman sendromunun en erken ve en güvenilir bulgusu orantısız şiddetli ağrı ve pasif germeyle ağrıdır; distal nabız kaybı GEÇ bulgudur! Alçı derhal açılır ve acil fasyotomi yapılır.",
+      "Yanlış: İzole sinir nöropraksisi artan analjeziye dirençli ağrı yapmaz.",
+      "Yanlış: Selülit 6 saatte kompartman gerginliği oluşturmaz."
+    ],
+    "trapNote": "Kompartman sendromunda nabızların alınması tanıyı ASLA dışlamaz! Nabız kaybı geç ve kötü prognoz bulgusudur.",
+    "bridgeNote": "Küçük Stajlar ↔ Fizyoloji: Kompartman basıncı diyastolik basınçtan 30 mmHg içindeyse (ΔP <30 mmHg) kapiller perfüzyon bozulur ve acil fasyotomi gerekir.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "mcq_ks_010",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Nöroloji — İnme, Baş Ağrısı & Nöromüsküler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "42 yaşında erkek hasta, her gece aynı saatte uykudan uyandıran, sol göz çevresinde 45 dakika süren dayanılmaz bıçak saplanır tarzda baş ağrısı tarif ediyor. Ağrı sırasında sol gözde yaşarma, kızarıklık, burun tıkanıklığı ve hafif pitozis gelişiyor.\n\nBu baş ağrısının akut atak tedavisinde ilk basamak seçenek hangisidir?",
+    "options": [
+      "Oral propranolol",
+      "Oral indometazin",
+      "Oral karbamazepin",
+      "Yüksek akımlı %100 oksijen ve subkutan sumatriptan",
+      "Oral amitriptilin"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Propranolol migren profilaksisinde kullanılır; küme baş ağrısı atağını kesmez.",
+      "Yanlış: İndometazin paroksismal hemikraniye tam yanıt verir (küme baş ağrısına değil).",
+      "Yanlış: Karbamazepin trigeminal nevraljide ilk basamak tedavidir.",
+      "Doğru: Küme (cluster) baş ağrısı ataklarında ilk basamak tedavi %100 yüksek akımlı oksijen (12–15 L/dk) ve subkutan sumatriptandır; profilakside ilk seçenek verapamildir.",
+      "Yanlış: Amitriptilin gerilim tipi baş ağrısı ve migren profilaksisinde kullanılır."
+    ],
+    "trapNote": "Küme baş ağrısı: Erkeklerde sık, otonom bulgular (yaşarma, Horner), atak=%100 O2 + SC sumatriptan, profilaksi=Verapamil!",
+    "bridgeNote": "Küçük Stajlar ↔ Farmakoloji: Sumatriptan 5-HT1B/1D agonistidir; koroner arter hastalığı ve kontrolsüz hipertansiyonda kontrendikedir.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  }
+]

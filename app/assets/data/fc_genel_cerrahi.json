@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fc_cer_001",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "category": "Temel Cerrahi — Travma & Şok",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "ATLS Hemorajik Şok Sınıf I–IV kritik eşikleri nelerdir? Hasar Kontrol Cerrahisinin (Damage Control) ölümcül triadı hangi 3 bileşenden oluşur?",
+    "back": "• Sınıf I (<%15, <750 mL): Nabız <100, KB normal, idrar >30 mL/saat\n• Sınıf II (%15–30): Nabız 100–120, sistolik KB NORMAL (nabız basıncı daralır), idrar 20–30 mL/saat, anksiyete\n• Sınıf III (%30–40): Nabız 120–140, sistolik KB İLK KEZ DÜŞER, idrar 5–15 mL/saat, konfüzyon\n• Sınıf IV (>%40): Nabız >140, ağır hipotansiyon, idrar ihmal edilebilir, letarji\n• Ölümcül Triad: Hipotermi (<35 °C) + Metabolik asidoz (pH <7,2) + Koagülopati → Acil tamponad/kontrol + geçici batın kapama + YBÜ resüsitasyonu",
+    "comparisonTip": "Masif kanama resüsitasyonunda 1:1:1 (ES:TDP:Trombosit) oranı ve travmadan sonraki ilk 3 saatte IV traneksamik asit mortaliteyi azaltır; sitrata bağlı hipokalsemi koagülopatiyi derinleştirir.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); ATLS (10. baskı)"
+  },
+  {
+    "id": "fc_cer_002",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "category": "Temel Cerrahi — Yanık & Nütrisyon",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Yanıkta Parkland formülü, inhalasyon hasarı ipuçları ve sirkümferansiyel yanıkta acil eskarotomi endikasyonları nelerdir?",
+    "back": "• Parkland Formülü: 4 mL × kg × %TBSA (yalnızca 2. ve 3. derece yanık!) Ringer laktat\n• Zamanlama: İlk yarısı YANIK ANINDAN itibaren ilk 8 saatte, kalan yarısı sonraki 16 saatte (idrar hedefi erişkin 0,5 mL/kg/saat, çocuk 1 mL/kg/saat)\n• İnhalasyon Hasarı İpuçları: Kapalı alan yangını, yüzde yanık/burun kıllarında yanma, karbonlu balgam, ses kısıklığı/stridor → erken profilaktik entübasyon (+ CO ve siyanür toksisitesi taraması)\n• Eskarotomi: Göğüste solunumu kısıtlayan veya ekstremitede dolaşımı bozan çepeçevre 3. derece tam kat yanıkta acil yatak başı insizyon",
+    "comparisonTip": "1. derece (eritem) yanıklar %TBSA'ya DAHİL EDİLMEZ; elektrik yanıklarında ise cilt lezyonu küçük görünse de derin kas nekrozu, miyoglobinüri ve yüksek idrar çıkışı hedefi (1–1,5 mL/kg/saat) + fasyotomi akılda tutulmalıdır!",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "fc_cer_003",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "category": "Hepatobiliyer & Pankreas",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Akut Kolesistit ile Akut Kolanjit klinik, laboratuvar ve tedavi yaklaşımı açısından nasıl ayrılır?",
+    "back": "• Akut Kolesistit (Sistik kanal tıkanması): >6 saat süren sağ üst kadran ağrısı, Murphy bulgusu (+), hafif ateş/lökositoz, bilirubin genellikle normal/hafif yüksek (<3 mg/dL). USG: duvar >4 mm, perikolesistik sıvı, sonografik Murphy → İdeal: ilk 72 saatte erken laparoskopik kolesistektomi (yüksek risklide perkütan kolesistostomi)\n• Akut Kolanjit (Koledok tıkanması + enfeksiyon): Charcot triadı (ağrı + ateş + sarılık) → Reynolds pentadı (+ hipotansiyon + mental değişiklik). ALP/GGT/direkt bilirubin belirgin yüksek, USG'de koledok dilate → Acil sıvı + IV antibiyotik + ACİL ERCP biliyer dekompresyon!",
+    "comparisonTip": "Mirizzi sendromu: Kese boynu / Hartmann poşundaki büyük taşın komşu ana hepatik kanala dıştan bası yaparak tıkanma sarılığı oluşturmasıdır (kolesistit + sarılık tuzağı!).",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Tokyo Guidelines (TG18)"
+  },
+  {
+    "id": "fc_cer_004",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "category": "Hepatobiliyer & Dalak",
+    "frequencyTag": "Çok Sık (2019–2026)",
+    "front": "Künt dalak travmasında non-operatif takip (NOM) şartları ve 3 klasik benign karaciğer lezyonu ayrımı nasıldır?",
+    "back": "• Dalak Travması NOM Şartları: Hemodinamik stabilite + peritonit/içi boş organ yaralanması olmaması + yakın YBÜ/seri Hb takibi (Grade IV–V dahil!). BT'de aktif kontrast ekstravazasyonu ('blush') veya psödoanevrizma varsa splenik arter anjiyoembolizasyonu uygulanır\n• Hemanjiyom (en sık benign): Periferik nodüler boyanma + sentripetal dolum → Asemptomatikte izlem, BİYOPSİ YASAK!\n• FNH (2. en sık): Santral skar + hepatobiliyer faz MRG'de kontrast tutar → Rüptür/malignite yok, izlem\n• Hepatoselüler Adenom: OKS/anabolik steroid, santral skar YOK, hepatobiliyer fazda hipointens → Kadın ≥5 cm veya ERKEKTE her boyutta REZEKSİYON!",
+    "comparisonTip": "Künt dalak travmasında ameliyat (splenektomi) kararını belirleyen ana faktör BT derecesi değil, sıvı resüsitasyonuna yanıtsız HEMODİNAMİK İNSTABİLİTEDİR!",
+    "reference": "Schwartz's Principles of Surgery (11. baskı); Sabiston Textbook of Surgery (21. baskı)"
+  },
+  {
+    "id": "fc_cer_005",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "category": "Gastrointestinal Cerrahi",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Boerhaave sendromu ile Mallory-Weiss yırtığının anatomik derinliği, karakteristik bulguları ve acil yönetimi nasıldır?",
+    "back": "• Boerhaave Sendromu (Spontan transmural özofagus rüptürü): Şiddetli kusma/öğürme sonrası en sık distal özofagus SOL POSTEROLATERAL duvarda tam kat yırtık\n• Bulgular: Mackler triadı (kusma + şiddetli göğüs ağrısı + subkutan amfizem), pnömomediastinum (Hamman çıtırtısı), sol plevral efüzyon (yüksek amilaz, düşük pH, gıda artığı)\n• Tanı & Tedavi: Suda çözünür kontrastlı özofagografi (Gastrografin) / BT → Acil IV geniş spektrumlu antibiyotik + ilk 24 saatte primer onarım ve drenaj (seçilmiş küçük sınırlı kaçakta endoskopik stent)\n• Mallory-Weiss Yırtığı: Yalnızca mukoza/submukozayı tutan lineer yırtık → hematemez, mediyastinit/amfizem YOK, %90 kendiliğinden durur (gerekirse endoskopik hemostaz)",
+    "comparisonTip": "Özofagus perforasyon şüphesinde baryum mediastinitte ağır granülomatöz fibrozis yaptığı için İLK SEÇENEK suda çözünür kontrasttır (Gastrografin); kaçak görünmezse ancak o zaman ince baryum denenir.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "fc_cer_006",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "category": "Gastrointestinal Onkoloji",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Mide kanserinde Lauren sınıflaması, 4 klasik eponim metastaz ve FAP vs Attenüe FAP vs Lynch (HNPCC) farkları nelerdir?",
+    "back": "• Mide Ca (Lauren): İntestinal tip (yaşlı erkek, H. pylori/metaplazi, distal, bez oluşturur, daha iyi prognoz) vs Diffüz tip (genç/kadın, CDH1/E-kaderin kaybı, taşlı yüzük hücresi, linitis plastika, kötü prognoz)\n• Eponim Metastazlar: Virchow (sol supraklaviküler nod), Sister Mary Joseph (umblikal nodül), Krukenberg (bilateral over), Blumer rafı (rektovezikal/rektouterin poş)\n• Klasik FAP: APC (5q21), >100 adenom, ~%100 KRK → Profilaktik total proktokolektomi + IPAA\n• Attenüe FAP: 10–99 polip, sağ kolon baskın, daha geç yaşta KRK\n• Lynch (HNPCC): MMR genleri (MLH1/MSH2/MSH6/PMS2), MSI-H, polipozis yok, sağ kolon + endometriyum kanseri",
+    "comparisonTip": "Küratif mide kanseri cerrahisinde standart lenfadenektomi D2 diseksiyondur (en az 16 lenf nodu incelenmeli); yaygın perigastrik ve çölyak/hepatik/splenik arter çevresi istasyonlar çıkarılır.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "fc_cer_007",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "category": "Meme Cerrahisi",
+    "frequencyTag": "Her Sınav 2 Soru (Meme)",
+    "front": "Meme koruyucu cerrahi (MKC + RT) kesin kontrendikasyonları, yeterli sınır tanımları ve ACOSOG Z0011 kuralı nelerdir?",
+    "back": "• MKC + RT Kesin Kontrendikasyonları: Önceki aynı meme/göğüs duvarı RT, gebelik sırasında RT gereksinimi (1.–2. trimester), multisentrik hastalık (>1 kadran), diffüz malign mikrokalsifikasyon, re-eksizyona rağmen persistan pozitif sınır, inflamatuvar meme Ca (T4d)\n• Yeterli Negatif Sınır: İnvaziv meme kanseri → 'No ink on tumor' (mürekkepte tümör yok); Saf DCIS → ≥2 mm\n• ACOSOG Z0011 Kuralı: T1–T2, cN0, MKC + tüm meme RT + sistemik tedavi planlanan hastada 1–2 pozitif sentinel lenf nodu varsa tamamlayıcı ALND YAPILMAZ",
+    "comparisonTip": "Mastektomi sonrası aksiller diseksiyon sırasında N. thoracicus longus yaralanması 'kanat skapula' (M. serratus anterior), N. intercostobrachialis yaralanması ise üst kol iç yüzünde uyuşukluk yapar.",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "fc_cer_008",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "category": "Endokrin Cerrahisi",
+    "frequencyTag": "Çok Sık (2019–2026)",
+    "front": "Tiroid ince iğne aspirasyon biyopsisinde (İİAB) Bethesda Sınıflaması (I–VI) kategorileri ve önerilen klinik yönetim nasıldır?",
+    "back": "• Bethesda I (Non-diyagnostik): USG eşliğinde İİAB tekrarı\n• Bethesda II (Benign, %0–3): Klinik ve USG izlem\n• Bethesda III (AUS — Önemi belirsiz atipi, ~%13–30): İİAB tekrarı, moleküler test veya tanısal lobektomi\n• Bethesda IV (Foliküler neoplazi, ~%23–34): İİAB kapsül/damar invazyonu gösteremez → Moleküler test veya tanısal lobektomi\n• Bethesda V (Malignite şüphesi, ~%67–83) & VI (Malign, ~%97–100): Cerrahi (lobektomi veya total tiroidektomi)",
+    "comparisonTip": "Foliküler adenom ile foliküler karsinom İİAB sitolojisiyle AYRILAMAZ — kesin tanı için cerrahi spesimende kapsül ve/veya vasküler invazyon gösterilmesi şarttır!",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); The Bethesda System (3. baskı, 2023)"
+  },
+  {
+    "id": "fc_cer_009",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "category": "Endokrin Cerrahisi",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "MEN 1, MEN 2A ve MEN 2B sendromlarının genleri, tümör kombinasyonları ve feokromositoma preoperatif hazırlık sırası nedir?",
+    "back": "• MEN 1 (MEN1 — Menin, 11q13): '3P' → Paratiroid hiperplazisi (%95, 4 bez!), Pankreas/GİS NÖT (en sık gastrinoma/ZES), Pitüiter adenom (en sık prolaktinoma)\n• MEN 2A (RET proto-onkogeni): Medüller tiroid Ca (~%100) + Feokromositoma (%50) + Paratiroid hiperplazisi (%20–30)\n• MEN 2B (RET kodon 918): Medüller tiroid Ca (%100, çok agresif — 1 yaş öncesi profilaktik tiroidektomi!) + Feokromositoma + Mukozal nöromlar & Marfanoid görünüm (Paratiroid YOK!)\n• Feokromositoma Hazırlığı: 1) ÖNCE alfa-bloker (fenoksibenzamin veya doksazosin, 7–14 gün) + tuz/sıvı yükleme → 2) SONRA taşikardi için beta-bloker",
+    "comparisonTip": "MEN 2 hastasında aynı anda hem Medüller Tiroid Ca hem Feokromositoma varsa ameliyatta ölümcül hipertansif krizi önlemek için HER ZAMAN ÖNCE FEOKROMOSİTOMA opere edilir!",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı)"
+  },
+  {
+    "id": "fc_cer_010",
+    "session": "KTBT",
+    "branch": "Genel Cerrahi",
+    "category": "Fıtık & Perianal Cerrahi",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Özel isimli karın duvarı/kasık fıtıkları (Richter, Littre, Amyand, Garengeot, Spigelian) ve perianal fistülde Goodsall kuralı nelerdir?",
+    "back": "• Richter Fıtığı: Bağırsak duvarının yalnız antimezenterik kenarı sıkışır → İleus olmadan strangülasyon/nekroz!\n• Littre Fıtığı: Fıtık kesesi içinde Meckel divertikülü\n• Amyand Fıtığı: İnguinal fıtık kesesi içinde apendiks (Femoral kesedeyse: Garengeot fıtığı)\n• Spigelian Fıtık: Semilunar çizgi boyunca (rektus lateral kenarı — arkuat çizgi düzeyi)\n• Goodsall Kuralı: Transvers anal çizginin ÖNÜNDEKİ dış fistül ağızları düz/radyal yol izler (>3 cm uzaksa istisna: eğri); ARKASINDAKİLER kavisli yol izleyip posterior orta hatta (saat 6) açılır",
+    "comparisonTip": "Direkt fıtık = inferior epigastrik damarların MEDİALİ (Hesselbach üçgeni) | İndirekt fıtık = LATERALİ (internal halka) | Femoral fıtık = inguinal ligamanın ALTI (en yüksek strangülasyon riski).",
+    "reference": "Sabiston Textbook of Surgery (21. baskı); Schwartz's Principles of Surgery (11. baskı)"
+  }
+]

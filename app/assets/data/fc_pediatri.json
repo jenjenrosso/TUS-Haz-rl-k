@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fc_ped_001",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "category": "Yenidoğan ve Neonatoloji",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Yenidoğanda RDS (Hiyalen Membran), TTN (Geçici Takipne) ve Mekonyum Aspirasyon Sendromu (MAS) grafi ve tedavi ayrımı nasıldır?",
+    "back": "• RDS (Prematüre, diyabetik anne): Sürfaktan (DPPC) eksikliği → grafide düşük hacim + 'buzlu cam' + hava bronkogramı → antenatal steroid (24–34 hf), erken CPAP + ekzojen sürfaktan\n• TTN (Term/geç preterm sezaryen): Fetal akciğer sıvısı emilim gecikmesi → grafide hiperinflasyon + horizontal fissürde sıvı + perihiler çizgilenme → destek O2 (24–72 saatte düzelir)\n• MAS (Postterm/stresli doğum): Mekonyum tıkaçları → grafide kaba yamalı infiltrasyon + hiperinflasyon (pnömotoraks/PPHN riski!) → destek, sürfaktan/iNO",
+    "comparisonTip": "TTN'de sürfaktan verilmez ve antibiyotik/sepsis dışlandıktan sonra kendiliğinden iyileşir; RDS'de ise CPAP ve seçilmiş sürfaktan temeldir.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "fc_ped_002",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "category": "Yenidoğan ve Neonatoloji",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Nekrotizan Enterokolit (NEK) ve Ekstrahepatik Biliyer Atrezide kritik tanısal bulgular ve zamanlama kuralları nelerdir?",
+    "back": "• NEK (prematüre + mama): En sık terminal ileum/proksimal kolon; Bell Evre II patognomonik grafi = pnömatozis intestinalis → NPO + NG dekompresyon + IV antibiyotik\n• NEK Mutlak Cerrahi Endikasyonu: Direkt grafide pnömoperitonyum (Evre IIIB perforasyon)\n• Biliyer Atrezi: >14. gün süren sarılıkta direkt bilirubin >1 mg/dL, akolik gaita, koyu idrar, yüksek GGT, USG'de 'üçgen kord' işareti\n• Biliyer Atrezi Zamanlama: Kasai hepatoportoenterostomi yaşamın ilk 60 günü içinde yapılmalıdır!",
+    "comparisonTip": "Geç başlangıçlı anne sütü sarılığı İNDİREKT hiperbilirubinemidir ve anne sütü kesilmez; DİREKT (konjuge) hiperbilirubinemi ise asla fizyolojik değildir.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı); Nelson Essentials of Pediatrics"
+  },
+  {
+    "id": "fc_ped_003",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "category": "Pediatrik Kardiyoloji ve Solunum",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Akut Romatizmal Ateş (Modifiye Jones) majör kriterleri ve sekonder benzatin penisilin G profilaksi süreleri nelerdir?",
+    "back": "• Majör (JONES): Artrit (düşük risk: gezici poliartrit; orta-yüksek risk: monoartrit veya poliartralji de dahil!), Kardit (klinik veya EKO subklinik), Subkutan nodül, Eritema marginatum, Sydenham koresi\n• En sık tutulan kapak: Mitral kapak (akut MY, kronik MD)\n• Profilaksi (kardit YOK): 5 yıl veya 21 yaşına kadar (hangisi uzunsa)\n• Profilaksi (kardit VAR, kalıcı kapak hastalığı YOK): 10 yıl veya 21 yaşına kadar\n• Profilaksi (kardit VAR + kalıcı kapak hastalığı VAR): En az 10 yıl veya 40 yaşına kadar (gerekirse ömür boyu)",
+    "comparisonTip": "İzole Sydenham koresi uzun latent dönem (1–6 ay) nedeniyle geçirilmiş GAS kanıtı olmadan tek başına ARA tanısı koydurur; kardit majör kriter sayıldıysa PR uzaması ayrıca minör kriter sayılmaz.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı); AHA Revised Jones Criteria"
+  },
+  {
+    "id": "fc_ped_004",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "category": "Pediatrik Kardiyoloji ve Solunum",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Çocukta akut hava yolu obstrüksiyonu (Krup vs Epiglottit vs Bakteriyel Trakeit vs Bronşiolit) ayrımı nasıldır?",
+    "back": "• Krup (Parainfluenza, 6 ay–3 yaş): Havlar öksürük, ses kısıklığı, inspiratuar stridor, salya akışı YOK; ön-arka grafide 'çan kulesi' → tek doz deksametazon + orta-ağırda nebulize epinefrin\n• Epiglottit (Hib / S. pyogenes): Yüksek ateş, toksik, tripod pozisyonu, salya akışı, boğuk ses; lateral grafide 'başparmak' → çocuğu ajite etme, ameliyathanede entübasyon + IV seftriakson\n• Bakteriyel Trakeit (S. aureus): Krup benzeri başlar ama yüksek ateş/toksik, epinefrine yanıtsız pürülan sekresyon → hava yolu + IV antistafilokokal tedavi\n• Bronşiolit (RSV, <2 yaş): Hışıltı, raller, hiperinflasyon → destek (O2, hidrasyon, nazal aspirasyon); rutin steroid/salbutamol YOK",
+    "comparisonTip": "Kistik Fibroziste ise ter testi ≥60 mEq/L, ΔF508 (7q31, OR), yenidoğanda mekonyum ileusu ve sıcak havada Psödo-Bartter hipokloremik alkalozu akla gelir.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı); Nelson Essentials of Pediatrics"
+  },
+  {
+    "id": "fc_ped_005",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "category": "Pediatrik Nefroloji, İmmünoloji ve Romatoloji",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Pediatrik Tipik (STEC) Hemolitik Üremik Sendrom (HÜS) triadı, yasak ilaçları ve Atipik HÜS'ten farkı nedir?",
+    "back": "• Klasik Triad: Coombs (−) mikroanjiyopatik hemolitik anemi (şistositler) + Trombositopeni + Akut böbrek hasarı (PT/aPTT normal!)\n• Tipik (D+) HÜS (%90): Shiga toksin üreten E. coli O157:H7 (kanlı ishal sonrası 5–10 gün) → tedavi: destek (sıvı, elektrolit, gerekirse diyaliz/eritrosit)\n• KESİN YASAKLAR (STEC-HÜS): Antibiyotik (toksin salınımını artırır!) ve antimotilite ilaçları (toksin maruziyetini uzatır!)\n• Atipik (D−) HÜS: Alternatif kompleman yolu regülasyon defekti (Faktör H vb.) → hedefe yönelik tedavi: Ekulizumab / Ravulizumab (anti-C5)",
+    "comparisonTip": "Çocukta nefrotik sendromun en sık nedeni Minimal Değişiklik Hastalığıdır (normal C3/TA, biyopsisiz oral prednizolon, EM'de podosit ayaksı çıkıntı silinmesi, S. pneumoniae peritoniti riski).",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "fc_ped_006",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "category": "Pediatrik Nefroloji, İmmünoloji ve Romatoloji",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "DiGeorge Sendromu, Wiskott-Aldrich Sendromu ve Kronik Granülomatöz Hastalık (KGH) laboratuvar ve klinik imzaları nelerdir?",
+    "back": "• DiGeorge (22q11.2, 3–4. faringeal kese): Timus yok (T-hücre ↓), hipokalsemik tetani (PTH ↓), konotrunkal kalp anomalisi (trunkus arteriyozus/TOF), yarık damak → ışınlanmış CMV(−) kan, canlı aşı YASAK\n• Wiskott-Aldrich (X'e bağlı WAS geni): Mikrotrombositopeni (küçük trombosit, düşük MPV!) + egzema + tekrarlayan enfeksiyonlar; IgM ↓, IgA ↑, IgE ↑\n• Kronik Granülomatöz Hastalık (NADPH oksidaz defekti, en sık X'e bağlı CYBB): Katalaz (+) mikroorganizmalarla (S. aureus, Aspergillus, Serratia, Burkholderia, Nocardia) apse/granülomlar → tanı DHR-123 akım sitometrisi, profilaksi TMP-SMX + itrakonazol",
+    "comparisonTip": "Bruton (X-bağlı BTK) ise saf B-hücre eksikliğidir (6. aydan sonra başlar, tonsiller yok, CD19/20 yok); Kawasaki hastalığında ise ≥5 gün ateş + 4/5 kriter, koroner anevrizma ve IVIG + aspirin unutulmamalıdır.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı); Nelson Essentials of Pediatrics"
+  },
+  {
+    "id": "fc_ped_007",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "category": "Pediatrik Nöroloji ve Çocuk Onkolojisi",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Basit vs Komplike Febril Konvülziyon ayrımı ve West Sendromu (İnfantil Spazm) tanı-tedavi anahtarı nedir?",
+    "back": "• Basit Febril Konvülziyon (6 ay–5 yaş): Jeneralize, <15 dakika, 24 saatte 1 kez → rutin EEG, MRG veya sürekli antiepileptik profilaksi GEREKMEZ\n• Komplike Febril Konvülziyon: Fokal başlangıçlı veya ≥15 dakika veya 24 saatte ≥2 nöbet → epilepsi gelişme riski daha yüksektir\n• West Sendromu Triadı: Kümeler hâlinde infantil ('selamlama') spazmlar + EEG'de hipsaritmi (kaotik yüksek voltajlı diken-dalga) + gelişimsel gerileme\n• West Sendromu Tedavisi: Genel ilk seçenek ACTH (veya yüksek doz oral prednizolon); Tuberosklerozda (ash-leaf makül) İLK SEÇENEK Vigabatrin (retinal görme alanı daralması takibi!)",
+    "comparisonTip": "3 Hz diken-dalga + hiperventilasyonla tetiklenme = Çocukluk çağı tipik absans epilepsisi (ilk seçenek etosüksimid); kaotik hipsaritmi = West sendromu!",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "fc_ped_008",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "category": "Pediatrik Nöroloji ve Çocuk Onkolojisi",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Çocukluk çağı abdominal kitlelerinde Wilms Tümörü (Nefroblastom) ile Nöroblastom nasıl ayırt edilir?",
+    "back": "• Wilms Tümörü (2–4 yaş): Böbrek kökenli, düzgün sınırlı, ağrısız kitle — ORTA HATTI GEÇMEZ, kalsifikasyon NADİR, en sık AKCİĞER metastazı\n• Wilms Sendromları: WAGR (WT1/11p13: Wilms, aniridi, GÜ anomali, zeka geriliği), Denys-Drash (WT1: nefropati + 46,XY DSD), Beckwith-Wiedemann (11p15: makrozomi, makroglossi, omfalosel, hemihipertrofi)\n• Nöroblastom (<2 yaş): Adrenal/sempatik nöral krest, sert düzensiz kitle — ORTA HATTI GEÇER, kalsifikasyon SIK, idrarda VMA/HVA ↑, 'rakun gözü' (orbita), opsoklonus-miyoklonus\n• Nöroblastom Prognoz: MYCN amplifikasyonu en güçlü KÖTÜ belirteç; <18 ay Evre MS spontan gerileyebilir",
+    "comparisonTip": "Çocuk SSS tümörlerinde ise en sık genel tümör Pilositik astrositom (serebellum, Rosenthal lifi), en sık malign tümör Medülloblastomdur (vermis, Homer-Wright rozeti, BOS drop metastazı).",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  },
+  {
+    "id": "fc_ped_009",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "category": "Pediatrik GİS, Endokrin ve Büyüme-Aşılama",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "İnfantil Hipertrofik Pilor Stenozu ile İnvajinasyon (İntususepsiyon) klinik, USG ve tedavi farkları nelerdir?",
+    "back": "• Pilor Stenozu (3–6 hafta, ilk doğan erkek): Safrasız fışkırır kusma, aç bebek, epigastrik 'zeytin' kitle, hipokloremik hipokalemik metabolik alkaloz + paradoksal asidüri\n• Pilor Stenozu Yönetimi: USG'de pilor kası ≥3 mm, kanal ≥15 mm → ACİL CERRAHİ DEĞİL, önce IV NaCl/KCl düzeltmesi, sonra Ramstedt piloromiyotomi\n• İnvajinasyon (6–36 ay, en sık ileokolik): Aralıklı bacakları karna çeken kolik + kusma/letarji + 'çilek jölesi' kanlı-mukuslu dışkı + sağ üst kadranda 'sosis' kitle\n• İnvajinasyon Yönetimi: USG'de 'hedef (target/donut)' işareti → perforasyon/peritonit yoksa ilk tercih pnömatik (hava) veya hidrostatik lavman redüksiyonu",
+    "comparisonTip": "Yenidoğanda SAFRALI kusma varsa pilor stenozu değil, duodenal atrezi (çift kabarcık) veya acil cerrahi gerektiren malrotasyon/midgut volvulus düşün! İnvajinasyon öyküsü rotavirüs aşısı için kesin kontrendikedir.",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı); Nelson Essentials of Pediatrics"
+  },
+  {
+    "id": "fc_ped_010",
+    "session": "KTBT",
+    "branch": "Pediatri",
+    "category": "Pediatrik GİS, Endokrin ve Büyüme-Aşılama",
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "front": "Konjenital Adrenal Hiperplazi (21-OH vs 11β-OH vs 17α-OH) ve D Vitamini Eksikliği Raşitizmi biyokimyasal profilleri nasıldır?",
+    "back": "• 21-Hidroksilaz Eksikliği (>%90 KAH): 17-OH progesteron ↑↑, tuz kaybı (Na ↓, K ↑, metabolik asidoz, hipoglisemi, şok) + 46,XX virilizasyonu → IV salin + dekstroz + hidrokortizon\n• 11β-Hidroksilaz Eksikliği: 46,XX virilizasyonu + DOC birikimine bağlı HİPERTANSİYON ve HİPOKALEMİ\n• 17α-Hidroksilaz Eksikliği: Virilizasyon YOK (46,XY yetersiz virilizasyon / dişi fenotip) + HİPERTANSİYON ve HİPOKALEMİ\n• D Vitamini Eksikliği Raşitizmi: Ca ↓ veya normal, P ↓, ALP ↑↑, PTH ↑, 25-OH D ↓; klinik/grafi = kraniyotabes, raşitik tespih, Harrison oluğu, metafizde genişleme/kadehleşme/fırçalaşma",
+    "comparisonTip": "X'e bağlı hipofosfatemik raşitizmde (PHEX mutasyonu, FGF23 ↑) belirgin hipofosfatemi ve yüksek ALP vardır ama serum kalsiyumu ve PTH tipik olarak NORMALDİR!",
+    "reference": "Nelson Textbook of Pediatrics (22. baskı)"
+  }
+]

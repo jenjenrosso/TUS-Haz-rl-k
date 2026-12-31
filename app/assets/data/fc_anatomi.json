@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fc_ana_001",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "category": "Ekstremite Sinirleri",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Humerus kırık bölgelerine göre yaralanan sinirler nelerdir?",
+    "back": "• Cerrahi boyun: N. axillaris (deltoid, omuz abduksiyonu ↓)\n• Şaft (sulcus): N. radialis (düşük el)\n• Suprakondiler: N. medianus + A. brachialis\n• Medial epikondil: N. ulnaris (pençe el)",
+    "comparisonTip": "Aksiller sinir yaralanmasında omuz lateralinde 'regimental badge' bölgesinde duyu kaybı olur.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "fc_ana_002",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "category": "Kafatası & Kraniyal",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Kavernöz sinüs içinden ve lateral duvarından geçen yapılar?",
+    "back": "• İçinden geçenler: A. carotis interna + N. abducens (CN VI)\n• Lateral duvardan (yukarıdan aşağı): CN III, IV, V1, V2\n• V3 kavernöz sinüsten GEÇMEZ!",
+    "comparisonTip": "Kavernöz sinüs trombozunda ilk etkilenen sinir genellikle CN VI'dır (dışa bakış kısıtlılığı).",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "fc_ana_003",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "category": "Toraks & Abdomen",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Diyafram açıklıkları ve seviyeleri (T8-T10-T12)?",
+    "back": "• T8 (Foramen venae cavae): Vena cava inferior + sağ n. phrenicus\n• T10 (Hiatus oesophageus): Özofagus + n. vagus trunkusları\n• T12 (Hiatus aorticus): Aorta + ductus thoracicus + v. azygos",
+    "comparisonTip": "C3-C4-C5 keeps the diaphragm alive! N. phrenicus C3–C5 köklerinden çıkar.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "fc_ana_004",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "category": "Nöroanatomi",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Wallenberg (Lateral Medüller) Sendromu arter ve 4 temel bulgusu?",
+    "back": "• Arter: PICA (veya vertebral arter)\n• Nükleus ambiguus: Disfaji, ses kısıklığı, öğürme refleksi kaybı\n• İpsilateral Horner + yüzde ağrı-ısı kaybı\n• Kontralateral gövdede ağrı-ısı kaybı + ataksi",
+    "comparisonTip": "Disfaji/disfoni PICA'yı AICA'dan ayırır; yüz felci + işitme kaybı AICA'yı gösterir.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "fc_ana_005",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "category": "Ekstremite Sinirleri",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Üst ve alt ekstremite yürüyüş/deformite sinir eşleştirmeleri?",
+    "back": "• Kanat skapula → N. thoracicus longus (serratus anterior)\n• Düşük el → N. radialis\n• Düşük ayak (stepaj) → N. fibularis communis\n• Trendelenburg yürüyüşü → N. gluteus superior (gluteus medius)",
+    "comparisonTip": "Trendelenburg'da sağlam tarafa basınca sorun yok; hasta tarafa tek ayak basınca KARŞI pelvis düşer.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "fc_ana_006",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "category": "Kafatası & Kraniyal",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Foramen jugulare'den geçen kraniyal sinirler hangileridir?",
+    "back": "• CN IX (N. glossopharyngeus)\n• CN X (N. vagus)\n• CN XI (N. accessorius)\n• Ayrıca V. jugularis interna",
+    "comparisonTip": "CN XII (N. hypoglossus) foramen jugulare'den değil, canalis nervi hypoglossi'den geçer!",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "fc_ana_007",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "category": "Toraks & Abdomen",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Portal-kaval anastomoz bölgeleri ve klinik karşılıkları?",
+    "back": "• Özofagus alt ucu (sol gastrik ↔ azygos) → Özofagus varisi\n• Rektum (sup. rektal ↔ orta/inf. rektal) → Anorektal varis\n• Paraumblikal (paraumblikal ↔ epigastrik) → Caput medusae",
+    "comparisonTip": "Portal veni oluşturan iki ana ven: V. splenica + V. mesenterica superior (pankreas boynu arkasında).",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "fc_ana_008",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "category": "Nöroanatomi",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Erb-Duchenne vs Klumpke paralizisi kökleri ve görünümü?",
+    "back": "• Erb-Duchenne (Üst trunkus C5–C6): 'Bahşiş bekleyen garson' kolu (adduksiyon, iç rotasyon, pronasyon)\n• Klumpke (Alt trunkus C8–T1): Total pençe el + ipsilateral Horner sendromu",
+    "comparisonTip": "Klumpke'de T1 sempatik lif hasarı Horner sendromuna yol açabilir.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  }
+]

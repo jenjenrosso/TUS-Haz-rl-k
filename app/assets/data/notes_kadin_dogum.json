@@ -1,0 +1,126 @@
+[
+  {
+    "id": "note_kd_001",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Obstetrik Aciller & Preeklampsi",
+    "title": "Preeklampsi, HELLP ve Ektopik Gebelik",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Gebeliğin 20. haftasından sonra yeni başlayan hipertansiyon + proteinüri/son organ hasarı preeklampsidir; eklampside altın standart MgSO4'tür.",
+    "keyPoints": [
+      "Preeklampsi: ≥20. hafta TA ≥140/90 + proteinüri (≥300 mg/gün) veya son organ hasarı (trombosit <100.000, kreatinin >1,1, AST/ALT 2x).",
+      "HELLP: Hemoliz (LDH ↑, şistosit), Elevated Liver enzymes, Low Platelets; kesin tedavi doğumdur.",
+      "Eklampsi profilaksi/tedavi: IV MgSO4 (toksisitede ilk bulgu DTR kaybı, antidot Ca-glukonat).",
+      "Ektopik gebelik: En sık ampulla; hemodinamik stabil + β-hCG <5000 + kitle <3,5 cm ise metotreksat (emzirmede kontrendike)."
+    ],
+    "confusions": [
+      {
+        "title": "Antihipertansif vs Nöbet Profilaksisi",
+        "left": "TA düşürme: Labetalol, Hidralazin, Nifedipin",
+        "right": "Nöbet önleme: IV MgSO4"
+      },
+      {
+        "title": "Ektopik: Medikal vs Cerrahi",
+        "left": "Stabil, rüptür yok: Metotreksat",
+        "right": "İnstabil/rüptüre/emzirme: Laparoskopi"
+      }
+    ],
+    "trapNote": "ACE inhibitörleri ve ARB'ler gebelikte fetal renal disgenezis (Potter sekansı) nedeniyle kesin kontrendikedir!",
+    "bridgeNote": "Kadın Doğum ↔ Farmakoloji: Gebelikte güvenli kronik antihipertansifler: Labetalol, Nifedipin, Metildopa.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "note_kd_002",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Gebelik Kanamaları & Doğum",
+    "title": "3. Trimester Kanamaları ve Postpartum Hemoraji",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Üçüncü trimester kanamasında previa-dekolman ayrımı ve doğum sonrası 4T yönetimi TUS'un vazgeçilmez klinik senaryolarıdır.",
+    "keyPoints": [
+      "Plasenta previa: Ağrısız parlak kırmızı kanama, yumuşak uterus; ilk tetkik USG, vajinal tuşe YASAK.",
+      "Dekolman plasenta: Ağrılı koyu kanama, tetanik/sert uterus, en sık risk hipertansiyon; DIC riski yüksek.",
+      "Vasa previa: Membran rüptürüyle ani fetal bradikardi/sinüzoidal trasede acil sezaryen.",
+      "Postpartum kanama en sık neden: Uterus atonisi → bimanuel masaj + IV oksitosin (HT'de metilergonovin, astımda karboprost kontrendike)."
+    ],
+    "confusions": [
+      {
+        "title": "Previa vs Dekolman",
+        "left": "Previa: Ağrısız, yumuşak uterus, parlak kan",
+        "right": "Dekolman: Ağrılı, sert uterus, koyu kan, DIC"
+      },
+      {
+        "title": "Uterotonik Kontrendikasyonu",
+        "left": "Metilergonovin: Hipertansiyon",
+        "right": "Karboprost (PGF2α): Astım"
+      }
+    ],
+    "trapNote": "Doğum sonrası kanamada uterus sert ve kontrakte ise atoni değil, genital yol laserasyonu veya koagülopati düşün!",
+    "bridgeNote": "Kadın Doğum ↔ Hematoloji: Ablasyo plasenta ve amniyotik sıvı embolisi obstetrik DIC'in önde gelen nedenleridir.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "note_kd_003",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Jinekolojik Onkoloji",
+    "title": "Jinekolojik Onkoloji: Serviks, Endometriyum ve Over",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "HPV onkoproteinleri, postmenopozal kanamada endometriyal biyopsi ve over tümör belirteçleri her TUS'ta doğrudan soru getirir.",
+    "keyPoints": [
+      "Serviks: HPV-16/18; E6 → p53 yıkımı, E7 → Rb inaktivasyonu; aşı L1 kapsidine karşıdır.",
+      "Endometriyum: En sık jinekolojik kanser; postmenopozal kanama + kalınlık >4 mm → ofis endometriyal biyopsi.",
+      "Over epitelyal: En sık yüksek dereceli seröz (CA-125, BRCA1/2, psammoma).",
+      "Over germ/seks-kord: Disgerminom (LDH), Yolk sak (AFP, Schiller-Duval), Granüloza (İnhibin, Call-Exner)."
+    ],
+    "confusions": [
+      {
+        "title": "Tip 1 vs Tip 2 Endometriyum Ca",
+        "left": "Tip 1: Endometrioid, östrojen bağımlı, PTEN",
+        "right": "Tip 2: Seröz/berrak, yaşlı, p53, agresif"
+      },
+      {
+        "title": "Yolk Sak vs Granüloza",
+        "left": "Yolk sak: AFP ↑, Schiller-Duval",
+        "right": "Granüloza: İnhibin ↑, Call-Exner"
+      }
+    ],
+    "trapNote": "Oral kontraseptif kullanımı OVER ve ENDOMETRİYUM kanseri riskini azaltır; meme ve serviks riskini hafif artırabilir.",
+    "bridgeNote": "Kadın Doğum ↔ Patoloji: Lynch sendromunda kolorektal kanserden sonra en sık görülen ikinci malignite endometriyum kanseridir.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "note_kd_004",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Reprodüktif Endokrinoloji & PKOS",
+    "title": "PKOS ve Primer Amenore Ayırıcı Tanısı",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Primer amenorede uterus varlığı/yokluğu ve sekonder seks karakterleri tanıyı tek adımda netleştirir.",
+    "keyPoints": [
+      "PKOS (Rotterdam 2/3): Oligo/anovulasyon, hiperandrojenizm, polikistik over.",
+      "PKOS tedavisi: Gebelik istemiyorsa KOK; gebelik istiyorsa ilk basamak letrozol.",
+      "MRKH (Müllerian agenezi): 46,XX, uterus yok, meme ve pubik kıllanma normal.",
+      "Komplet Androjen Duyarsızlık (CAIS): 46,XY, uterus yok, meme normal, pubik/aksiller kıllanma YOK, testosteron yüksek."
+    ],
+    "confusions": [
+      {
+        "title": "MRKH vs CAIS",
+        "left": "MRKH: 46,XX, kıllanma VAR",
+        "right": "CAIS: 46,XY, kıllanma YOK, testosteron ↑"
+      },
+      {
+        "title": "PKOS: KOK vs Letrozol",
+        "left": "Gebelik istemi yok: KOK",
+        "right": "Gebelik istemi var: Letrozol"
+      }
+    ],
+    "trapNote": "CAIS'te testisler puberte tamamlandıktan sonra malignite (gonadoblastom) riski nedeniyle çıkarılır.",
+    "bridgeNote": "Kadın Doğum ↔ Genetik: Turner sendromunda (45,X) hipergonadotropik hipogonadizm (FSH ↑↑) ve streak gonadlar görülür.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  }
+]

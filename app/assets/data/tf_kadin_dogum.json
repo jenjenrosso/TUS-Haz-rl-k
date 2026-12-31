@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tf_kd_001",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Obstetrik Aciller & Preeklampsi",
+    "statement": "Şiddetli preeklampside eklampsi nöbetini önlemek için ilk tercih edilen ilaç fenitoindir.",
+    "isTrue": false,
+    "explanation": "Yanlış: İlk tercih IV magnezyum sülfattır; fenitoin ve diazepamdan üstündür.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "tf_kd_002",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Gebelik Kanamaları & Doğum",
+    "statement": "Plasenta previa şüphesinde tanıyı kesinleştirmek için ilk olarak dijital vajinal muayene yapılmalıdır.",
+    "isTrue": false,
+    "explanation": "Yanlış: Plasenta previada dijital vajinal muayene masif kanamaya yol açabileceğinden kontrendikedir; önce USG yapılır.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "tf_kd_003",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Gebelik Kanamaları & Doğum",
+    "statement": "Postpartum uterus atonisinin tedavisinde kullanılan metilergonovin hipertansif hastalarda kontrendikedir.",
+    "isTrue": true,
+    "explanation": "Doğru: Ergo alkaloidleri güçlü vazokonstriksiyon yaparak hipertansif kriz ve inme riski oluşturur.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "tf_kd_004",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Jinekolojik Onkoloji",
+    "statement": "Endometriyum kanserinin en sık görülen alt tipi östrojen bağımlı endometrioid adenokarsinomdur.",
+    "isTrue": true,
+    "explanation": "Doğru: Tip 1 endometrioid karsinom olguların ~%80'ini oluşturur ve PTEN mutasyonu ile ilişkilidir.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "tf_kd_005",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Jinekolojik Onkoloji",
+    "statement": "Overin yolk sak tümöründe serum AFP düzeyi yükselir ve histolojide Schiller-Duval cisimcikleri görülür.",
+    "isTrue": true,
+    "explanation": "Doğru: Schiller-Duval cisimcikleri yolk sak tümörü için patognomoniktir.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "tf_kd_006",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Reprodüktif Endokrinoloji & PKOS",
+    "statement": "Polikistik over sendromunda gebelik isteyen hastalarda ilk basamak ovulasyon indüksiyon ajanı letrozoldür.",
+    "isTrue": true,
+    "explanation": "Doğru: Letrozol klomifen sitrata kıyasla daha yüksek canlı doğum oranı sağlar.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "tf_kd_007",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Obstetrik Aciller & Preeklampsi",
+    "statement": "Emziren bir hastada ektopik gebelik tedavisinde tek doz metotreksat güvenle kullanılabilir.",
+    "isTrue": false,
+    "explanation": "Yanlış: Metotreksat anne sütüne geçer ve emzirmede kesin kontrendikedir.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "tf_kd_008",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Reprodüktif Endokrinoloji & PKOS",
+    "statement": "Komplet androjen duyarsızlık sendromunda karyotip 46,XX olup uterus normal gelişmiştir.",
+    "isTrue": false,
+    "explanation": "Yanlış: Karyotip 46,XY'dir; testislerden salınan AMH nedeniyle uterus gelişmez.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fc_ks_001",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "category": "Nöroloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Myastenia Gravis vs Lambert-Eaton Sendromu ayrımı?",
+    "back": "• Myastenia Gravis: Postsinaptik AChR antikoru, akşam kötüleşir, pitozis/diplopi sık, DTR normal, timoma, dekremental yanıt\n• Lambert-Eaton: Presinaptik Ca kanalı antikoru, kullanımla DÜZELİR, DTR azalmış, küçük hücreli akciğer Ca, inkremental yanıt",
+    "comparisonTip": "Myastenia'da ilk semptomatik ilaç piridostigmin; krizde IVIG veya plazmaferez.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "fc_ks_002",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "category": "Psikiyatri Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Nöroleptik Malign Sendrom (NMS) vs Serotonin Sendromu?",
+    "back": "• NMS: Antipsikotik, günler içinde, kurşun boru rijiditesi, hiporefleksi, CK ↑↑; tedavi: dantrolen / bromokriptin\n• Serotonin: SSRI+MAOi/linezolid, saatler içinde, KLONUS + hiperrefleksi; tedavi: siproheptadin",
+    "comparisonTip": "Klonus ve hiperrefleksi varsa serotonin sendromu; kurşun boru rijiditesi varsa NMS düşün!",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "fc_ks_003",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "category": "Dermatoloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Pemfigus Vulgaris vs Büllöz Pemfigoid ayrımı?",
+    "back": "• Pemfigus Vulgaris: Desmoglein 3/1, gevşek bül, oral tutulum sık, Nikolsky (+), ağsı IgG\n• Büllöz Pemfigoid: Hemidezmozom (BP180/230), gergin bül, oral nadir, Nikolsky (−), lineer IgG",
+    "comparisonTip": "Dermatitis herpetiformis ise çölyakla ilişkilidir, dirsek/dizde kaşıntılı vezikül ve dermal papiller granüler IgA birikimi yapar.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "fc_ks_004",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "category": "Göz Acil",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Akut Açı Kapanması Glokomu tanı ve tedavisi?",
+    "back": "• Tanı: Ani göz ağrısı, haleler, kornea ödemi, orta dilate fikse pupil, GİB >40 mmHg\n• Tedavi: Asetazolamid + topikal timolol + pilokarpin → kesin tedavi lazer periferik iridotomi",
+    "comparisonTip": "Atropin ve diğer midriyatikler kesin kontrendikedir!",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "fc_ks_005",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "category": "Üroloji Acil",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Testis Torsiyonu vs Epididimoorşit ayrımı?",
+    "back": "• Torsiyon: Ani başlangıç, kremaster refleksi YOK, Prehn (−), yüksek transvers testis → acil cerrahi (<6 saat)\n• Epididimit: Yavaş başlangıç, kremaster VAR, Prehn (+), dizüri/piyüri → antibiyotik",
+    "comparisonTip": "Testis torsiyonunda sağlam karşı testise de orşiopeksi yapılır.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "fc_ks_006",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "category": "Ortopedi Acil",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Akut Kompartman Sendromu erken ve geç bulguları?",
+    "back": "• En erken bulgu: Orantısız şiddetli ağrı ve pasif germeyle ağrı\n• Geç bulgular: Parestezi, paralizi, nabız kaybı (nabız varlığı tanıyı dışlamaz!)\n• Tedavi: Alçıyı aç + acil fasyotomi",
+    "comparisonTip": "En sık tibia şaft kırıklarında ve ön kol kırıklarında gelişir.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "fc_ks_007",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "category": "Nöroloji Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Küme (Cluster) Baş Ağrısı vs Trigeminal Nevralji?",
+    "back": "• Küme: 15–180 dk, tek göz çevresi + yaşarma/Horner; atak=%100 O2 + SC sumatriptan, profilaksi=Verapamil\n• Trigeminal nevralji: Saniyeler süren elektrik çarpması, dokunmayla tetiklenir; ilk ilaç=Karbamazepin",
+    "comparisonTip": "Paroksismal hemikrani ise indometazine mutlak yanıt verir.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "fc_ks_008",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "category": "Psikiyatri Spot",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Lityum yan etkileri ve ilaç etkileşimleri?",
+    "back": "• Yan etkiler: Nefrojenik Dİ (tedavi: amilorid), hipotiroidi, tremor, lökositoz, gebelikte Ebstein anomalisi\n• Düzeyi ARTIRANLAR: Tiazidler, NSAİİ'ler, ACEi/ARB, dehidratasyon",
+    "comparisonTip": "Lityum dar terapötik aralıklıdır (0,6–1,2 mEq/L); böbrekten tamamen değişmeden atılır.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  }
+]

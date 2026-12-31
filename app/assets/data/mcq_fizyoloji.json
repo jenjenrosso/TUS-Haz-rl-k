@@ -1,0 +1,292 @@
+[
+  {
+    "id": "mcq_fiz_001",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Kardiyovasküler Fizyoloji & EKG",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Ventriküler miyokard aksiyon potansiyelinin plato fazından (Faz 2) sorumlu temel iyon akımı dengesi aşağıdakilerden hangisidir?",
+    "options": [
+      "L-tipi Ca2+ girişi ile gecikmiş K+ çıkışı dengesi",
+      "Hızlı voltaj kapılı Na+ girişi",
+      "Yalnızca T-tipi Ca2+ girişi",
+      "HCN (If) sodyum-potasyum kanallarının açılması",
+      "Cl− iyonlarının hücre içine akışı"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Ventriküler aksiyon potansiyelinin Faz 2 (plato) evresinde L-tipi voltaj kapılı kanallardan Ca2+ girişi ile K+ çıkışı dengededir; bu uzun plato tetanik kasılmayı önler.",
+      "Yanlış: Hızlı Na+ girişi Faz 0 (hızlı depolarizasyon) fazından sorumludur.",
+      "Yanlış: T-tipi Ca2+ kanalları SA/AV düğüm pacemaker Faz 4/0'da rol oynar.",
+      "Yanlış: If (funny) kanalları SA düğümünün spontan Faz 4 depolarizasyonunu başlatır.",
+      "Yanlış: Klorür akımı kardiyak plato fazının ana belirleyicisi değildir."
+    ],
+    "trapNote": "SA düğümünde hızlı Na+ kanalı (Faz 0) YOKTUR! SA düğümü Faz 0 → Ca2+ girişi; Faz 4 → If (Na+) kanalı; Ventrikül Faz 0 → hızlı Na+!",
+    "bridgeNote": "Fizyoloji ↔ Farmakoloji: Sınıf III antiaritmikler (amiodaron, sotalol) K+ çıkışını bloke ederek Faz 3'ü ve QT aralığını uzatır.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "mcq_fiz_002",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Kardiyovasküler Fizyoloji & EKG",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Kardiyak döngüde izovolümetrik kasılma fazının başlangıcında duyulan birinci kalp sesi (S1) hangi kapakların kapanmasıyla oluşur?",
+    "options": [
+      "Aort ve pulmoner kapaklar",
+      "Koroner sinüs ve vena kava kapakları",
+      "Yalnızca aort ve mitral kapaklar",
+      "Pulmoner ve triküspit kapaklar",
+      "Mitral ve triküspit kapaklar"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Aort ve pulmoner (semilunar) kapakların kapanması S2 sesini oluşturur.",
+      "Yanlış: Venöz kapaklar S1 sesini oluşturmaz.",
+      "Yanlış: Aort kapağı S2'de, mitral kapak S1'de kapanır.",
+      "Yanlış: Pulmoner kapak S2'de, triküspit kapak S1'de kapanır.",
+      "Doğru: S1 sesi sistol başında atriyoventriküler (mitral ve triküspit) kapakların kapanmasıyla oluşur."
+    ],
+    "trapNote": "S3 = Hızlı ventriküler doluş (gençlerde normal, yaşlıda sistolik kalp yetmezliği/volüm yükü). S4 = Sert ventriküle atriyal kasılma (hipertrofi/HTN; atriyal fibrilasyonda S4 DUYULMAZ!).",
+    "bridgeNote": "Fizyoloji ↔ Dahiliye: İnspiryumda venöz dönüş arttığı için pulmoner kapak geç kapanır → fizyolojik S2 çiftleşmesi; ASD'de sabit (fixed) S2 çiftleşmesi vardır.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "mcq_fiz_003",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Solunum Fizyolojisi & Gaz Değişimi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Oksijen-hemoglobin disosiasyon eğrisini SAĞA kaydırarak (P50 artışı) dokulara oksijen bırakılmasını kolaylaştıran etkenlerin tamamı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "pH artışı, PaCO2 azalması, sıcaklık düşmesi, 2,3-BPG azalması",
+      "Methemoglobinemi, hipotermi, hipokapni",
+      "Fetal hemoglobin (HbF), karbonmonoksit, alkaloz",
+      "pH azalması, PaCO2 artışı, sıcaklık artışı, 2,3-BPG artışı",
+      "Alkaloz, 2,3-BPG azalması, egzersiz yokluğu"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Bu etkenlerin tamamı eğriyi SOLA kaydırır ve hemoglobinin oksijene ilgisini artırır.",
+      "Yanlış: Methemoglobin ve hipotermi eğriyi SOLA kaydırır.",
+      "Yanlış: HbF (2,3-BPG'ye az bağlanır) ve CO eğriyi SOLA kaydırır.",
+      "Doğru: Asidoz (H+ ↑), hiperkapni (CO2 ↑), ateş/sıcaklık artışı ve 2,3-BPG artışı (kronik hipoksi/yüksek rakım) eğriyi SAĞA kaydırır (Bohr etkisi) ve O2'nin dokuya salınımını kolaylaştırır.",
+      "Yanlış: Alkaloz ve düşük 2,3-BPG eğriyi SOLA kaydırır."
+    ],
+    "trapNote": "CADET, face RIGHT! CO2 ↑, Acid (pH ↓), 2,3-DPG ↑, Exercise, Temperature ↑ → Sağa kayma! HbF ve CO ise SOLA kaydırır.",
+    "bridgeNote": "Fizyoloji ↔ Hematoloji: Depolanmış eritrosit süspansiyonlarında 2,3-BPG zamanla azalır → masif transfüzyonda eğri sola kayar.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "mcq_fiz_004",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Solunum Fizyolojisi & Gaz Değişimi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Normal bir erişkinde akciğer apeksinden tabanına (bazale) doğru gidildikçe ventilasyon/perfüzyon (V/Q) oranında görülen fizyolojik değişim hangisidir?",
+    "options": [
+      "Apekste V/Q < 1, bazalde V/Q > 1'dir",
+      "Bazalde hem ventilasyon hem perfüzyon apeksten azdır",
+      "Apeksten bazale V/Q oranı tüm zonlarda sabit 1,0'dır",
+      "Apekste perfüzyon ventilasyondan fazladır",
+      "Apekste V/Q en yüksektir (~3), bazalde en düşüktür (~0,6)"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Tam tersidir: yerçekimi perfüzyonu ventilasyondan çok daha fazla bazale çeker.",
+      "Yanlış: Bazalde her ikisi de apeksten fazladır.",
+      "Yanlış: Yerçekimi nedeniyle zon 1–2–3 arasında belirgin V/Q gradyanı vardır.",
+      "Yanlış: Apekste alveoler basınç yüksek olduğundan perfüzyon düşüktür (V > Q).",
+      "Doğru: Ayakta duran bireyde hem ventilasyon hem perfüzyon bazalde daha fazladır; ancak perfüzyondaki artış çok daha keskin olduğu için V/Q oranı apekste en yüksek (~3), bazalde en düşüktür (~0,6)."
+    ],
+    "trapNote": "Apekste V/Q yüksek (PaO2 en yüksek) → reaktivasyon tüberkülozu (aerobik M. tuberculosis) bu yüzden akciğer APEKSİNİ sever!",
+    "bridgeNote": "Fizyoloji ↔ Göğüs Hastalıkları: Ölü boşlukta V/Q = ∞ (pulmoner emboli); şantta V/Q = 0 (yüzde 100 O2 ile hipoksemi düzelmez).",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "mcq_fiz_005",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Renal Fizyoloji & Asit-Baz Dengesi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Nefronda filtre edilen glukozun ve amino asitlerin neredeyse tamamının (%100'e yakınının) geri emildiği ve PTH'nin fosfat geri emilimini baskıladığı segment aşağıdakilerden hangisidir?",
+    "options": [
+      "İnce inen Henle kulpu",
+      "Kalın çıkan Henle kulpu",
+      "Proksimal kıvrımlı tübül",
+      "Distal kıvrımlı tübül",
+      "Kortikal toplayıcı kanal"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: İnen Henle kulpu yalnızca suya geçirgendir; solüt emilimi minimaldir.",
+      "Yanlış: Kalın çıkan Henle kulpu (NKCC2) suya geçirimsizdir ve dilüsyon segmentidir.",
+      "Doğru: Proksimal tübül glukoz (SGLT2/1), amino asit, HCO3− (~%85) ve fosfatın ana geri emilim yeridir; PTH burada Na-fosfat kotransporterını inhibe ederek fosfatüri yapar.",
+      "Yanlış: Distal tübül Na-Cl kotransporterı (tiazid hedefi) ve PTH aracılı Ca2+ geri emilim yeridir.",
+      "Yanlış: Toplayıcı kanal aldosteron (ENaC) ve ADH (AQP2) kontrolündedir."
+    ],
+    "trapNote": "PTH etkileri: Proksimal tübülde fosfat emilimini AZALTIR (fosfatüri); distal tübülde kalsiyum emilimini ARTIRIR; 1-alfa hidroksilazı uyarır!",
+    "bridgeNote": "Fizyoloji ↔ Dahiliye: Proksimal tübül hasarı Fanconi sendromu (glukozüri, fosfatüri, aminoasidüri, Tip 2 RTA) yapar.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "mcq_fiz_006",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Renal Fizyoloji & Asit-Baz Dengesi",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "36 yaşında erkek hasta, diyabetik ketoasidoz nedeniyle acilde değerlendiriliyor. Arter kan gazında pH 7,22, HCO3− 12 mEq/L, PaCO2 26 mmHg, Na+ 138 mEq/L, Cl− 100 mEq/L bulunuyor.\n\nBu hastadaki asit-baz bozukluğu ve respiratuar kompanzasyon durumu aşağıdakilerin hangisinde doğru tanımlanmıştır?",
+    "options": [
+      "Normal anyon açıklı metabolik asidoz — kompanse değil",
+      "Primer respiratuar alkaloz — metabolik kompanzasyon",
+      "Yüksek anyon açıklı metabolik asidoz — eşlik eden respiratuar asidoz",
+      "Yüksek anyon açıklı metabolik asidoz — uygun respiratuar kompanzasyon",
+      "Metabolik alkaloz — eşlik eden respiratuar asidoz"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Anyon açığı = 138 − (100 + 12) = 26 mEq/L (normal 8–12) → yüksektir.",
+      "Yanlış: pH 7,22 asidemiyi gösterir; primer bozukluk alkaloz olamaz.",
+      "Yanlış: Ölçülen PaCO2 beklenen 24–28 aralığındadır; >28 olsaydı eşlik eden respiratuar asidoz denirdi.",
+      "Doğru: Anyon açığı 26 (yüksek) ve Winter formülüne göre beklenen PaCO2 = (1,5 × 12) + 8 ± 2 = 24–28 mmHg'dir. Ölçülen PaCO2 26 mmHg olduğundan uygun respiratuar kompanzasyon mevcuttur.",
+      "Yanlış: HCO3− 12 düşüktür; metabolik asidozdur."
+    ],
+    "trapNote": "Winter Formülü (metabolik asidoz): Beklenen PaCO2 = (1,5 × HCO3−) + 8 ± 2! Ölçülen PaCO2 bundan yüksekse ek respiratuar asidoz, düşükse ek respiratuar alkaloz vardır.",
+    "bridgeNote": "Fizyoloji ↔ Dahiliye: Yüksek anyon açıklı metabolik asidoz (MUDPILES): Metanol, Üremi, DKA, Propilen glikol, İzoniyazid/Demir, Laktik asidoz, Etilen glikol, Salisilat.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "mcq_fiz_007",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Endokrin & Nörofizyoloji",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Aşağıdaki hormonlardan hangisi hedef hücrede membran reseptörü yerine hücre içi (nükleer/sitoplazmik) reseptöre bağlanarak doğrudan gen transkripsiyonunu düzenler?",
+    "options": [
+      "İnsülin",
+      "Glukagon",
+      "Parathormon (PTH)",
+      "Kortizol",
+      "Epinefrin"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: İnsülin hücre zarındaki tirozin kinaz reseptörüne bağlanır.",
+      "Yanlış: Glukagon Gs protein kenetli membran reseptörü (cAMP) üzerinden etki eder.",
+      "Yanlış: PTH Gs protein kenetli membran reseptörü (cAMP) üzerinden etki eder.",
+      "Doğru: Kortizol (ve tüm steroid hormonlar, tiroid hormonları T3/T4, D vitamini) lipofilik yapıda olup hücre içi/nükleer reseptörlere bağlanarak transkripsiyonu düzenler.",
+      "Yanlış: Epinefrin adrenerjik G-protein kenetli membran reseptörlerine bağlanır."
+    ],
+    "trapNote": "İntraselüler reseptör kullananlar (VETTT / Steroidler): Vitamin D, Östrojen/Progesteron/Testosteron, Tiroid (T3/T4), Kortizol/Aldosteron, Retinoik asit!",
+    "bridgeNote": "Fizyoloji ↔ Biyokimya: T3/T4 nükleer reseptöre, steroidler sitoplazmik/nükleer reseptöre bağlanır; insülin ve büyüme faktörleri tirozin kinaz, GH ve prolaktin JAK-STAT kullanır.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "mcq_fiz_008",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Endokrin & Nörofizyoloji",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "İskelet kasında kasılma sırasında aktin üzerindeki miyozin bağlanma bölgelerini açığa çıkarmak için kalsiyum (Ca2+) hangi düzenleyici proteine bağlanır?",
+    "options": [
+      "Troponin C",
+      "Kalmodulin",
+      "Tropomiyozin",
+      "Distrofin",
+      "Nebulin"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: İskelet ve kalp kasında sarkoplazmik retikulumdan salınan Ca2+, Troponin C'ye bağlanarak tropomiyozini kaydırır ve aktin-miyozin çapraz köprü oluşumunu başlatır.",
+      "Yanlış: Kalmodulin düz kas kasılmasında Ca2+ bağlayarak miyozin hafif zincir kinazı (MLCK) aktive eder (düz kasta troponin YOKTUR!).",
+      "Yanlış: Tropomiyozin istirahatte aktinin bağlanma bölgelerini örter; Ca2+ doğrudan ona değil troponin C'ye bağlanır.",
+      "Yanlış: Distrofin aktini hücre zarına (sarkolemma) bağlayan yapısal proteindir.",
+      "Yanlış: Nebulin aktin filaman uzunluğunu düzenleyen yapısal proteindir."
+    ],
+    "trapNote": "İskelet & Kalp kası → Ca2+ + Troponin C! Düz kas → Troponin YOK, Ca2+ + Kalmodulin → MLCK aktivasyonu!",
+    "bridgeNote": "Fizyoloji ↔ Patoloji: Rigor mortis (ölüm katılığı) ATP tükendiği için miyozin başının aktinden ayrılamaması sonucu gelişir.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "mcq_fiz_009",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Kardiyovasküler Fizyoloji & EKG",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Frank-Starling yasasına göre venöz dönüşün artmasıyla sol ventrikül diyastol sonu hacmi (preload) arttığında, kalbin atım hacminin (stroke volume) artmasının hücresel mekanizması aşağıdakilerden hangisidir?",
+    "options": [
+      "Sempatik sinir sisteminin refleks aktivasyonu",
+      "Koroner kan akımının azalması",
+      "Kalp hızının doğrudan artması",
+      "Sistemik vasküler direncin (afterload) düşmesi",
+      "Sarkomer uzunluğunun optimal düzeye gerilmesi ve troponin C'nin Ca2+ duyarlılığının artması"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Frank-Starling mekanizması kalbin intrinsik özelliğidir; denerve (nakledilmiş) kalpte bile çalışır.",
+      "Yanlış: Koroner akım azalması kontraktiliteyi düşürür.",
+      "Yanlış: Kalp hızı artışı kronotropi olup Frank-Starling mekanizması değildir.",
+      "Yanlış: Afterload azalması preload artışının mekanizması değildir.",
+      "Doğru: Artan diyastol sonu hacim miyokard liflerini optimal sarkomer uzunluğuna (~2,2 µm) gerer; aktin-miyozin çakışması ve miyofilaman Ca2+ duyarlılığı artarak daha güçlü kasılma sağlar."
+    ],
+    "trapNote": "Frank-Starling eğrisi YUKARI-SOLA kayar → Pozitif inotroplar (katekolamin, digoksin). AŞAĞI-SAĞA kayar → Kalp yetmezliği, beta-bloker.",
+    "bridgeNote": "Fizyoloji ↔ Dahiliye: Kalp nakli yapılmış hastada sinirsel innervasyon olmadığı için egzersize erken yanıt Frank-Starling mekanizması ve dolaşan katekolaminlerle sağlanır.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "mcq_fiz_010",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Endokrin & Nörofizyoloji",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Midede paryetal hücrelerden hidroklorik asit (HCl) sekresyonunu uyaran üç temel fizyolojik mediyatör aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Sekretin, somatostatin, prostaglandin E2",
+      "Kolesistokinin, GIP, motilin",
+      "Asetilkolin, gastrin, histamin",
+      "Glukagon, VIP, sekretin",
+      "İnsülin, leptin, grelin"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Sekretin, somatostatin ve PGE2 mide asit sekresyonunu İNHİBE eder.",
+      "Yanlış: CCK safra kesesi ve pankreas enzimlerini uyarır; GIP mide asidini inhibe eder.",
+      "Doğru: Paryetal hücrede H+/K+ ATPaz (proton pompası) aktivitesini uyaran üç ana mediyatör: Asetilkolin (M3, IP3/Ca2+), Gastrin (CCK-B, IP3/Ca2+) ve Histamin (H2, cAMP).",
+      "Yanlış: VIP ve sekretin mide asidini azaltır, pankreas bikarbonatını artırır.",
+      "Yanlış: Leptin tokluk, grelin açlık hormonudur."
+    ],
+    "trapNote": "Paryetal hücre hem HCl hem de B12 emilimi için İNTRİNSEK FAKTÖR salgılar! Şef (chief) hücre ise pepsinojen salgılar.",
+    "bridgeNote": "Fizyoloji ↔ Farmakoloji: Proton pompa inhibitörleri (omeprazol) üç uyarının ortak son yolu olan H+/K+ ATPazı geri dönüşsüz bloke ettiği için en güçlü asit baskılayıcıdır.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  }
+]

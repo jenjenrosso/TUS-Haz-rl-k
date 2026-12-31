@@ -8,6 +8,7 @@ import '../theme/app_theme.dart';
 
 enum McqFilter {
   all('Tümü'),
+  unsolved('Çözülmemiş'),
   ttbt('TTBT (Temel)'),
   ktbt('KTBT (Klinik)'),
   wrongPool('Yanlış Havuzu');
@@ -40,6 +41,7 @@ class _McqScreenState extends State<McqScreen> {
   int _currentIndex = 0;
   final Set<int> _eliminatedOptions = {};
   int? _selectedOption;
+  McqQuestion? _activeAnsweredQuestion;
   int _secondsElapsed = 0;
   Timer? _timer;
 
@@ -86,6 +88,7 @@ class _McqScreenState extends State<McqScreen> {
   void _resetQuestionLocalState() {
     _eliminatedOptions.clear();
     _selectedOption = null;
+    _activeAnsweredQuestion = null;
     _startQuestionTimer();
   }
 
@@ -93,6 +96,8 @@ class _McqScreenState extends State<McqScreen> {
     final all = widget.store.mcqs;
     return switch (_filter) {
       McqFilter.all => all,
+      McqFilter.unsolved =>
+        all.where((q) => !widget.store.mcqAttempts.containsKey(q.id)).toList(),
       McqFilter.ttbt => all.where((q) => q.session == 'TTBT').toList(),
       McqFilter.ktbt => all.where((q) => q.session == 'KTBT').toList(),
       McqFilter.wrongPool => widget.store.wrongPoolQuestions,
@@ -122,7 +127,10 @@ class _McqScreenState extends State<McqScreen> {
 
   Future<void> _selectOption(McqQuestion question, int index) async {
     if (_selectedOption != null) return;
-    setState(() => _selectedOption = index);
+    setState(() {
+      _selectedOption = index;
+      _activeAnsweredQuestion = question;
+    });
     await widget.store.recordMcqAttempt(
       question: question,
       selectedIndex: index,
@@ -147,7 +155,7 @@ class _McqScreenState extends State<McqScreen> {
     final questions = _filteredQuestions();
     final cs = Theme.of(context).colorScheme;
 
-    if (questions.isEmpty) {
+    if (questions.isEmpty && _activeAnsweredQuestion == null) {
       final isBranchEmpty = _branchFilter != null;
       return Column(
         children: [
@@ -218,8 +226,9 @@ class _McqScreenState extends State<McqScreen> {
       );
     }
 
-    final safeIndex = _currentIndex.clamp(0, questions.length - 1);
-    final q = questions[safeIndex];
+    final safeIndex =
+        questions.isEmpty ? 0 : _currentIndex.clamp(0, questions.length - 1);
+    final q = _activeAnsweredQuestion ?? questions[safeIndex];
     final previousAttempt = widget.store.mcqAttempts[q.id];
     final effectiveSelected = _selectedOption;
     final isAnswered = effectiveSelected != null;
@@ -234,27 +243,33 @@ class _McqScreenState extends State<McqScreen> {
             children: [
               // Metadata & 81s Tempo Bar
               Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  _BadgeChip(
-                    label: '${q.session} • ${q.branch}',
-                    color: q.session == 'TTBT'
-                        ? AppColors.indigo
-                        : AppColors.teal,
+                  Expanded(
+                    child: Wrap(
+                      spacing: 6,
+                      runSpacing: 4,
+                      children: [
+                        _BadgeChip(
+                          label: '${q.session} • ${q.branch}',
+                          color: q.session == 'TTBT'
+                              ? AppColors.indigo
+                              : AppColors.teal,
+                        ),
+                        _BadgeChip(
+                          label: q.difficultyLabel,
+                          color: q.difficulty == 3
+                              ? AppColors.coral
+                              : q.difficulty == 2
+                                  ? AppColors.amber
+                                  : AppColors.emerald,
+                        ),
+                        if (q.isVignette)
+                          const _BadgeChip(label: 'Vaka', color: AppColors.sky),
+                      ],
+                    ),
                   ),
-                  const SizedBox(width: 6),
-                  _BadgeChip(
-                    label: q.difficultyLabel,
-                    color: q.difficulty == 3
-                        ? AppColors.coral
-                        : q.difficulty == 2
-                            ? AppColors.amber
-                            : AppColors.emerald,
-                  ),
-                  if (q.isVignette) ...[
-                    const SizedBox(width: 6),
-                    const _BadgeChip(label: 'Vaka', color: AppColors.sky),
-                  ],
-                  const Spacer(),
+                  const SizedBox(width: 8),
                   Container(
                     padding:
                         const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
@@ -529,15 +544,28 @@ class _McqScreenState extends State<McqScreen> {
               ),
               const Spacer(),
               Text(
-                'Soru ${safeIndex + 1} / ${questions.length}',
+                questions.isEmpty
+                    ? 'Tamamlandı'
+                    : 'Soru ${safeIndex + 1} / ${questions.length}',
                 style:
                     const TextStyle(fontWeight: FontWeight.w700, fontSize: 14),
               ),
               const Spacer(),
               FilledButton.icon(
-                onPressed: safeIndex < questions.length - 1
+                onPressed: (_activeAnsweredQuestion != null &&
+                            !questions
+                                .any((item) => item.id == _activeAnsweredQuestion!.id)) ||
+                        safeIndex < questions.length - 1
                     ? () => setState(() {
-                          _currentIndex = safeIndex + 1;
+                          if (_activeAnsweredQuestion != null &&
+                              !questions.any((item) =>
+                                  item.id == _activeAnsweredQuestion!.id)) {
+                            _currentIndex = questions.isEmpty
+                                ? 0
+                                : safeIndex.clamp(0, questions.length - 1);
+                          } else {
+                            _currentIndex = safeIndex + 1;
+                          }
                           _resetQuestionLocalState();
                         })
                     : null,
@@ -565,6 +593,9 @@ class _McqScreenState extends State<McqScreen> {
               final selected = _filter == f;
               final count = switch (f) {
                 McqFilter.all => widget.store.mcqs.length,
+                McqFilter.unsolved => widget.store.mcqs
+                    .where((q) => !widget.store.mcqAttempts.containsKey(q.id))
+                    .length,
                 McqFilter.ttbt =>
                   widget.store.mcqs.where((q) => q.session == 'TTBT').length,
                 McqFilter.ktbt =>

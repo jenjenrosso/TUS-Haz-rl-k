@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tf_ks_001",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Nöroloji — İnme, Baş Ağrısı & Nöromüsküler",
+    "statement": "Akut iskemik inmede IV alteplaz (tPA) tedavisi semptom başlangıcından itibaren ilk 4,5 saat içinde uygulanabilir.",
+    "isTrue": true,
+    "explanation": "Doğru: Kontrastsız BT'de kanama yoksa ve kontrendikasyon bulunmuyorsa 4,5 saat penceresinde IV tPA verilir.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "tf_ks_002",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Nöroloji — İnme, Baş Ağrısı & Nöromüsküler",
+    "statement": "Lambert-Eaton miyastenik sendromunda kas gücü tekrarlayan kullanımla giderek azalır.",
+    "isTrue": false,
+    "explanation": "Yanlış: Lambert-Eaton'da tekrarlayan kullanımla kalsiyum birikimi sayesinde kas gücü geçici olarak ARTAR (inkremental yanıt).",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "tf_ks_003",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Psikiyatri — Duygudurum, Psikoz & Aciller",
+    "statement": "Serotonin sendromunun nöroleptik malign sendromdan en önemli klinik ayrım bulgularından biri klonus ve hiperrefleksidir.",
+    "isTrue": true,
+    "explanation": "Doğru: NMS'de kurşun boru rijiditesi ve hiporefleksi; serotonin sendromunda klonus ve hiperrefleksi öne çıkar.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "tf_ks_004",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Psikiyatri — Duygudurum, Psikoz & Aciller",
+    "statement": "Tiazid diüretikler ve NSAİİ'ler serum lityum düzeyini düşürerek tedavi etkinliğini azaltır.",
+    "isTrue": false,
+    "explanation": "Yanlış: Tiazidler ve NSAİİ'ler lityumun renal klirensini azaltarak serum lityum düzeyini YÜKSELTİR ve toksisiteye yol açar.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "tf_ks_005",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Dermatoloji — Büllöz & Papüloskuamöz",
+    "statement": "Büllöz pemfigoidde Nikolsky bulgusu genellikle negatiftir ve büller gergin yapıdadır.",
+    "isTrue": true,
+    "explanation": "Doğru: Subepidermal ayrışma (hemidezmozom hedefi) nedeniyle büller gergindir ve Nikolsky negatiftir.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "tf_ks_006",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Göz, KBB, Ortopedi & Üroloji",
+    "statement": "Akut açı kapanması glokomunda göz ağrısını azaltmak için topikal atropin damlası uygulanır.",
+    "isTrue": false,
+    "explanation": "Yanlış: Atropin midriyazis yaparak açıyı daha da kapatır ve kesin kontrendikedir.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "tf_ks_007",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Göz, KBB, Ortopedi & Üroloji",
+    "statement": "Akut kompartman sendromunda distal nabızların palpe edilmesi tanıyı dışlar.",
+    "isTrue": false,
+    "explanation": "Yanlış: Nabız kaybı çok geç bir bulgudur; nabız normal olsa bile pasif germeyle şiddetli ağrı varsa acil fasyotomi gerekir.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "tf_ks_008",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Göz, KBB, Ortopedi & Üroloji",
+    "statement": "Testis torsiyonunda kremaster refleksinin kaybı en güvenilir fizik muayene bulgularından biridir.",
+    "isTrue": true,
+    "explanation": "Doğru: Kremaster refleksi torsiyonda neredeyse her zaman kaybolur; epididimitte ise korunur.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  }
+]

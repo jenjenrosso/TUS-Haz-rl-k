@@ -1,0 +1,292 @@
+[
+  {
+    "id": "mcq_kd_001",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Obstetrik Aciller & Preeklampsi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "32 haftalık primigravid gebe, baş ağrısı, görme bulanıklığı ve sağ üst kadran ağrısı ile acile başvuruyor. TA 165/110 mmHg, idrarda 3+ proteinüri, trombosit 78.000/µL, AST 145 U/L saptanıyor.\n\nBu hastada eklampsi profilaksisi için ilk seçilmesi gereken ilaç hangisidir?",
+    "options": [
+      "İntravenöz diazepam",
+      "İntravenöz fenitoin",
+      "İntravenöz magnezyum sülfat",
+      "Oral nifedipin",
+      "İntravenöz labetalol"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Diazepam eklampside ilk basamak değildir; solunum depresyonu riski taşır.",
+      "Yanlış: Fenitoin eklampsi nöbetlerini önlemede magnezyum sülfattan daha az etkindir.",
+      "Doğru: Şiddetli özellikli preeklampside ve HELLP sendromunda eklampsi nöbet profilaksisi ve tedavisinde ilk seçenek IV magnezyum sülfattır.",
+      "Yanlış: Nifedipin akut antihipertansiftir; nöbet profilaksisi sağlamaz.",
+      "Yanlış: Labetalol kan basıncını düşürür ancak eklampsi nöbetlerini önlemez."
+    ],
+    "trapNote": "Magnezyum toksisitesinde ilk kaybolan bulgu derin tendon refleksleridir; antidotu IV kalsiyum glukonattır.",
+    "bridgeNote": "Kadın Doğum ↔ Farmakoloji: MgSO4 nöromüsküler kavşakta asetilkolin salınımını azaltır ve NMDA reseptörlerini bloke eder.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "mcq_kd_002",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Gebelik Kanamaları & Doğum",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "34 haftalık multigravid gebe, ağrısız ve parlak kırmızı vajinal kanama yakınmasıyla başvuruyor. Uterus yumuşak ve hassasiyetsiz, fetal kalp atımları 144/dk ve reaktif saptanıyor.\n\nBu hastada ilk yapılması gereken değerlendirme aşağıdakilerden hangisidir?",
+    "options": [
+      "Acil bimanuel vajinal muayene",
+      "Servikal dilatasyon için prostaglandin jeli",
+      "Oksitosin ile doğum indüksiyonu",
+      "Acil amniyotomi uygulanması",
+      "Transabdominal ultrasonografi ile plasenta yerleşimi"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Plasenta previa dışlanmadan yapılan dijital vajinal muayene masif hemorajiye yol açabilir ve kontrendikedir.",
+      "Yanlış: Prostaglandin ile indüksiyon plasenta previada kontrendikedir.",
+      "Yanlış: Plasenta previada doğum indüksiyonu kontrendikedir.",
+      "Yanlış: Amniyotomi previa olgularında kanamayı katastrofik biçimde artırır.",
+      "Doğru: Ağrısız parlak kırmızı 3. trimester kanaması klasik plasenta previa tablosudur; ilk adım ultrasonografi ile plasenta lokalizasyonunu belirlemektir."
+    ],
+    "trapNote": "Ağrısız parlak kırmızı kanama + yumuşak uterus = Plasenta previa (vajinal tuşe YASAK). Ağrılı koyu kanama + tahta gibi sert uterus = Dekolman plasenta.",
+    "bridgeNote": "Kadın Doğum ↔ Patoloji: Geçirilmiş sezaryen sayısı arttıkça plasenta previa ve plasenta akreta spektrumu riski katlanarak artar.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "mcq_kd_003",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Gebelik Kanamaları & Doğum",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "36 haftalık kronik hipertansiyonu olan gebe, ani başlayan şiddetli karın ağrısı ve koyu renkli vajinal kanama ile başvuruyor. Muayenede uterus tonusu aşırı artmış (tetanik) ve hassas, fetal kalp atımlarında geç deselerasyonlar izleniyor.\n\nBu tablonun en sık görülen risk faktörü aşağıdakilerden hangisidir?",
+    "options": [
+      "Gestasyonel diyabet",
+      "İleri paternal yaş",
+      "Polihidramnios",
+      "Maternal hipertansiyon",
+      "B grubu streptokok taşıyıcılığı"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Gestasyonel diyabet makrozomi riskini artırır, dekolmanın primer nedeni değildir.",
+      "Yanlış: İleri paternal yaş dekolman plasenta için primer risk faktörü değildir.",
+      "Yanlış: Polihidramniosun ani dekompresyonu risk oluşturur ancak en sık neden hipertansiyondur.",
+      "Doğru: Ablasyo (dekolman) plasentanın en sık risk faktörü maternal hipertansiyondur (kronik HT veya preeklampsi); ayrıca travma, kokain ve sigara önemli nedenlerdir.",
+      "Yanlış: GBS taşıyıcılığı neonatal sepsis nedenidir, dekolman yapmaz."
+    ],
+    "trapNote": "Dekolman plasenta DIC (yaygın damar içi pıhtılaşma) ve Couvelaire uterus (miyometriyuma kan ekstravazasyonu) gelişiminin en önemli obstetrik nedenidir.",
+    "bridgeNote": "Kadın Doğum ↔ Hematoloji: Dekolmanda retroplasental alandan doku faktörü salınımı tüketim koagülopatisine (DIC) yol açar.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "mcq_kd_004",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Jinekolojik Onkoloji",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "62 yaşında obez, hipertansif ve nullipar kadın, 3 aydır devam eden postmenopozal vajinal kanama ile başvuruyor. Transvajinal ultrasonografide endometriyal kalınlık 11 mm ölçülüyor.\n\nBu hastada tanı koymak için ilk yapılması gereken işlem hangisidir?",
+    "options": [
+      "Ofis endometriyal biyopsi (Pipelle)",
+      "Serum CA-125 düzeyi ölçümü",
+      "Servikal Pap smear tekrarı",
+      "Pelvik bilgisayarlı tomografi",
+      "Tanısal laparoskopi"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Postmenopozal kanamada endometriyal kalınlık >4 mm ise endometriyal kanseri dışlamak için ilk adım ofis endometriyal biyopsidir.",
+      "Yanlış: CA-125 over kanseri izleminde kullanılır; endometriyum kanseri tanısı koydurmaz.",
+      "Yanlış: Pap smear serviks taramasıdır; endometriyal patolojide duyarlılığı düşüktür.",
+      "Yanlış: BT evrelemede kullanılabilir ancak doku tanısı yerine geçmez.",
+      "Yanlış: Laparoskopi endometriyal kaviteyi doğrudan örnekleyemez."
+    ],
+    "trapNote": "Endometriyum kanserinin en sık tipi endometrioid adenokarsinomdur (Tip 1, östrojen bağımlı, PTEN mutasyonu). Lynch sendromu (HNPCC) herediter risk faktörüdür.",
+    "bridgeNote": "Kadın Doğum ↔ Patoloji: Karşılanmamış östrojen (obezite, PKOS, tamoksifen, nulliparite) endometriyal hiperplazi ve Tip 1 karsinom geliştirir.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "mcq_kd_005",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Jinekolojik Onkoloji",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Serviks kanseri gelişiminde onkojenik HPV tip 16 ve 18'in konak hücre döngüsünü bozarak malign transformasyona yol açan iki temel viral onkoproteini ve hedefleri aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "options": [
+      "E1 → BRCA1; E2 → APC",
+      "E4 → c-MYC; E5 → BCL-2",
+      "E6 → Rb yıkımı; E7 → p53 inaktivasyonu",
+      "L1 → p53 yıkımı; L2 → Rb inaktivasyonu",
+      "E6 → p53 yıkımı; E7 → Rb inaktivasyonu"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: E1 ve E2 viral replikasyon ve transkripsiyon düzenleyicileridir; BRCA1/APC hedefi değildir.",
+      "Yanlış: E4 ve E5 ana tümör baskılayıcı inaktivasyonundan sorumlu değildir.",
+      "Yanlış: E6 ve E7 hedefleri ters yazılmıştır: E6 → p53, E7 → Rb.",
+      "Yanlış: L1 ve L2 viral kapsid proteinleridir; HPV aşılarında L1 proteini kullanılır.",
+      "Doğru: HPV E6 proteini p53 tümör baskılayıcısını ubikitin aracılı yıkar; E7 proteini ise Rb proteinine bağlanarak E2F'yi serbest bırakır ve hücreyi S fazına iter."
+    ],
+    "trapNote": "Akılda tutma: E6 → p53 (6'ya yakın 53), E7 → Rb. HPV aşıları ise kapsid proteini L1'e karşı geliştirilir.",
+    "bridgeNote": "Kadın Doğum ↔ Mikrobiyoloji: Serviks kanserinin en sık histolojik tipi skuamöz hücreli karsinomdur; HPV-16 skuamöz, HPV-18 adenokarsinomla daha sık ilişkilidir.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "mcq_kd_006",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Reprodüktif Endokrinoloji & PKOS",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "24 yaşında kadın, oligomenore, yüzde kıllanma artışı ve akne şikâyetleriyle başvuruyor. VKİ 31 kg/m², ultrasonografide her iki overde periferik dizilimli çok sayıda küçük folikül görülüyor. Serum 17-hidroksiprogesteron, TSH ve prolaktin normal.\n\nBu hastada gebelik istemi yoksa endometriyum koruması ve hiperandrojenizm tedavisi için ilk basamak seçenek hangisidir?",
+    "options": [
+      "Kombine oral kontraseptif (KOK)",
+      "Klomifen sitrat",
+      "Letrozol",
+      "Bromokriptin",
+      "GnRH agonisti"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: PKOS'ta gebelik istemeyen hastada düzenli çekilme kanaması sağlayıp endometriyum kanseri riskini azaltan ve SHBG'yi artırarak serbest testosteronu düşüren ilk basamak tedavi KOK'tur.",
+      "Yanlış: Klomifen sitrat ovulasyon indüksiyonu içindir; gebelik isteyenlerde kullanılır.",
+      "Yanlış: Letrozol PKOS'ta gebelik isteyenlerde ilk basamak ovulasyon indüksiyon ajanıdır.",
+      "Yanlış: Bromokriptin hiperprolaktinemi tedavisinde kullanılır.",
+      "Yanlış: GnRH agonistleri hipoöstrojenizm yaptığı için ilk basamak değildir."
+    ],
+    "trapNote": "PKOS'ta Rotterdam kriterleri (3'ten 2'si): oligo/anovulasyon, klinik/biyokimyasal hiperandrojenizm, polikistik over görünümü. Gebelik isterse ilk basamak letrozoldür!",
+    "bridgeNote": "Kadın Doğum ↔ Dahiliye: PKOS'ta insülin direnci, bozulmuş glukoz toleransı ve metabolik sendrom taraması (75 g OGTT) yapılmalıdır.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "mcq_kd_007",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Obstetrik Aciller & Preeklampsi",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": true,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "28 yaşında kadın, 7 haftalık adet gecikmesi, tek taraflı alt karın ağrısı ve lekelenme ile başvuruyor. Vital bulguları stabil, serum beta-hCG 2.600 mIU/mL. Transvajinal ultrasonografide intrauterin gebelik kesesi yok, sağ adnekste 2,5 cm kitle izleniyor, serbest sıvı minimal.\n\nBu hastada tek doz metotreksat tedavisinin KONTRENDİKE olduğu durum aşağıdakilerden hangisidir?",
+    "options": [
+      "Serum beta-hCG'nin 2.600 mIU/mL olması",
+      "Adneksiyal kitlenin 2,5 cm olması",
+      "Fetal kardiyak aktivitenin yokluğu",
+      "Hastanın emziriyor olması",
+      "Hemodinamik stabilite"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Beta-hCG <5.000 mIU/mL metotreksat için uygun (yüksek başarı) aralıktır.",
+      "Yanlış: Kitle çapı <3,5 cm medikal tedavi için uygundur.",
+      "Yanlış: Fetal kardiyak aktivitenin olmaması metotreksat başarısını artırır (varlığı göreceli kontrendikasyondur).",
+      "Doğru: Emzirme, hemodinamik instabilite, rüptüre ektopik gebelik, aktif peptik ülser, böbrek/karaciğer yetmezliği ve immün yetmezlik metotreksat için kesin kontrendikasyondur.",
+      "Yanlış: Hemodinamik stabilite medikal tedavinin temel ön koşuludur."
+    ],
+    "trapNote": "Ektopik gebelik en sık tubanın ampulla bölgesinde yerleşir; en önemli risk faktörü geçirilmiş ektopik gebelik ve PID'dir.",
+    "bridgeNote": "Kadın Doğum ↔ Farmakoloji: Metotreksat dihidrofolat redüktaz inhibitörüdür; anne sütüne geçtiği için emzirmede kesin kontrendikedir.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "mcq_kd_008",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Jinekolojik Onkoloji",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "19 yaşında kadın, pelvik kitle ve primer amenore nedeniyle değerlendiriliyor. Karyotip 46,XY saptanıyor; serum LDH düzeyi belirgin yüksek. Over biyopsisinde fibröz septalarla ayrılmış, lenfosit infiltrasyonu gösteren berrak sitoplazmalı üniform tümör hücreleri izleniyor.\n\nBu hastada en olası tanı aşağıdakilerden hangisidir?",
+    "options": [
+      "Yolk sak tümörü",
+      "Granüloza hücreli tümör",
+      "Disgerminom",
+      "Brenner tümörü",
+      "Krukenberg tümörü"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Yolk sak tümöründe AFP yükselir ve Schiller-Duval cisimcikleri görülür.",
+      "Yanlış: Granüloza hücreli tümör östrojen salgılar, inhibin yükselir ve Call-Exner cisimcikleri görülür.",
+      "Doğru: Disgerminom testiküler seminomun ovaryan karşılığıdır; LDH yüksekliği, lenfosit infiltrasyonlu fibröz septalar ve gonadoblastom/46,XY gonadal disgenezis zemininde gelişim tipiktir.",
+      "Yanlış: Brenner tümörü ürotelyal benzeri hücre yuvaları içerir ve çoğunlukla benigndir.",
+      "Yanlış: Krukenberg tümörü mide/GİS kökenli müsinöz taşlı yüzük hücreli metastatik tümördür."
+    ],
+    "trapNote": "Over germ hücreli tümör belirteçleri: Disgerminom → LDH; Yolk sak → AFP (Schiller-Duval); Koryokarsinom → beta-hCG; Granüloza → İnhibin (Call-Exner).",
+    "bridgeNote": "Kadın Doğum ↔ Patoloji: Disgerminom malign germ hücreli over tümörlerinin en sık tipidir ve radyoterapiye/kemoterapiye son derece duyarlıdır.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "mcq_kd_009",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Gebelik Kanamaları & Doğum",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Normal vajinal doğumdan 15 dakika sonra plasentanın ayrılmasını takiben hastada masif vajinal kanama başlıyor. Karın muayenesinde uterus yumuşak, gevşek ve umblikus üzerinde palpe ediliyor.\n\nPostpartum hemorajinin en sık nedeni olan bu tabloda ilk uygulanması gereken girişim hangisidir?",
+    "options": [
+      "Acil histerektomi",
+      "İntravenöz traneksamik asit tek başına",
+      "Uterin arter embolizasyonu",
+      "Bimanuel uterus masajı ve IV oksitosin",
+      "Servikal laserasyon sütürizasyonu"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Histerektomi medikal ve konservatif cerrahi yöntemlere yanıtsız hayatı tehdit eden kanamada son çaredir.",
+      "Yanlış: Traneksamik asit ilk 3 saatte yararlı yardımcı tedavidir ancak tek başına atoniyi düzeltmez.",
+      "Yanlış: Embolizasyon hemodinamik stabil ve medikal tedaviye yanıtsız seçilmiş olgularda düşünülür.",
+      "Doğru: Postpartum kanamanın en sık nedeni (%70–80) uterus atonisidir; ilk adım bimanuel fundal masaj + IV oksitosin (ve ek uterotonikler: metilergonovin, karboprost, mizoprostol) uygulamasıdır.",
+      "Yanlış: Uterus yumuşak ve gevşek olduğunda primer sorun laserasyon değil atonidir."
+    ],
+    "trapNote": "Uterotonik tuzakları: Metilergonovin HİPERTANSİYONDA kontrendikedir! Karboprost (PGF2α) ASTIMDA kontrendikedir!",
+    "bridgeNote": "Kadın Doğum ↔ Farmakoloji: Postpartum kanamanın 4T'si: Tone (atoni), Trauma, Tissue (plasenta retansiyonu), Thrombin (koagülopati).",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  },
+  {
+    "id": "mcq_kd_010",
+    "session": "KTBT",
+    "branch": "Kadın Doğum",
+    "subtopic": "Reprodüktif Endokrinoloji & PKOS",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "17 yaşında genç kız, hiç adet görmeme şikâyetiyle başvuruyor. Meme gelişimi Tanner evre 4, aksiller ve pubik kıllanma tamamen yok. Pelvik ultrasonografide uterus izlenmiyor, inguinal kanalda bilateral gonadlar saptanıyor. Karyotip 46,XY, serum testosteron erkek erişkin düzeyinde.\n\nBu hastada en olası tanı aşağıdakilerden hangisidir?",
+    "options": [
+      "Turner sendromu",
+      "Müllerian agenezi (MRKH sendromu)",
+      "Komplet androjen duyarsızlık sendromu",
+      "Kallmann sendromu",
+      "5-alfa redüktaz eksikliği"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Turner sendromu 45,X karyotipli olup meme gelişimi yoktur ve gonadlar streak yapıdadır.",
+      "Yanlış: MRKH sendromunda karyotip 46,XX, overler ve pubik/aksiller kıllanma normaldir.",
+      "Doğru: Komplet androjen duyarsızlık sendromunda (X'e bağlı androjen reseptör mutasyonu) 46,XY bireyde testislerden salınan AMH müllerian yapıları (uterus) yok eder; testosteron periferde östrojene dönüşerek meme gelişimi sağlar, ancak androjen reseptörü çalışmadığı için pubik/aksiller kıllanma olmaz.",
+      "Yanlış: Kallmann sendromunda hipogonadotropik hipogonadizm ve anosmi vardır; karyotip 46,XX'tir.",
+      "Yanlış: 5-alfa redüktaz eksikliğinde pubertede testosteron artışı ile virilizasyon ve kıllanma gelişir."
+    ],
+    "trapNote": "MRKH (46,XX, kıllanma VAR, uterus YOK) vs Komplet Androjen Duyarsızlık (46,XY, kıllanma YOK, uterus YOK, testosteron yüksek).",
+    "bridgeNote": "Kadın Doğum ↔ Embriyoloji: Sertoli hücrelerinden salınan AMH paramezonefrik (Müller) kanalları geriletir; bu yüzden 46,XY bireyde uterus gelişmez.",
+    "reference": "Williams Obstetrics (26. baskı); Williams Gynecology (4. baskı)"
+  }
+]

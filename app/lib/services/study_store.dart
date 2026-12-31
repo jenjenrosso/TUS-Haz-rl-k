@@ -134,6 +134,9 @@ class StudyStore extends ChangeNotifier {
   int get totalSolvedToday =>
       _mcqAttempts.length + _cardReviews.length + _tfResults.length;
 
+  int get totalStudyItems =>
+      _mcqs.length + _flashcards.length + _trueFalses.length;
+
   int get mcqCorrectCount =>
       _mcqAttempts.values.where((a) => a.isCorrect).length;
 

@@ -1,0 +1,126 @@
+[
+  {
+    "id": "note_ks_001",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Nöroloji — İnme, Baş Ağrısı & Nöromüsküler",
+    "title": "Nöroloji Yüksek Getiri: İnme, Baş Ağrıları ve Kavşak",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Akut inme penceresi, baş ağrısı acil tedavileri ve myastenia/Lambert-Eaton ayrımı Küçük Stajlar nöroloji sorularının çekirdeğidir.",
+    "keyPoints": [
+      "Akut iskemik inme: İlk tetkik kontrastsız BT (kanama dışlama); ilk 4,5 saatte IV tPA (TA <185/110).",
+      "Küme baş ağrısı: Atak=%100 O2 + SC sumatriptan; profilaksi=Verapamil.",
+      "Trigeminal nevralji: İlk seçenek karbamazepin.",
+      "Myastenia Gravis (postsinaptik AChR, timoma, piridostigmin) vs Lambert-Eaton (presinaptik Ca kanalı, KHAK, kullanımla düzelir)."
+    ],
+    "confusions": [
+      {
+        "title": "Myastenia vs Lambert-Eaton",
+        "left": "MG: Akşam kötü, DTR N, timoma",
+        "right": "LEMS: Kullanımla düzelir, DTR ↓, KHAK"
+      },
+      {
+        "title": "Küme vs Trigeminal Nevralji",
+        "left": "Küme: %100 O2 + Verapamil",
+        "right": "Trigeminal: Karbamazepin"
+      }
+    ],
+    "trapNote": "Myastenia gravis hastasına aminoglikozid, florokinolon, makrolid veya magnezyum vermek miyastenik krizi tetikler!",
+    "bridgeNote": "Küçük Stajlar ↔ Dahiliye: Atriyal fibrilasyon kardiyoembolik inmenin en sık nedenidir; CHA2DS2-VASc ile antikoagülan planlanır.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "note_ks_002",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Psikiyatri — Duygudurum, Psikoz & Aciller",
+    "title": "Psikiyatri Acilleri ve Duygudurum İlaçları",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "NMS–Serotonin sendromu ayrımı ve lityum toksisitesi TUS psikiyatrisinde en sık tekrar eden farmakoklinik konulardır.",
+    "keyPoints": [
+      "NMS: Antipsikotik sonrası ateş, kurşun boru rijiditesi, CK ↑↑; tedavi: dantrolen / bromokriptin.",
+      "Serotonin sendromu: Klonus, hiperrefleksi, diyare; tedavi: siproheptadin.",
+      "Lityum: Nefrojenik Dİ (amilorid), hipotiroidi, Ebstein anomalisi; tiazid/NSAİİ toksisite yapar.",
+      "Klozapin: Tedaviye dirençli şizofrenide en etkin; agranülositoz (haftalık WBC izlemi) ve miyokardit riski."
+    ],
+    "confusions": [
+      {
+        "title": "NMS vs Serotonin Sendromu",
+        "left": "NMS: Kurşun boru rijidite, dantrolen",
+        "right": "Serotonin: Klonus/hiperrefleksi, siproheptadin"
+      },
+      {
+        "title": "Lityum vs Valproat (Gebelik)",
+        "left": "Lityum: Ebstein anomalisi",
+        "right": "Valproat: Nöral tüp defekti"
+      }
+    ],
+    "trapNote": "SSRI kesildikten sonra MAO inhibitörü başlamak için en az 2 hafta (fluoksetin için 5 hafta!) bekle.",
+    "bridgeNote": "Küçük Stajlar ↔ Farmakoloji: Valproat bipolar manide ve migren profilaksisinde kullanılır; pankreatit, hepatotoksisite ve teratojenite yapar.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "note_ks_003",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Dermatoloji — Büllöz & Papüloskuamöz",
+    "title": "Dermatoloji: Büllöz Hastalıklar ve Psoriazis",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Otoimmün büllöz hastalıklarda hedef antijen, Nikolsky bulgusu ve immünfloresan paterni üçlüsü soruyu kesin çözdürür.",
+    "keyPoints": [
+      "Pemfigus vulgaris: Desmoglein 3/1, gevşek bül, oral tutulum sık, Nikolsky (+), ağsı IgG.",
+      "Büllöz pemfigoid: Hemidezmozom (BP180/230), gergin bül, oral nadir, Nikolsky (−), lineer IgG.",
+      "Dermatitis herpetiformis: Çölyak ilişkili, dermal papiller granüler IgA; tedavi: glutensiz diyet + dapson.",
+      "Psoriazis: Ekstansör gümüşi plak, Auspitz, Köbner, tırnak pittingi, Munro mikroabsesi."
+    ],
+    "confusions": [
+      {
+        "title": "Pemfigus vs Pemfigoid",
+        "left": "Pemfigus: Gevşek, Nikolsky (+), ağsı IgG",
+        "right": "Pemfigoid: Gergin, Nikolsky (−), lineer IgG"
+      },
+      {
+        "title": "Psoriazis vs Liken Planus",
+        "left": "Psoriazis: Ekstansör, Auspitz",
+        "right": "Liken: Fleksör, 6P, Wickham çizgisi"
+      }
+    ],
+    "trapNote": "Stevens-Johnson sendromu (<%10 BSA) ve TEN (>%30 BSA) Nikolsky pozitif ilaç acilleridir (allopürinol, lamotrijin, sülfonamid).",
+    "bridgeNote": "Küçük Stajlar ↔ Patoloji: Melanomda en önemli prognostik faktör Breslow tümör kalınlığıdır (mm).",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  },
+  {
+    "id": "note_ks_004",
+    "session": "KTBT",
+    "branch": "Küçük Stajlar",
+    "subtopic": "Göz, KBB, Ortopedi & Üroloji",
+    "title": "Cerrahi Küçük Staj Acilleri: Göz, Üroloji, Ortopedi",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Akut açı kapanması glokomu, testis torsiyonu ve kompartman sendromu zamanla yarışılan 3 klasik TUS acilidir.",
+    "keyPoints": [
+      "Akut açı kapanması glokomu: Orta dilate fikse pupil, kornea ödemi; asetazolamid + timolol + pilokarpin (atropin YASAK).",
+      "Testis torsiyonu: Ani ağrı, kremaster (−), Prehn (−); ilk 6 saatte cerrahi detorsiyon + bilateral orşiopeksi.",
+      "Kompartman sendromu: En erken bulgu pasif germeyle şiddetli ağrı (nabız kaybı geç!); acil fasyotomi.",
+      "Akut otitis media: En sık etken S. pneumoniae, H. influenzae; ilk basamak yüksek doz amoksisilin."
+    ],
+    "confusions": [
+      {
+        "title": "Torsiyon vs Epididimit",
+        "left": "Torsiyon: Kremaster (−), Prehn (−), cerrahi",
+        "right": "Epididimit: Kremaster (+), Prehn (+), antibiyotik"
+      },
+      {
+        "title": "Glokom vs Üveit",
+        "left": "Akut glokom: Dilate pupil, GİB ↑↑",
+        "right": "Ön üveit: Miyotik pupil, hipopiyon, HLA-B27"
+      }
+    ],
+    "trapNote": "Yağ embolisi kırık sonrası 24–72 saatte hipoksemi + nörolojik bulgu + aksiller/konjonktival peteşi üçlüsüyle gelir.",
+    "bridgeNote": "Küçük Stajlar ↔ Anatomi: Humerus şaft kırığı radial siniri (düşük el), fibula boyun kırığı ortak peroneal siniri (düşük ayak) yaralar.",
+    "reference": "Bradley & Daroff's Neurology (8. baskı); Kaplan & Sadock's Psychiatry (12. baskı); Bolognia Dermatology (5. baskı)"
+  }
+]

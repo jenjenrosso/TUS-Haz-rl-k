@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tf_ana_001",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Kraniyal Sinirler & Kafatası Delikleri",
+    "statement": "Nervus mandibularis (V3) kavernöz sinüsün lateral duvarından geçerek foramen ovale'ye ulaşır.",
+    "isTrue": false,
+    "explanation": "Yanlış: Kavernöz sinüs lateral duvarından CN III, IV, V1 ve V2 geçer; V3 kavernöz sinüsten GEÇMEZ.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "tf_ana_002",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Kraniyal Sinirler & Kafatası Delikleri",
+    "statement": "Nervus trochlearis (CN IV) beyin sapının dorsal yüzünden çıkan tek kraniyal sinirdir.",
+    "isTrue": true,
+    "explanation": "Doğru: CN IV mezensefalon dorsal yüzünden çıkar, tamamen çaprazlaşır ve m. obliquus superioru innerve eder.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "tf_ana_003",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Üst & Alt Ekstremite Sinir Yaralanmaları",
+    "statement": "Humerus cerrahi boyun kırıklarında en sık yaralanan sinir nervus axillaris'tir.",
+    "isTrue": true,
+    "explanation": "Doğru: N. axillaris ve a. circumflexa humeri posterior cerrahi boynu sarar; yaralanmasında deltoid atrofisi gelişir.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "tf_ana_004",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Toraks, Abdomen Damarları & Lenfatikler",
+    "statement": "Ductus thoracicus diyaframdan hiatus oesophageus aracılığıyla geçer.",
+    "isTrue": false,
+    "explanation": "Yanlış: Ductus thoracicus T12 düzeyindeki hiatus aorticus'tan (aorta ve v. azygos ile) geçer.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "tf_ana_005",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Toraks, Abdomen Damarları & Lenfatikler",
+    "statement": "Testislerin lenfatik drenajı yüzeyel inguinal lenf nodlarına olur.",
+    "isTrue": false,
+    "explanation": "Yanlış: Testis lenfatikleri embriyolojik kökeni nedeniyle paraaortik lenf nodlarına; skrotum derisi ise yüzeyel inguinal nodlara drene olur.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "tf_ana_006",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Nöroanatomi & Beyin Sapı",
+    "statement": "Lateral medüller (Wallenberg) sendromunda disfaji ve ses kısıklığı nükleus ambiguus tutulumuna bağlıdır.",
+    "isTrue": true,
+    "explanation": "Doğru: PICA tıkanıklığında nükleus ambiguus (CN IX/X motor) etkilendiği için disfaji, disfoni ve öğürme refleksi kaybı görülür.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "tf_ana_007",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Üst & Alt Ekstremite Sinir Yaralanmaları",
+    "statement": "Fibula boyun kırıklarında nervus fibularis (peroneus) communis yaralanarak düşük ayağa yol açar.",
+    "isTrue": true,
+    "explanation": "Doğru: Ortak peroneal sinir fibula boynunu yüzeyel olarak dolanır; yaralanmasında dorsifleksiyon ve eversiyon kaybolur.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "tf_ana_008",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Nöroanatomi & Beyin Sapı",
+    "statement": "Aqueductus cerebri (Sylvius) lateral ventrikülleri üçüncü ventriküle bağlar.",
+    "isTrue": false,
+    "explanation": "Yanlış: Lateral ventrikülleri 3. ventriküle bağlayan foramen Monro'dur; Sylvius kanalı 3. ve 4. ventrikülü bağlar.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  }
+]

@@ -146,9 +146,9 @@ class _StudyNotesScreenState extends State<StudyNotesScreen> {
                         ],
                       ),
                       const SizedBox(height: 8),
-                      const Text(
-                        '12 TUS branşı için yüksek getirili çekirdek mekanizma, sık karıştırılanlar karşılaştırması ve sınav tuzakları.',
-                        style: TextStyle(
+                      Text(
+                        '${widget.store.noteBranches.length} TUS branşı için yüksek getirili çekirdek mekanizma, sık karıştırılanlar karşılaştırması ve sınav tuzakları.',
+                        style: const TextStyle(
                           color: AppColors.brandIvory,
                           fontSize: 12.5,
                           height: 1.38,

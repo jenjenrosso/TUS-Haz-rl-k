@@ -1,0 +1,126 @@
+[
+  {
+    "id": "note_fiz_001",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Kardiyovasküler Fizyoloji & EKG",
+    "title": "Kardiyak Aksiyon Potansiyeli, Kalp Sesleri ve Frank-Starling",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "SA düğümü ile ventrikül aksiyon potansiyeli farkı ve kalp seslerinin mekanizması kardiyovasküler fizyolojinin temelidir.",
+    "keyPoints": [
+      "Ventrikül Faz 0: Hızlı Na+ girişi; Faz 2 (plato): L-tipi Ca2+ girişi ↔ K+ çıkışı; Faz 3: K+ çıkışı.",
+      "SA düğümü Faz 4: If (Na+) pacemaker kanalı; Faz 0: Ca2+ girişi (hızlı Na+ yok).",
+      "S1: AV kapak kapanması; S2: Semilunar kapanma; S3: Volüm yükü; S4: Basınç yükü/sert ventrikül (AF'de yok).",
+      "Frank-Starling: Artan preload → optimal sarkomer gerimi → artan atım hacmi (intrinsik mekanizma)."
+    ],
+    "confusions": [
+      {
+        "title": "S3 vs S4 Kalp Sesi",
+        "left": "S3: Hızlı doluş, sistolik KY, gençte normal",
+        "right": "S4: Atriyal sistol, HTN/aort darlığı, AF'de YOK"
+      },
+      {
+        "title": "SA Düğümü vs Ventrikül Faz 0",
+        "left": "SA: Ca2+ kanalı, yavaş yükselme",
+        "right": "Ventrikül: Hızlı Na+ kanalı, dik yükselme"
+      }
+    ],
+    "trapNote": "İnspiryumda sağ kalp üfürümleri artar (Carvallo bulgusu); tek istisna pulmoner darlık klik sesidir (ekspiryumda artar)!",
+    "bridgeNote": "Fizyoloji ↔ Farmakoloji: Sınıf IA/IB/IC hızlı Na+ kanalını, Sınıf III K+ kanalını, Sınıf IV (verapamil/diltiazem) SA/AV düğümünde Ca2+ kanalını bloke eder.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "note_fiz_002",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Solunum Fizyolojisi & Gaz Değişimi",
+    "title": "Solunum Mekaniği, V/Q ve O2-Hb Eğrisi",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Oksijen-hemoglobin eğrisi kaymaları ve V/Q dengesizliği hem TTBT hem göğüs hastalıkları sorularını çözdürür.",
+    "keyPoints": [
+      "Sağa kayma (dokuya O2 ↑): CO2 ↑, pH ↓, 2,3-BPG ↑, sıcaklık ↑, egzersiz (Bohr etkisi).",
+      "Sola kayma (O2'ye ilgi ↑): Alkaloz, hipotermi, HbF, CO zehirlenmesi, methemoglobinemi.",
+      "V/Q oranı: Apekste en yüksek (~3, TB yerleşimi), bazalde en düşük (~0,6).",
+      "Şant (V/Q=0) %100 O2 ile düzelmez; ölü boşluk (V/Q=∞) pulmoner embolide artar."
+    ],
+    "confusions": [
+      {
+        "title": "CO vs MetHb",
+        "left": "CO: PaO2 normal, SaO2 ↓, sola kayma",
+        "right": "MetHb: Çikolata kan, SpO2 ~%85 sabit, metilen mavisi"
+      },
+      {
+        "title": "Apeks vs Bazal",
+        "left": "Apeks: V/Q yüksek (~3), PaO2 yüksek",
+        "right": "Bazal: V ve Q daha fazla ama V/Q düşük (~0,6)"
+      }
+    ],
+    "trapNote": "Sürfaktan (dipalmitoil fosfatidilkolin) Tip II pnömositlerce üretilir, yüzey gerilimini azaltarak alveol kollapsını önler (L/S >2 matür).",
+    "bridgeNote": "Fizyoloji ↔ Pediatri: Prematüre yenidoğanda sürfaktan eksikliği RDS (hiyalen membran hastalığı) yapar; antenatal betametazon sentezi uyarır.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "note_fiz_003",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Renal Fizyoloji & Asit-Baz Dengesi",
+    "title": "Renal Tübül Fizyolojisi ve Asit-Baz (Winter Formülü)",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Hangi iyonun nerede emildiği ve Winter formülüyle metabolik asidoz kompanzasyonu her sınavda puan kazandırır.",
+    "keyPoints": [
+      "Proksimal tübül: Glukoz (%100), amino asit (%100), HCO3− (%85), fosfat (PTH inhibe eder).",
+      "Kalın çıkan Henle: NKCC2 (suya geçirimsiz, dilüsyon segmenti; furosemid hedefi).",
+      "Distal tübül: NCC (tiazid hedefi) ve PTH ile Ca2+ geri emilimi.",
+      "Winter Formülü: Beklenen PaCO2 = (1,5 × HCO3−) + 8 ± 2; Anyon Açığı = Na+ − (Cl− + HCO3−)."
+    ],
+    "confusions": [
+      {
+        "title": "Loop vs Tiazid (Kalsiyum)",
+        "left": "Loop: Kalsiyum atılımını ARTIRIR",
+        "right": "Tiazid: Kalsiyum geri emilimini ARTIRIR"
+      },
+      {
+        "title": "Anjiyotensin II vs ANP",
+        "left": "Ang II: Efferent daraltır → GFR korunur/artar",
+        "right": "ANP: Afferent genişletir → GFR artar, natriürez"
+      }
+    ],
+    "trapNote": "ACE inhibitörleri efferent arteriyolü gevşeterek intraglomerüler basıncı düşürür; bilateral renal arter stenozunda akut böbrek hasarı yapabilir!",
+    "bridgeNote": "Fizyoloji ↔ Dahiliye: Proksimal tübülde SGLT2 inhibitörleri glukoz ve Na+ geri emilimini azaltarak glukozüri ve nefroproteksiyon sağlar.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "note_fiz_004",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Endokrin & Nörofizyoloji",
+    "title": "Endokrin Sinyal Yolları, Kas ve GİS Fizyolojisi",
+    "readingMinutes": 2,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "summaryLead": "Hormon sinyal yolları, iskelet–düz kas farkı ve mide asit kontrolü temel bilimlerin en hızlı net getiren özetidir.",
+    "keyPoints": [
+      "Nükleer reseptörler: Steroidler, Tiroid (T3/T4), Vitamin D.",
+      "Tirozin kinaz: İnsülin, IGF-1; JAK-STAT: GH, Prolaktin, EPO.",
+      "İskelet/kalp kası: Ca2+ → Troponin C; Düz kas: Troponin YOK, Ca2+ → Kalmodulin → MLCK.",
+      "Mide paryetal hücre (HCl + İntrinsik faktör): ACh, Gastrin, Histamin uyarır; Somatostatin, Sekretin, PGE2 inhibe eder."
+    ],
+    "confusions": [
+      {
+        "title": "İskelet vs Düz Kas",
+        "left": "İskelet: Troponin C, T-tübül belirgin",
+        "right": "Düz kas: Kalmodulin + MLCK, troponin YOK"
+      },
+      {
+        "title": "Paryetal vs Şef Hücre",
+        "left": "Paryetal: HCl + İntrinsik faktör",
+        "right": "Şef (Chief): Pepsinojen"
+      }
+    ],
+    "trapNote": "Düz kasta NO → guanilat siklaz → cGMP ↑ → miyozin fosfataz aktivasyonu ile gevşeme olur (sildenafil PDE-5 inhibisyonuyla cGMP'yi korur).",
+    "bridgeNote": "Fizyoloji ↔ Biyokimya: İnsülin GLUT-4 (kas/yağ dokusu) translokasyonunu artırır; beyin (GLUT-1/3), karaciğer/pankreas (GLUT-2) insülinden bağımsızdır.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  }
+]

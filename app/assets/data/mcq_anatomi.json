@@ -1,0 +1,292 @@
+[
+  {
+    "id": "mcq_ana_001",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Üst & Alt Ekstremite Sinir Yaralanmaları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "30 yaşında erkek hasta, humerus cisminin (şaft) orta 1/3 kırığı sonrası sağ el bileğini ve parmaklarını ekstansiyona getiremiyor (düşük el). El sırtında 1. ve 2. metakarpal arası web aralığında duyu kaybı saptanıyor.\n\nBu yaralanmada hasar gören sinir ve eşlik eden arter çifti hangisidir?",
+    "options": [
+      "N. axillaris — A. circumflexa humeri posterior",
+      "N. ulnaris — A. collateralis ulnaris",
+      "N. medianus — A. brachialis",
+      "N. radialis — A. profunda brachii",
+      "N. musculocutaneus — A. axillaris"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: N. axillaris ve a. circumflexa humeri posterior humerus cerrahi boyun kırıklarında yaralanır (deltoid felci).",
+      "Yanlış: N. ulnaris humerus medial epikondil kırıklarında yaralanır (pençe el).",
+      "Yanlış: N. medianus suprakondiler humerus kırıklarında a. brachialis ile birlikte yaralanır.",
+      "Doğru: Humerus şaftındaki sulcus nervi radialis'te n. radialis ve a. profunda brachii birlikte seyreder; yaralanmada düşük el ve 1. dorsal web duyu kaybı gelişir.",
+      "Yanlış: N. musculocutaneus korakobrakiyalisi deler, ön kol lateral duyusunu alır."
+    ],
+    "trapNote": "Humerus kırık haritası: Cerrahi boyun → N. axillaris; Şaft → N. radialis; Medial epikondil → N. ulnaris; Suprakondiler → N. medianus / A. brachialis.",
+    "bridgeNote": "Anatomi ↔ Ortopedi: Radial sinir aksillada yaralanırsa triseps de tutulur; humerus şaftında yaralanırsa triseps genellikle korunur!",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "mcq_ana_002",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Üst & Alt Ekstremite Sinir Yaralanmaları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "45 yaşında kadın hastaya meme kanseri nedeniyle aksiller lenf nodu diseksiyonu yapılıyor. Ameliyat sonrası hastadan elleriyle duvara itme hareketi yapması istendiğinde sağ skapulanın medial kenarının belirgin şekilde dışarı doğru kanatlandığı görülüyor.\n\nBu tabloda yaralanan sinir ve innerve ettiği kas hangisidir?",
+    "options": [
+      "N. thoracodorsalis — M. latissimus dorsi",
+      "N. accessorius — M. trapezius",
+      "N. dorsalis scapulae — M. rhomboideus major",
+      "N. suprascapularis — M. supraspinatus",
+      "N. thoracicus longus — M. serratus anterior"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: N. thoracodorsalis m. latissimus dorsiyi innerve eder; kanat skapula yapmaz.",
+      "Yanlış: N. accessorius (CN XI) m. trapeziusu innerve eder; yaralanmasında omuz düşüklüğü olur.",
+      "Yanlış: N. dorsalis scapulae romboid kasları ve m. levator scapulaeyi innerve eder.",
+      "Yanlış: N. suprascapularis kolun ilk 15° abduksiyonunu başlatan m. supraspinatusu innerve eder.",
+      "Doğru: N. thoracicus longus (C5–C7) m. serratus anterioru innerve eder; yaralanmasında kanat skapula gelişir ve hasta kolunu başının üzerine kaldıramaz."
+    ],
+    "trapNote": "C5-C6-C7 keeps the wings from heaven! N. thoracicus longus aksiller diseksiyon ve toraks tüpü takılması sırasında risk altındadır.",
+    "bridgeNote": "Anatomi ↔ Genel Cerrahi: Aksiller diseksiyonda korunan iki ana motor sinir n. thoracicus longus ve n. thoracodorsalis'tir.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "mcq_ana_003",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Kraniyal Sinirler & Kafatası Delikleri",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Kafatası tabanında bulunan foramen ovale'den geçen kraniyal sinir dalı aşağıdakilerden hangisidir?",
+    "options": [
+      "N. maxillaris (V2)",
+      "N. ophthalmicus (V1)",
+      "N. mandibularis (V3)",
+      "N. facialis (VII)",
+      "N. glossopharyngeus (IX)"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: N. maxillaris (V2) foramen rotundum'dan geçer.",
+      "Yanlış: N. ophthalmicus (V1) fissura orbitalis superior'dan geçer.",
+      "Doğru: N. mandibularis (V3) — çiğneme kaslarının motor liflerini ve alt çene duyusunu taşıyan dal — foramen ovale'den geçer.",
+      "Yanlış: N. facialis (VII) meatus acusticus internus'tan girer ve foramen stylomastoideum'dan çıkar.",
+      "Yanlış: N. glossopharyngeus (IX) foramen jugulare'den (CN X ve XI ile birlikte) geçer."
+    ],
+    "trapNote": "Trigeminal çıkış sırası (SRO): V1 → Superior orbital fissür; V2 → Rotundum; V3 → Ovale! Foramen spinosum'dan ise a. meningea media geçer.",
+    "bridgeNote": "Anatomi ↔ Nöroloji: Kavernöz sinüs içinden a. carotis interna ve CN VI geçer; yan duvarında CN III, IV, V1, V2 seyreder (V3 GEÇMEZ!).",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "mcq_ana_004",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Kraniyal Sinirler & Kafatası Delikleri",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "52 yaşında erkek hasta, sağ gözünü dışa doğru (abduksiyon) çevirememe ve sağa bakarken artan yatay çift görme şikâyetiyle başvuruyor. Işık refleksi ve göz kapağı elevasyonu normal.\n\nBu hastada etkilenen sinir ve kası aşağıdakilerden hangisidir?",
+    "options": [
+      "N. oculomotorius — M. rectus medialis",
+      "N. trochlearis — M. obliquus superior",
+      "N. abducens — M. rectus lateralis",
+      "N. facialis — M. orbicularis oculi",
+      "N. opticus — M. levator palpebrae"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: CN III felcinde göz 'aşağı ve dışa' bakar, pitozis ve midriyazis eşlik eder.",
+      "Yanlış: CN IV (troklear) felcinde m. obliquus superior tutulur; merdiven inerken ve okurken vertikal diplopi artar.",
+      "Doğru: N. abducens (CN VI) m. rectus lateralisi innerve eder; kafa içi basınç artışında en kolay etkilenen kraniyal sinirdir ve dışa bakış kısıtlılığı yapar.",
+      "Yanlış: CN VII m. orbicularis oculiyi innerve eder; göz hareketi yaptırmaz.",
+      "Yanlış: CN II görme siniridir, ekstraoküler kas innervasyonu yapmaz."
+    ],
+    "trapNote": "LR6 SO4: M. rectus lateralis → CN VI; M. obliquus superior → CN IV; diğer tüm ekstraoküler kaslar → CN III!",
+    "bridgeNote": "Anatomi ↔ Göz: CN IV beyin sapının DORSAL yüzünden çıkan ve tamamen çaprazlaşan tek kraniyal sinirdir.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "mcq_ana_005",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Toraks, Abdomen Damarları & Lenfatikler",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "58 yaşında erkek hastada sol supraklaviküler fossada sert, ağrısız lenfadenopati (Virchow nodu) saptanıyor ve mide adenokarsinomu tanısı konuyor.\n\nMide ve karın organlarının lenfini sol venöz açıya taşıyan ana lenfatik kanal aşağıdakilerden hangisidir?",
+    "options": [
+      "Ductus lymphaticus dexter",
+      "Cisterna magna",
+      "Truncus bronchomediastinalis dexter",
+      "Vena azygos",
+      "Ductus thoracicus"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Ductus lymphaticus dexter yalnızca baş-boyun sağ yarısı, sağ üst ekstremite ve sağ toraksı drene eder.",
+      "Yanlış: Cisterna magna beyincik-medulla arası BOS sisternidir (lenfatik yapı cisterna chyli'dir).",
+      "Yanlış: Sağ bronkomediastinal trunkus sağ lenfatik kanala dökülür.",
+      "Yanlış: Vena azygos venöz bir yapıdır, lenfatik kanal değildir.",
+      "Doğru: Ductus thoracicus cisterna chyli'den başlar, diyaframın hiatus aorticus'undan geçer ve sol v. jugularis interna ile sol v. subclavia bileşkesine (sol venöz açı) dökülür."
+    ],
+    "trapNote": "Diyafram açıklıkları (T8-T10-T12): T8 → VCI + sağ frenik; T10 → Özofagus + vagus; T12 → Aorta + ductus thoracicus + v. azygos!",
+    "bridgeNote": "Anatomi ↔ Genel Cerrahi: Özofajektomi veya toraks cerrahisinde ductus thoracicus yaralanması şilotoraksa yol açar (trigliserid >110 mg/dL).",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "mcq_ana_006",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Toraks, Abdomen Damarları & Lenfatikler",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Sol testis veni (v. testicularis sinistra) ile sağ testis veninin drenajı karşılaştırıldığında, sol tarafta varikoselin çok daha sık görülmesinin anatomik nedeni aşağıdakilerden hangisidir?",
+    "options": [
+      "Sol testis veninin doğrudan vena cava inferiora dökülmesi",
+      "Sol testis veninin sol vena portalise dökülmesi",
+      "Sol testis veninin sol vena renalise dik açıyla dökülmesi",
+      "Sol testis veninin vena iliaca internaya dökülmesi",
+      "Sol testis veninin vena azygosa dökülmesi"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Doğrudan VCI'ye eğik açıyla dökülen SAĞ testis venidir.",
+      "Yanlış: Testis venleri portal sisteme dökülmez.",
+      "Doğru: Sol v. testicularis (ve sol v. ovarica) sol v. renalise 90° dik açıyla dökülür ve sol v. renalis aorta ile SMA arasında (nutcracker) sıkışabilir; bu yüzden varikosel %90 sol taraftadır.",
+      "Yanlış: Testis venleri pelvik değil, retroperitoneal venlere dökülür.",
+      "Yanlış: Vena azygos toraks arka duvarını drene eder."
+    ],
+    "trapNote": "Yaşlı erkekte yeni başlayan ve sırtüstü yatınca kaybolmayan SAĞ (veya izole sol) varikosel renal hücreli karsinomun (VCI/renal ven tümör trombüsü) habercisi olabilir!",
+    "bridgeNote": "Anatomi ↔ Üroloji: Testis lenfatikleri skrotumdan farklı olarak doğrudan paraaortik lenf nodlarına gider (skrotum ise yüzeyel inguinal nodlara).",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "mcq_ana_007",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Nöroanatomi & Beyin Sapı",
+    "difficulty": 3,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "64 yaşında erkek hasta, ani başlayan baş dönmesi, disfaji, ses kısıklığı, sol yüzde ağrı-ısı kaybı, sağ gövde ve ekstremitelerde ağrı-ısı kaybı ile sol Horner sendromu (pitozis, miyozis, anhidroz) tablosuyla acile getiriliyor.\n\nBu lateral medüller (Wallenberg) sendromunda tıkanan arter hangisidir?",
+    "options": [
+      "A. cerebri anterior (ACA)",
+      "A. cerebri media (ACM)",
+      "A. spinalis anterior (ASA)",
+      "A. cerebelli inferior posterior (PICA)",
+      "A. cerebelli superior (SCA)"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: ACA tıkanıklığında kontralateral alt ekstremite baskın motor/duyu kaybı olur.",
+      "Yanlış: ACM tıkanıklığında kontralateral yüz/kol baskın hemiparezi ve afazi görülür.",
+      "Yanlış: ASA tıkanıklığı medial medüller sendrom yapar (ipsilateral dil deviasyonu + kontralateral hemiparezi + vibrasyon/pozisyon kaybı).",
+      "Doğru: PICA (veya vertebral arter) tıkanıklığı lateral medüller (Wallenberg) sendrom yapar; nükleus ambiguus tutulumuyla disfaji/disfoni bu sendroma özgüdür.",
+      "Yanlış: SCA tıkanıklığı ataksi ve kontralateral ağrı-ısı kaybı yapar ancak disfaji/disfoni yapmaz."
+    ],
+    "trapNote": "Wallenberg (PICA) = Disfaji + Ses kısıklığı (nükleus ambiguus) + İpsilateral Horner + Çapraz ağrı-ısı kaybı! AICA'da ise yüz felci ve işitme kaybı (CN VII, VIII) vardır.",
+    "bridgeNote": "Anatomi ↔ Nöroloji: Çapraz duyu/motor bulgular her zaman BEYİN SAPI lezyonunu işaret eder.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "mcq_ana_008",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Üst & Alt Ekstremite Sinir Yaralanmaları",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "28 yaşında futbolcu, fibula boyun kırığı sonrası sağ ayağını dorsifleksiyona ve eversiyona getiremiyor (düşük ayak) ve yürürken ayağını yüksekten kaldırarak adım atıyor (stepaj yürüyüşü).\n\nBu hastada yaralanan sinir aşağıdakilerden hangisidir?",
+    "options": [
+      "N. tibialis",
+      "N. femoralis",
+      "N. obturatorius",
+      "N. fibularis (peroneus) communis",
+      "N. gluteus superior"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: N. tibialis yaralanmasında plantar fleksiyon ve inversiyon kaybolur; düşük ayak olmaz.",
+      "Yanlış: N. femoralis yaralanmasında diz ekstansiyonu (kuadriseps) ve patella refleksi kaybolur.",
+      "Yanlış: N. obturatorius uyluk adduksiyonunu sağlar.",
+      "Doğru: N. fibularis (peroneus) communis fibula boynunu yüzeyel olarak sarar; yaralanmasında ayak dorsifleksiyonu (derin dal) ve eversiyonu (yüzeyel dal) kaybolur → düşük ayak.",
+      "Yanlış: N. gluteus superior yaralanmasında Trendelenburg yürüyüşü (karşı pelvis düşmesi) görülür."
+    ],
+    "trapNote": "Fibula boynu = N. peroneus communis (düşük ayak, PED: Peroneal Everts & Dorsiflexes). Tarsal tünel = N. tibialis (TIP: Tibial Inverts & Plantarflexes).",
+    "bridgeNote": "Anatomi ↔ Ortopedi: Diz çıkığı ve sıkı bacak alçısı da fibula boynunda ortak peroneal siniri sıkıştırabilir.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "mcq_ana_009",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Toraks, Abdomen Damarları & Lenfatikler",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Karın boşluğunda truncus coeliacus'un üç klasik ana dalı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "A. gastrica sinistra, A. splenica, A. hepatica communis",
+      "A. mesenterica superior, A. renalis, A. splenica",
+      "A. gastrica dextra, A. gastroduodenalis, A. cystica",
+      "A. hepatica propria, A. mesenterica inferior, A. splenica",
+      "A. phrenica inferior, A. gastrica sinistra, A. renalis"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Truncus coeliacus (T12 düzeyinde) ön bağırsağı (foregut) besler ve üç ana dala ayrılır: a. gastrica sinistra, a. splenica ve a. hepatica communis.",
+      "Yanlış: SMA (L1) ve renal arterler doğrudan abdominal aortadan çıkar.",
+      "Yanlış: Bu arterler a. hepatica communis/proprianın ikincil dallarıdır.",
+      "Yanlış: IMA (L3) doğrudan abdominal aortadan çıkar.",
+      "Yanlış: A. phrenica inferior ve a. renalis doğrudan aortadan çıkar."
+    ],
+    "trapNote": "Posterior duodenum ülseri perforasyonunda kanayan arter: A. gastroduodenalis! Küçük kurvatur mide ülserinde kanayan arter: A. gastrica sinistra!",
+    "bridgeNote": "Anatomi ↔ Genel Cerrahi: Aorta çıkış seviyeleri: Çölyak (T12), SMA (L1), Renal (L1–L2), IMA (L3), Bifurkasyon (L4).",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  },
+  {
+    "id": "mcq_ana_010",
+    "session": "TTBT",
+    "branch": "Anatomi",
+    "subtopic": "Nöroanatomi & Beyin Sapı",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Beyin omurilik sıvısının (BOS) lateral ventriküllerden üçüncü ventriküle geçişini sağlayan anatomik açıklık aşağıdakilerden hangisidir?",
+    "options": [
+      "Aqueductus cerebri (Sylvius)",
+      "Foramen Magendie",
+      "Foramen Luschka",
+      "Foramen interventriculare (Monro)",
+      "Canalis centralis"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Aqueductus cerebri (Sylvius) 3. ventrikülü 4. ventriküle bağlar; tıkanıklığı konjenital hidrosefalinin en sık nedenidir.",
+      "Yanlış: Foramen Magendie (median) 4. ventrikülü subaraknoid aralığa bağlar.",
+      "Yanlış: Foramina Luschka (lateral) 4. ventrikülü subaraknoid aralığa bağlar.",
+      "Doğru: Foramina interventriculare (Monro) her iki lateral ventrikülü 3. ventriküle bağlar.",
+      "Yanlış: Canalis centralis medulla spinalis boyunca uzanır."
+    ],
+    "trapNote": "BOS akış sırası: Koroid pleksus → Lateral ventrikül → Monro → 3. ventrikül → Sylvius → 4. ventrikül → Luschka/Magendie → Subaraknoid aralık → Araknoid granülasyonlar → Dural venöz sinüsler.",
+    "bridgeNote": "Anatomi ↔ Pediatri: Dandy-Walker malformasyonunda Luschka ve Magendie atrezisi ile 4. ventrikül kistik dilatasyonu ve serebellar vermis hipoplazisi görülür.",
+    "reference": "Moore's Clinically Oriented Anatomy (9. baskı); Snell's Clinical Neuroanatomy (8. baskı)"
+  }
+]

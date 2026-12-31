@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tf_fiz_001",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Kardiyovasküler Fizyoloji & EKG",
+    "statement": "SA düğümü pacemaker hücrelerinin Faz 0 depolarizasyonu hızlı voltaj kapılı sodyum kanallarıyla gerçekleşir.",
+    "isTrue": false,
+    "explanation": "Yanlış: SA düğümünde hızlı Na+ kanalı yoktur; Faz 0 depolarizasyonu Ca2+ girişiyle oluşur.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "tf_fiz_002",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Kardiyovasküler Fizyoloji & EKG",
+    "statement": "Atriyal fibrilasyonda koordine atriyal kasılma olmadığı için dördüncü kalp sesi (S4) duyulmaz.",
+    "isTrue": true,
+    "explanation": "Doğru: S4 sesi sert ventriküle karşı atriyal sistolle oluşur; AF'de kaybolur.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "tf_fiz_003",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Solunum Fizyolojisi & Gaz Değişimi",
+    "statement": "Fetal hemoglobin (HbF) 2,3-BPG'ye daha az bağlandığı için O2-Hb disosiasyon eğrisini sola kaydırır.",
+    "isTrue": true,
+    "explanation": "Doğru: Bu sayede fetüs plasentada maternal hemoglobinden oksijeni kolayca çekebilir.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "tf_fiz_004",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Solunum Fizyolojisi & Gaz Değişimi",
+    "statement": "Sağdan sola anatomik şant kaynaklı hipoksemi %100 oksijen verilmesiyle hızla normale döner.",
+    "isTrue": false,
+    "explanation": "Yanlış: Şantta (V/Q = 0) oksijenlenmemiş kan ventilasyon alanına uğramadan doğrudan sistemik dolaşıma karıştığı için %100 O2 ile düzelmez.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "tf_fiz_005",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Renal Fizyoloji & Asit-Baz Dengesi",
+    "statement": "Parathormon (PTH) proksimal tübülde fosfat geri emilimini inhibe ederken distal tübülde kalsiyum geri emilimini artırır.",
+    "isTrue": true,
+    "explanation": "Doğru: PTH serum kalsiyumunu yükseltir ve fosfatı düşürür (fosfatüri).",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "tf_fiz_006",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Endokrin & Nörofizyoloji",
+    "statement": "Düz kas kasılmasında kalsiyum troponin C'ye bağlanarak tropomiyozini kaydırır.",
+    "isTrue": false,
+    "explanation": "Yanlış: Düz kasta troponin yoktur; Ca2+ kalmoduline bağlanarak MLCK'yı aktive eder.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "tf_fiz_007",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Endokrin & Nörofizyoloji",
+    "statement": "Büyüme hormonu (GH) ve prolaktin hedef hücrelerde JAK-STAT sinyal yolağını kullanır.",
+    "isTrue": true,
+    "explanation": "Doğru: GH, prolaktin, EPO ve birçok sitokin tirozin kinaz ilişkili JAK-STAT yoluyla etki eder.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  },
+  {
+    "id": "tf_fiz_008",
+    "session": "TTBT",
+    "branch": "Fizyoloji",
+    "subtopic": "Kardiyovasküler Fizyoloji & EKG",
+    "statement": "Frank-Starling yasası yalnızca sağlam sempatik sinir innervasyonu varlığında çalışır.",
+    "isTrue": false,
+    "explanation": "Yanlış: Kalbin intrinsik miyokardiyal özelliğidir; nakledilmiş denerve kalpte bile işler.",
+    "reference": "Guyton and Hall Textbook of Medical Physiology (14. baskı); Costanzo Physiology (7. baskı)"
+  }
+]

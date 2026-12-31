@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fc_his_001",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "category": "Embriyoloji",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Faringeal ceplerin (1–4) türevleri nelerdir?",
+    "back": "• 1. cep: Orta kulak boşluğu + Östaki borusu\n• 2. cep: Palatin tonsil epiteli\n• 3. cep: TİMUS + ALT paratiroid\n• 4. cep: ÜST paratiroid + Ultimobrankiyal cisim (tiroid C hücreleri)",
+    "comparisonTip": "DiGeorge (22q11): 3. ve 4. cep gelişim kusuru → timus yokluğu + hipoparatiroidi.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "fc_his_002",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "category": "Embriyoloji",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Nöral krest vs Nöral tüp vs Mezoderm sinir sistemi türevleri?",
+    "back": "• Nöral krest: PNS gangliyonları, Schwann, Melanosit, Adrenal medulla, Odontoblast, Aortikopulmoner septum, Enterik gangliyon\n• Nöral tüp: SSS nöronları, Oligodendrosit, Astrosit, Ependim, Retina\n• Mezoderm: Mikroglia (makrofaj kökenli!)",
+    "comparisonTip": "Hirschsprung hastalığı nöral krest hücrelerinin distal kolona göç edememesi sonucudur.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "fc_his_003",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "category": "Histoloji",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Hücreler arası bağlantı kompleksleri ve temel proteinleri?",
+    "back": "• Sıkı bağlantı (Zonula occludens): Klaudin, Okludin\n• Adherens: E-kaderin + Aktin\n• Desmozom: Desmoglein + Keratin (Pemfigus)\n• Hemidezmozom: İntegrin + Bazal lamina (Büllöz pemfigoid)\n• Gap junction: Konneksin (6'lı konnekson)",
+    "comparisonTip": "Kanser invazyon ve metastazında E-kaderin ekspresyonu kaybolur!",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "fc_his_004",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "category": "Organ Histolojisi",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Karaciğer İto (Stellat) hücresi vs Kupffer hücresi?",
+    "back": "• İto hücresi: Disse aralığında, normalde A vitamini depolar, hasarda kollajen üretip SİROZ yapar\n• Kupffer hücresi: Sinüzoid lümeninde yerleşik makrofaj",
+    "comparisonTip": "Karaciğer Zon 3 (santral ven çevresi) iskemi ve toksinlere en duyarlı bölgedir.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "fc_his_005",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "category": "Embriyoloji",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Böbrek embriyolojisi: Üreter tomurcuğu vs Metanefrik mezenkim?",
+    "back": "• Üreter tomurcuğu: Üreter, renal pelvis, kaliksler, toplayıcı kanallar\n• Metanefrik mezenkim: Glomerül, Bowman kapsülü, proksimal tübül, Henle kulpu, distal tübül",
+    "comparisonTip": "Üreter tomurcuğu erken ikiye ayrılırsa bifid üreter / çift toplayıcı sistem oluşur.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "fc_his_006",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "category": "Histoloji",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Dinein vs Kinezin ve Kartagener sendromu?",
+    "back": "• Dinein: Retrograd taşıma + 9+2 silya/flagella hareketi\n• Kinezin: Anterograd taşıma\n• Kartagener (Dinein eksikliği): Situs inversus + bronşektazi + kronik sinüzit + infertilite",
+    "comparisonTip": "Mikrotübül polimerizasyonunu kolşisin ve vinka alkaloidleri inhibe eder; paklitaksel depolimerizasyonu önler.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "fc_his_007",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "category": "Embriyoloji",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Plasentada Sinsityotrofoblast vs Sitotrofoblast?",
+    "back": "• Sinsityotrofoblast: Dış tabaka, çok çekirdekli, hCG ve hPL sentezler, MHC taşımaz\n• Sitotrofoblast: İç tabaka, tek çekirdekli, mitotik olarak aktif",
+    "comparisonTip": "Embriyoda hCG 2. haftada (implantasyonla) saptanabilir; korpus luteumu koruyarak progesteron devamlılığını sağlar.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "fc_his_008",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "category": "Histoloji",
+    "frequencyTag": "Sık (2019–2026)",
+    "front": "Hangi dokularda hangi ara filaman bulunur (tümör belirteci)?",
+    "back": "• Epitel: Sitokeratin\n• Mezenkim: Vimentin\n• Kas: Desmin\n• Glia (astrosit): GFAP\n• Nöron: Nörofilaman",
+    "comparisonTip": "İmmünohistokimyada diferansiye olmamış tümörün kökenini belirlemek için ara filamanlar kullanılır.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  }
+]

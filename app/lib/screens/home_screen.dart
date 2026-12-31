@@ -27,7 +27,9 @@ class HomeScreen extends StatelessWidget {
     final cs = Theme.of(context).colorScheme;
     final daysLeft = _daysUntilTus2027();
     final solved = store.totalSolvedToday;
-    final progress = (solved / 60.0).clamp(0.0, 1.0);
+    final totalItems = store.totalStudyItems;
+    final progress =
+        totalItems == 0 ? 0.0 : (solved / totalItems).clamp(0.0, 1.0);
     final wrongCount = store.wrongPoolQuestions.length;
     final readNotes = store.readNotesCount;
     final totalNotes = store.studyNotes.length;
@@ -78,7 +80,7 @@ class HomeScreen extends StatelessWidget {
                   ),
                   const Spacer(),
                   Text(
-                    'v1.2 • Faz 2',
+                    'v1.3 • Faz 2',
                     style: TextStyle(
                       color: AppColors.brandGold.withValues(alpha: 0.95),
                       fontSize: 12,
@@ -145,7 +147,7 @@ class HomeScreen extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Text(
-                    'Pilot Paket İlerlemesi ($solved / 60 öğe)',
+                    'Genel Çalışma İlerlemesi ($solved / $totalItems öğe)',
                     style: TextStyle(
                       color: Colors.white.withValues(alpha: 0.9),
                       fontSize: 12,
@@ -227,7 +229,7 @@ class HomeScreen extends StatelessWidget {
               : AppColors.brandNavy,
           title: 'Hap Föyler (Kısa Özet Notlar)',
           subtitle:
-              '12 TUS branşı • 1–2 dk özet, sık karıştırılanlar & tuzak kutuları',
+              '${store.noteBranches.length} TUS branşı • 1–2 dk özet, sık karıştırılanlar & tuzak kutuları',
           badge: '$readNotes/$totalNotes okundu',
           onTap: () => onOpenNotes(),
         ),

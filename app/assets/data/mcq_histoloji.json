@@ -1,0 +1,292 @@
+[
+  {
+    "id": "mcq_his_001",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Faringeal Arkuslar, Cepler & Baş-Boyun Embriyolojisi",
+    "difficulty": 2,
+    "isVignette": true,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Yenidoğan bir bebekte hipokalsemik tetani, tekrarlayan fungal/viral enfeksiyonlar, göğüs grafisinde timus gölgesinin yokluğu ve Fallot tetralojisi saptanıyor. Genetik analizde 22q11.2 mikrodelesyonu (DiGeorge sendromu) doğrulanıyor.\n\nBu sendromda gelişim kusuru gösteren embriyolojik yapılar hangileridir?",
+    "options": [
+      "1. ve 2. faringeal arkuslar",
+      "1. ve 2. faringeal yarıklar",
+      "3. ve 4. faringeal cepler (poşlar)",
+      "5. faringeal arkus ve ultimobrankiyal cisim",
+      "1. faringeal cep ve tiroglossal kanal"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: 1. arkus defekti Treacher Collins / Pierre Robin sekansı (mandibula hipoplazisi) yapar.",
+      "Yanlış: Faringeal yarıklardan (1. yarık → dış kulak yolu) timus ve paratiroid gelişmez.",
+      "Doğru: 3. faringeal cepten timus ve alt paratiroidler, 4. faringeal cepten üst paratiroidler (ve ultimobrankiyal cisimden C hücreleri) gelişir; 22q11 delesyonunda nöral krest göçü bozularak 3–4. cep hipoplazisi oluşur.",
+      "Yanlış: 5. faringeal arkus insanda geriler ve gelişmez.",
+      "Yanlış: 1. faringeal cepten orta kulak boşluğu ve Östaki borusu gelişir."
+    ],
+    "trapNote": "Tuzak! 3. cep → TİMUS + ALT paratiroid (timus aşağı inerken alt paratiroidi de sürükler!); 4. cep → ÜST paratiroid!",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Pediatri: DiGeorge sendromu CATCH-22 (Cardiac, Abnormal facies, Thymic aplasia, Cleft palate, Hypocalcemia, 22q11).",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "mcq_his_002",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Faringeal Arkuslar, Cepler & Baş-Boyun Embriyolojisi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Yüzün mimik kasları, stapes kemiği ve m. stapedius hangi faringeal arkustan köken alır ve hangi kraniyal sinir tarafından innerve edilir?",
+    "options": [
+      "1. faringeal arkus — N. trigeminus (CN V)",
+      "4. faringeal arkus — N. laryngeus superior (CN X)",
+      "3. faringeal arkus — N. glossopharyngeus (CN IX)",
+      "2. faringeal arkus — N. facialis (CN VII)",
+      "6. faringeal arkus — N. laryngeus recurrens (CN X)"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: 1. arkustan (Meckel kıkırdağı) çiğneme kasları, malleus-incus ve CN V3 köken alır.",
+      "Yanlış: 4. arkustan faringeal konstriktörler ve m. cricothyroideus gelişir; siniri CN X superior laringeal daldır.",
+      "Yanlış: 3. arkustan m. stylopharyngeus gelişir ve siniri CN IX'dur.",
+      "Doğru: 2. faringeal arkustan (Reichert kıkırdağı) mimik kasları, stapes, stiloid çıkıntı, m. stapedius ve m. digastricus arka karnı gelişir; siniri CN VII'dir.",
+      "Yanlış: 6. arkustan krikotiroid hariç tüm intrinsik larinks kasları gelişir; siniri n. laryngeus recurrens'tir."
+    ],
+    "trapNote": "Arkus-Sinir: 1→V, 2→VII, 3→IX, 4→X (sup. lar.), 6→X (rekürren). Malleus/İncus=1. arkus, Stapes=2. arkus!",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Anatomi: 2. faringeal yarığın tam kapanmaması sternokleidomastoid kasın ön kenarında brankiyal yarık kisti oluşturur.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "mcq_his_003",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Kardiyovasküler & Ürogenital Embriyoloji",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Embriyonik kalp gelişiminde aortikopulmoner septumun (spiral septum) oluşumundan sorumlu hücre grubu ve bu septumun hiç oluşmaması halinde ortaya çıkan konjenital kalp anomalisi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Endokardiyal yastık — Atriyoventriküler septal defekt",
+      "Bulbus kordis — Ebstein anomalisi",
+      "Septum primum — Ostium sekundum ASD",
+      "Sinüs venozus — Total anormal pulmoner venöz dönüş",
+      "Nöral krest hücreleri — Persistan trunkus arteriyozus"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Endokardiyal yastık defekti AV septal defekt (Down sendromu) yapar.",
+      "Yanlış: Ebstein anomalisi triküspit kapağın sağ ventriküle doğru aşağı yerleşmesidir (lityum).",
+      "Yanlış: Septum primum/sekundum kusurları ASD oluşturur.",
+      "Yanlış: Sinüs venozus sağ atriyumun düz duvarını oluşturur.",
+      "Doğru: Kardiyak nöral krest hücreleri trunkus arteriyozusta spiral aortikopulmoner septumu oluşturur; göç kusurunda septum oluşmazsa persistan trunkus arteriyozus, spiral dönmezse büyük arter transpozisyonu (TGA) gelişir."
+    ],
+    "trapNote": "Aortikopulmoner septum: Oluşmazsa → Trunkus arteriyozus; Spiral dönmezse → TGA; Öne-yukarı kayarsa → Fallot tetralojisi!",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Pediatri: Down sendromunda en sık konjenital kalp defekti endokardiyal yastık defektidir (AVSD).",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "mcq_his_004",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Kardiyovasküler & Ürogenital Embriyoloji",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Kalıcı erişkin böbreği (metanefroz) gelişiminde üreter tomurcuğundan (ureteric bud) köken alan yapılar aşağıdakilerin hangisinde doğru verilmiştir?",
+    "options": [
+      "Glomerül, Bowman kapsülü ve proksimal tübül",
+      "Henle kulpu ve distal kıvrımlı tübül",
+      "Üreter, renal pelvis, kaliksler ve toplayıcı kanallar",
+      "Yalnızca mesane trigonumu ve prostatik üretra",
+      "Adrenal korteks ve gonadlar"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Glomerülden distal kıvrımlı tübüle kadar tüm nefron birimleri metanefrik mezenkimden gelişir.",
+      "Yanlış: Henle kulpu ve distal tübül metanefrik blastem (mezenkim) kökenlidir.",
+      "Doğru: Mezonefrik (Wolff) kanaldan çıkan üreter tomurcuğu; üreter, renal pelvis, majör/minör kaliksler ve toplayıcı kanalları oluşturur.",
+      "Yanlış: Mesane ağırlıklı olarak ürogenital sinüsten (endoderm) gelişir.",
+      "Yanlış: Adrenal korteks ve gonadlar ara mezoderm/ürogenital sırttan gelişir."
+    ],
+    "trapNote": "Üreter tomurcuğu → Toplayıcı sistem (Üreter, Pelvis, Kaliks, Toplayıcı kanal). Metanefrik mezenkim → Nefron (Glomerülden Distal tübüle)! Etkileşim bozulursa Potter sekansı / renal agenezi olur.",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Pediatri: At nalı böbrek embriyolojik yükseliş sırasında A. mesenterica inferior (IMA) köküne takıldığı için pelviste/alt abdomende kalır.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "mcq_his_005",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Epitel, Bağ Dokusu & Kas Histolojisi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Hücreler arası bağlantılardan hangisi komşu hücreler arasında küçük iyonların ve ikinci habercilerin doğrudan geçişine izin veren konnekson kanallarından oluşur ve kalp kası interkalar disklerinde elektriksel eşleşmeyi sağlar?",
+    "options": [
+      "Zonula occludens (Sıkı bağlantı)",
+      "Zonula adherens",
+      "Makula adherens (Desmozom)",
+      "Hemidezmozom",
+      "Gap junction (Neksus)"
+    ],
+    "correctIndex": 4,
+    "optionExplanations": [
+      "Yanlış: Zonula occludens (klaudin, okludin) paraselüler sızıntıyı önler; iyon geçişi sağlamaz.",
+      "Yanlış: Zonula adherens E-kaderin ve aktin aracılığıyla mekanik bağlantı sağlar.",
+      "Yanlış: Desmozom (desmoglein, ara filaman/keratin) mekanik dayanıklılık sağlar (pemfigus hedefi).",
+      "Yanlış: Hemidezmozom (integrin) bazal epitel hücresini bazal laminaya bağlar (büllöz pemfigoid hedefi).",
+      "Doğru: Gap junction (neksus) 6 konneksin alt biriminden oluşan konnekson kanallarıyla iyon ve küçük molekül (cAMP, Ca2+) geçişi sağlayarak kalp ve düz kasta elektriksel senkronizasyon oluşturur."
+    ],
+    "trapNote": "Bağlantı hedefleri: Sıkı bağlantı → Klaudin/Okludin; Adherens → E-kaderin (invazyonda kaybolur!); Desmozom → Desmoglein/Keratin; Hemidezmozom → İntegrin; Gap → Konneksin!",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Fizyoloji: Kalp kasında interkalar disklerde mekanik tutunmayı fascia adherens + desmozom, elektriksel iletimi ise gap junction sağlar.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "mcq_his_006",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Epitel, Bağ Dokusu & Kas Histolojisi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "İdrar yollarını (renal kaliksler, üreter ve mesane) döşeyen, organ doldukça yassılaşan ve apikal yüzeyinde üroplakin plakları içeren şemsiye (umbrella) hücreleriyle karakterize epitel tipi aşağıdakilerden hangisidir?",
+    "options": [
+      "Çok katlı yassı non-keratinize epitel",
+      "Yalancı çok katlı silli prizmatik epitel",
+      "Ürotelyum (Değişici / Transizyonel epitel)",
+      "Tek katlı kübik epitel",
+      "Tek katlı prizmatik mikrovilluslu epitel"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Çok katlı yassı non-keratinize epitel özofagus, oral kavite ve vajinada bulunur.",
+      "Yanlış: Yalancı çok katlı silli prizmatik (respiratuar) epitel trakea ve bronşlarda bulunur.",
+      "Doğru: Değişici epitel (ürotelyum) idrar yollarına özgüdür; en üstteki binükleer olabilen şemsiye hücrelerindeki üroplakin plakları hipertonik idrara karşı geçirimsiz bariyer oluşturur.",
+      "Yanlış: Tek katlı kübik epitel tiroid folikülleri ve böbrek tübüllerinde bulunur.",
+      "Yanlış: Tek katlı prizmatik mikrovilluslu epitel ince bağırsaklarda bulunur."
+    ],
+    "trapNote": "Üroplakin + Şemsiye hücre = Ürotelyum (değişici epitel). Stereosilya (uzun hareketsiz mikrovillus) ise epididim, duktus deferens ve iç kulak tüy hücrelerinde bulunur!",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Patoloji: Mesane kanserlerinin >%90'ı ürotelyal (değişici hücreli) karsinomdur; sigara ve aromatik aminler en önemli risk faktörleridir.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "mcq_his_007",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Organ Histolojisi & Plasenta",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Karaciğerde Disse aralığında (perisinüzoidal aralık) yerleşen, normalde A vitamini depolayan ancak kronik karaciğer hasarında miyofibroblastlara dönüşerek Tip I ve III kollajen senteziyle siroz/fibrozise yol açan hücre hangisidir?",
+    "options": [
+      "Kupffer hücresi",
+      "Hepatosit",
+      "İto (Stellat) hücresi",
+      "Kolanjiyosit",
+      "Pit (NK) hücresi"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Kupffer hücreleri sinüzoid lümeninde bulunan yerleşik makrofajlardır.",
+      "Yanlış: Hepatositler karaciğerin parankimal metabolik hücreleridir.",
+      "Doğru: İto (hepatik stellat) hücreleri Disse aralığında bulunur; normalde retinoid (A vitamini) depolar, kronik hasarda TGF-β uyarısıyla aktive olup fibrozis ve sirozu başlatır.",
+      "Yanlış: Kolanjiyositler safra kanallarını döşeyen epitel hücreleridir.",
+      "Yanlış: Pit hücreleri karaciğere özgü doğal öldürücü (NK) lenfositlerdir."
+    ],
+    "trapNote": "Disse aralığı + A vitamini deposu + Fibrozis/Siroz = İto (Stellat) hücresi! Sinüzoid içi makrofaj = Kupffer hücresi!",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Patoloji: Karaciğer lobülünde Zon 3 (santral ven çevresi) iskemi ve asetaminofen/alkol toksisitesine en duyarlı bölgedir; Zon 1 (periportal) oksijenden en zengindir.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "mcq_his_008",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Organ Histolojisi & Plasenta",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Plasentanın koryonik villuslarında maternal kanla doğrudan temas eden, çok çekirdekli (hücre sınırları belirsiz) ve insan koryonik gonadotropini (hCG) sentezleyen tabaka aşağıdakilerden hangisidir?",
+    "options": [
+      "Sinsityotrofoblast",
+      "Sitotrofoblast",
+      "Desidua bazalis",
+      "Amniyon epiteli",
+      "Ekstraembriyonik mezoderm"
+    ],
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Doğru: Sinsityotrofoblast dış tabakadır; maternal kanla doğrudan temas eder, hCG, insan plasental laktojeni (hPL), östrojen ve progesteron sentezler; MHC antijeni taşımadığı için maternal immün saldırıdan korunur.",
+      "Yanlış: Sitotrofoblast iç tabakadır, mitozla bölünerek sinsityotrofoblastı yeniler; hCG'nin ana üreticisi değildir.",
+      "Yanlış: Desidua bazalis plasentanın maternal (endometriyal) kısmıdır.",
+      "Yanlış: Amniyon epiteli amniyon kesesini döşer.",
+      "Yanlış: Ekstraembriyonik mezoderm villus çekirdeğini ve fetal damarları oluşturur."
+    ],
+    "trapNote": "Sinsityotrofoblast = Dış tabaka, hCG/hPL üretir, MHC (−) → anne bağışıklığından kaçar! Sitotrofoblast = İç tabaka, kök hücre görevi görür.",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Kadın Doğum: Preeklampside spiral arterlerin sitotrofoblast invazyonu yetersiz kaldığı için yüksek dirençli plasental dolaşım gelişir.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "mcq_his_009",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Epitel, Bağ Dokusu & Kas Histolojisi",
+    "difficulty": 2,
+    "isVignette": false,
+    "hasNegativeStem": false,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Hücrelerde hareketli silyaların ve sperm kamçısının (flagella) 9+2 mikrotübül yapısında kayma hareketini sağlayan ATPaz aktiviteli motor protein ve eksikliğinde Kartagener sendromuna yol açan yapı hangisidir?",
+    "options": [
+      "Kinezin",
+      "Miyozin II",
+      "Dinein",
+      "Aktin",
+      "Vimentin"
+    ],
+    "correctIndex": 2,
+    "optionExplanations": [
+      "Yanlış: Kinezin aksonal taşımada anterograd (+ uca doğru) hareketi sağlayan motor proteindir.",
+      "Yanlış: Miyozin II kas kasılması ve sitokinezde görevlidir.",
+      "Doğru: Aksonemal dinein kolları 9+2 mikrotübül çiftlerinin birbiri üzerinde kaymasını sağlar; eksikliğinde primer siliyer diskinezi (Kartagener sendromu: situs inversus + bronşektazi + kronik sinüzit + infertilite) gelişir.",
+      "Yanlış: Aktin mikrofilamanların yapı taşıdır, mikrotübül motoru değildir.",
+      "Yanlış: Vimentin mezenkimal hücrelerin ara filamanıdır."
+    ],
+    "trapNote": "Dinein = Retrograd taşıma + Silya/Flagella hareketi (Kartagener!). Kinezin = Anterograd taşıma (Kinezin = ileri/kinetik, Dinein = geri/dönüş).",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Göğüs Hastalıkları: Kartagener sendromunda erkek infertilitesi hareketsiz sperm, kadın subfertilitesi ise fallop tüpü silya disfonksiyonu nedeniyledir.",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  },
+  {
+    "id": "mcq_his_010",
+    "session": "TTBT",
+    "branch": "Histoloji-Embriyoloji",
+    "subtopic": "Faringeal Arkuslar, Cepler & Baş-Boyun Embriyolojisi",
+    "difficulty": 3,
+    "isVignette": false,
+    "hasNegativeStem": true,
+    "frequencyTag": "Çok Sık (2018–2026)",
+    "stem": "Aşağıdaki dokulardan hangisi NÖRAL KREST hücrelerinden köken ALMAZ?",
+    "options": [
+      "Adrenal medulla kromaffin hücreleri",
+      "Schwann hücreleri",
+      "Melanositler",
+      "Oligodendrositler",
+      "Enterik sinir sistemi gangliyonları (Auerbach/Meissner)"
+    ],
+    "correctIndex": 3,
+    "optionExplanations": [
+      "Yanlış: Adrenal medulla kromaffin hücreleri nöral krest kökenlidir (korteks ise mezoderm).",
+      "Yanlış: Schwann hücreleri (PNS miyelini) nöral krest kökenlidir.",
+      "Yanlış: Melanositler nöral krest kökenlidir.",
+      "Doğru: Oligodendrositler (SSS miyelini), astrositler ve ependim hücreleri nöral krestten değil, NÖRAL TÜP (nöroektoderm) kökenlidir; doğru seçenek budur.",
+      "Yanlış: Enterik gangliyon hücreleri nöral krest kökenlidir (göç kusuru → Hirschsprung hastalığı)."
+    ],
+    "trapNote": "SSS miyelini = Oligodendrosit (Nöral tüp); PNS miyelini = Schwann hücresi (Nöral krest); Mikroglia = MEZODERM (monosit/makrofaj kökenli)!",
+    "bridgeNote": "Histoloji-Embriyoloji ↔ Patoloji: Nöral krest kökenli tümörler: Melanom, feokromositoma, nöroblastom, schwannom, medüller tiroid Ca (C hücreleri).",
+    "reference": "Junqueira's Basic Histology (16. baskı); Langman's Medical Embryology (15. baskı)"
+  }
+]
